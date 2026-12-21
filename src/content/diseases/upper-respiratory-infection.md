@@ -1,0 +1,103 @@
+---
+title: "上呼吸道感染與支氣管炎"
+titleEn: "Otitis media, pharyngitis, sinusitis, bronchitis, bronchiolitis"
+system: "感染症"
+order: 15
+summary: "大多是病毒，抗生素只給有細菌證據者。急性中耳炎：高劑量 amoxicillin 80–90 mg/kg/day。A 群鏈球菌咽炎：penicillin 或 amoxicillin 10 天（benzathine PCN 單次）。急性細菌性鼻竇炎：amoxicillin-clavulanate，成人 5–7 天。急性支氣管炎與細支氣管炎以支持療法為主。"
+aliases: ["URI", "上呼吸道感染", "中耳炎", "AOM", "咽炎", "Pharyngitis", "GABHS", "鏈球菌咽炎", "鼻竇炎", "Sinusitis", "急性支氣管炎", "Acute bronchitis", "慢性支氣管炎", "AECB", "細支氣管炎", "Bronchiolitis", "RSV"]
+lecture:
+  - lecturer: "李柏志 藥師（高雄長庚）"
+    title: "Respiratory Tract Infections（嘉南藥理大學 藥物治療學(一)）"
+    note: "依 Pharmacotherapy Handbook 11e"
+guidelines:
+  - name: "AAP 急性中耳炎診治指引"
+    year: 2013
+  - name: "IDSA A 群鏈球菌咽炎指引"
+    year: 2012
+  - name: "IDSA 急性細菌性鼻竇炎指引"
+    year: 2012
+drugs: []
+related: ["pneumonia"]
+updated: "2026-12-21"
+---
+
+## 急性中耳炎（AOM）
+- 主要菌：肺炎鏈球菌、不可分型 H. influenzae、M. catarrhalis；後兩者常產 β-lactamase〔講義〕。
+- 止痛優先：acetaminophen 或 ibuprofen〔講義〕。
+- **6 個月–12 歲、中重度耳痛（≥48 小時）或體溫 ≥39°C → 給抗生素**；診斷不確定時先觀察〔講義〕。
+- 預防：肺炎鏈球菌結合型疫苗、每年流感疫苗〔講義〕。
+
+| 情境 | 藥物 | 劑量 |
+|---|---|---|
+| 初次，第一線 | amoxicillin | **80–90 mg/kg/day 分 BID** |
+| 30 天內用過 amoxicillin、合併化膿性結膜炎、amoxicillin 反覆無效 | 高劑量 amoxicillin-clavulanate | amoxicillin 90 + clavulanate 6.4 mg/kg/day 分 BID |
+| 非嚴重 PCN 過敏 | cefuroxime、cefpodoxime | 30、10 mg/kg/day 分 BID |
+| 無法口服或過敏 | ceftriaxone | 50 mg/kg IM/IV × 1–3 天 |
+| 48–72 小時治療失敗 | amoxicillin-clavulanate 或 ceftriaxone 3 天；再不行 clindamycin ± 二或三代 cephalosporin | — |
+
+〔講義〕
+- 療程：傳統 10 天；≥6 歲、輕中度可 5–7 天〔講義〕。
+
+## 咽炎
+- 多為病毒；細菌最常見的是 GABHS（**A 群 β 溶血性鏈球菌**），兒童占 10–30%、成人 5–15%〔講義〕。
+- 有結膜炎、流鼻水、咳嗽 → 偏病毒〔講義〕。
+- 抗生素只給臨床與流病符合、最好**快篩或培養陽性**者〔講義〕。
+- 治療目的包括預防風濕熱與扁桃腺周圍膿瘍〔講義〕。
+
+| 藥物 | 劑量 | 療程 |
+|---|---|---|
+| Penicillin V | 兒童 250 mg BID–TID；成人 250 mg q6h 或 500 mg BID | 10 天 |
+| Benzathine penicillin G IM | <27 kg 60 萬單位；≥27 kg 120 萬單位 | 單次 |
+| Amoxicillin | 50 mg/kg QD（max 1 g）或 25 mg/kg BID（max 500 mg） | 10 天 |
+| PCN 過敏：cephalexin | 20 mg/kg/dose BID（max 500 mg） | 10 天 |
+| PCN 過敏：cefadroxil | 30 mg/kg QD（max 1 g） | 10 天 |
+| PCN 過敏：clindamycin | 7 mg/kg/dose TID（max 300 mg） | 10 天 |
+| PCN 過敏：azithromycin | 12 mg/kg QD × 1 天，再 6 mg/kg × 4 天 | 5 天 |
+| PCN 過敏：clarithromycin | 15 mg/kg/day 分 q12h（max 250 mg q12h） | 10 天 |
+
+〔講義〕
+- 嚴重（立即型）PCN 過敏避免 cephalosporin，改 clindamycin 或 macrolide〔2012 IDSA〕。
+- 台灣 A 群鏈球菌對 macrolide 抗藥比例不低 <span class="verify">需查證</span>。
+
+## 急性細菌性鼻竇炎
+- 多數為病毒；細菌以肺炎鏈球菌、H. influenzae 為主〔講義〕。
+- 符合下列之一才考慮細菌性〔講義〕：
+  - 症狀持續 ≥10 天不改善。
+  - 一開始就高燒 ≥39°C 加膿鼻涕或臉痛，連續 3–4 天。
+  - 先好轉後又惡化（雙峰）。
+- 鼻用血管收縮劑（oxymetazoline）不超過 3 天；**抗組織胺與口服 decongestant 不建議**（黏膜變乾）〔講義〕。
+
+| 情境 | 藥物 |
+|---|---|
+| 第一線 | amoxicillin-clavulanate 500/125 mg TID 或 875/125 mg BID |
+| 高劑量情況* | amoxicillin-clavulanate 2000/125 mg BID |
+| 成人替代或 β-lactam 過敏 | doxycycline 100 mg q12h（兒童避免）；levofloxacin 500 mg QD；moxifloxacin 400 mg QD |
+| 需住院的重症 | ceftriaxone 1–2 g IV q12–24h，或 levofloxacin、moxifloxacin |
+
+〔講義〕
+- \* 高劑量情況：當地 PCN 不敏感肺炎鏈球菌 ≥10%、重症、上托兒所、<2 或 >65 歲、近期住院、1 個月內用過抗生素、免疫低下〔講義〕。
+- 療程：成人 **5–7 天**；48–72 小時無改善要重新評估〔講義〕。
+
+## 急性支氣管炎
+- 主要是病毒（流感、RSV、副流感）〔講義〕。
+- 咳嗽可持續 ≥3 週〔講義〕。
+- **不建議常規抗生素**；發燒或症狀持續 >5–7 天才懷疑細菌〔講義〕。
+- 對症治療〔講義〕：
+  - 退燒止痛：<19 歲避免 aspirin（Reye 症候群）。
+  - 止咳：dextromethorphan；codeine 不用於兒童。
+  - 健康成人用 β2 致效劑或類固醇沒有意義。
+- 黴漿菌可用 azithromycin；FQ 保留給支持療法無效且有併發症風險者〔講義〕。
+
+## 慢性支氣管炎急性惡化
+- 定義：咳嗽有痰每年 ≥3 個月、連續 2 年〔講義〕。
+- 常見菌：H. influenzae 45%、M. catarrhalis 30%、肺炎鏈球菌 20%〔講義〕。
+- **呼吸更喘、痰量增加、膿痰三項中有 2–3 項** → 抗生素可能有益，5–7 天〔講義〕。
+- 常用口服：amoxicillin-clavulanate、doxycycline、azithromycin、levofloxacin、SMX-TMP DS q12h〔講義〕。
+- 長期：戒菸、疫苗、SABA → LABA、LAMA、LABA + ICS、theophylline〔講義〕。
+- COPD 的完整藥物治療依 GOLD 指引 <span class="verify">尚未建立 COPD 頁</span>。
+
+## 細支氣管炎（嬰幼兒）
+- RSV 佔約 75%〔講義〕。
+- 自限性：安撫、退燒、補充水分〔講義〕。
+- 嚴重者給氧與 IV 輸液；吸入 β 致效劑對多數無益〔講義〕。
+- RSV 預防：nirsevimab 單株抗體（嬰兒）、孕婦 RSV 疫苗 <span class="verify">講義未提，需查證台灣可近性</span>。
