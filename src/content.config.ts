@@ -41,4 +41,34 @@ const topics = defineCollection({
   }),
 });
 
-export const collections = { drugs, topics };
+// 治療學：疾病頁。內容來自使用者上傳的課堂講義（只做重點改寫），缺漏處依最新指引補齊。
+// 內文用〔講義〕〔2025 AHA/ACC〕這類標記標出每段的來源。
+export const SYSTEMS = ['心血管', '感染症', '消化與肝膽', '腎臟與電解質', '內分泌與代謝', '呼吸', '神經與精神', '血液與腫瘤', '其他'] as const;
+
+const diseases = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/diseases' }),
+  schema: z.object({
+    title: z.string(),
+    titleEn: z.string().optional(),
+    system: z.enum(SYSTEMS),
+    order: z.number().default(50),            // 同系統內排序
+    summary: z.string(),
+    aliases: z.array(z.string()).default([]),
+    lecture: z.array(z.object({                // 課堂講義（沒有講義的單元留空）
+      lecturer: z.string(),
+      title: z.string(),
+      note: z.string().optional(),             // 例如講義引用的教科書或指引版本
+    })).default([]),
+    guidelines: z.array(z.object({             // 用來補齊或更新的指引
+      name: z.string(),
+      year: z.number(),
+      note: z.string().optional(),
+    })).default([]),
+    drugs: z.array(z.string()).default([]),    // 本站藥物頁 slug
+    related: z.array(z.string()).default([]),  // 其他疾病頁 slug
+    topics: z.array(z.string()).default([]),
+    updated: z.string(),
+  }),
+});
+
+export const collections = { drugs, topics, diseases };

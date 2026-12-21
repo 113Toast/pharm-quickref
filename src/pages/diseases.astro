@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { SYSTEMS } from '../content.config';
+const list = (await getCollection('diseases')).sort((a, b) => a.data.order - b.data.order);
+const groups = SYSTEMS.map((s) => [s, list.filter((d) => d.data.system === s)] as const).filter(([, l]) => l.length);
+---
+<Base title="治療學" section="diseases">
+  <h1>治療學</h1>
+  <p class="mute">疾病的治療 regimen 與藥師重點。依課堂講義整理，缺漏處以最新指引補齊。</p>
+  <ul class="chips">{groups.map(([s], i) => <li><a class="chip" href={`#s${i}`}>{s}</a></li>)}</ul>
+  <div class="groups">
+  {groups.map(([s, l], i) => (
+    <section class="grp">
+      <h2 id={`s${i}`}>{s}</h2>
+      <ul class="list">
+        {l.map((d) => <li><a href={`/diseases/${d.id}.html`}><b>{d.data.title}</b><span>{d.data.lecture.length ? '' : '僅指引'}</span></a></li>)}
+      </ul>
+    </section>
+  ))}
+  </div>
+</Base>

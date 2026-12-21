@@ -1,0 +1,44 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+export async function getStaticPaths() {
+  const list = await getCollection('diseases');
+  return list.map((t) => ({ params: { slug: t.id }, props: { t } }));
+}
+const { t } = Astro.props;
+const { Content } = await render(t);
+const f = t.data;
+const allDrugs = await getCollection('drugs');
+const allDis = await getCollection('diseases');
+const allTopics = await getCollection('topics');
+const ds = f.drugs.map((id) => allDrugs.find((x) => x.id === id)).filter(Boolean);
+const rel = f.related.map((id) => allDis.find((x) => x.id === id)).filter(Boolean);
+const tps = f.topics.map((id) => allTopics.find((x) => x.id === id)).filter(Boolean);
+---
+<Base title={f.title} description={f.summary} current={t.id} section="diseases">
+  <article data-pagefind-body data-pagefind-meta={`rel:diseases/${t.id}.html`}>
+    <p class="mute" style="margin:0"><a href="/diseases.html">治療學</a> › {f.system}</p>
+    <h1 data-pagefind-meta="title">{f.title}</h1>
+    {f.titleEn && <p class="mute" style="margin-top:-6px">{f.titleEn}</p>}
+    <div class="card">
+      <b>重點：</b>{f.summary}
+      <p class="legend"><span class="ref lec">講義</span> 來自課堂講義的重點改寫　<span class="ref gl">指引</span> 依最新指引補充或更新（以指引為準）</p>
+      {f.lecture.length === 0 && <p class="legend verify">這個單元目前還沒有講義，內容全部依指引整理。</p>}
+    </div>
+    <div class="prose"><Content /></div>
+    {ds.length > 0 && (<><h2>本站相關藥物</h2>
+      <ul class="chips">{ds.map((d) => <li><a class="chip" href={`/drugs/${d!.id}.html`}>{d!.data.name}</a></li>)}</ul></>)}
+    {(rel.length > 0 || tps.length > 0) && (<><h2>相關頁面</h2>
+      <ul class="chips">
+        {rel.map((d) => <li><a class="chip" href={`/diseases/${d!.id}.html`}>{d!.data.title}</a></li>)}
+        {tps.map((d) => <li><a class="chip" href={`/topics/${d!.id}.html`}>{d!.data.title}</a></li>)}
+      </ul></>)}
+    <h2>出處</h2>
+    <ul>
+      {f.lecture.map((l) => <li>講義：{l.lecturer}〈{l.title}〉{l.note && `（${l.note}）`}</li>)}
+      {f.guidelines.map((g) => <li>指引：{g.name}（{g.year}）{g.note && `，${g.note}`}</li>)}
+    </ul>
+    <p class="mute" style="font-size:14px">最後整理：{f.updated}。用藥前請以院內處方集、仿單與最新指引為準。</p>
+  </article>
+</Base>

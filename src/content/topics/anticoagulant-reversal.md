@@ -1,7 +1,7 @@
 ---
 title: "抗凝血劑監測與反轉"
 titleEn: "Anticoagulant monitoring and reversal"
-summary: "UFH 用 aPTT 或 anti-Xa 監測、protamine 反轉；warfarin 看 INR、用維生素 K 與 4F-PCC 反轉；Xa 抑制劑用 andexanet 或 4F-PCC；dabigatran 用 idarucizumab。"
+summary: "UFH 用 aPTT 或 anti-Xa 監測、protamine 反轉；warfarin 看 INR、用維生素 K 與 4F-PCC 反轉；Xa 抑制劑用 4F-PCC（andexanet 已於 2025 年底在美國下市）；dabigatran 用 idarucizumab。"
 aliases: ["Anticoagulation reversal", "出血", "Bleeding", "抗凝", "DOAC reversal", "HIT", "INR"]
 sources:
   - chapter: 34
@@ -32,6 +32,8 @@ updated: "2026-12-21"
 - Fondaparinux 在多數人不與 HIT 抗體交叉反應。
 
 ## Andexanet alfa 劑量（書中）
+> **更新**：andexanet alfa（Andexxa）已於 2025 年 12 月因血栓與死亡風險疑慮停止在美國銷售（FDA 安全通訊）。書中內容保留供參考；台灣供應情形需查證，實務上 Xa 抑制劑大出血多改用 4F-PCC。
+
 | 劑量組 | 推注 | 接續輸注 |
 |---|---|---|
 | 低劑量 | 400 mg，30 mg/min | 4 mg/min，最多 120 分鐘 |

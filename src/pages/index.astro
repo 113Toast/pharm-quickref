@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 const drugs = await getCollection('drugs');
 const topics = await getCollection('topics');
+const dis = await getCollection('diseases');
 // 名稱索引：直接嵌在首頁，打字即時比對（不靠 Pagefind，離線或預覽環境也能用）
 const idx = [
   ...drugs.map((d) => ({
@@ -11,6 +12,10 @@ const idx = [
   })),
   ...topics.map((t) => ({
     k: 't', u: `topics/${t.id}.html`, t: t.data.title, z: t.data.titleEn || '', c: '主題',
+    a: t.data.aliases.join('|'),
+  })),
+  ...dis.map((t) => ({
+    k: 'x', u: `diseases/${t.id}.html`, t: t.data.title, z: t.data.titleEn || '', c: `治療學・${t.data.system}`,
     a: t.data.aliases.join('|'),
   })),
 ];
@@ -26,9 +31,11 @@ const classes = [...new Set(drugs.map((d) => d.data.classZh))].sort((a, b) => a.
   <section id="browse">
     <h2>依分類瀏覽</h2>
     <ul class="chips">{classes.map((c) => <li><a class="chip" href={`/index.html?q=${encodeURIComponent(c)}`}>{c}</a></li>)}</ul>
+    <h2>治療學</h2>
+    <ul class="chips">{dis.sort((a, b) => a.data.order - b.data.order).map((t) => <li><a class="chip" href={`/diseases/${t.id}.html`}>{t.data.title}</a></li>)}</ul>
     <h2>主題</h2>
     <ul class="tcards">{topics.map((t) => <li><a href={`/topics/${t.id}.html`}><b>{t.data.title}</b><span>{t.data.summary}</span></a></li>)}</ul>
-    <p class="mute" style="margin-top:16px">目前收錄 {drugs.length} 個藥、{topics.length} 個主題。<a href="/drugs.html">看全部藥物</a></p>
+    <p class="mute" style="margin-top:16px">目前收錄 {drugs.length} 個藥、{dis.length} 個疾病、{topics.length} 個主題。<a href="/drugs.html">看全部藥物</a></p>
   </section>
 
   <script type="application/json" id="idx" set:html={JSON.stringify(idx)} />

@@ -45,3 +45,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - **反轉**：andexanet alfa（劑量見 rivaroxaban 頁），或 4F-PCC。
+
+> **更新**：andexanet alfa（Andexxa）已於 2025 年 12 月因血栓與死亡風險疑慮停止在美國銷售（FDA 安全通訊）。書中內容保留供參考；台灣供應情形需查證，實務上 Xa 抑制劑大出血多改用 4F-PCC。
+

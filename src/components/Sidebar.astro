@@ -4,6 +4,9 @@ interface Props { current?: string; section?: string }
 const { current = '', section = '' } = Astro.props;
 const drugs = (await getCollection('drugs')).sort((a, b) => a.data.name.localeCompare(b.data.name));
 const topics = await getCollection('topics');
+import { SYSTEMS } from '../content.config';
+const dis = (await getCollection('diseases')).sort((a, b) => a.data.order - b.data.order);
+const sys = SYSTEMS.map((s) => [s, dis.filter((d) => d.data.system === s)] as const).filter(([, l]) => l.length);
 const groups = new Map<string, typeof drugs>();
 for (const d of drugs) {
   if (!groups.has(d.data.classZh)) groups.set(d.data.classZh, []);
@@ -13,6 +16,7 @@ const keys = [...groups.keys()].sort((a, b) => a.localeCompare(b, 'zh-Hant'));
 const nav = [
   ['home', '/index.html', '搜尋'],
   ['drugs', '/drugs.html', `藥物 ${drugs.length}`],
+  ['diseases', '/diseases.html', `治療學 ${dis.length}`],
   ['topics', '/topics.html', `主題 ${topics.length}`],
   ['about', '/about.html', '說明'],
 ];
@@ -20,6 +24,17 @@ const nav = [
 <nav class="side" aria-label="網站導覽" data-pagefind-ignore>
   <ul class="main-nav">
     {nav.map(([k, href, label]) => <li><a href={href} class:list={{ on: section === k }}>{label}</a></li>)}
+  </ul>
+  <p class="side-h">治療學</p>
+  <ul class="tree">
+    {sys.map(([s, list]) => (
+      <li>
+        <details open={list.some((d) => d.id === current)}>
+          <summary>{s} <span class="n">{list.length}</span></summary>
+          <ul>{list.map((d) => <li><a href={`/diseases/${d.id}.html`} class:list={{ on: d.id === current }}>{d.data.title}</a></li>)}</ul>
+        </details>
+      </li>
+    ))}
   </ul>
   <p class="side-h">主題</p>
   <ul class="tree">
