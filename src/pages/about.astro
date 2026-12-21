@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+const drugs = await getCollection('drugs');
+const chapters = new Map<number, string>();
+for (const d of drugs) chapters.set(d.data.source.chapter, d.data.source.chapterTitle);
+const chs = [...chapters.entries()].sort((a, b) => a[0] - b[0]);
+---
+<Base title="使用說明">
+  <h1>使用說明</h1>
+  <div class="prose">
+    <h2>這是什麼</h2>
+    <p>藥學實習時快速查藥的筆記網站。每個藥物頁固定列出：機轉、適應症、給藥途徑與劑量、主要副作用、禁忌與注意、重要交互作用、監測、藥師重點。</p>
+    <h2>標記說明</h2>
+    <ul>
+      <li><span class="verify">需查證</span>：教科書沒寫，或寫法可能與台灣仿單、院內規範不同，使用前必須查仿單或院內資料。</li>
+      <li><b>書中未載，需查仿單</b>：教科書沒有提供劑量或頻次。</li>
+      <li>劑量多為美國教科書的成人一般劑量，未涵蓋腎肝功能調整的完整表格。</li>
+    </ul>
+    <h2>資料來源</h2>
+    <p>內容以自己的話整理自 Katzung's Basic &amp; Clinical Pharmacology 第 16 版（McGraw Hill, 2024），每頁標出章節與頁碼。本站不收錄原文。目前收錄章節：</p>
+    <ul>{chs.map(([n, t]) => <li>Ch{n} {t}</li>)}</ul>
+    <h2>免責聲明</h2>
+    <p>本站是學習用筆記，可能有錯誤或過時內容，不能取代仿單、院內處方集、最新臨床指引與專業判斷。</p>
+  </div>
+</Base>

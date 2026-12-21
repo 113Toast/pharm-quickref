@@ -1,0 +1,5 @@
+---
+interface Props { s: { book: string; chapter: number; chapterTitle: string; pages: string } }
+const { s } = Astro.props;
+---
+<span>{s.book}，Ch{s.chapter} {s.chapterTitle}，p.{s.pages}</span>

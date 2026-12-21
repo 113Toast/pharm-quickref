@@ -1,0 +1,89 @@
+---
+interface Props { title: string; description?: string; showSearch?: boolean }
+const { title, description = '藥學實習用的藥理學與治療學速查', showSearch = true } = Astro.props;
+const full = title === '藥師速查' ? title : `${title}｜藥師速查`;
+---
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{full}</title>
+  <meta name="claude:search" content="藥學系實習用的藥理學速查網站，手機優先。可用單一搜尋框查藥名、分類與主題，每個藥物頁列出機轉、適應症、給藥途徑、劑量、副作用、禁忌、交互作用與監測，並標註教科書出處頁碼。類似藥物手冊或 drug monograph 速查。" />
+  <meta name="description" content={description} />
+  <meta name="theme-color" content="#0b3d66" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <style is:global>
+    :root{color-scheme:light dark;
+      --bg:light-dark(#ffffff,#0e1620);--ink:light-dark(#14202b,#e8eef4);--mute:light-dark(#5a6b7b,#9fb0c0);
+      --band:#0b3d66;--band-ink:#ffffff;--line:light-dark(#dde4ea,#263443);--soft:light-dark(#f2f6f9,#16212d);
+      --accent:light-dark(#d9411f,#ff8a6e);--link:light-dark(#0b5aa0,#8cc4ff);--warn-bg:light-dark(#fff1ec,#2a1712)}
+    :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+    *{box-sizing:border-box;min-width:0}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+    a{color:var(--link)}
+    code{overflow-wrap:anywhere}
+    html{scroll-padding-top:80px}
+    .wrap{max-width:860px;margin:0 auto;padding:0 16px}
+    header.top{background:var(--band);color:var(--band-ink);position:sticky;top:0;z-index:5}
+    header.top .wrap{display:flex;gap:12px;align-items:center;min-height:56px;flex-wrap:wrap;padding-block:8px}
+    header.top a.brand{color:#fff;text-decoration:none;font-weight:700;font-size:18px;white-space:nowrap;display:flex;gap:8px;align-items:center}
+    header.top nav{display:flex;gap:14px;font-size:15px}
+    header.top nav a{color:#cfe3f5;text-decoration:none}
+    header.top form{flex:1 1 220px;display:flex}
+    input[type=search]{width:100%;font-size:16px;padding:10px 14px;border-radius:10px;border:1px solid transparent;background:#fff;color:#14202b;min-height:44px}
+    input[type=search]:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ffb199;outline-offset:2px}
+    main{padding-block:20px 48px}
+    h1{font-size:clamp(28px,6vw,40px);line-height:1.1;margin:.2em 0 .3em}
+    h2{font-size:20px;margin:1.6em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+    h3{font-size:17px;margin:1.2em 0 .4em}
+    .mute{color:var(--mute)}
+    .chips{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:8px 0;list-style:none}
+    .chip{display:inline-block;padding:3px 10px;border-radius:99px;background:var(--soft);border:1px solid var(--line);font-size:14px;text-decoration:none;color:var(--ink)}
+    .chip.hot{background:var(--accent);color:#fff;border-color:var(--accent)}
+    .card{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+    .facts{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:6px 12px;margin:0;font-size:15px}
+    .facts dt{color:var(--mute)}.facts dd{margin:0}
+    .prose ul{padding-left:1.2em}.prose li{margin:.2em 0}
+    .prose blockquote{margin:12px 0;padding:10px 14px;border-left:4px solid var(--accent);background:var(--warn-bg);border-radius:0 10px 10px 0}
+    .prose blockquote p{margin:.2em 0}
+    table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+    th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+    th{background:var(--soft);font-weight:600}
+    .verify{color:var(--accent);font-weight:600}
+    .list{list-style:none;padding:0;margin:0}
+    .list li a{display:flex;justify-content:space-between;gap:12px;padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);min-height:44px;align-items:center}
+    .list li a span:last-child{color:var(--mute);font-size:14px;text-align:right}
+    .list li a b{color:var(--link)}
+    footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:14px;color:var(--mute)}
+    @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:2px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mute);font-size:13px}.stack td:empty{display:none}
+      header.top nav{order:3;width:100%}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/index.html"><img src="/favicon.svg" width="26" height="26" alt="" />藥師速查</a>
+      {showSearch && (
+        <form action="/index.html" method="get" role="search">
+          <input type="search" name="q" placeholder="搜尋藥名、商品名、分類或主題" aria-label="搜尋" />
+        </form>
+      )}
+      <nav><a href="/drugs.html">藥物</a><a href="/topics.html">主題</a><a href="/about.html">說明</a></nav>
+    </div>
+  </header>
+  <main class="wrap"><slot /></main>
+  <footer class="wrap" data-pagefind-ignore>
+    本站為藥學實習自學筆記，內容以自己的話整理自教科書，並非仿單或院內規範。實際給藥請以仿單、院內處方集與最新指引為準。標示「需查證」者請務必查證。
+  </footer>
+  <script>
+    // 手機版表格：4 欄以上的表格替儲存格加上欄名，窄螢幕時直排顯示
+    for (const t of document.querySelectorAll('.prose table')) {
+      if (t.querySelectorAll('thead th').length < 4) continue;
+      t.classList.add('stack');
+      const heads = [...t.querySelectorAll('thead th')].map(th => th.textContent || '');
+      for (const tr of t.querySelectorAll('tbody tr')) [...tr.children].forEach((td, i) => td.setAttribute('data-l', heads[i] || ''));
+    }
+  </script>
+</body>
+</html>

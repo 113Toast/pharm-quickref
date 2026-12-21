@@ -1,0 +1,27 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+const drugs = (await getCollection('drugs')).sort((a, b) => a.data.name.localeCompare(b.data.name));
+const groups = new Map<string, typeof drugs>();
+for (const d of drugs) {
+  const k = d.data.classZh;
+  if (!groups.has(k)) groups.set(k, []);
+  groups.get(k)!.push(d);
+}
+const keys = [...groups.keys()].sort((a, b) => a.localeCompare(b, 'zh-Hant'));
+---
+<Base title="藥物列表">
+  <h1>藥物列表</h1>
+  <p class="mute">共 {drugs.length} 個藥，依分類排列。</p>
+  <ul class="chips">{keys.map((k, i) => <li><a class="chip" href={`#c${i}`}>{k}</a></li>)}</ul>
+  {keys.map((k, i) => (
+    <section>
+      <h2 id={`c${i}`}>{k}</h2>
+      <ul class="list">
+        {groups.get(k)!.map((d) => (
+          <li><a href={`/drugs/${d.id}.html`}><b>{d.data.name}</b><span>{d.data.routes.join(' · ')}　Ch{d.data.source.chapter}</span></a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

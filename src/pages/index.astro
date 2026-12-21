@@ -1,0 +1,108 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+const drugs = await getCollection('drugs');
+const topics = await getCollection('topics');
+// 名稱索引：直接嵌在首頁，打字即時比對（不靠 Pagefind，離線或預覽環境也能用）
+const idx = [
+  ...drugs.map((d) => ({
+    k: 'd', u: `drugs/${d.id}.html`, t: d.data.name, z: d.data.zh || '', c: d.data.classZh,
+    a: [d.data.class, d.data.classZh, ...d.data.aliases, ...d.data.brands].join('|'),
+  })),
+  ...topics.map((t) => ({
+    k: 't', u: `topics/${t.id}.html`, t: t.data.title, z: t.data.titleEn || '', c: '主題',
+    a: t.data.aliases.join('|'),
+  })),
+];
+const classes = [...new Set(drugs.map((d) => d.data.classZh))].sort((a, b) => a.localeCompare(b, 'zh-Hant'));
+---
+<Base title="藥師速查" showSearch={false}>
+  <section class="hero">
+    <h1>藥名、分類、主題，一個框搜尋</h1>
+    <form id="f" role="search" onsubmit="return false">
+      <input id="q" type="search" name="q" autocomplete="off" placeholder="例：furosemide、利尿劑、Coumadin、高血壓急症" aria-label="搜尋藥名、商品名、分類或主題" autofocus />
+    </form>
+    <p class="mute" id="hint">可搜英文學名、商品名、中文分類、主題；下方也會列出內文全文搜尋結果。</p>
+  </section>
+
+  <section id="res" aria-live="polite"></section>
+  <section id="full"></section>
+
+  <section id="browse">
+    <h2>依分類瀏覽</h2>
+    <ul class="chips">{classes.map((c) => <li><a class="chip" href={`/index.html?q=${encodeURIComponent(c)}`}>{c}</a></li>)}</ul>
+    <h2>主題</h2>
+    <ul class="list">{topics.map((t) => <li><a href={`/topics/${t.id}.html`}><b>{t.data.title}</b><span>{t.data.summary.slice(0, 26)}…</span></a></li>)}</ul>
+    <p class="mute" style="margin-top:16px">目前收錄 {drugs.length} 個藥、{topics.length} 個主題。<a href="/drugs.html">看全部藥物</a></p>
+  </section>
+
+  <script type="application/json" id="idx" set:html={JSON.stringify(idx)} />
+  <style>
+    .hero{background:var(--band);color:#fff;margin:-20px -16px 16px;padding:24px 16px 20px;border-radius:0 0 20px 20px}
+    .hero h1{margin:0 0 14px;font-size:clamp(30px,8vw,46px);font-weight:800}
+    .hero .mute{color:#bcd3e8;font-size:14px;margin:10px 0 0}
+    .hero input{font-size:18px;min-height:52px;border-radius:12px}
+  </style>
+  <script is:inline>
+  {
+    const idx = JSON.parse(document.getElementById('idx').textContent);
+    const q = document.getElementById('q'), res = document.getElementById('res'), full = document.getElementById('full'), browse = document.getElementById('browse');
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const norm = (s) => String(s).toLowerCase().replace(/[\s\-_,.()（）]/g, '');
+    for (const e of idx) { e.n = norm(e.t); e.all = norm([e.t, e.z, e.a].join('|')); }
+
+    function score(e, s) {
+      if (e.n === s) return 100;
+      if (e.n.startsWith(s)) return 80;
+      if (e.all.split('|').some((x) => x.startsWith(s))) return 60;
+      if (e.all.includes(s)) return 40;
+      return 0;
+    }
+    let pf = null, pfFailed = false, seq = 0;
+    async function fullText(text, my) {
+      if (pfFailed) return fallback(text, my);
+      try {
+        if (!pf) { pf = await import('./pagefind/pagefind.js'); await pf.options({ excerptLength: 18 }); }
+        const r = await pf.debouncedSearch(text, {}, 250);
+        if (!r || my !== seq) return;
+        const data = await Promise.all(r.results.slice(0, 8).map((x) => x.data()));
+        if (my !== seq) return;
+        full.innerHTML = data.length
+          ? '<h2>內文提到「' + esc(text) + '」</h2><ul class="list">' + data.map((d) =>
+              '<li><a href="' + esc(d.meta.rel || d.url) + '"><span><b>' + esc(d.meta.title || '') + '</b><br><small class="mute">' + d.excerpt + '</small></span></a></li>').join('') + '</ul>'
+          : '';
+      } catch (err) { pfFailed = true; fallback(text, my); }
+    }
+    // 備援：Pagefind 無法使用時，用 search-data.json 做子字串比對
+    let fb = null;
+    async function fallback(text, my) {
+      try {
+        if (!fb) fb = await (await fetch('search-data.json')).json();
+        if (my !== seq) return;
+        const s = text.toLowerCase();
+        const hits = fb.map((r) => [r, r.x.toLowerCase().indexOf(s)]).filter(([, i]) => i >= 0).slice(0, 8);
+        full.innerHTML = hits.length
+          ? '<h2>內文提到「' + esc(text) + '」</h2><ul class="list">' + hits.map(([r, i]) => {
+              const a = Math.max(0, i - 20), snip = r.x.slice(a, i + s.length + 30);
+              return '<li><a href="' + esc(r.u) + '"><span><b>' + esc(r.t) + '</b><br><small class="mute">…' + esc(snip) + '…</small></span></a></li>';
+            }).join('') + '</ul>'
+          : '';
+      } catch (e) {}
+    }
+    function run() {
+      const raw = q.value.trim(), s = norm(raw), my = ++seq;
+      if (!s) { res.innerHTML = ''; full.innerHTML = ''; browse.hidden = false; return; }
+      browse.hidden = true;
+      const hits = idx.map((e) => [score(e, s), e]).filter((x) => x[0] > 0).sort((a, b) => b[0] - a[0] || a[1].t.localeCompare(b[1].t)).slice(0, 30);
+      res.innerHTML = hits.length
+        ? '<ul class="list">' + hits.map(([, e]) => '<li><a href="' + esc(e.u) + '"><b>' + esc(e.t) + '</b><span>' + esc(e.z ? e.z + '・' : '') + esc(e.c) + '</span></a></li>').join('') + '</ul>'
+        : '<p class="mute">名稱沒有符合的項目，看看下方內文搜尋。</p>';
+      fullText(raw, my);
+    }
+    q.addEventListener('input', run);
+    q.addEventListener('keydown', (ev) => { if (ev.key === 'Enter') { const a = res.querySelector('a'); if (a) location.href = a.getAttribute('href'); } });
+    const p = new URLSearchParams(location.search).get('q');
+    if (p) { q.value = p; run(); }
+  }
+  </script>
+</Base>

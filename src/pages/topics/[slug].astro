@@ -1,0 +1,33 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import SourceLine from '../../components/SourceLine.astro';
+
+export async function getStaticPaths() {
+  const topics = await getCollection('topics');
+  return topics.map((t) => ({ params: { slug: t.id }, props: { t } }));
+}
+const { t } = Astro.props;
+const { Content } = await render(t);
+const f = t.data;
+const all = await getCollection('drugs');
+const ds = f.drugs.map((id) => all.find((x) => x.id === id)).filter(Boolean);
+---
+<Base title={f.title} description={f.summary}>
+  <article data-pagefind-body data-pagefind-meta={`rel:topics/${t.id}.html`}>
+    <p class="mute" style="margin:0"><a href="/topics.html">主題</a></p>
+    <h1 data-pagefind-meta="title">{f.title}</h1>
+    {f.titleEn && <p class="mute" style="margin-top:-6px">{f.titleEn}</p>}
+    <div class="card"><b>重點：</b>{f.summary}</div>
+    <div class="prose"><Content /></div>
+    {ds.length > 0 && (
+      <>
+        <h2>本主題的藥物</h2>
+        <ul class="chips">{ds.map((d) => <li><a class="chip" href={`/drugs/${d!.id}.html`}>{d!.data.name}</a></li>)}</ul>
+      </>
+    )}
+    <h2>出處</h2>
+    <ul>{f.sources.map((s) => <li><SourceLine s={s} /></li>)}</ul>
+    <p class="mute" style="font-size:14px">最後整理：{f.updated}</p>
+  </article>
+</Base>

@@ -1,0 +1,46 @@
+---
+name: Isosorbide dinitrate
+aliases: ["ISDN"]
+class: "Organic nitrate"
+classZh: "硝酸鹽類"
+routes: ["SL", "PO", "咀嚼錠"]
+source:
+  chapter: 12
+  chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
+  pages: "204, 207–208"
+related: ["nitroglycerin", "isosorbide-mononitrate", "hydralazine"]
+topics: ["angina"]
+updated: "2026-12-21"
+---
+
+## 機轉
+- 同 nitroglycerin（NO → cGMP → 平滑肌放鬆）；活性代謝物為 isosorbide-5-mononitrate。
+
+## 適應症
+- 心絞痛急性緩解（SL）與預防（口服）。
+- 心衰竭：與 hydralazine 合併（Ch11 p.194）。
+
+## 給藥途徑與劑量
+| 劑型 | 劑量 | 作用時間 |
+|---|---|---|
+| SL（急性） | 2.5–5 mg | 10–60 分鐘 |
+| SL（預防） | 2.5–10 mg，每 2 小時 | 1.5–2 小時 |
+| PO | 10–60 mg，每 4–6 小時 | 4–6 小時 |
+| 咀嚼錠 | 5–10 mg，每 2–4 小時 | 2–3 小時 |
+
+## 主要副作用
+- 頭痛、姿勢性低血壓、反射性心搏過速；長期使用出現耐受性。
+
+## 禁忌與注意
+> **PDE-5 抑制劑（sildenafil 等）合併 nitrate → 嚴重低血壓，曾有心肌梗塞報告。** 書中建議兩者間隔至少 6 小時（p.206）。不同 PDE-5 抑制劑的間隔時間 <span class="verify">需查證</span>。
+
+- 顱內壓上升者禁用。
+
+## 重要交互作用
+- PDE-5 抑制劑。
+
+## 監測
+- 血壓、心跳、頭痛。
+
+## 藥師重點
+- 排程要留 ≥ 8 小時無硝酸鹽空窗。
