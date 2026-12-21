@@ -6,7 +6,7 @@ const chapters = new Map<number, string>();
 for (const d of drugs) chapters.set(d.data.source.chapter, d.data.source.chapterTitle);
 const chs = [...chapters.entries()].sort((a, b) => a[0] - b[0]);
 ---
-<Base title="使用說明">
+<Base title="使用說明" section="about">
   <h1>使用說明</h1>
   <div class="prose">
     <h2>這是什麼</h2>

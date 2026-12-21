@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 const topics = await getCollection('topics');
 ---
-<Base title="主題">
+<Base title="主題" section="topics">
   <h1>主題</h1>
   <p class="mute">疾病處置、用藥比較與臨床情境整理。</p>
   <ul class="list">

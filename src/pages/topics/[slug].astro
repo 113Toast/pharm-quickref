@@ -13,7 +13,7 @@ const f = t.data;
 const all = await getCollection('drugs');
 const ds = f.drugs.map((id) => all.find((x) => x.id === id)).filter(Boolean);
 ---
-<Base title={f.title} description={f.summary}>
+<Base title={f.title} description={f.summary} current={t.id} section="topics">
   <article data-pagefind-body data-pagefind-meta={`rel:topics/${t.id}.html`}>
     <p class="mute" style="margin:0"><a href="/topics.html">主題</a></p>
     <h1 data-pagefind-meta="title">{f.title}</h1>

@@ -15,7 +15,7 @@ const topics = await getCollection('topics');
 const rel = f.related.map((id) => all.find((x) => x.id === id)).filter(Boolean);
 const top = f.topics.map((id) => topics.find((x) => x.id === id)).filter(Boolean);
 ---
-<Base title={f.name} description={`${f.name}：${f.classZh}`}>
+<Base title={f.name} description={`${f.name}：${f.classZh}`} current={d.id} section="drugs">
   <article data-pagefind-body data-pagefind-meta={`rel:drugs/${d.id}.html`}>
     <p class="mute" style="margin:0"><a href="/drugs.html">藥物</a> › {f.classZh}</p>
     <h1 data-pagefind-meta="title">{f.name}</h1>

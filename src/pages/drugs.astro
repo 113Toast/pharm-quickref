@@ -10,7 +10,7 @@ for (const d of drugs) {
 }
 const keys = [...groups.keys()].sort((a, b) => a.localeCompare(b, 'zh-Hant'));
 ---
-<Base title="藥物列表">
+<Base title="藥物列表" section="drugs">
   <h1>藥物列表</h1>
   <p class="mute">共 {drugs.length} 個藥，依分類排列。</p>
   <ul class="chips">{keys.map((k, i) => <li><a class="chip" href={`#c${i}`}>{k}</a></li>)}</ul>
