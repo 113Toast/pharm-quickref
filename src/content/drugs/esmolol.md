@@ -9,7 +9,7 @@ source:
   chapterTitle: "Antihypertensive Agents"
   pages: "192–193, 195"
 related: ["labetalol", "nitroprusside"]
-topics: ["hypertensive-emergency"]
+topics: ["hypertensive-emergency", "antiarrhythmic-classes"]
 updated: "2026-12-21"
 ---
 

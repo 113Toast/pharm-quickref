@@ -9,7 +9,7 @@ source:
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
   pages: "209–212"
 related: ["diltiazem", "nifedipine"]
-topics: ["angina", "htn-drug-selection"]
+topics: ["angina", "htn-drug-selection", "antiarrhythmic-classes"]
 updated: "2026-12-21"
 ---
 

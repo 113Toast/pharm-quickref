@@ -9,7 +9,7 @@ source:
   chapterTitle: "Antihypertensive Agents"
   pages: "184–185"
 related: ["captopril", "lisinopril", "losartan"]
-topics: ["htn-drug-selection", "hypertensive-emergency"]
+topics: ["htn-drug-selection", "hypertensive-emergency", "heart-failure-drugs"]
 updated: "2026-12-21"
 ---
 

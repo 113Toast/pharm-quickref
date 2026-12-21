@@ -8,7 +8,7 @@ source:
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
   pages: "213, 216"
 related: ["ivabradine", "nitroglycerin"]
-topics: ["angina"]
+topics: ["angina", "antiarrhythmic-classes"]
 updated: "2026-12-21"
 ---
 

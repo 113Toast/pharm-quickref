@@ -1,0 +1,46 @@
+---
+name: Amoxicillin
+aliases: ["Aminopenicillin"]
+class: "Aminopenicillin"
+classZh: "β-lactam：青黴素類"
+routes: ["PO"]
+source:
+  chapter: 43
+  chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
+  pages: "838–840"
+related: ["amoxicillin-clavulanate", "ampicillin", "penicillin-g"]
+topics: ["antibiotic-spectrum"]
+updated: "2026-12-21"
+---
+
+## 機轉
+- 擴大抗菌譜的 penicillin，較易穿過 G(−) 外膜；但會被多種 β-lactamase 破壞。
+
+## 適應症
+- 中耳炎、下呼吸道感染。
+- 對 penicillin MIC 偏高的肺炎鏈球菌，是**最有效的口服 β-lactam** 之一。
+- 心內膜炎預防的第一線（Ch44 p.860 提到）。<span class="verify">預防劑量需查證</span>
+
+## 給藥途徑與劑量
+| 途徑 | 成人 | 兒童 | CrCl≈50 | CrCl≈10 |
+|---|---|---|---|---|
+| PO | 0.25–0.5 g TID | 20–40 mg/kg/day 分 3 次 | 66% | 33% |
+
+- 250–500 mg TID 約等於同量 ampicillin QID；吸收較 ampicillin 好。
+- **可不受食物影響**（其他口服 penicillin 需空腹）。
+
+## 主要副作用
+- Penicillin 類過敏反應、腸胃不適、*C. difficile*。
+- 病毒感染（特別是 **EBV**）時用藥易出皮疹（實際發生率可能低於早期報告）。
+
+## 禁忌與注意
+- Penicillin 過敏者禁用。
+
+## 重要交互作用
+- Probenecid 提高血中濃度。
+
+## 監測
+- 過敏、腹瀉。
+
+## 藥師重點
+- 對 Shigella 效果不如 ampicillin。

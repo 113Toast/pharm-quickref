@@ -8,7 +8,7 @@ source:
   chapterTitle: "Antihypertensive Agents"
   pages: "183, 185–186, 195"
 related: ["minoxidil", "isosorbide-dinitrate", "labetalol"]
-topics: ["hypertensive-emergency", "htn-drug-selection"]
+topics: ["hypertensive-emergency", "htn-drug-selection", "heart-failure-drugs"]
 updated: "2026-12-21"
 ---
 

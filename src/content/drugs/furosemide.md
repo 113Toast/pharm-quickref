@@ -9,7 +9,7 @@ source:
   chapterTitle: "Diuretic Agents"
   pages: "269–271, 278"
 related: ["bumetanide", "torsemide", "hydrochlorothiazide", "metolazone"]
-topics: ["diuretic-comparison"]
+topics: ["diuretic-comparison", "heart-failure-drugs"]
 updated: "2026-12-21"
 ---
 

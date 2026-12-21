@@ -10,7 +10,7 @@ source:
   chapterTitle: "Diuretic Agents"
   pages: "273–275"
 related: ["eplerenone", "amiloride", "captopril", "losartan"]
-topics: ["diuretic-comparison"]
+topics: ["diuretic-comparison", "heart-failure-drugs"]
 updated: "2026-12-21"
 ---
 

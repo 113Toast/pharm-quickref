@@ -9,7 +9,7 @@ source:
   chapterTitle: "Antihypertensive Agents"
   pages: "183, 185"
 related: ["captopril", "lisinopril", "spironolactone"]
-topics: ["htn-drug-selection"]
+topics: ["htn-drug-selection", "heart-failure-drugs"]
 updated: "2026-12-21"
 ---
 
