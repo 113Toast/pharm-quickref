@@ -17,13 +17,13 @@ const idx = [
 const classes = [...new Set(drugs.map((d) => d.data.classZh))].sort((a, b) => a.localeCompare(b, 'zh-Hant'));
 ---
 <Base title="藥師速查" showSearch={false}>
-  <section class="hero">
+  <section class="hero" slot="hero"><div class="wrap">
     <h1>藥名、分類、主題，一個框搜尋</h1>
     <form id="f" role="search" onsubmit="return false">
       <input id="q" type="search" name="q" autocomplete="off" placeholder="例：furosemide、利尿劑、Coumadin、高血壓急症" aria-label="搜尋藥名、商品名、分類或主題" autofocus />
     </form>
     <p class="mute" id="hint">可搜英文學名、商品名、中文分類、主題；下方也會列出內文全文搜尋結果。</p>
-  </section>
+  </div></section>
 
   <section id="res" aria-live="polite"></section>
   <section id="full"></section>
@@ -38,8 +38,8 @@ const classes = [...new Set(drugs.map((d) => d.data.classZh))].sort((a, b) => a.
 
   <script type="application/json" id="idx" set:html={JSON.stringify(idx)} />
   <style>
-    .hero{background:var(--band);color:#fff;margin:-20px -16px 16px;padding:24px 16px 20px;border-radius:0 0 20px 20px}
-    .hero h1{margin:0 0 14px;font-size:clamp(30px,8vw,46px);font-weight:800}
+    .hero{background:var(--band);color:#fff;padding:8px 0 24px;border-top:1px solid rgba(255,255,255,.12)}
+    .hero h1{margin:8px 0 14px;font-size:clamp(26px,6vw,38px);font-weight:800}
     .hero .mute{color:#bcd3e8;font-size:14px;margin:10px 0 0}
     .hero input{font-size:18px;min-height:52px;border-radius:12px}
   </style>
@@ -69,7 +69,7 @@ const classes = [...new Set(drugs.map((d) => d.data.classZh))].sort((a, b) => a.
         if (my !== seq) return;
         full.innerHTML = data.length
           ? '<h2>內文提到「' + esc(text) + '」</h2><ul class="list">' + data.map((d) =>
-              '<li><a href="' + esc(d.meta.rel || d.url) + '"><span><b>' + esc(d.meta.title || '') + '</b><br><small class="mute">' + d.excerpt + '</small></span></a></li>').join('') + '</ul>'
+              '<li><a class="fl" href="' + esc(d.meta.rel || d.url) + '"><span><b>' + esc(d.meta.title || '') + '</b><br><small class="mute">' + d.excerpt + '</small></span></a></li>').join('') + '</ul>'
           : '';
       } catch (err) { pfFailed = true; fallback(text, my); }
     }
@@ -84,7 +84,7 @@ const classes = [...new Set(drugs.map((d) => d.data.classZh))].sort((a, b) => a.
         full.innerHTML = hits.length
           ? '<h2>內文提到「' + esc(text) + '」</h2><ul class="list">' + hits.map(([r, i]) => {
               const a = Math.max(0, i - 20), snip = r.x.slice(a, i + s.length + 30);
-              return '<li><a href="' + esc(r.u) + '"><span><b>' + esc(r.t) + '</b><br><small class="mute">…' + esc(snip) + '…</small></span></a></li>';
+              return '<li><a class="fl" href="' + esc(r.u) + '"><span><b>' + esc(r.t) + '</b><br><small class="mute">…' + esc(snip) + '…</small></span></a></li>';
             }).join('') + '</ul>'
           : '';
       } catch (e) {}

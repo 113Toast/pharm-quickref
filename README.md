@@ -28,7 +28,7 @@ scripts/relativize.mjs  建置後把連結改成相對路徑（放在任何 repo
 name: Furosemide            # 英文學名（必填）
 zh: ""                      # 中文名（有把握才填）
 aliases: ["Loop diuretic"]  # 縮寫、別名，搜尋用
-brands: []                  # 商品名；書上有寫才列，台灣商品名另行查證
+brands: []                  # 商品名；常用的放前面，頁面只顯示前 3 個、其餘收合（搜尋仍找得到全部）
 class: "Loop diuretic"      # 英文分類
 classZh: "環利尿劑"          # 中文分類（列表頁依此分組，同類請用完全相同的字）
 routes: ["PO", "IV"]
