@@ -14,8 +14,9 @@ const keys = [...groups.keys()].sort((a, b) => a.localeCompare(b, 'zh-Hant'));
   <h1>藥物列表</h1>
   <p class="mute">共 {drugs.length} 個藥，依分類排列。</p>
   <ul class="chips">{keys.map((k, i) => <li><a class="chip" href={`#c${i}`}>{k}</a></li>)}</ul>
+  <div class="groups">
   {keys.map((k, i) => (
-    <section>
+    <section class="grp">
       <h2 id={`c${i}`}>{k}</h2>
       <ul class="list">
         {groups.get(k)!.map((d) => (
@@ -24,4 +25,5 @@ const keys = [...groups.keys()].sort((a, b) => a.localeCompare(b, 'zh-Hant'));
       </ul>
     </section>
   ))}
+  </div>
 </Base>

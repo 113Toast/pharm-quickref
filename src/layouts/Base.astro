@@ -53,13 +53,13 @@ const full = title === '藥師速查' ? title : `${title}｜藥師速查`;
     .list li a b{color:var(--link)}
     .list li a.fl{display:block}.list li a.fl span{text-align:left;color:inherit;font-size:inherit}.list li a.fl small{display:block;margin-top:2px}
     footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:14px;color:var(--mute)}
-    .bar{max-width:1240px;margin:0 auto;display:flex;gap:12px;align-items:center;padding:10px 16px}
-    .brand{color:#fff;text-decoration:none;font-weight:700;font-size:18px;white-space:nowrap;display:flex;gap:8px;align-items:center}
-    #f{flex:1;max-width:640px}
+    .bar{display:flex;gap:12px;align-items:center;padding:10px 16px}
+    .brand{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:18px;white-space:nowrap;display:flex;gap:8px;align-items:center}
+    #f{flex:1;max-width:720px}
     #menu{display:none;background:none;border:0;color:#fff;width:44px;height:44px;margin-left:-10px;border-radius:10px;cursor:pointer}
-    .shell{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:250px minmax(0,1fr);gap:40px;padding:0 16px}
-    .col{max-width:860px}
-    #side{position:sticky;top:0;align-self:start;max-height:100vh;overflow-y:auto;padding:20px 4px 40px 0;font-size:15px}
+    .shell{display:grid;grid-template-columns:260px minmax(0,1fr)}
+    .col{padding:0 clamp(16px,3vw,40px);max-width:1600px}
+    #side{position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;padding:16px 10px 40px;font-size:15px;background:var(--soft);border-right:1px solid var(--line)}
     .side ul{list-style:none;margin:0;padding:0}
     .side a{display:block;padding:7px 12px;border-radius:8px;color:var(--ink);text-decoration:none}
     .side a:hover{background:var(--soft)}
@@ -71,6 +71,24 @@ const full = title === '藥師速查' ? title : `${title}｜藥師速查`;
     .tree .n{color:var(--mute);font-size:13px}
     .tree details ul{padding-left:14px}
     .tree details a{font-size:14px;padding:5px 12px}
+    @media(min-width:960px){.brand{width:236px}}
+    .prose .sec h2{margin-top:0;padding-top:0;border:0}
+    .prose .sec{padding:16px 0;border-top:1px solid var(--line)}
+    @media(min-width:1200px){
+      .prose{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:dense;gap:16px;margin-top:16px}
+      .prose .sec{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+      .prose .sec.wide{grid-column:1/-1}
+      .prose>:not(.sec){grid-column:1/-1}
+      .facts{grid-template-columns:5.5em minmax(0,1fr) 5.5em minmax(0,1fr)}
+    }
+    @media(min-width:1600px){.prose{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    .tcards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+    .tcards a{display:block;height:100%;padding:14px 16px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);background:var(--soft)}
+    .tcards b{display:block;color:var(--link);margin-bottom:4px}.tcards span{font-size:14px;color:var(--mute)}
+    @media(min-width:1200px){
+      .groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:0 32px;align-items:start}
+      #res .list,#full .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+    }
     #scrim{position:fixed;inset:0;background:rgb(0 0 0 / .35);z-index:9}
     @media(max-width:959px){
       #menu{display:grid;place-items:center}
