@@ -6,6 +6,7 @@ classZh: "氟喹諾酮類"
 routes: ["PO", "IV"]
 doses:
   - { id: sinusitis, label: "鼻竇炎（替代）", route: "PO", dose: "400 mg QD", ref: "上呼吸道感染講義" }
+  - { id: book1, label: "一般劑量", route: "PO", dose: "400 mg QD", ref: "Katzung Ch46 p.880–884" }
 source:
   chapter: 46
   chapterTitle: "Sulfonamides, Trimethoprim, & Quinolones"
@@ -24,15 +25,7 @@ updated: "2026-12-22"
 - **尿中濃度低，不適合 UTI**。
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO | 400 mg | QD（表 46–1） |
 
 - t½ 9–10 小時；**肝代謝，腎功能不全不需調整**；肝衰竭小心。
 

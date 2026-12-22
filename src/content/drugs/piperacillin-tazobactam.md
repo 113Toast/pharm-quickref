@@ -5,12 +5,15 @@ terms: ["pip/tazo", "piperacillin-tazobactam"]
 class: "Ureidopenicillin + β-lactamase inhibitor"
 classZh: "β-lactam：青黴素類"
 routes: ["IV"]
+doses:
+  - { id: book1, label: "一般劑量", route: "IV", dose: "3.375–4.5 g q4–6h", note: "CrCl≈50 用 50–75%；CrCl≈10 用 25–33%", ref: "Katzung Ch43 p.839–840, 846" }
+  - { id: book2, label: "兒童", route: "IV", dose: "240–300 mg/kg/day 分 3–4 次", ref: "Katzung Ch43 p.839–840, 846" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "839–840, 846"
 related: ["cefepime", "meropenem", "vancomycin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,9 +24,7 @@ updated: "2026-12-21"
 - 院內感染、免疫功能低下或正常病人的廣效經驗治療（書中泛指 β-lactam/BLI 組合）。
 
 ## 給藥途徑與劑量
-| 途徑 | 成人 | 兒童 | CrCl≈50 | CrCl≈10 |
-|---|---|---|---|---|
-| IV | 3.375–4.5 g q4–6h | 240–300 mg/kg/day 分 3–4 次 | 50–75% | 25–33% |
+{{doses}}
 
 - 劑量以 piperacillin 計；腎功能調整以 β-lactam 成分為準。
 - 延長輸注：書中未載，需查證。

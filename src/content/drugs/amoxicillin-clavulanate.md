@@ -10,6 +10,8 @@ doses:
   - { id: sinusitis, label: "急性鼻竇炎", route: "PO", dose: "500/125 mg TID 或 875/125 mg BID", ref: "上呼吸道感染講義" }
   - { id: sinusitis-high, label: "鼻竇炎高劑量情況", route: "PO", dose: "2000/125 mg BID", ref: "上呼吸道感染講義" }
   - { id: aom, label: "急性中耳炎高劑量（兒童）", route: "PO", dose: "amoxicillin 90 + clavulanate 6.4 mg/kg/day 分 BID", ref: "上呼吸道感染講義" }
+  - { id: book1, label: "一般劑量", route: "PO", dose: "500/125 mg TID 或 875/125 mg BID", note: "CrCl≈50 用 66%；CrCl≈10 用 33%", ref: "Katzung Ch43 p.839–840, 846" }
+  - { id: book2, label: "兒童", route: "PO", dose: "20–40 mg/kg/day 分 3 次", ref: "Katzung Ch43 p.839–840, 846" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
@@ -26,15 +28,7 @@ updated: "2026-12-22"
 - 需要涵蓋產 β-lactamase 菌的社區感染（書中未逐一列出適應症）。<span class="verify">需查證</span>
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 途徑 | 成人 | 兒童 | CrCl≈50 | CrCl≈10 |
-|---|---|---|---|---|
-| PO | 500/125 mg TID 或 875/125 mg BID | 20–40 mg/kg/day 分 3 次 | 66% | 33% |
 
 - 腎功能調整以 β-lactam 成分為準。
 

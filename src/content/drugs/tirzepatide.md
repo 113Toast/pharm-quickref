@@ -4,6 +4,8 @@ aliases: ["GIP/GLP-1 receptor agonist", "Dual agonist", "Mounjaro", "Zepbound"]
 class: "Dual GIP/GLP-1 receptor agonist"
 classZh: "GLP-1 受體致效劑"
 routes: ["SC"]
+doses:
+  - { id: book1, label: "一般劑量", route: "SC", dose: "2.5 mg 每週 × 4 週 → 5 mg 每週；每 4 週可加 2.5 mg，最多 15 mg", ref: "Katzung Ch41 p.801" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -19,9 +21,7 @@ updated: "2026-12-22"
 - 第 2 型糖尿病：HbA1c 降 **1.9–2.6%**，體重降 6.2–12.9 kg；改善血脂、血壓與脂肪肝。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 |
-|---|---|
-| SC | 2.5 mg 每週 × 4 週 → 5 mg 每週；每 4 週可加 2.5 mg，最多 15 mg |
+{{doses}}
 
 ## 主要副作用
 - 同 GLP-1 RA：噁心、嘔吐、腹瀉（高劑量較多）。

@@ -9,6 +9,8 @@ doses:
   - { id: hf, label: "HFrEF（GDMT 下仍有症狀）", route: "PO", dose: "0.125–0.25 mg/day", note: "濃度目標 0.5–0.9 ng/mL（服藥後 6–12 小時抽血）；腎功能差或年長者用低劑量", ref: "2022 AHA/ACC/HFSA" }
   - { id: af, label: "AF 長期速率控制", route: "PO", dose: "0.0625–0.25 mg QD", note: "濃度 >1.2 ng/mL 死亡率上升", ref: "2023 ACC/AHA AF" }
   - { id: af-iv, label: "AF 急性速率控制", route: "IV", start: "0.25–0.5 mg 慢推", dose: "每 6 小時再給 0.25 mg，24 小時最多 1.5 mg", ref: "2023 ACC/AHA AF" }
+  - { id: book1, label: "慢速給足（症狀輕微時建議）", route: "PO", dose: "0.125–0.25 mg/day", note: "與快速法一樣有效且較安全", ref: "Katzung Ch13 p.224–226, 230, 232" }
+  - { id: book2, label: "快速給足", route: "PO", dose: "0.5–0.75 mg q8h × 3 劑，之後 0.125–0.25 mg/day", ref: "Katzung Ch13 p.224–226, 230, 232" }
 source:
   chapter: 13
   chapterTitle: "Drugs Used in Heart Failure"
@@ -29,11 +31,6 @@ updated: "2026-12-22"
 
 ## 給藥途徑與劑量
 {{doses}}
-
-| 情境 | 途徑 | 劑量 | 備註 |
-|---|---|---|---|
-| 慢速給足（症狀輕微時建議） | PO | 0.125–0.25 mg/day | 與快速法一樣有效且較安全 |
-| 快速給足 | PO | 0.5–0.75 mg q8h × 3 劑，之後 0.125–0.25 mg/day | |
 
 - 口服吸收 65–80%；約 2/3 以原型由腎排除，清除率與 CrCl 成正比；腎功能正常時 t½ 36–40 小時。
 - 腎功能不全需調整劑量（書中引用調整公式與 nomogram）。<span class="verify">院內實際調整方式需查證</span>

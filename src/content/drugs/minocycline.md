@@ -4,12 +4,14 @@ aliases: ["Tetracycline"]
 class: "Tetracycline"
 classZh: "四環黴素類"
 routes: ["PO", "IV"]
+doses:
+  - { id: book1, label: "一般劑量", route: "PO／IV", dose: "100 mg BID", ref: "Katzung Ch44 p.856–859" }
 source:
   chapter: 44
   chapterTitle: "Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, Oxazolidinones, & Pleuromutilins"
   pages: "856–859"
 related: ["doxycycline", "tigecycline"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,9 +22,7 @@ updated: "2026-12-21"
 - 可清除腦膜炎雙球菌帶原（100 mg BID × 5 天），但因副作用與抗藥，較建議 ciprofloxacin 或 rifampin。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO／IV | 100 mg | BID |
+{{doses}}
 
 - 生體可用率 95–100%，不受食物影響；t½ 16–18 小時。
 - **腎功能不全可能蓄積**（與 doxycycline 不同）。

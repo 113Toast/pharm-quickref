@@ -4,6 +4,9 @@ aliases: ["α-glucosidase inhibitor", "Glucobay", "Miglitol", "Voglibose"]
 class: "α-glucosidase inhibitor"
 classZh: "口服降血糖藥"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "Acarbose", route: "PO", dose: "50 mg BID 餐前（第一口飯時），逐步增加到 100 mg TID", ref: "Katzung Ch41 p.799" }
+  - { id: book2, label: "Miglitol", route: "PO", dose: "25 mg TID 起，維持 50 mg TID（最多 100 mg TID）", ref: "Katzung Ch41 p.799" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -20,10 +23,7 @@ updated: "2026-12-22"
 - 第 2 型糖尿病，主要降低餐後血糖（效果中等）。
 
 ## 給藥途徑與劑量
-| 藥物 | 途徑 | 劑量 |
-|---|---|---|
-| Acarbose | PO | 50 mg BID **餐前（第一口飯時）**，逐步增加到 100 mg TID |
-| Miglitol | PO | 25 mg TID 起，維持 50 mg TID（最多 100 mg TID） |
+{{doses}}
 
 ## 主要副作用
 - **脹氣、腹瀉、腹痛**（未消化的醣在大腸發酵），持續使用會減輕。

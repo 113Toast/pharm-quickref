@@ -7,6 +7,10 @@ routes: ["IV"]
 doses:
   - { id: ie, label: "MRSA 心內膜炎", route: "IV", dose: "10 mg/kg QD", ref: "心內膜炎講義" }
   - { id: ie-vre, label: "VRE 或持續菌血症", route: "IV", dose: "10–12 mg/kg QD", ref: "心內膜炎講義" }
+  - { id: book1, label: "皮膚軟組織", route: "IV", dose: "4 mg/kg q24h", ref: "Katzung Ch43 p.849–850" }
+  - { id: book2, label: "菌血症", route: "IV", dose: "6 mg/kg q24h", ref: "Katzung Ch43 p.849–850" }
+  - { id: book3, label: "嚴重感染（專家建議）", route: "IV", dose: "8–10 mg/kg q24h", ref: "Katzung Ch43 p.849–850" }
+  - { id: book4, label: "CrCl < 30", route: "IV", dose: "同劑量 q48h", ref: "Katzung Ch43 p.849–850" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
@@ -24,18 +28,7 @@ updated: "2026-12-22"
 - **不可治療肺炎**：肺表面張力素會拮抗 daptomycin。
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 情境 | 途徑 | 劑量 | 頻次 |
-|---|---|---|---|
-| 皮膚軟組織 | IV | 4 mg/kg | q24h |
-| 菌血症 | IV | 6 mg/kg | q24h |
-| 嚴重感染（專家建議） | IV | 8–10 mg/kg | q24h |
-| CrCl < 30 | IV | 同劑量 | **q48h** |
 
 ## 主要副作用
 - **肌病變**（CPK 上升）。

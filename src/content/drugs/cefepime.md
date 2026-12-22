@@ -7,6 +7,9 @@ routes: ["IV"]
 doses:
   - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "2 g q8h", ref: "2004 IDSA" }
   - { id: ie, label: "急性心內膜炎經驗性", route: "IV", dose: "2 g q8h", ref: "心內膜炎講義" }
+  - { id: book1, label: "標準", route: "IV", dose: "1–2 g q12h", ref: "Katzung Ch43 p.842, 844–845" }
+  - { id: book2, label: "綠膿桿菌複雜感染、免疫低下", route: "IV", dose: "2 g q8h", ref: "Katzung Ch43 p.842, 844–845" }
+  - { id: book3, label: "兒童", route: "IV", dose: "100–150 mg/kg/day 分 2–3 次", ref: "Katzung Ch43 p.842, 844–845" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
@@ -24,17 +27,7 @@ updated: "2026-12-22"
 - *Enterobacter* 感染（優於第三代）。
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 標準 | IV | 1–2 g q12h |
-| 綠膿桿菌複雜感染、免疫低下 | IV | 2 g q8h |
-| 兒童 | IV | 100–150 mg/kg/day 分 2–3 次 |
 
 - 經腎排除，t½ 約 2 小時；CrCl≈50 → 50%，CrCl≈10 → 25%（表 43–2）。
 

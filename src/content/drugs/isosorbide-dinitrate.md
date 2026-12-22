@@ -6,6 +6,10 @@ classZh: "硝酸鹽類"
 routes: ["SL", "PO", "咀嚼錠"]
 doses:
   - { id: hf, label: "HFrEF（合併 hydralazine）", route: "PO", start: "20 mg TID", dose: "40 mg TID", ref: "2022 VA 心衰竭速查" }
+  - { id: book1, label: "SL（急性）", route: "SL", dose: "2.5–5 mg", note: "作用時間 10–60 分鐘", ref: "Katzung Ch12 p.204, 207–208" }
+  - { id: book2, label: "SL（預防）", route: "SL", dose: "2.5–10 mg，每 2 小時", note: "作用時間 1.5–2 小時", ref: "Katzung Ch12 p.204, 207–208" }
+  - { id: book3, label: "口服", route: "PO", dose: "10–60 mg，每 4–6 小時", note: "作用時間 4–6 小時", ref: "Katzung Ch12 p.204, 207–208" }
+  - { id: book4, label: "咀嚼錠", route: "咀嚼錠", dose: "5–10 mg，每 2–4 小時", note: "作用時間 2–3 小時", ref: "Katzung Ch12 p.204, 207–208" }
 source:
   chapter: 12
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
@@ -23,13 +27,6 @@ updated: "2026-12-22"
 
 ## 給藥途徑與劑量
 {{doses}}
-
-| 劑型 | 劑量 | 作用時間 |
-|---|---|---|
-| SL（急性） | 2.5–5 mg | 10–60 分鐘 |
-| SL（預防） | 2.5–10 mg，每 2 小時 | 1.5–2 小時 |
-| PO | 10–60 mg，每 4–6 小時 | 4–6 小時 |
-| 咀嚼錠 | 5–10 mg，每 2–4 小時 | 2–3 小時 |
 
 ## 主要副作用
 - 頭痛、姿勢性低血壓、反射性心搏過速；長期使用出現耐受性。

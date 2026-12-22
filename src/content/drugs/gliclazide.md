@@ -4,6 +4,8 @@ aliases: ["Sulfonylurea", "Diamicron"]
 class: "Second-generation sulfonylurea"
 classZh: "口服降血糖藥"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "一般劑量", route: "PO", dose: "起始 40–80 mg/day，最多 320 mg/day，高劑量分 BID", ref: "Katzung Ch41 p.797" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -19,9 +21,7 @@ updated: "2026-12-22"
 - 第 2 型糖尿病（美國未上市）。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO | 起始 40–80 mg/day，最多 320 mg/day | 高劑量分 BID |
+{{doses}}
 
 - t½ 10 小時；肝臟完全代謝成無活性代謝物。
 - 緩釋劑型（MR）劑量不同：書中未載，需查仿單。

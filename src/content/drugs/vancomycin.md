@@ -10,6 +10,11 @@ doses:
   - { id: auc, label: "嚴重 MRSA 感染，依 AUC 調整", route: "IV", start: "負荷 20–35 mg/kg，上限 3 g", dose: "15–20 mg/kg q8–12h（實際體重）", note: "AUC₂₄ 400–600；每劑輸注 ≥1 小時", ref: "2020 ASHP/IDSA（心內膜炎講義）" }
   - { id: ie, label: "心內膜炎起始（β-lactam 過敏等）", route: "IV", dose: "30 mg/kg/day 分 2 次", ref: "心內膜炎講義" }
   - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "15 mg/kg", ref: "2013 ASHP/IDSA" }
+  - { id: book1, label: "傳統成人", route: "IV", dose: "1 g q12h（約 30 mg/kg/day），嚴重感染常不足", ref: "Katzung Ch43 p.847–849" }
+  - { id: book2, label: "嚴重感染起始", route: "IV", dose: "45–60 mg/kg/day，再依濃度調整", ref: "Katzung Ch43 p.847–849" }
+  - { id: book3, label: "兒童", route: "IV", dose: "40–60 mg/kg/day 分 3–4 次", ref: "Katzung Ch43 p.847–849" }
+  - { id: book4, label: "血液透析", route: "IV", dose: "負荷 1 g，之後每次透析後 500 mg（依 trough 調整）", ref: "Katzung Ch43 p.847–849" }
+  - { id: book5, label: "C. difficile", route: "PO", dose: "0.125–0.5 g q6h", ref: "Katzung Ch43 p.847–849" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
@@ -31,19 +36,7 @@ updated: "2026-12-22"
 - MSSA 嚴重感染時療效**不如抗葡萄球菌 penicillin**。
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 傳統成人 | IV | 1 g q12h（約 30 mg/kg/day），嚴重感染常不足 |
-| 嚴重感染起始 | IV | 45–60 mg/kg/day，再依濃度調整 |
-| 兒童 | IV | 40–60 mg/kg/day 分 3–4 次 |
-| 血液透析 | IV | 負荷 1 g，之後每次透析後 500 mg（依 trough 調整） |
-| *C. difficile* | PO | 0.125–0.5 g q6h |
 
 - 90% 經腎絲球過濾；CrCl≈50 → 40%，CrCl≈10 → 10%（表 43–3）；無腎功能者 t½ 6–10 天。高通量透析可移除相當量。
 

@@ -5,12 +5,15 @@ terms: ["imipenem"]
 class: "Carbapenem + dehydropeptidase inhibitor"
 classZh: "β-lactam：Carbapenem／Monobactam"
 routes: ["IV"]
+doses:
+  - { id: book1, label: "一般劑量", route: "IV", dose: "0.25–0.5 g q6–8h", note: "CrCl≈50 用 75%；CrCl≈10 用 50%", ref: "Katzung Ch43 p.842, 846" }
+  - { id: book2, label: "兒童", route: "IV", dose: "60–100 mg/kg/day 分 3–4 次", ref: "Katzung Ch43 p.842, 846" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "842, 846"
 related: ["meropenem", "ertapenem"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,9 +25,7 @@ updated: "2026-12-21"
 - 同 meropenem：抗藥菌、混合感染、ESBL、*Enterobacter*、嗜中性球低下發燒。
 
 ## 給藥途徑與劑量
-| 途徑 | 成人 | 兒童 | CrCl≈50 | CrCl≈10 |
-|---|---|---|---|---|
-| IV | 0.25–0.5 g q6–8h | 60–100 mg/kg/day 分 3–4 次 | 75% | 50% |
+{{doses}}
 
 - t½ 約 1 小時；劑量以 imipenem 計。
 

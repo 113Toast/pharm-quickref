@@ -7,6 +7,8 @@ routes: ["IV", "IM"]
 highAlert: true
 doses:
   - { id: daily, label: "每日一次給藥", route: "IV", dose: "15 mg/kg q24h", note: "CrCl >60", ref: "Katzung Ch45" }
+  - { id: book1, label: "傳統", route: "IM/IV", dose: "15 mg/kg/day 分 q12h", ref: "Katzung Ch45 p.871, 873" }
+  - { id: book2, label: "結核", route: "IV/IM", dose: "10–15 mg/kg，QD 或每週 2–3 次", ref: "Katzung Ch45 p.871, 873" }
 source:
   chapter: 45
   chapterTitle: "Aminoglycosides & Spectinomycin"
@@ -24,16 +26,7 @@ updated: "2026-12-22"
 - **多重抗藥結核**（必須併用其他有效藥）。
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 傳統 | IM/IV | 15 mg/kg/day 分 q12h |
-| 結核 | IV/IM | 10–15 mg/kg，QD 或每週 2–3 次 |
 
 ## 主要副作用
 - **腎毒性**（通常可逆）：Cr 上升或 CrCl 下降。neomycin、tobramycin、gentamicin 腎毒性最強。

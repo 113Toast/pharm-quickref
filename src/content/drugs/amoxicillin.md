@@ -12,6 +12,8 @@ doses:
   - { id: gas, label: "A 群鏈球菌咽炎", route: "PO", dose: "50 mg/kg QD（最多 1 g）或 25 mg/kg BID（最多 500 mg）", ref: "上呼吸道感染講義" }
   - { id: ie-prophylaxis, label: "牙科處置前預防心內膜炎", route: "PO", dose: "2 g 單次；兒童 50 mg/kg", ref: "2021 AHA" }
   - { id: chlamydia, label: "孕婦披衣菌替代", route: "PO", dose: "500 mg TID × 7 天", ref: "2021 CDC" }
+  - { id: book1, label: "一般劑量", route: "PO", dose: "0.25–0.5 g TID", note: "CrCl≈50 用 66%；CrCl≈10 用 33%", ref: "Katzung Ch43 p.838–840" }
+  - { id: book2, label: "兒童", route: "PO", dose: "20–40 mg/kg/day 分 3 次", ref: "Katzung Ch43 p.838–840" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
@@ -29,15 +31,7 @@ updated: "2026-12-22"
 - 心內膜炎預防的第一線（Ch44 p.860 提到）。<span class="verify">預防劑量需查證</span>
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 途徑 | 成人 | 兒童 | CrCl≈50 | CrCl≈10 |
-|---|---|---|---|---|
-| PO | 0.25–0.5 g TID | 20–40 mg/kg/day 分 3 次 | 66% | 33% |
 
 - 250–500 mg TID 約等於同量 ampicillin QID；吸收較 ampicillin 好。
 - **可不受食物影響**（其他口服 penicillin 需空腹）。

@@ -4,12 +4,17 @@ aliases: ["Macrolide", "巨環內酯類"]
 class: "Macrolide"
 classZh: "巨環內酯類"
 routes: ["PO", "IV"]
+doses:
+  - { id: book1, label: "Base／stearate", route: "PO", dose: "0.25–0.5 g q6h（兒童 40 mg/kg/day）", ref: "Katzung Ch44 p.859–860" }
+  - { id: book2, label: "Ethylsuccinate", route: "PO", dose: "0.4–0.8 g q6h", ref: "Katzung Ch44 p.859–860" }
+  - { id: book3, label: "Lactobionate", route: "IV", dose: "0.5–1.0 g q6h（兒童 15–20 mg/kg/day 分 q6h）；退伍軍人菌肺炎用高劑量", ref: "Katzung Ch44 p.859–860" }
+  - { id: book4, label: "腸道術前準備", route: "PO", dose: "erythromycin base 1 g + neomycin 或 kanamycin", ref: "Katzung Ch44 p.859–860" }
 source:
   chapter: 44
   chapterTitle: "Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, Oxazolidinones, & Pleuromutilins"
   pages: "859–860"
 related: ["clarithromycin", "azithromycin", "clindamycin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,12 +27,7 @@ updated: "2026-12-21"
 - 仿單外：利用其**促腸蠕動**作用（如胃輕癱）。<span class="verify">原文此句截斷，需查證</span>
 
 ## 給藥途徑與劑量
-| 劑型 | 途徑 | 劑量 |
-|---|---|---|
-| Base／stearate | PO | 0.25–0.5 g q6h（兒童 40 mg/kg/day） |
-| Ethylsuccinate | PO | 0.4–0.8 g q6h |
-| Lactobionate | IV | 0.5–1.0 g q6h（兒童 15–20 mg/kg/day 分 q6h）；退伍軍人菌肺炎用高劑量 |
-| 腸道術前準備 | PO | erythromycin base 1 g + neomycin 或 kanamycin |
+{{doses}}
 
 - 胃酸會破壞 base，需腸溶；食物影響吸收。t½ 約 1.5 小時，主要經膽汁排除，**腎衰竭不需調整**。
 

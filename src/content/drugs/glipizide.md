@@ -4,6 +4,9 @@ aliases: ["Sulfonylurea", "Glucotrol", "Glucotrol XL"]
 class: "Second-generation sulfonylurea"
 classZh: "口服降血糖藥"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "一般錠", route: "PO", dose: "起始 5 mg/day，最多 15 mg QD；更高劑量分次餐前，廠商最大 40 mg/day（15–20 mg 已達最大療效）", ref: "Katzung Ch41 p.796–797" }
+  - { id: book2, label: "XL", route: "PO", dose: "QD 早上，最多 20 mg/day", ref: "Katzung Ch41 p.796–797" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -19,10 +22,7 @@ updated: "2026-12-22"
 - 第 2 型糖尿病。
 
 ## 給藥途徑與劑量
-| 劑型 | 途徑 | 劑量 |
-|---|---|---|
-| 一般錠 | PO | 起始 5 mg/day，最多 15 mg QD；更高劑量分次餐前，廠商最大 40 mg/day（15–20 mg 已達最大療效） |
-| XL | PO | QD 早上，最多 20 mg/day |
+{{doses}}
 
 - 第二代中 **t½ 最短**（2–4 小時）；食物延遲吸收，可能的話飯前 30 分鐘服用。
 - ≥ 90% 肝臟代謝成無活性產物。

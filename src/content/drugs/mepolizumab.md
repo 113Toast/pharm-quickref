@@ -4,6 +4,9 @@ aliases: ["Anti-IL-5", "Nucala", "Reslizumab", "Cinqair", "Biologic"]
 class: "Anti-IL-5 monoclonal antibody"
 classZh: "氣喘生物製劑"
 routes: ["SC", "IV"]
+doses:
+  - { id: book1, label: "Mepolizumab", route: "SC", dose: "每 4 週", ref: "Katzung Ch20 p.374–375, 378", verify: "劑量需查仿單" }
+  - { id: book2, label: "Reslizumab", route: "IV", dose: "依體重，每 4 週", ref: "Katzung Ch20 p.374–375, 378" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
@@ -19,10 +22,7 @@ updated: "2026-12-22"
 - **嗜酸性球型**嚴重氣喘：減少急性發作與口服類固醇用量。
 
 ## 給藥途徑與劑量
-| 藥物 | 途徑 | 頻次 |
-|---|---|---|
-| Mepolizumab | SC | 每 4 週<span class="verify">劑量需查仿單</span> |
-| Reslizumab | **IV** | 依體重，每 4 週 |
+{{doses}}
 
 ## 主要副作用
 - 頭痛、注射部位反應。

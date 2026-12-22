@@ -4,6 +4,9 @@ aliases: ["GLP-1 receptor agonist", "GLP-1 RA", "Victoza", "Saxenda"]
 class: "GLP-1 receptor agonist"
 classZh: "GLP-1 受體致效劑"
 routes: ["SC"]
+doses:
+  - { id: book1, label: "一般劑量", route: "SC", dose: "0.6 mg QD × 1 週 → 1.2 mg QD，必要時 1.8 mg", note: "糖尿病", ref: "Katzung Ch41 p.799–800" }
+  - { id: book2, label: "一般劑量", route: "SC", dose: "3 mg QD", note: "體重", ref: "Katzung Ch41 p.799–800" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -23,10 +26,7 @@ updated: "2026-12-22"
 - 第 13 章：GLP-1 RA 可降低心衰竭住院（HFrEF）。
 
 ## 給藥途徑與劑量
-| 用途 | 途徑 | 劑量 |
-|---|---|---|
-| 糖尿病 | SC | 0.6 mg QD × 1 週 → 1.2 mg QD，必要時 1.8 mg |
-| 體重 | SC | 3 mg QD |
+{{doses}}
 
 ## 主要副作用
 - **噁心**（11–40%）、嘔吐、腹瀉，高劑量較多。

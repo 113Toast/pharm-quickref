@@ -7,6 +7,9 @@ routes: ["PO"]
 doses:
   - { id: hp, label: "H. pylori 三合一", route: "PO", dose: "500 mg BID", note: "只在藥敏確認敏感時用", ref: "消化性潰瘍講義" }
   - { id: gas, label: "A 群鏈球菌咽炎，PCN 過敏", route: "PO", dose: "15 mg/kg/day 分 q12h（最多 250 mg q12h）", ref: "上呼吸道感染講義" }
+  - { id: book1, label: "一般錠", route: "PO", dose: "250–500 mg BID", ref: "Katzung Ch44 p.860–861" }
+  - { id: book2, label: "緩釋錠", route: "PO", dose: "1000 mg QD", ref: "Katzung Ch44 p.860–861" }
+  - { id: book3, label: "CrCl < 30", route: "PO", dose: "負荷 500 mg，之後 250 mg QD–BID", ref: "Katzung Ch44 p.860–861" }
 source:
   chapter: 44
   chapterTitle: "Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, Oxazolidinones, & Pleuromutilins"
@@ -23,17 +26,7 @@ updated: "2026-12-22"
 - 呼吸道感染、MAC 感染（Ch47）、幽門桿菌合併療法（書中於 erythromycin 段提到 *H. pylori* 敏感）。<span class="verify">幽門桿菌處方需查證</span>
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 劑型 | 途徑 | 劑量 |
-|---|---|---|
-| 一般錠 | PO | 250–500 mg BID |
-| 緩釋錠 | PO | 1000 mg QD |
-| CrCl < 30 | PO | 負荷 500 mg，之後 250 mg QD–BID |
 
 - t½ 約 6 小時；肝代謝，活性代謝物 14-hydroxyclarithromycin 由尿排除。
 

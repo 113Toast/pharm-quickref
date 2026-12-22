@@ -10,6 +10,7 @@ doses:
   - { id: daily, label: "每日一次給藥", route: "IV", dose: "5–7 mg/kg q24h", note: "CrCl >60", ref: "Katzung Ch45" }
   - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "5 mg/kg", ref: "2013 ASHP/IDSA" }
   - { id: gonorrhea, label: "淋病，cephalosporin 過敏", route: "IM", dose: "240 mg 單次，併 azithromycin 2 g PO", ref: "2021 CDC" }
+  - { id: book1, label: "傳統", route: "IV", dose: "5–7 mg/kg/day 分 3 次，依濃度調整", note: "CrCl < 60、腸球菌或人工瓣膜葡萄球菌心內膜炎", ref: "Katzung Ch45 p.868–873" }
 source:
   chapter: 45
   chapterTitle: "Aminoglycosides & Spectinomycin"
@@ -29,15 +30,7 @@ updated: "2026-12-22"
 - 肺炎不可單用（肺組織穿透差）。
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 方式 | 條件 | 劑量 |
-|---|---|---|
-| 傳統 | CrCl < 60、腸球菌或人工瓣膜葡萄球菌心內膜炎 | 5–7 mg/kg/day 分 3 次，依濃度調整 |
 
 - IV 輸注 30–60 分鐘；t½ 2–3 小時（腎衰竭 24–48 小時）；血液透析僅移除 40–60%。
 - 外用 0.1–0.3%、眼內注射、鞘內 1–10 mg/day（多已被第三代頭孢取代）。

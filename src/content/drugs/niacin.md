@@ -4,6 +4,10 @@ aliases: ["Nicotinic acid", "Vitamin B3", "菸鹼酸"]
 class: "Nicotinic acid"
 classZh: "降血脂藥"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "起始（結晶型）", route: "PO", dose: "100 mg BID–TID 隨餐，逐步增加", ref: "Katzung Ch35 p.668–669" }
+  - { id: book2, label: "異型合子 FH", route: "PO", dose: "2–4 g/day（不超過）", ref: "Katzung Ch35 p.668–669" }
+  - { id: book3, label: "其他高膽固醇或高 TG", route: "PO", dose: "1.5–3.5 g/day", ref: "Katzung Ch35 p.668–669" }
 source:
   chapter: 35
   chapterTitle: "Agents Used in Dyslipidemia"
@@ -20,11 +24,7 @@ updated: "2026-12-22"
 - 與樹脂或 statin 併用進一步降 LDL；嚴重混合型高血脂；dysbetalipoproteinemia。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 起始（結晶型） | PO | 100 mg BID–TID 隨餐，逐步增加 |
-| 異型合子 FH | PO | 2–4 g/day（不超過） |
-| 其他高膽固醇或高 TG | PO | 1.5–3.5 g/day |
+{{doses}}
 
 ## 主要副作用
 - **皮膚潮紅、發熱感**（前列腺素媒介，無害）：服藥前 30 分鐘 aspirin 81–325 mg 可減輕；數天內產生耐受。

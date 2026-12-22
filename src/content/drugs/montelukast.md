@@ -4,6 +4,10 @@ aliases: ["LTRA", "Leukotriene receptor antagonist", "Singulair", "Zafirlukast",
 class: "Leukotriene pathway inhibitor"
 classZh: "氣喘／COPD 用藥"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "Montelukast", route: "PO", dose: "成人 10 mg QD；兒童 4–5 mg QD", ref: "Katzung Ch20 p.373–374" }
+  - { id: book2, label: "Zafirlukast", route: "PO", dose: "20 mg BID", ref: "Katzung Ch20 p.373–374" }
+  - { id: book3, label: "Zileuton", route: "PO", dose: "緩釋 1200 mg BID", ref: "Katzung Ch20 p.373–374" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
@@ -21,11 +25,7 @@ updated: "2026-12-22"
 - 運動誘發支氣管收縮、**阿斯匹靈加重型呼吸道疾病（AERD）**。
 
 ## 給藥途徑與劑量
-| 藥物 | 途徑 | 劑量 |
-|---|---|---|
-| Montelukast | PO | 成人 10 mg QD；兒童 4–5 mg QD |
-| Zafirlukast | PO | 20 mg BID |
-| Zileuton | PO | 緩釋 1200 mg BID |
+{{doses}}
 
 ## 主要副作用
 - Montelukast：**精神神經事件**（情緒、睡眠、自殺念頭）。<span class="verify">FDA 黑框，書中本頁未詳述，需查仿單</span>

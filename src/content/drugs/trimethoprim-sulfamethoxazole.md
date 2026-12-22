@@ -8,6 +8,13 @@ routes: ["PO", "IV"]
 doses:
   - { id: cystitis, label: "膀胱炎、複雜性 UTI", route: "PO", dose: "DS 1 錠（160/800 mg）BID", ref: "泌尿道感染講義" }
   - { id: uti-prophylaxis, label: "反覆 UTI 預防", route: "PO", dose: "SS 半錠 QD", ref: "泌尿道感染講義" }
+  - { id: book1, label: "UTI、攝護腺炎、皮膚軟組織、Shigella／Salmonella", route: "PO", dose: "DS 錠（160/800 mg）q12h", note: "以 TMP 計", ref: "Katzung Ch46 p.877–880" }
+  - { id: book2, label: "骨關節 S. aureus", route: "PO", dose: "8–10 mg/kg/day", note: "以 TMP 計", ref: "Katzung Ch46 p.877–880" }
+  - { id: book3, label: "PJP、Nocardia、S. maltophilia 治療", route: "PO／IV", dose: "15–20 mg/kg/day", note: "以 TMP 計", ref: "Katzung Ch46 p.877–880" }
+  - { id: book4, label: "PJP 預防", route: "PO", dose: "DS 1 錠 QD 或每週 3 次", note: "以 TMP 計", ref: "Katzung Ch46 p.877–880" }
+  - { id: book5, label: "復發性 UTI 預防（女性）", route: "PO", dose: "SS 1 錠（80/400 mg）每週 3 次", note: "以 TMP 計", ref: "Katzung Ch46 p.877–880" }
+  - { id: book6, label: "兒童", route: "PO", dose: "TMP 8 mg/kg/day + SMX 40 mg/kg/day，分 q12h", note: "以 TMP 計", ref: "Katzung Ch46 p.877–880" }
+  - { id: book7, label: "嚴重 G(−) 菌血症等", route: "IV", dose: "10–20 mg/kg/day", note: "以 TMP 計", ref: "Katzung Ch46 p.877–880" }
 source:
   chapter: 46
   chapterTitle: "Sulfonamides, Trimethoprim, & Quinolones"
@@ -29,21 +36,7 @@ updated: "2026-12-22"
 - 對黴漿菌無效；*E. coli* 抗藥率可達 30% 以上，經驗治療上泌尿道感染或肺炎前要考慮。
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 情境 | 途徑 | 劑量（以 TMP 計） |
-|---|---|---|
-| UTI、攝護腺炎、皮膚軟組織、*Shigella*／*Salmonella* | PO | DS 錠（160/800 mg）q12h |
-| 骨關節 *S. aureus* | PO | 8–10 mg/kg/day |
-| PJP、Nocardia、*S. maltophilia* 治療 | PO／IV | **15–20 mg/kg/day** |
-| PJP 預防 | PO | DS 1 錠 QD 或每週 3 次 |
-| 復發性 UTI 預防（女性） | PO | SS 1 錠（80/400 mg）每週 3 次 |
-| 兒童 | PO | TMP 8 mg/kg/day + SMX 40 mg/kg/day，分 q12h |
-| 嚴重 G(−) 菌血症等 | IV | 10–20 mg/kg/day |
 
 - **CrCl 15–30：劑量減半**。
 
