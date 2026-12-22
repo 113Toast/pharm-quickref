@@ -7,6 +7,7 @@ routes: ["IV"]
 doses:
   - { id: "d1", label: "成人", route: "IV（緩慢）", dose: "1–4 mg", ref: "Katzung Ch7 p.120, 125" }
   - { id: "d2", label: "兒童", route: "IV（緩慢）", dose: "0.5–1 mg", ref: "Katzung Ch7 p.120, 125" }
+  - { id: antichol, label: "抗膽鹼譫妄", route: "IV 慢推", dose: "0.5–1 mg，症狀復發可重複", note: "TCA 中毒禁用；備好 atropine", ref: "Katzung Ch58 p.1103" }
 source:
   chapter: 7
   chapterTitle: "Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"

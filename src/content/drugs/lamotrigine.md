@@ -7,6 +7,7 @@ routes: ["PO"]
 doses:
   - { id: titrate, label: "一般起始（未併 valproate）", route: "PO", start: "25 mg/day × 2 週 → 50 mg/day × 2 週", dose: "每 1–2 週加 50 mg/day，維持 225–375 mg/day 分 2 次", ref: "Katzung Ch24 p.442" }
   - { id: with-vpa, label: "併用 valproate", route: "PO", start: "12.5–25 mg QOD", dose: "每 2 週加 25–50 mg/day，維持 100–200 mg/day", ref: "Katzung Ch24 p.442" }
+  - { id: bipolar, label: "雙極性疾患（未併 valproate）", route: "PO", start: "25 mg/day × 2 週 → 50 mg/day × 2 週", dose: "6 週加到 200 mg/day", note: "併 valproate 時起始與目標都減半", ref: "AAFP 雙極性綜論 2021" }
 source:
   chapter: 24
   chapterTitle: "Antiseizure Medications"

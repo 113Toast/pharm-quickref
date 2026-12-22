@@ -7,6 +7,7 @@ routes: ["PO"]
 doses:
   - { id: scz, label: "思覺失調症", route: "PO", start: "50 mg/day", dose: "第 2 階 400 mg/day → 第 3 階 600 mg/day，仿單上限 750 mg/day", note: "第 1–4 天 50、100、200、300 mg", ref: "2025 INTEGRATE" }
   - { id: mdd-aug, label: "重鬱症增強治療（XR）", route: "PO", dose: "50–150 mg HS，最多 300 mg/day", ref: "BC 憂鬱症指引 2026 草案" }
+  - { id: bipolar-dep, label: "雙極性鬱期", route: "PO", start: "第 1–4 天 50、100、200、300 mg", dose: "300 mg HS", ref: "AAFP 雙極性綜論 2021", verify: "加量速度依一般仿單，需查證" }
 source:
   chapter: 29
   chapterTitle: "Antipsychotic Agents & Lithium"

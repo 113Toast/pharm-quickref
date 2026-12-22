@@ -198,21 +198,26 @@ duloxetine:
   doses:
     - { id: neuropathic, label: "神經病變痛", route: "PO", start: "20–30 mg QD", dose: "60 mg QD", ref: "MD Anderson 癌痛流程、MSD Manual" }
     - { id: mdd, label: "重鬱症", route: "PO", start: "30–60 mg QD", dose: "60 mg QD", ref: "BC 憂鬱症指引 2026 草案" }
+    - { id: anxiety, label: "廣泛性焦慮", route: "PO", start: "30 mg QD", dose: "30–60 mg/day", ref: "焦慮症用藥綜論 PMC7786299", verify: "起始量依一般仿單，需查證" }
 nortriptyline:
   doses:
     - { id: neuropathic, label: "神經病變痛", route: "PO", start: "10–25 mg HS", dose: "最多 150 mg HS", ref: "MD Anderson 癌痛流程" }
 escitalopram:
   doses:
     - { id: mdd, label: "重鬱症", route: "PO", start: "5–10 mg QD", dose: "10–20 mg QD，最多 20 mg/day", ref: "BC 憂鬱症指引 2026 草案" }
+    - { id: anxiety, label: "廣泛性焦慮、恐慌", route: "PO", start: "5 mg QD", dose: "10–20 mg/day", ref: "焦慮症用藥綜論 PMC7786299", verify: "起始量依一般仿單，需查證" }
 citalopram:
   doses:
     - { id: mdd, label: "重鬱症", route: "PO", start: "10–20 mg QD", dose: "20–40 mg QD，最多 40 mg/day", ref: "BC 憂鬱症指引 2026 草案", verify: "老人與 CYP2C19 弱代謝者上限較低，需查仿單" }
+    - { id: anxiety, label: "恐慌", route: "PO", start: "10 mg QD", dose: "20–40 mg/day", ref: "焦慮症用藥綜論 PMC7786299", verify: "起始量依一般仿單，需查證" }
 fluvoxamine:
   doses:
     - { id: mdd, label: "重鬱症", route: "PO", start: "50 mg HS", dose: "100–200 mg/day，最多 300 mg/day", note: "超過 150 mg/day 分 2 次", ref: "BC 憂鬱症指引 2026 草案" }
+    - { id: anxiety, label: "焦慮症", route: "PO", start: "25–50 mg HS", dose: "100–300 mg/day", ref: "焦慮症用藥綜論 PMC7786299", verify: "起始量依一般仿單，需查證" }
 venlafaxine:
   doses:
     - { id: mdd, label: "重鬱症", route: "PO", start: "XR 37.5 mg QD", dose: "75–225 mg QD，最多 225 mg/day", ref: "BC 憂鬱症指引 2026 草案" }
+    - { id: anxiety, label: "焦慮症、恐慌（XR）", route: "PO", start: "37.5 mg QD", dose: "75–225 mg/day", ref: "焦慮症用藥綜論 PMC7786299", verify: "起始量依一般仿單，需查證" }
 mirtazapine:
   doses:
     - { id: mdd, label: "重鬱症", route: "PO", start: "15 mg HS", dose: "15–30 mg HS，最多 45 mg/day", ref: "BC 憂鬱症指引 2026 草案" }
@@ -237,6 +242,7 @@ risperidone:
   doses:
     - { id: scz, label: "思覺失調症", route: "PO", start: "1 mg/day", dose: "第 2 階 2 mg/day → 第 3 階 4 mg/day，仿單上限 16 mg/day", ref: "2025 INTEGRATE" }
     - { id: lai, label: "長效針（Consta）", route: "IM", dose: "25 mg 每 2 週，可加到 37.5–50 mg", note: "第一針後口服續用 3 週", ref: "UNC LAI 總表 2026" }
+    - { id: mania, label: "躁期", route: "PO", start: "2–3 mg/day", dose: "1–6 mg/day", ref: "AAFP 雙極性綜論 2021", verify: "範圍依一般仿單，需查證" }
 paliperidone:
   doses:
     - { id: scz, label: "思覺失調症", route: "PO", start: "3 mg/day", dose: "第 2 階 6 mg/day → 第 3 階 9 mg/day，仿單上限 12 mg/day", ref: "2025 INTEGRATE" }
@@ -248,6 +254,7 @@ amisulpride:
 ziprasidone:
   doses:
     - { id: scz, label: "思覺失調症", route: "PO", start: "40 mg/day", dose: "第 2 階 80 mg/day → 第 3 階 160 mg/day，仿單上限 160 mg/day", note: "分 2 次，隨餐", ref: "2025 INTEGRATE" }
+    - { id: mania, label: "躁期（第二線）", route: "PO", start: "40 mg BID", dose: "40–80 mg BID，隨餐", ref: "AAFP 雙極性綜論 2021", verify: "範圍依一般仿單，需查證" }
 brexpiprazole:
   doses:
     - { id: scz, label: "思覺失調症", route: "PO", start: "1 mg/day", dose: "第 2 階 3 mg/day → 第 3 階 4 mg/day，仿單上限 4 mg/day", ref: "2025 INTEGRATE" }
@@ -256,9 +263,11 @@ brexpiprazole:
 cariprazine:
   doses:
     - { id: scz, label: "思覺失調症", route: "PO", start: "1.5 mg/day", dose: "第 2 階 3 mg/day → 第 3 階 4.5 mg/day，仿單上限 6 mg/day", ref: "2025 INTEGRATE" }
+    - { id: bipolar-dep, label: "雙極性鬱期", route: "PO", start: "1.5 mg/day", dose: "1.5–3 mg/day", ref: "AAFP 雙極性綜論 2021", verify: "上限依一般仿單，需查證" }
 lurasidone:
   doses:
     - { id: scz, label: "思覺失調症", route: "PO", start: "40 mg/day", dose: "第 2 階 80 mg/day → 第 3 階 120 mg/day，仿單上限 160 mg/day", note: "隨餐；以 HCl 鹽計", ref: "2025 INTEGRATE" }
+    - { id: bipolar-dep, label: "雙極性鬱期", route: "PO", start: "20 mg/day", dose: "20–120 mg/day，隨餐", ref: "AAFP 雙極性綜論 2021", verify: "上限依一般仿單，需查證" }
 clozapine:
   doses:
     - { id: trs, label: "難治型思覺失調症", route: "PO", start: "12.5 mg QD–BID", dose: "每天加 25–50 mg，2 週末到 150–225 mg BID；最多 450 mg BID", ref: "FDA 仿單 2025" }
@@ -339,3 +348,141 @@ tocilizumab:
 baricitinib:
   doses:
     - { id: ra, label: "類風濕性關節炎", route: "PO", dose: "2 mg QD", note: "歐洲可用 4 mg；eGFR <60 減量或避免", ref: "Katzung Ch36 p.687" }
+asenapine:
+  terms: ["Saphris"]
+  doses:
+    - { id: bipolar, label: "躁期", route: "SL", dose: "5–10 mg BID", note: "舌下溶解，10 分鐘內不可飲食", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }
+buspirone:
+  doses:
+    - { id: anxiety, label: "廣泛性焦慮", route: "PO", start: "5–10 mg，每天 2–3 次", dose: "15–60 mg/day 分 2–3 次", ref: "焦慮症用藥綜論 PMC7786299" }
+hydroxyzine:
+  doses:
+    - { id: anxiety, label: "焦慮，短期需要時", route: "PO", dose: "25–100 mg/day 分次", ref: "焦慮症用藥綜論 PMC7786299" }
+alprazolam:
+  terms: ["Xanax"]
+  doses:
+    - { id: anxiety, label: "焦慮或恐慌，短期", route: "PO", dose: "0.25–0.5 mg，每天 2–3 次", note: "綜論所列總量 1–4 mg/day", ref: "Katzung Ch22 表 22-3" }
+clonazepam:
+  doses:
+    - { id: anxiety, label: "恐慌，短期", route: "PO", dose: "1–2 mg/day", ref: "焦慮症用藥綜論 PMC7786299" }
+doxepin:
+  doses:
+    - { id: insomnia, label: "失眠（低劑量）", route: "PO", dose: "3–6 mg，睡前 30 分鐘內", note: "≥65 歲從 3 mg 開始；不要隨餐", ref: "MIMS Hong Kong 失眠用藥", verify: "老人劑量需查仿單" }
+daridorexant:
+  doses:
+    - { id: insomnia, label: "失眠", route: "PO", dose: "25–50 mg，睡前 30 分鐘內", ref: "MIMS Hong Kong 失眠用藥" }
+lemborexant:
+  doses:
+    - { id: insomnia, label: "失眠", route: "PO", dose: "5 mg HS，最多 10 mg", ref: "MIMS Hong Kong 失眠用藥" }
+suvorexant:
+  doses:
+    - { id: insomnia, label: "失眠", route: "PO", dose: "10–20 mg，睡前 30 分鐘內", ref: "MIMS Hong Kong 失眠用藥" }
+zolpidem:
+  doses:
+    - { id: insomnia, label: "失眠（一般錠）", route: "PO", dose: "5–10 mg HS，最多 10 mg/day；女性與老人 5 mg", ref: "MIMS Hong Kong 失眠用藥", verify: "性別與老人劑量依一般仿單，需查證" }
+eszopiclone:
+  doses:
+    - { id: insomnia, label: "失眠", route: "PO", start: "1 mg HS", dose: "1–3 mg HS；≥65 歲最多 2 mg", ref: "健保給付規定第 1 節 115.7.1" }
+zaleplon:
+  doses:
+    - { id: insomnia, label: "失眠", route: "PO", dose: "5–10 mg HS，最多 20 mg/day", note: "≥65 歲從 5 mg 開始", ref: "MIMS Hong Kong 失眠用藥" }
+sumatriptan:
+  terms: ["Imigran"]
+  doses:
+    - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "50–100 mg，2 小時後可再 1 次，最多 200 mg/day", note: "皮下 6 mg；鼻噴 20 mg；口服可從 25 mg 開始", ref: "Katzung Ch16 表 16-6", verify: "間隔依一般仿單，需查證" }
+rizatriptan:
+  doses:
+    - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "5–10 mg，最多 30 mg/day", ref: "Katzung Ch16 表 16-6" }
+zolmitriptan:
+  doses:
+    - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "2.5–5 mg，最多 10 mg/day", ref: "Katzung Ch16 表 16-6" }
+eletriptan:
+  doses:
+    - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "20–40 mg，最多 80 mg/day", ref: "Katzung Ch16 表 16-6" }
+naratriptan:
+  doses:
+    - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "1–2.5 mg，最多 5 mg/day", ref: "Katzung Ch16 表 16-6" }
+rimegepant:
+  doses:
+    - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "75 mg，24 小時內最多 1 次", note: "預防：75 mg 隔日 1 次", ref: "急性偏頭痛新藥綜論 PMC9888545" }
+ubrogepant:
+  doses:
+    - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "50–100 mg，24 小時內最多 2 次", note: "第 2 次至少隔 2 小時", ref: "急性偏頭痛新藥綜論 PMC9888545", verify: "間隔依一般仿單，需查證" }
+lasmiditan:
+  doses:
+    - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "50、100 或 200 mg，24 小時內最多 1 次", note: "服後 8 小時不可開車", ref: "急性偏頭痛新藥綜論 PMC9888545" }
+ergotamine:
+  doses:
+    - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "每次發作最多 6 mg，每週最多 10 mg", ref: "Katzung Ch16 p.306" }
+flunarizine:
+  doses:
+    - { id: migraine, label: "偏頭痛預防", route: "PO", dose: "5–10 mg HS", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }
+atogepant:
+  doses:
+    - { id: migraine, label: "偏頭痛預防", route: "PO", dose: "60 mg QD", note: "強效 CYP3A4 抑制劑或腎功能差要減量", ref: "Dtsch Arztebl Int 2026 綜論" }
+erenumab:
+  doses:
+    - { id: migraine, label: "偏頭痛預防", route: "SC", dose: "70–140 mg 每 4 週", ref: "J Headache Pain 2021 綜論" }
+fremanezumab:
+  doses:
+    - { id: migraine, label: "偏頭痛預防", route: "SC", dose: "225 mg 每月，或 675 mg 每 3 個月", ref: "J Headache Pain 2021 綜論" }
+galcanezumab:
+  doses:
+    - { id: migraine, label: "偏頭痛預防", route: "SC", start: "240 mg 一次", dose: "120 mg 每月", ref: "J Headache Pain 2021 綜論" }
+eptinezumab:
+  doses:
+    - { id: migraine, label: "偏頭痛預防", route: "IV", dose: "100–300 mg 每 3 個月", ref: "J Headache Pain 2021 綜論" }
+finasteride:
+  terms: ["Proscar"]
+  doses:
+    - { id: bph, label: "攝護腺肥大", route: "PO", dose: "5 mg QD", ref: "Katzung Ch40 p.781" }
+dutasteride:
+  terms: ["Avodart"]
+  doses:
+    - { id: bph, label: "攝護腺肥大", route: "PO", dose: "0.5 mg QD", ref: "Katzung Ch40 p.781" }
+tadalafil:
+  terms: ["Cialis"]
+  doses:
+    - { id: bph, label: "攝護腺肥大", route: "PO", dose: "5 mg QD", note: "CrCl 30–50 從 2.5 mg 開始；<30 不建議", ref: "2026 AUA（專業媒體摘要）" }
+mirabegron:
+  terms: ["Betmiga"]
+  doses:
+    - { id: oab, label: "膀胱過動症", route: "PO", start: "25 mg QD", dose: "25–50 mg QD", note: "嚴重腎功能差或中度肝功能差最多 25 mg", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }
+vibegron:
+  doses:
+    - { id: oab, label: "膀胱過動症", route: "PO", dose: "75 mg QD", ref: "一般仿單劑量", verify: "台灣與日本標示劑量可能不同，需查仿單" }
+acetylcysteine:
+  terms: ["N-acetylcysteine", "NAC"]
+  doses:
+    - { id: iv, label: "Acetaminophen 中毒，21 小時方案", route: "IV", start: "150 mg/kg 輸注 60 分鐘", dose: "再 50 mg/kg 輸注 4 小時 → 100 mg/kg 輸注 16 小時", note: "體重以 100 kg 為上限計算", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }
+    - { id: po, label: "Acetaminophen 中毒", route: "PO", start: "140 mg/kg", dose: "70 mg/kg q4h × 17 次", note: "1 小時內吐掉要重給", ref: "UCSF Hospital Handbook" }
+flumazenil:
+  terms: ["Anexate"]
+  doses:
+    - { id: bzd, label: "Benzodiazepine 過量", route: "IV", dose: "0.2 mg，慢慢加到最多 1 mg", note: "課本總量上限 3 mg；有抽搐風險者禁用", ref: "2023 AHA 中毒更新" }
+calcium-chloride:
+  terms: ["Calcium chloride", "CaCl2"]
+  doses:
+    - { id: ccb, label: "鈣離子阻斷劑中毒", route: "IV", dose: "2000 mg，之後 20–40 mg/kg/h", note: "走中心靜脈或大靜脈", ref: "2023 AHA 中毒更新" }
+calcium-gluconate:
+  terms: ["Calcium gluconate"]
+  doses:
+    - { id: ccb, label: "鈣離子阻斷劑中毒", route: "IV", dose: "6000 mg，之後 60–120 mg/kg/h", ref: "2023 AHA 中毒更新" }
+sodium-bicarbonate:
+  terms: ["Sodium bicarbonate"]
+  doses:
+    - { id: tca, label: "TCA 等鈉通道阻斷劑中毒", route: "IV", dose: "50–150 mEq 推注，再以 150 mEq/L 溶液 1–3 mL/kg/h", note: "課本 1–2 mEq/kg；避免血鈉與 pH 過高", ref: "2023 AHA 中毒更新" }
+lipid-emulsion:
+  terms: ["Intralipid"]
+  doses:
+    - { id: last, label: "局部麻醉劑全身毒性", route: "IV", dose: "20% 1.5 mL/kg（最多 100 mL）推注，再 0.25 mL/kg/min，最多 30 分鐘", ref: "2023 AHA 中毒更新" }
+methylene-blue:
+  terms: ["Methylene blue"]
+  doses:
+    - { id: methb, label: "變性血紅素血症", route: "IV", dose: "1–2 mg/kg，必要時每小時重複，總量最多 5–7 mg/kg", note: "G6PD 缺乏避免", ref: "2023 AHA 中毒更新" }
+fomepizole:
+  doses:
+    - { id: alcohol, label: "甲醇、乙二醇中毒", route: "IV", start: "15 mg/kg", dose: "10 mg/kg q12h × 4 次，再 15 mg/kg q12h", note: "透析時要加給", ref: "一般仿單劑量", verify: "維持劑量需對照仿單；課本寫 15 mg/kg q12h" }
+deferoxamine:
+  doses:
+    - { id: iron, label: "嚴重鐵中毒", route: "IV", dose: "15 mg/kg/h", note: "100 mg 約結合鐵 8.5 mg", ref: "Katzung Ch58 p.1103" }

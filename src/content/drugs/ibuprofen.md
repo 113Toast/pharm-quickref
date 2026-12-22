@@ -8,6 +8,7 @@ doses:
   - { id: anti-inflammatory, label: "抗發炎", route: "PO", dose: "600 mg QID（2400 mg/day 約等於 aspirin 4 g）", ref: "Katzung Ch36 p.677、680" }
   - { id: analgesic, label: "止痛（非抗發炎）", route: "PO", dose: "≤ 1600 mg/day", ref: "Katzung Ch36 p.680" }
   - { id: indomethacin, label: "Indomethacin", route: "PO", dose: "25–50 mg TID（最多 200 mg/day）", ref: "Katzung Ch36 p.677、680" }
+  - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "400 mg", ref: "AAFP 急性偏頭痛 2018" }
 source:
   chapter: 36
   chapterTitle: "Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"

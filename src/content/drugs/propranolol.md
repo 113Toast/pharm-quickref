@@ -9,6 +9,7 @@ doses:
   - { id: thyroid, label: "甲狀腺機能亢進症狀", route: "PO", dose: "10–40 mg，每天 3–4 次", ref: "2016 ATA" }
   - { id: storm, label: "甲狀腺風暴", route: "PO", dose: "60–80 mg q4–6h", note: "依心跳與血壓調整", ref: "MSD Manual" }
   - { id: akathisia, label: "靜坐不能", route: "PO", dose: "10–30 mg，每天 2–3 次", ref: "2025 INTEGRATE" }
+  - { id: migraine, label: "偏頭痛預防", route: "PO", dose: "40–240 mg/day 分次", ref: "J Headache Pain 2021 綜論" }
 source:
   chapter: 10
   chapterTitle: "Adrenoceptor Antagonist Drugs"

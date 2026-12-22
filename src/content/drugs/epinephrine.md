@@ -8,8 +8,10 @@ doses:
   - { id: arrest, label: "心搏停止", route: "IV", dose: "1 mg q3–5 min", ref: "2025 AHA ACLS" }
   - { id: brady, label: "有症狀心搏過緩", route: "IV", dose: "2–10 mcg/min", ref: "2025 AHA ACLS" }
   - { id: shock, label: "休克", route: "IV", dose: "0.01–0.05 mcg/kg/min 以 β 為主", ref: "休克講義" }
-  - { id: "anaphylaxis", label: "過敏性休克", route: "IM（優先）", dose: "0.3–0.5 mg（1:1000 溶液 0.3–0.5 mL）", ref: "Katzung Ch9 p.153–154, 157" }
   - { id: "d2", label: "心血管功能差", route: "IV", dose: "部分病人需要；劑量需查指引", ref: "Katzung Ch9 p.153–154, 157" }
+  - { id: anaphylaxis, label: "過敏性休克（1 mg/mL）", route: "IM 大腿外側", dose: "0.01 mg/kg，兒童最多 0.3 mg、成人最多 0.5 mg，每 5 分鐘可重複", note: "英國指引：成人與 >12 歲直接用 0.5 mg", ref: "2023 AAAAI/ACAAI" }
+  - { id: autoinjector, label: "過敏性休克自動注射筆", route: "IM 大腿外側", dose: "15–30 kg 用 0.15 mg；≥30 kg 用 0.3 mg", note: "專家意見：25 kg 起可用 0.3 mg", ref: "2023 AAAAI/ACAAI" }
+  - { id: anaphylaxis-iv, label: "過敏性休克，兩次 IM 仍無效", route: "IV 輸注", dose: "1 mg 加入 NS 100 mL，0.5–1 mL/kg/h，依反應調整", note: "約 0.08–0.17 mcg/kg/min；要有經驗者並全程監測", ref: "2021 RCUK" }
 highAlert: true
 source:
   chapter: 9
@@ -48,3 +50,6 @@ updated: "2026-12-22"
 ## 藥師重點
 - 過敏高風險病人應隨身攜帶**自動注射筆**，並教會使用。
 - 1:1000 = 1 mg/mL，1:10,000 = 0.1 mg/mL：濃度標示是給藥錯誤常見來源。<span class="verify">換算為一般知識</span>
+
+## 與課本差異
+- **過敏性休克**：課本寫成人 0.3–0.5 mg IM；2023 實務參數改寫為每公斤 0.01 mg、成人最多 0.5 mg，英國 2021 指引成人直接用 0.5 mg〔Katzung Ch9 p.153–157〕。

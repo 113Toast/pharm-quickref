@@ -7,6 +7,7 @@ routes: ["PO"]
 doses:
   - { id: neuropathic, label: "神經病變痛", route: "PO", start: "10–25 mg HS", dose: "最多 150 mg HS", ref: "MSD Manual" }
   - { id: mdd, label: "憂鬱症常用範圍", route: "PO", dose: "150–300 mg/day", ref: "Katzung Ch30 p.573" }
+  - { id: migraine, label: "偏頭痛預防", route: "PO", dose: "10–100 mg HS", ref: "J Headache Pain 2021 綜論" }
 source:
   chapter: 30
   chapterTitle: "Antidepressant Agents"

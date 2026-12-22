@@ -6,6 +6,7 @@ classZh: "NSAID"
 routes: ["PO", "外用"]
 doses:
   - { id: anti-inflammatory, label: "抗發炎", route: "PO", dose: "375–750 mg BID", ref: "Katzung Ch36 p.677" }
+  - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "500 mg（825 mg 可能稍好）", ref: "AAFP 急性偏頭痛 2018" }
 source:
   chapter: 36
   chapterTitle: "Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"

@@ -6,6 +6,7 @@ classZh: "解毒劑"
 routes: ["IV"]
 doses:
   - { id: "std", label: "一般", route: "IV 輸注", dose: "1–2 g，15–30 分鐘輸注", ref: "Katzung Ch8 p.136–137" }
+  - { id: op, label: "有機磷中毒", route: "IV", start: "1–2 g", dose: "400–600 mg/h", ref: "2023 AHA 中毒更新" }
 source:
   chapter: 8
   chapterTitle: "Cholinoceptor-Blocking Drugs"

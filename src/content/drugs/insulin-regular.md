@@ -11,6 +11,7 @@ doses:
   - { id: dka, label: "DKA", route: "IV", dose: "0.1 U/kg/h 固定速率", note: "血糖 <250 mg/dL 時減到 0.05 U/kg/h 並加葡萄糖；K <3.5 先補鉀、暫緩給", ref: "2024 ADA/EASD 高血糖急症共識" }
   - { id: dka-low, label: "DKA，血糖降到 <250 mg/dL 後", route: "IV", dose: "0.05 U/kg/h", note: "同時加 5–10% 葡萄糖，血糖維持約 200 mg/dL", ref: "2024 ADA/EASD 高血糖急症共識" }
   - { id: hhs, label: "HHS（無明顯酮體與酸中毒）", route: "IV", dose: "0.05 U/kg/h", note: "合併 DKA 特徵時用 0.1 U/kg/h", ref: "2024 ADA/EASD 高血糖急症共識" }
+  - { id: hdi, label: "β-blocker 或鈣離子阻斷劑中毒（高劑量）", route: "IV", start: "1 U/kg 推注", dose: "1–10 U/kg/h", note: "同時給葡萄糖，追血糖與血鉀", ref: "2023 AHA 中毒更新" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
