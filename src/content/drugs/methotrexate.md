@@ -8,7 +8,7 @@ routes: ["PO", "SC", "IM"]
 highAlert: true
 doses:
   - { id: cd, label: "CD 維持", route: "SC／IM", dose: "25 mg/週", ref: "IBD 講義" }
-  - { id: ra, label: "類風濕性關節炎", route: "PO", start: "7.5 mg 每週一次", dose: "加到 15–25 mg 每週一次", ref: "Katzung Ch36 p.688" }
+  - { id: ra, label: "類風濕性關節炎", route: "PO", start: "能耐受就 15 mg 每週一次；否則 7.5 mg 起", dose: "6 週內加到至少 15 mg 每週一次，最多 25 mg 每週一次", note: "一定要併葉酸", ref: "2021 ACR、Katzung Ch36 p.688" }
 source:
   chapter: 36
   chapterTitle: "Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
@@ -50,3 +50,6 @@ updated: "2026-12-22"
 ## 藥師重點
 - **最重要：確認每週一次**，處方寫成每天是致命錯誤；衛教病人固定星期幾吃。
 - 提醒葉酸補充的日子（通常避開吃 MTX 那天）。<span class="verify">需查證</span>
+
+## 與課本差異
+- **類風濕性關節炎起始量**：課本由 7.5 mg/週開始；2021 ACR 建議能耐受就從 15 mg/週開始，較低者 6 週內加到 15 mg/週〔Katzung Ch36 p.688〕。

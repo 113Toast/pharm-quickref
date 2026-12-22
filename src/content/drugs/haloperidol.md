@@ -4,6 +4,8 @@ aliases: ["Haldol"]
 class: "First-generation antipsychotic (butyrophenone)"
 classZh: "精神科用藥"
 routes: ["PO", "IM", "IV"]
+doses:
+  - { id: scz, label: "思覺失調症", route: "PO", dose: "2–60 mg/day", note: "最低有效 2 mg/day；高劑量錐體外症狀多", ref: "Katzung Ch29 p.547" }
 source:
   chapter: 29
   chapterTitle: "Antipsychotic Agents & Lithium"
@@ -19,7 +21,7 @@ updated: "2026-12-22"
 - 思覺失調、急性激躁（有 IM 劑型，價格低，仍常用）；譫妄、止吐。<span class="verify">譫妄與止吐用途需查證</span>
 
 ## 給藥途徑與劑量
-- 書中未載，需查仿單。
+{{doses}}
 
 ## 主要副作用
 - **錐體外症狀**（急性肌張力異常、靜坐不能、巴金森症狀）最明顯；遲發性運動不能。
