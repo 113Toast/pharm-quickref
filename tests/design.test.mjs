@@ -17,21 +17,15 @@ const ratio = (a, b) => { const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x
 const PAIRS = [
   ['c-ink', ['c-bg', 'c-surface', 'c-active', 'c-dose-bg', 'c-danger-bg'], 4.5],
   ['c-mute', ['c-bg', 'c-surface', 'c-active', 'c-dose-bg'], 4.5],
-  ['c-link', ['c-bg', 'c-surface', 'c-active', 'c-dose-bg', 'c-danger-bg'], 4.5],
+  ['c-on-invert', ['c-invert'], 4.5],
   ['c-dose', ['c-bg', 'c-surface', 'c-dose-bg', 'c-danger-bg'], 4.5],
+  ['c-on-dose', ['c-dose-solid'], 4.5],
   ['c-danger', ['c-danger-bg'], 4.5],
   ['c-on-danger', ['c-danger-solid'], 4.5],
   ['c-verify', ['c-verify-bg'], 4.5],
-  ['c-lecture', ['c-lecture-bg'], 4.5],
-  ['c-guideline', ['c-guideline-bg'], 4.5],
-  ['c-textbook', ['c-textbook-bg'], 4.5],
-  ['c-mark', ['c-mark-bg'], 4.5],
-  ['c-on-brand', ['c-brand'], 4.5],
-  ['c-on-field', ['c-field'], 4.5],
-  ['c-field-hint', ['c-field'], 4.5],
   ['c-focus', ['c-bg', 'c-surface', 'c-active', 'c-dose-bg'], 3],
-  ['c-focus-on-brand', ['c-brand'], 3],
-  ['c-control', ['c-bg', 'c-surface'], 3],
+  ['c-rule', ['c-bg'], 3],
+  ['c-control', ['c-bg', 'c-surface', 'c-dose-bg'], 3],
 ];
 
 test('淺色與深色的對比都達 WCAG AA', () => {
@@ -51,6 +45,24 @@ test('色碼只寫在 tokens.css，用到的變數都有定義', () => {
     if (!f.endsWith('tokens.css')) for (const [line] of s.matchAll(/.*#(?:[0-9a-f]{6}|[0-9a-f]{3})\b.*/gi)) if (!line.includes('theme-color') && !/&#/.test(line)) bad.push(`${f}：${line.trim().slice(0, 80)}`);
     for (const [, v] of s.matchAll(/var\((--[\w-]+)/g)) if (!defined.has(v)) bad.push(`${f}：${v} 沒有定義`);
     if (f.endsWith('.astro') && /\sstyle="/.test(s)) bad.push(`${f}：不要用行內 style`);
+  }
+  assert.deepEqual(bad, []);
+});
+
+test('介面只用黑白灰；藍、紅、琥珀只用在各自的意思上', () => {
+  const bad = [];
+  for (const [name, pair] of Object.entries(tokens)) {
+    if (/^c-(dose|danger|verify)/.test(name)) continue;
+    for (const hex of pair) {
+      const rgb = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+      if (Math.max(...rgb) - Math.min(...rgb) > 20) bad.push(`${name} ${hex} 不是灰階`);
+    }
+  }
+  const ALLOWED = { dose: /dose/, danger: /danger|blockquote/, verify: /verify|net-bar/ };
+  for (const f of globSync('src/styles/*.css').filter((x) => !x.endsWith('tokens.css'))) {
+    for (const [, selector, body] of readFileSync(f, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+      for (const [, kind] of body.matchAll(/var\(--c-(?:on-)?(dose|danger|verify)/g)) if (!ALLOWED[kind].test(selector)) bad.push(`${f}：${selector.trim()} 不能用 ${kind} 的顏色`);
+    }
   }
   assert.deepEqual(bad, []);
 });

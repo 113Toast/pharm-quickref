@@ -22,8 +22,8 @@ const rel = f.related.map((id) => allDis.find((x) => x.id === id)).filter(Boolea
     <nav class="crumbs" aria-label="所在分類"><ol><li><a href="/diseases.html">治療學</a></li><li>{f.system}</li></ol></nav>
     <h1 data-pagefind-meta="title">{f.title}</h1>
     {f.titleEn && <p class="subtitle">{f.titleEn}</p>}
-    <div class="card">
-      <b>重點：</b><Fragment set:html={linkHtml(f.summary, 'disease')} />
+    <div class="lead">
+      <p><b>重點：</b><Fragment set:html={linkHtml(f.summary, 'disease')} /></p>
       <p class="legend"><span class="ref lec">講義</span> 來自課堂講義的重點改寫　<span class="ref gl">指引</span> 依最新指引補充或更新（以指引為準）　<span class="ref bk">Katzung</span> 來自藥理學課本</p>
       {f.lecture.length === 0 && <p class="legend verify">這個單元目前還沒有講義，內容依{f.guidelines.length ? '指引' : '教科書'}整理。</p>}
       {f.singleSource && <p class="legend">劑量直接取自藥物頁，兩邊同步更新。</p>}
@@ -31,10 +31,10 @@ const rel = f.related.map((id) => allDis.find((x) => x.id === id)).filter(Boolea
     <Toc headings={headings} />
     <div class="prose"><Content /></div>
     {ds.length > 0 && (<><h2>本站相關藥物</h2>
-      <ul class="chips">{ds.map((d) => <li><a class="chip" href={`/drugs/${d!.id}.html`}>{d!.data.name}</a></li>)}</ul></>)}
+      <ul class="index">{ds.map((d) => <li><a href={`/drugs/${d!.id}.html`}>{d!.data.name}</a></li>)}</ul></>)}
     {rel.length > 0 && (<><h2>相關頁面</h2>
-      <ul class="chips">
-        {rel.map((d) => <li><a class="chip" href={`/diseases/${d!.id}.html`}>{d!.data.title}</a></li>)}
+      <ul class="index">
+        {rel.map((d) => <li><a href={`/diseases/${d!.id}.html`}>{d!.data.title}</a></li>)}
       </ul></>)}
     <h2>出處</h2>
     <ul>

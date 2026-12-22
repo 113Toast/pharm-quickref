@@ -8,7 +8,7 @@ const groups = SYSTEMS.map((s) => [s, list.filter((d) => d.data.system === s)] a
 <Base title="治療學" section="diseases">
   <h1>治療學</h1>
   <p class="mute">疾病的治療 regimen 與藥師重點。依課堂講義整理，缺漏處以最新指引補齊。</p>
-  <ul class="chips">{groups.map(([s], i) => <li><a class="chip" href={`#s${i}`}>{s}</a></li>)}</ul>
+  <ul class="tabs">{groups.map(([s], i) => <li><a href={`#s${i}`}>{s}</a></li>)}</ul>
   <div class="groups">
   {groups.map(([s, l], i) => (
     <section class="grp">
