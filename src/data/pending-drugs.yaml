@@ -2,13 +2,6 @@
 #   1. 疾病頁要用到的劑量先放在這裡（用 {{藥名.id}} 引用），建立藥物頁時整段搬過去。
 #   2. npm run check 用這份清單統計「疾病頁提到、但沒有藥物頁」的藥。
 # 建好藥物頁後請把該藥從這裡刪掉。欄位格式與藥物頁 frontmatter 的 doses 相同。
-bisoprolol:
-  doses:
-    - { id: hf, label: HFrEF, route: PO, start: "1.25 mg QD", dose: "10 mg QD", ref: "2022 AHA/ACC/HFSA" }
-metoprolol:
-  terms: ["metoprolol succinate", "metoprolol tartrate"]
-  doses:
-    - { id: hf, label: "HFrEF（succinate）", route: PO, start: "12.5–25 mg QD", dose: "200 mg QD", ref: "2022 AHA/ACC/HFSA" }
 valsartan:
   doses:
     - { id: hf, label: HFrEF, route: PO, start: "20–40 mg BID", dose: "160 mg BID", ref: "2022 AHA/ACC/HFSA" }
@@ -24,9 +17,6 @@ clevidipine:
 fenoldopam:
   doses:
     - { id: emergency, label: 高血壓急症, route: IV, start: "0.1–0.3 mcg/kg/min", dose: "每 15 分鐘加 0.05–0.1，最高 1.6 mcg/kg/min", ref: "2025 AHA/ACC 表 26" }
-phentolamine:
-  doses:
-    - { id: emergency, label: "高血壓急症（兒茶酚胺過多）", route: IV, dose: "5 mg 推注，每 10 分鐘可重複，24 小時最多 50 mg", ref: "2025 AHA/ACC 表 26" }
 edoxaban:
   doses:
     - { id: vte, label: "DVT／PE 治療", route: PO, dose: "60 mg QD（≤60 kg 為 30 mg）", ref: "陳佳玲老師 VTE 講義" }
@@ -55,10 +45,6 @@ andexanet alfa: { terms: ["andexanet", "Andexxa"] }
 vitamin K1: { terms: ["phytonadione"] }
 finerenone:
 aliskiren:
-atenolol:
-propranolol:
-nadolol:
-nebivolol:
 indapamide:
 ethacrynic acid:
 acetaminophen:
@@ -74,7 +60,6 @@ amphotericin B: { terms: ["amphotericin"] }
 aprepitant:
 atazanavir:
 atovaquone:
-atropine:
 bedaquiline:
 bictegravir:
 bisacodyl:
@@ -125,7 +110,6 @@ elbasvir:
 emtricitabine:
 enfuvirtide:
 entecavir:
-epinephrine:
 eptifibatide:
 eravacycline:
 ertugliflozin:
@@ -158,7 +142,6 @@ icosapent ethyl: { terms: ["icosapent"] }
 infliximab:
 insulin:
 isoniazid:
-isoproterenol: { terms: ["isoprenaline"] }
 itraconazole:
 ketoconazole:
 lactulose:
@@ -187,7 +170,6 @@ methylprednisolone:
 metoclopramide:
 metronidazole:
 midazolam:
-midodrine:
 mirikizumab:
 misoprostol:
 morphine:
@@ -199,7 +181,6 @@ netupitant:
 nimodipine:
 nirsevimab:
 nitrofurantoin:
-norepinephrine:
 norfloxacin:
 octreotide:
 olanzapine:
@@ -216,7 +197,6 @@ paroxetine:
 patiromer:
 pentamidine:
 peramivir:
-phenylephrine:
 phenytoin:
 pibrentasvir:
 plecanatide:
@@ -245,7 +225,6 @@ ritonavir:
 rituximab:
 rolapitant:
 saxagliptin:
-scopolamine:
 senna:
 sevelamer:
 sofosbuvir:
