@@ -52,7 +52,6 @@ aliskiren:
 indapamide:
 ethacrynic acid:
 abacavir:
-adalimumab:
 alirocumab:
 alteplase:
   terms: ["rt-PA"]
@@ -82,7 +81,6 @@ cefoxitin:
 cefpodoxime:
   doses:
     - { id: aom, label: "急性中耳炎（兒童）", route: "PO", dose: "10 mg/kg/day 分 BID", ref: "上呼吸道感染講義" }
-certolizumab:
 chloramphenicol:
 cilostazol:
 cimetidine:
@@ -93,9 +91,6 @@ codeine:
 colistin:
 conivaptan:
 cycloserine:
-cyclosporine:
-  doses:
-    - { id: uc, label: "UC，IV 類固醇無效", route: "IV", dose: "2–4 mg/kg/day", ref: "IBD 講義" }
 delamanid:
 denosumab:
 dexlansoprazole:
@@ -136,14 +131,11 @@ fosaprepitant:
   doses:
     - { id: cinv, label: "CINV", route: "IV", dose: "150 mg，D1 單次", ref: "噁心嘔吐講義" }
 gepotidacin:
-golimumab:
 granisetron:
 grazoprevir:
 guselkumab:
 haloperidol:
-hydroxychloroquine:
 icosapent ethyl: { terms: ["icosapent"] }
-infliximab:
 insulin:
 lansoprazole:
   doses:
@@ -168,22 +160,11 @@ lovastatin:
 maraviroc:
 meclizine:
 meperidine:
-mesalamine:
-  doses:
-    - { id: pr, label: "UC 直腸炎", route: "栓劑", dose: "1 g/day", ref: "IBD 講義" }
-    - { id: enema, label: "UC 左側", route: "灌腸", dose: "2–4 g/day", ref: "IBD 講義" }
-    - { id: po, label: "UC 廣泛型誘導", route: "PO", dose: "2.4–4.8 g/day", ref: "IBD 講義" }
-    - { id: maint, label: "UC 維持", route: "PO", dose: "約 2–2.4 g/day", ref: "IBD 講義" }
-methotrexate:
-  terms: ["MTX"]
-  doses:
-    - { id: cd, label: "CD 維持", route: "SC／IM", dose: "25 mg/週", ref: "IBD 講義" }
 midazolam:
 mirikizumab:
 morphine:
 mupirocin:
 naloxone:
-natalizumab:
 neomycin:
   doses:
     - { id: he, label: "肝腦病變", route: "PO", dose: "500–1000 mg QID", ref: "肝硬化講義" }
@@ -228,7 +209,6 @@ rifaximin:
   doses:
     - { id: he, label: "肝腦病變", route: "PO", dose: "550 mg BID", ref: "肝硬化講義" }
 rilpivirine:
-risankizumab:
 rituximab:
 rolapitant:
 saxagliptin:
@@ -239,10 +219,6 @@ sevelamer:
 somatostatin:
 spectinomycin:
 streptomycin:
-sulfasalazine:
-  doses:
-    - { id: uc, label: "UC 廣泛型誘導", route: "PO", start: "500 mg/day", dose: "4–6 g/day", ref: "IBD 講義" }
-    - { id: cd, label: "CD 輕度結腸型", route: "PO", dose: "3–6 g/day", ref: "IBD 講義" }
 tacrolimus:
 tamoxifen:
 tenecteplase:
@@ -254,16 +230,12 @@ ticagrelor:
 tinidazole:
   doses:
     - { id: trich, label: "滴蟲（替代）", route: "PO", dose: "2 g 單次", ref: "2021 CDC" }
-tofacitinib:
 tolvaptan:
 tramadol:
 trastuzumab:
-upadacitinib:
-ustekinumab:
 vasopressin:
   doses:
     - { id: shock, label: "敗血性休克", route: "IV", dose: "0.03 U/min 固定劑量", note: "休克講義為 0.03–0.04", ref: "敗血症講義" }
-vedolizumab:
 vernakalant:
 vonoprazan:
   doses:
@@ -286,11 +258,3 @@ zoledronic-acid:
   terms: ["zoledronic acid"]
   doses:
     - { id: hyperca, label: "惡性高血鈣", route: "IV", dose: "4 mg 單次", ref: "水分電解質講義" }
-azathioprine:
-  terms: ["AZA"]
-  doses:
-    - { id: ibd, label: "IBD 維持", route: "PO", dose: "2–3 mg/kg/day", ref: "IBD 講義" }
-mercaptopurine:
-  terms: ["6-MP"]
-  doses:
-    - { id: ibd, label: "IBD 維持", route: "PO", dose: "1–1.5 mg/kg/day", ref: "IBD 講義" }
