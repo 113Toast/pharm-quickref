@@ -55,3 +55,8 @@ test('摘要文字會跳脫 HTML', () => {
 test('來源標記〔…〕裡的病名不加連結', () => {
   assert.deepEqual(links(run('drugs/amiodarone', el('p', text('AF 維持〔2023 ACC/AHA AF〕')))), ['/diseases/arrhythmia.html']);
 });
+
+test('phenytoin 當量的 PE 不連到肺栓塞，DVT／PE 仍會連', () => {
+  assert.deepEqual(links(run('drugs/phenytoin', el('p', text('20 mg PE/kg 單次，最多 1500 mg PE；PE＝phenytoin 當量')))), []);
+  assert.deepEqual(links(run('drugs/apixaban', el('p', text('DVT／PE 治療')))), ['/diseases/vte.html', '/diseases/vte.html']);
+});
