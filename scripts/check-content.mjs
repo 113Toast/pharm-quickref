@@ -1,12 +1,13 @@
 // 內容檢查：npm run check（npm run build 也會先跑）。有「錯誤」時結束碼為 1，建置與部署會停止。
-// 錯誤：引用了不存在的劑量／頁面、〈頁名〉找不到、singleSource 頁面手寫劑量。
+// 錯誤：引用了不存在的劑量／頁面、〈頁名〉找不到、singleSource 頁面手寫劑量、藥物沒有導覽分類（groups）。
 // 警告：疾病頁提到但沒有藥物頁的藥、其他疾病頁尚未改成引用的手寫劑量。
 // 加 --verbose 會列出每一筆位置。
+import { taxonomyErrors } from '../src/data/taxonomy.mjs';
 import { TOKEN, loadSite } from './lib/terms.mjs';
 
 const verbose = process.argv.includes('--verbose');
 const { drugs, diseases, pending, doses, titles, drugMatcher, diseaseMatcher } = loadSite();
-const errors = [], missing = new Map(), handwritten = new Map();
+const errors = taxonomyErrors(drugs, diseases), missing = new Map(), handwritten = new Map();
 const drugIds = new Set(drugs.map((d) => d.id)), disIds = new Set(diseases.map((d) => d.id));
 
 // 劑量數字，例如 5 mg、80 U/kg、0.1 mcg/kg/min；排除濃度與規格（mg/dL、ng/mL、4 mg/4 mL）

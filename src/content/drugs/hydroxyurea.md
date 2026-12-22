@@ -2,6 +2,7 @@
 name: Hydroxyurea
 class: "Ribonucleotide reductase inhibitor"
 classZh: "化療／血液科口服藥"
+groups: ["化療藥"]
 routes: ["PO"]
 highAlert: true
 source:

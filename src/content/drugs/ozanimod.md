@@ -2,6 +2,7 @@
 name: Ozanimod
 class: "Sphingosine-1-phosphate receptor modulator"
 classZh: "IBD／多發性硬化用藥（S1P 調節劑）"
+groups: ["發炎性腸道疾病用藥"]
 routes: ["PO"]
 source:
   chapter: 62

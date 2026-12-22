@@ -2,7 +2,8 @@
 name: Acarbose
 aliases: ["α-glucosidase inhibitor", "Glucobay", "Miglitol", "Voglibose"]
 class: "α-glucosidase inhibitor"
-classZh: "口服降血糖藥"
+classZh: "降血糖藥（α-glucosidase 抑制劑）"
+groups: ["口服降血糖藥"]
 routes: ["PO"]
 doses:
   - { id: book1, label: "Acarbose", route: "PO", dose: "50 mg BID 餐前（第一口飯時），逐步增加到 100 mg TID", ref: "Katzung Ch41 p.799" }

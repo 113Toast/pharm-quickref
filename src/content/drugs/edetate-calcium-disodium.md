@@ -2,6 +2,7 @@
 name: Edetate calcium disodium (CaNa₂EDTA)
 class: "Chelating agent"
 classZh: "重金屬螯合劑"
+groups: ["重金屬螯合劑"]
 routes: ["IV", "IM"]
 source:
   chapter: 57

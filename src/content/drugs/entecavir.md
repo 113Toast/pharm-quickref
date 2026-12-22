@@ -2,7 +2,8 @@
 name: Entecavir
 aliases: ["Baraclude"]
 class: "Guanosine nucleoside analog (anti-HBV)"
-classZh: "抗病毒藥"
+classZh: "抗 B 肝（NRTI）"
+groups: ["抗 B 肝與 C 肝藥"]
 routes: ["PO"]
 doses:
   - { id: hbv, label: "慢性 B 肝", route: "PO", dose: "0.5 mg QD，空腹", ref: "病毒性肝炎講義", verify: "需查證仿單" }

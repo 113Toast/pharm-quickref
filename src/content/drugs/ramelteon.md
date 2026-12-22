@@ -2,6 +2,7 @@
 name: Ramelteon
 class: "Melatonin receptor agonist"
 classZh: "安眠藥（褪黑激素受體致效劑）"
+groups: ["安眠藥"]
 routes: ["PO"]
 source:
   chapter: 22

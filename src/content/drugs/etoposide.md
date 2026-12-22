@@ -2,6 +2,7 @@
 name: Etoposide
 class: "Topoisomerase II inhibitor (epipodophyllotoxin)"
 classZh: "化療（拓撲異構酶 II 抑制劑）"
+groups: ["化療藥"]
 routes: ["IV", "PO"]
 highAlert: true
 source:

@@ -3,6 +3,7 @@ name: Esketamine
 terms: ["esketamine nasal spray"]
 class: "NMDA receptor antagonist"
 classZh: "抗憂鬱藥（NMDA 拮抗）"
+groups: ["抗憂鬱藥"]
 routes: ["Intranasal"]
 doses:
   - { id: trd, label: "難治型憂鬱", route: "鼻噴", dose: "56–84 mg/次", ref: "Katzung Ch30 p.573", verify: "頻次需查仿單" }

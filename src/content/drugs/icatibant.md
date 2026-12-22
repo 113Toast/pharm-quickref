@@ -2,6 +2,7 @@
 name: Icatibant
 class: "Bradykinin B2 receptor antagonist"
 classZh: "遺傳性血管性水腫急性用藥"
+groups: ["過敏性休克與血管性水腫用藥"]
 routes: ["SC"]
 source:
   chapter: 17

@@ -3,6 +3,7 @@ name: Dupilumab
 aliases: ["Anti-IL-4Rα", "Dupixent", "Biologic"]
 class: "Anti-IL-4 receptor α monoclonal antibody"
 classZh: "氣喘生物製劑"
+groups: ["氣喘生物製劑"]
 routes: ["SC"]
 doses:
   - { id: asthma, label: "嚴重第 2 型氣喘（≥12 歲）", route: "SC", start: "400 mg 1 次", dose: "200 mg 每 2 週", ref: "FDA 仿單 2026" }

@@ -2,6 +2,7 @@
 name: Hydralazine
 class: "Direct arteriolar vasodilator"
 classZh: "直接血管擴張劑"
+groups: ["其他降血壓藥", "強心劑與心衰竭用藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", dose: "100–200 mg/day，分 2–3 次", ref: "2025 AHA/ACC" }

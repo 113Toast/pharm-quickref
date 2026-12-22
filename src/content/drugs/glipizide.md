@@ -2,7 +2,8 @@
 name: Glipizide
 aliases: ["Sulfonylurea", "Glucotrol", "Glucotrol XL"]
 class: "Second-generation sulfonylurea"
-classZh: "口服降血糖藥"
+classZh: "降血糖藥（sulfonylurea）"
+groups: ["口服降血糖藥"]
 routes: ["PO"]
 doses:
   - { id: book1, label: "一般錠", route: "PO", dose: "起始 5 mg/day，最多 15 mg QD；更高劑量分次餐前，廠商最大 40 mg/day（15–20 mg 已達最大療效）", ref: "Katzung Ch41 p.796–797" }

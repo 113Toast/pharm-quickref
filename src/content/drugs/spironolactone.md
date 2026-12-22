@@ -3,7 +3,8 @@ name: Spironolactone
 aliases: ["MRA", "Aldosterone antagonist", "Potassium-sparing"]
 brands: ["Aldactone（美國）", "Aldactazide（+HCTZ，美國）"]
 class: "Mineralocorticoid receptor antagonist"
-classZh: "保鉀利尿劑"
+classZh: "保鉀利尿劑（MRA）"
+groups: ["利尿劑", "強心劑與心衰竭用藥", "肝膽與胰臟用藥"]
 routes: ["PO"]
 doses:
   - { id: ascites, label: "肝硬化腹水", route: "PO", start: "100 mg QD", dose: "與 furosemide 同比例增加，最多 400 mg/day", ref: "2021 AASLD" }

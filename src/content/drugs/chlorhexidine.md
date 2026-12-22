@@ -2,6 +2,7 @@
 name: Chlorhexidine
 class: "Antiseptic (biguanide)"
 classZh: "消毒劑"
+groups: ["消毒劑"]
 routes: ["Topical", "Oral rinse"]
 source:
   chapter: 50

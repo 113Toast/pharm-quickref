@@ -2,6 +2,7 @@
 name: Dinoprostone (PGE2)
 class: "Prostaglandin E2"
 classZh: "子宮頸成熟劑"
+groups: ["引產、產後出血與流產用藥"]
 routes: ["Vaginal"]
 source:
   chapter: 18

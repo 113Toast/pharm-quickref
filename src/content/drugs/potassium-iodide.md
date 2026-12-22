@@ -3,6 +3,7 @@ name: Potassium iodide
 terms: ["SSKI", "Lugol's solution", "KI"]
 class: "Iodide"
 classZh: "碘劑（抗甲狀腺）"
+groups: ["甲狀腺用藥"]
 routes: ["PO"]
 doses:
   - { id: storm, label: "甲狀腺風暴（Katzung）", route: "PO", dose: "SSKI 5 滴 q6h", note: "在 thioamide 之後 1 小時開始", ref: "Katzung Ch38 p.735" }

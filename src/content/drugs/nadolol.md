@@ -3,6 +3,7 @@ name: Nadolol
 aliases: ["Nonselective β-blocker", "Corgard"]
 class: "Nonselective β antagonist"
 classZh: "β 阻斷劑"
+groups: ["β 阻斷劑", "硝酸鹽與抗心絞痛藥", "肝膽與胰臟用藥", "偏頭痛預防"]
 routes: ["PO"]
 doses:
   - { id: varices, label: "食道靜脈曲張預防", route: "PO", dose: "20–160 mg QD；有腹水最多 80 mg QD", note: "調到心跳 55–60、收縮壓 ≥90", ref: "2020 門脈高壓綜論" }

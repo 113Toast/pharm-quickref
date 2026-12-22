@@ -2,7 +2,8 @@
 name: Metoclopramide
 aliases: ["Primperan", "Reglan", "Domperidone", "Motilium", "Prokinetic", "Trimethobenzamide"]
 class: "Dopamine D2 antagonist (prokinetic, antiemetic)"
-classZh: "腸胃蠕動與止吐藥"
+classZh: "止吐／促蠕動藥（多巴胺拮抗劑）"
+groups: ["止吐與促蠕動藥", "偏頭痛急性治療"]
 routes: ["PO", "IV", "IM"]
 doses:
   - { id: antiemetic, label: "噁心嘔吐（較高劑量）", route: "PO 或 IV", dose: "10–20 mg q6h", ref: "Katzung Ch62 p.1172" }

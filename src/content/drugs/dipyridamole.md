@@ -1,7 +1,8 @@
 ---
 name: Dipyridamole
 class: "Phosphodiesterase & adenosine uptake inhibitor"
-classZh: "抗血小板劑／血管擴張劑"
+classZh: "抗血小板藥（PDE 抑制劑）"
+groups: ["抗血小板藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: stroke-prev, label: "中風次級預防，合併 aspirin 25 mg", route: "PO", dose: "ER 200 mg BID", ref: "腦中風講義" }

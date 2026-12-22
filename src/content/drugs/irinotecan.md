@@ -2,6 +2,7 @@
 name: Irinotecan
 class: "Topoisomerase I inhibitor (camptothecin)"
 classZh: "化療（拓撲異構酶 I 抑制劑）"
+groups: ["化療藥"]
 routes: ["IV"]
 highAlert: true
 source:

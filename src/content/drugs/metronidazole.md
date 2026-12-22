@@ -3,6 +3,7 @@ name: Metronidazole
 aliases: ["Flagyl", "Nitroimidazole", "Tinidazole"]
 class: "Nitroimidazole (antibacterial and antiprotozoal)"
 classZh: "其他抗菌藥"
+groups: ["其他抗生素", "抗寄生蟲與抗瘧藥"]
 routes: ["PO", "IV", "陰道"]
 doses:
   - { id: hp-triple, label: "H. pylori 三合一，PCN 過敏", route: "PO", dose: "500 mg BID", ref: "消化性潰瘍講義" }

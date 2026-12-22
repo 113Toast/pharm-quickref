@@ -2,7 +2,8 @@
 name: Ezetimibe
 aliases: ["Cholesterol absorption inhibitor", "NPC1L1 inhibitor", "Ezetrol"]
 class: "Intestinal sterol absorption inhibitor"
-classZh: "降血脂藥"
+classZh: "降血脂藥（膽固醇吸收抑制劑）"
+groups: ["降血脂藥"]
 routes: ["PO"]
 doses:
   - { id: book1, label: "一般劑量", route: "PO", dose: "10 mg QD", ref: "Katzung Ch35 p.670–671" }

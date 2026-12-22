@@ -3,6 +3,7 @@ name: Minoxidil
 brands: ["Rogaine（外用生髮，美國）"]
 class: "K⁺ channel opener vasodilator"
 classZh: "直接血管擴張劑"
+groups: ["其他降血壓藥"]
 routes: ["PO", "外用"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", dose: "5–40 mg/day，分 1–2 次", ref: "2025 AHA/ACC" }

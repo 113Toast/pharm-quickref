@@ -3,6 +3,7 @@ name: Phenylephrine
 aliases: ["α1 agonist", "Oxymetazoline", "Decongestant", "鼻塞噴劑"]
 class: "Selective α1 agonist"
 classZh: "擬交感藥（升壓劑）"
+groups: ["升壓劑"]
 routes: ["IV", "PO", "鼻用", "眼用"]
 source:
   chapter: 9

@@ -3,6 +3,7 @@ name: Dulaglutide
 aliases: ["GLP-1 receptor agonist", "Trulicity"]
 class: "GLP-1 receptor agonist"
 classZh: "GLP-1 受體致效劑"
+groups: ["GLP-1 受體致效劑"]
 routes: ["SC"]
 doses:
   - { id: t2dm, label: "第二型糖尿病", route: "SC", start: "0.75 mg 每週一次", dose: "最多 4.5 mg 每週", ref: "Katzung Ch41 p.800" }

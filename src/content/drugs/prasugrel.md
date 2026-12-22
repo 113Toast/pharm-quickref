@@ -1,7 +1,8 @@
 ---
 name: Prasugrel
 class: "P2Y12 receptor antagonist (thienopyridine)"
-classZh: "抗血小板劑（P2Y12 抑制劑）"
+classZh: "抗血小板藥（P2Y12 抑制劑）"
+groups: ["抗血小板藥"]
 routes: ["PO"]
 doses:
   - { id: acs, label: "急性冠心症做 PCI", route: "PO", start: "負荷 60 mg", dose: "10 mg QD；<60 kg 或 ≥75 歲 5 mg QD", note: "曾中風或 TIA 禁用", ref: "2025 ACC/AHA ACS", verify: "台灣品項的劑量較低，需查仿單" }

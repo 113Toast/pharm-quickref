@@ -2,6 +2,7 @@
 name: Flunarizine
 class: "Calcium channel blocker (non-selective)"
 classZh: "偏頭痛預防"
+groups: ["偏頭痛預防"]
 routes: ["PO"]
 doses:
   - { id: migraine, label: "偏頭痛預防", route: "PO", dose: "5–10 mg HS", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }

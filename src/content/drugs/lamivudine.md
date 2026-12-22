@@ -2,7 +2,8 @@
 name: Lamivudine
 aliases: ["3TC", "Epivir"]
 class: "Nucleoside reverse transcriptase inhibitor (NRTI)"
-classZh: "抗病毒藥"
+classZh: "抗 HIV／B 肝（NRTI）"
+groups: ["抗 HIV 藥", "抗 B 肝與 C 肝藥"]
 routes: ["PO"]
 source:
   chapter: 49

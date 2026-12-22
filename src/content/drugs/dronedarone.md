@@ -4,6 +4,7 @@ aliases: ["Multaq"]
 brands: ["Multaq"]
 class: "Class 3 antiarrhythmic (amiodarone analog)"
 classZh: "抗心律不整藥"
+groups: ["抗心律不整藥"]
 routes: ["PO"]
 doses:
   - { id: af, label: "AF 維持竇性節律", route: "PO", dose: "400 mg BID 隨餐", note: "固定劑量", ref: "Katzung Ch14 p.251" }

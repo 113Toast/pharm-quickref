@@ -3,6 +3,7 @@ name: Folic acid
 terms: ["folic acid", "folate", "葉酸"]
 class: "Vitamin (folate)"
 classZh: "葉酸"
+groups: ["貧血用藥（鐵劑、B12、葉酸、ESA）", "維生素與保健品"]
 routes: ["PO", "IV", "IM"]
 doses:
   - { id: def, label: "葉酸缺乏", route: "PO", dose: "5 mg QD", ref: "GPnotebook", verify: "療程需查證" }

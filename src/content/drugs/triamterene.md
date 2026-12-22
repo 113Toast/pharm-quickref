@@ -1,7 +1,8 @@
 ---
 name: Triamterene
 class: "Potassium-sparing diuretic (ENaC blocker)"
-classZh: "保鉀利尿劑"
+classZh: "保鉀利尿劑（ENaC 阻斷）"
+groups: ["利尿劑"]
 routes: ["PO"]
 source:
   chapter: 15

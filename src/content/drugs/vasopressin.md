@@ -3,6 +3,7 @@ name: Vasopressin
 aliases: ["Arginine vasopressin", "AVP", "ADH", "Terlipressin"]
 class: "Vasopressin receptor agonist (V1a/V2)"
 classZh: "升壓劑"
+groups: ["升壓劑", "垂體荷爾蒙與雄性素"]
 routes: ["IV"]
 highAlert: true
 doses:

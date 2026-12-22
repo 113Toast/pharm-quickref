@@ -3,6 +3,7 @@ name: Cyanocobalamin
 terms: ["vitamin B12"]
 class: "Vitamin B12"
 classZh: "維生素 B12"
+groups: ["貧血用藥（鐵劑、B12、葉酸、ESA）", "維生素與保健品"]
 routes: ["PO", "IM", "SC"]
 doses:
   - { id: po, label: "吸收不良仍選口服時", route: "PO", dose: "至少 1 mg QD", ref: "2024 NICE" }

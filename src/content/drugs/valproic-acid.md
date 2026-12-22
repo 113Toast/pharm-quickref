@@ -3,6 +3,7 @@ name: Valproic acid
 aliases: ["Valproate", "Divalproex sodium", "Depakote", "Depakine"]
 class: "Broad-spectrum antiseizure medication (branched fatty acid)"
 classZh: "抗癲癇藥"
+groups: ["抗癲癇藥", "偏頭痛預防", "情緒穩定劑"]
 routes: ["PO", "IV"]
 highAlert: true
 doses:

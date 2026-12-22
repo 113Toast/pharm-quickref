@@ -2,6 +2,7 @@
 name: Ropinirole
 class: "Non-ergot dopamine agonist"
 classZh: "巴金森病用藥（多巴胺致效劑）"
+groups: ["巴金森病用藥"]
 routes: ["PO"]
 doses:
   - { id: pd, label: "巴金森病", route: "PO", start: "0.25 mg TID", dose: "每週加 0.75 mg/day，2–8 mg TID", note: "CYP1A2 代謝", ref: "Katzung Ch28 p.524" }

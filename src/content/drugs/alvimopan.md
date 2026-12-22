@@ -1,7 +1,8 @@
 ---
 name: Alvimopan
 class: "Peripherally acting μ-opioid antagonist"
-classZh: "腸道鴉片拮抗劑"
+classZh: "便秘用藥（周邊鴉片拮抗劑）"
+groups: ["便秘用藥"]
 routes: ["PO"]
 source:
   chapter: 62

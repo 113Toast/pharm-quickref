@@ -3,6 +3,7 @@ name: Lamotrigine
 aliases: ["Lamictal"]
 class: "Sodium channel–blocking antiseizure medication (phenyltriazine)"
 classZh: "抗癲癇藥"
+groups: ["抗癲癇藥", "情緒穩定劑"]
 routes: ["PO"]
 doses:
   - { id: titrate, label: "一般起始（未併 valproate）", route: "PO", start: "25 mg/day × 2 週 → 50 mg/day × 2 週", dose: "每 1–2 週加 50 mg/day，維持 225–375 mg/day 分 2 次", ref: "Katzung Ch24 p.442" }

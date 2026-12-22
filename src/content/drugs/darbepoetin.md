@@ -3,6 +3,7 @@ name: Darbepoetin alfa
 terms: ["darbepoetin alfa", "ESA"]
 class: "Erythropoiesis-stimulating agent (ESA)"
 classZh: "紅血球生成刺激劑"
+groups: ["貧血用藥（鐵劑、B12、葉酸、ESA）"]
 routes: ["SC", "IV"]
 doses:
   - { id: ckd-hd, label: "CKD 貧血，透析", route: "IV／SC", start: "0.45 mcg/kg 每週，或 0.75 mcg/kg 每 2 週", dose: "依 Hb 調整", ref: "FDA 仿單" }

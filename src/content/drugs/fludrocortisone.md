@@ -3,6 +3,7 @@ name: Fludrocortisone
 aliases: ["Florinef", "Mineralocorticoid", "鹽皮質素"]
 class: "Mineralocorticoid"
 classZh: "類固醇"
+groups: ["全身性類固醇"]
 routes: ["PO"]
 doses:
   - { id: cah, label: "先天性腎上腺增生（失鹽型）", route: "PO", dose: "0.05–0.2 mg/day", ref: "Katzung Ch39 p.747" }

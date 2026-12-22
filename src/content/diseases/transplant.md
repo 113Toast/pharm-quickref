@@ -1,7 +1,7 @@
 ---
 title: "器官移植免疫抑制"
 titleEn: "Solid organ transplant immunosuppression"
-system: "其他"
+system: "免疫與風濕"
 order: 7
 summary: "以腎臟移植為主。標準維持三合一：tacrolimus＋mycophenolate＋低劑量類固醇，靠谷濃度調整。移植後要預防 CMV 與肺囊蟲。最常出事的是交互作用：azole、macrolide、diltiazem 升高 tacrolimus，rifampin、phenytoin 降低它。活疫苗禁用。"
 aliases: ["Transplant", "器官移植", "腎臟移植", "免疫抑制劑", "Tacrolimus", "Prograf", "FK506", "Mycophenolate", "Sirolimus", "Everolimus", "Belatacept", "Basiliximab", "Thymoglobulin", "排斥", "Rejection", "谷濃度", "CNI"]

@@ -2,6 +2,7 @@
 name: Amantadine
 class: "NMDA antagonist / dopaminergic (former antiviral)"
 classZh: "巴金森病用藥"
+groups: ["巴金森病用藥"]
 routes: ["PO"]
 doses:
   - { id: pd, label: "異動症、輕度症狀", route: "PO", dose: "100 mg，每天 2–3 次", note: "腎功能不全減量", ref: "Katzung Ch28 p.527" }

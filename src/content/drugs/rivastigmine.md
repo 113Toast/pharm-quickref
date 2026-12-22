@@ -2,6 +2,7 @@
 name: Rivastigmine
 class: "Cholinesterase inhibitor"
 classZh: "失智症用藥（膽鹼酯酶抑制劑）"
+groups: ["失智症用藥"]
 routes: ["PO", "Transdermal"]
 doses:
   - { id: po, label: "輕中度失智（口服）", route: "PO", start: "1.5 mg BID", dose: "每 ≥2 週加 1.5 mg BID，最多 6 mg BID", note: "隨餐；停藥多天要從最低量重來", ref: "MIMS 2026" }

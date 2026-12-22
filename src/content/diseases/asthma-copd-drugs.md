@@ -1,7 +1,7 @@
 ---
 title: "氣喘與 COPD 用藥總覽"
 titleEn: "Drugs used in asthma & COPD"
-system: "呼吸"
+system: "呼吸與過敏"
 singleSource: true
 order: 10
 summary: "氣喘的核心是抗發炎（ICS），緩解藥傾向低劑量 ICS-formoterol；LABA 絕不單用於氣喘。COPD 以長效支氣管擴張劑（LAMA、LABA）為主，ICS 只給有急性惡化史或合併氣喘者。本頁比較各類藥，治療流程見〈氣喘〉與〈慢性阻塞性肺病〉。嚴重第 2 型氣喘可加生物製劑。"

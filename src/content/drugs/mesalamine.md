@@ -3,6 +3,7 @@ name: Mesalamine
 aliases: ["5-ASA", "Mesalazine", "Pentasa", "Asacol", "Lialda", "Balsalazide", "Olsalazine"]
 class: "Aminosalicylate (5-ASA)"
 classZh: "IBD 用藥"
+groups: ["發炎性腸道疾病用藥"]
 routes: ["PO", "栓劑", "灌腸"]
 doses:
   - { id: pr, label: "UC 直腸炎", route: "栓劑", dose: "1 g/day", ref: "IBD 講義" }

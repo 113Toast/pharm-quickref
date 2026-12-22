@@ -3,6 +3,7 @@ name: Ephedrine
 aliases: ["Pseudoephedrine", "麻黃素", "Decongestant", "Sudafed"]
 class: "Mixed-acting sympathomimetic"
 classZh: "擬交感藥（升壓劑）"
+groups: ["升壓劑"]
 routes: ["PO", "IV"]
 source:
   chapter: 9

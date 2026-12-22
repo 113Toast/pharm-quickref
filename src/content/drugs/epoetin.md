@@ -3,6 +3,7 @@ name: Epoetin alfa
 terms: ["epoetin alfa", "epoetin beta", "EPO", "ESA"]
 class: "Erythropoiesis-stimulating agent (ESA)"
 classZh: "紅血球生成刺激劑"
+groups: ["貧血用藥（鐵劑、B12、葉酸、ESA）"]
 routes: ["SC", "IV"]
 doses:
   - { id: ckd, label: "CKD 貧血", route: "SC／IV", start: "50–100 U/kg 每週 3 次", dose: "依 Hb 調整，每 4 週最多加量 1 次", ref: "FDA 仿單" }

@@ -3,6 +3,7 @@ name: Denosumab
 aliases: ["Prolia", "Xgeva"]
 class: "Anti-RANKL monoclonal antibody"
 classZh: "骨質疏鬆單株抗體"
+groups: ["骨質疏鬆用藥"]
 routes: ["SC"]
 doses:
   - { id: op, label: "骨質疏鬆", route: "SC", dose: "60 mg 每 6 個月", note: "不可延遲或自行停", ref: "FDA 仿單 2026" }

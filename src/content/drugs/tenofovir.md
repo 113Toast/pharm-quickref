@@ -2,7 +2,8 @@
 name: Tenofovir
 aliases: ["Tenofovir disoproxil fumarate", "TDF", "Tenofovir alafenamide", "TAF", "Viread", "Vemlidy"]
 class: "Nucleotide reverse transcriptase inhibitor (NtRTI)"
-classZh: "抗病毒藥"
+classZh: "抗 HIV／B 肝（NRTI）"
+groups: ["抗 HIV 藥", "抗 B 肝與 C 肝藥"]
 routes: ["PO"]
 doses:
   - { id: tdf, label: "慢性 B 肝（TDF）", route: "PO", dose: "300 mg QD", ref: "病毒性肝炎講義" }

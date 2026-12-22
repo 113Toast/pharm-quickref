@@ -4,6 +4,7 @@ aliases: ["Isophane insulin", "Humulin N", "Novolin N", "70/30", "Premixed insul
 brands: ["Humulin N", "Novolin N"]
 class: "Intermediate-acting insulin"
 classZh: "胰島素"
+groups: ["胰島素與升糖素"]
 routes: ["SC"]
 highAlert: true
 source:

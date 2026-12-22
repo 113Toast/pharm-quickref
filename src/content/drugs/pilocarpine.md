@@ -3,6 +3,7 @@ name: Pilocarpine
 aliases: ["Muscarinic agonist", "Cevimeline", "Salagen"]
 class: "Direct-acting muscarinic agonist (alkaloid)"
 classZh: "擬膽鹼藥"
+groups: ["青光眼用藥"]
 routes: ["眼用", "PO"]
 source:
   chapter: 7

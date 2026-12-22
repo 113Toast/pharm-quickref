@@ -2,6 +2,7 @@
 name: Cisatracurium
 class: "Nondepolarizing neuromuscular blocker"
 classZh: "非去極化神經肌肉阻斷劑"
+groups: ["神經肌肉阻斷劑與反轉劑"]
 routes: ["IV"]
 highAlert: true
 source:

@@ -2,7 +2,8 @@
 name: Niacin
 aliases: ["Nicotinic acid", "Vitamin B3", "菸鹼酸"]
 class: "Nicotinic acid"
-classZh: "降血脂藥"
+classZh: "降血脂藥（菸鹼酸）"
+groups: ["降血脂藥"]
 routes: ["PO"]
 doses:
   - { id: book1, label: "起始（結晶型）", route: "PO", dose: "100 mg BID–TID 隨餐，逐步增加", ref: "Katzung Ch35 p.668–669" }

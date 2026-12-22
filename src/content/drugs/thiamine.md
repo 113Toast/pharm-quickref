@@ -2,6 +2,7 @@
 name: Thiamine (vitamin B1)
 class: "Vitamin"
 classZh: "維生素 B1"
+groups: ["維生素與保健品"]
 routes: ["PO", "IV", "IM"]
 source:
   chapter: 23

@@ -2,7 +2,8 @@
 name: Clevidipine
 aliases: ["Cleviprex"]
 class: "Dihydropyridine calcium channel blocker (IV)"
-classZh: "鈣離子阻斷劑"
+classZh: "鈣離子阻斷劑（DHP）"
+groups: ["鈣離子阻斷劑"]
 routes: ["IV"]
 doses:
   - { id: stroke, label: "急性缺血性中風降壓", route: "IV", start: "1–2 mg/h", dose: "每 2–5 分鐘加倍，最高 21 mg/h", ref: "腦中風講義" }

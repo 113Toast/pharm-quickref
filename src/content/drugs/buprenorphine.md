@@ -1,7 +1,8 @@
 ---
 name: Buprenorphine
 class: "Partial μ-opioid agonist"
-classZh: "鴉片類（部分致效劑）"
+classZh: "鴉片類止痛藥（部分致效劑）"
+groups: ["鴉片類止痛藥", "戒菸、戒酒與成癮治療"]
 routes: ["SL", "Buccal", "Transdermal", "SC"]
 highAlert: true
 source:

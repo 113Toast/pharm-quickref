@@ -3,6 +3,7 @@ name: Ceftriaxone
 aliases: ["3rd generation cephalosporin", "第三代頭孢"]
 class: "Third-generation cephalosporin"
 classZh: "β-lactam：頭孢菌素"
+groups: ["頭孢菌素"]
 routes: ["IV", "IM"]
 doses:
   - { id: varices, label: "靜脈曲張出血預防感染", route: "IV", dose: "1 g/day，最多 7 天", ref: "2022 Baveno VII" }

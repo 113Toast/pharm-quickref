@@ -1,7 +1,7 @@
 ---
 title: "偏頭痛"
 titleEn: "Migraine"
-system: "神經與精神"
+system: "神經"
 order: 10
 summary: "發作時越早吃藥越好：輕度用 NSAID 或 acetaminophen，中重度用 triptan，可併 naproxen。冠心病、中風、血壓未控制者不可用 triptan。止痛藥每月 10 天、triptan 每月 8 天為上限。每月偏頭痛 4 天以上就談預防；CGRP 類證據最好，但健保限慢性偏頭痛且要事前審查。"
 aliases: ["Migraine", "偏頭痛", "Triptan", "Sumatriptan", "Rizatriptan", "CGRP", "Gepant", "藥物過度使用頭痛", "MOH", "慢性偏頭痛", "Botox", "Erenumab", "Galcanezumab", "Fremanezumab", "Atogepant", "Flunarizine", "麥角胺", "Ergotamine"]

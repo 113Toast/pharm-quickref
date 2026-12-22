@@ -2,6 +2,7 @@
 name: Gemcitabine
 class: "Pyrimidine antimetabolite (cytidine analog)"
 classZh: "化療（抗代謝）"
+groups: ["化療藥"]
 routes: ["IV"]
 highAlert: true
 source:

@@ -1,7 +1,7 @@
 ---
 title: "紅斑性狼瘡與狼瘡腎炎"
 titleEn: "Systemic lupus erythematosus and lupus nephritis"
-system: "其他"
+system: "免疫與風濕"
 order: 5
 summary: "每位病人都要吃 hydroxychloroquine，緩解後也不停。Prednisone 要在 6 個月內減到每日 5 毫克以下，減不下來就加免疫抑制劑。狼瘡腎炎第 III、IV 型一開始就三合一：類固醇＋mycophenolate，再加 belimumab 或 calcineurin 抑制劑，緩解後至少治療 3–5 年。"
 aliases: ["SLE", "Lupus", "紅斑性狼瘡", "全身性紅斑狼瘡", "狼瘡腎炎", "Lupus nephritis", "Belimumab", "Benlysta", "Anifrolumab", "Voclosporin", "藥物引起的狼瘡", "抗磷脂症候群", "MMF", "Mycophenolate"]

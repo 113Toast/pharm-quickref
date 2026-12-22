@@ -2,6 +2,7 @@
 name: Brodalumab
 class: "Anti-IL-17 receptor A monoclonal antibody"
 classZh: "生物製劑（乾癬）"
+groups: ["乾癬用藥"]
 routes: ["SC"]
 doses:
   - { id: psoriasis, label: "乾癬", route: "SC", start: "210 mg 第 0、1、2 週", dose: "210 mg 每 2 週", ref: "McMaster Textbook 表 4.5-2" }

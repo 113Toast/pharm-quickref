@@ -3,6 +3,7 @@ name: Liraglutide
 aliases: ["GLP-1 receptor agonist", "GLP-1 RA", "Victoza", "Saxenda"]
 class: "GLP-1 receptor agonist"
 classZh: "GLP-1 受體致效劑"
+groups: ["GLP-1 受體致效劑"]
 routes: ["SC"]
 doses:
   - { id: t2dm, label: "第二型糖尿病", route: "SC", start: "0.6 mg QD × 1 週", dose: "1.2 mg QD，必要時 1.8 mg", ref: "Katzung Ch41 p.799–800" }

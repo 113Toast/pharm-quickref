@@ -2,6 +2,7 @@
 name: Delamanid
 class: "Nitroimidazooxazole"
 classZh: "抗結核（新藥）"
+groups: ["抗結核與抗分枝桿菌藥"]
 routes: ["PO"]
 source:
   chapter: 47

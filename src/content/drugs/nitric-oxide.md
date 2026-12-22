@@ -2,6 +2,7 @@
 name: Nitric oxide (inhaled)
 class: "Inhaled pulmonary vasodilator"
 classZh: "吸入性一氧化氮"
+groups: ["肺動脈高壓用藥"]
 routes: ["Inhalation"]
 source:
   chapter: 19

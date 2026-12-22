@@ -3,6 +3,7 @@ name: Filgrastim
 terms: ["G-CSF", "pegfilgrastim"]
 class: "Granulocyte colony-stimulating factor (G-CSF)"
 classZh: "白血球生成刺激劑"
+groups: ["化療輔助與保護藥"]
 routes: ["SC", "IV"]
 doses:
   - { id: mobilize, label: "幹細胞動員（Katzung）", route: "SC", dose: "5–10 mcg/kg QD × 4 天，第 5 天採集", ref: "Katzung Ch33 p.635" }

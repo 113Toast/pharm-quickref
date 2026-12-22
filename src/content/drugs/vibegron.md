@@ -2,6 +2,7 @@
 name: Vibegron
 class: "β3-adrenoceptor agonist"
 classZh: "膀胱過動症用藥（β3 致效劑）"
+groups: ["膀胱過動與尿滯留用藥"]
 routes: ["PO"]
 doses:
   - { id: oab, label: "膀胱過動症", route: "PO", dose: "75 mg QD", ref: "一般仿單劑量", verify: "台灣與日本標示劑量可能不同，需查仿單" }

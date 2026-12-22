@@ -3,6 +3,7 @@ name: Terbutaline
 aliases: ["SABA", "Bricanyl"]
 class: "Short-acting β2 agonist (SABA)"
 classZh: "氣喘／COPD 用藥"
+groups: ["支氣管擴張劑"]
 routes: ["吸入", "PO", "SC"]
 doses:
   - { id: book1, label: "一般劑量", route: "SC", dose: "0.25 mg（可依反應重複）", ref: "Katzung Ch20 p.368", verify: "重複間隔需查仿單" }

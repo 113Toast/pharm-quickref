@@ -3,6 +3,7 @@ name: Tofacitinib
 aliases: ["Xeljanz", "Upadacitinib", "Rinvoq"]
 class: "Janus kinase (JAK) inhibitor"
 classZh: "免疫抑制劑"
+groups: ["類風濕性關節炎用藥（DMARD）", "發炎性腸道疾病用藥"]
 routes: ["PO"]
 doses:
   - { id: uc-induction, label: "UC 誘導", route: "PO", dose: "10 mg BID × 8 週", ref: "Katzung Ch62 p.1178" }

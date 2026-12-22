@@ -2,6 +2,7 @@
 name: Acamprosate
 class: "Glutamate modulator (NMDA)"
 classZh: "成癮治療（酒精）"
+groups: ["戒菸、戒酒與成癮治療"]
 routes: ["PO"]
 source:
   chapter: 23

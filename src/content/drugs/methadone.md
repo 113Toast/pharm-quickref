@@ -1,7 +1,8 @@
 ---
 name: Methadone
 class: "Synthetic μ-opioid agonist"
-classZh: "鴉片類止痛劑／替代療法"
+classZh: "鴉片類止痛藥／替代療法"
+groups: ["鴉片類止痛藥", "戒菸、戒酒與成癮治療"]
 routes: ["PO", "IV"]
 highAlert: true
 source:

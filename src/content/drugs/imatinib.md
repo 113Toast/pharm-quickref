@@ -2,6 +2,7 @@
 name: Imatinib
 class: "BCR-ABL tyrosine kinase inhibitor"
 classZh: "標靶治療（酪胺酸激酶抑制劑）"
+groups: ["標靶與免疫治療"]
 routes: ["PO"]
 highAlert: true
 source:

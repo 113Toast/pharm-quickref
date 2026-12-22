@@ -3,6 +3,7 @@ name: Hydroxocobalamin
 terms: ["vitamin B12a"]
 class: "Vitamin B12"
 classZh: "維生素 B12／氰化物解毒劑"
+groups: ["解毒劑", "貧血用藥（鐵劑、B12、葉酸、ESA）"]
 routes: ["IM", "IV"]
 doses:
   - { id: b12, label: "B12 缺乏，無神經症狀", route: "IM", start: "1000 mcg 每週 3 次 × 2 週", dose: "1000 mcg 每 2–3 個月", ref: "GPnotebook" }

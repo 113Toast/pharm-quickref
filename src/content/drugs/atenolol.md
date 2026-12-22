@@ -3,6 +3,7 @@ name: Atenolol
 aliases: ["β1-selective blocker", "Tenormin"]
 class: "β1-selective antagonist"
 classZh: "β 阻斷劑"
+groups: ["β 阻斷劑", "硝酸鹽與抗心絞痛藥", "偏頭痛預防"]
 routes: ["PO"]
 source:
   chapter: 10

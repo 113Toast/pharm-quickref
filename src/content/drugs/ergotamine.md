@@ -3,6 +3,7 @@ name: Ergotamine
 terms: ["Cafergot"]
 class: "Ergot alkaloid"
 classZh: "偏頭痛急性治療（麥角）"
+groups: ["偏頭痛急性治療"]
 routes: ["PO", "SL", "PR"]
 doses:
   - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "每次發作最多 6 mg，每週最多 10 mg", ref: "Katzung Ch16 p.306" }

@@ -3,6 +3,7 @@ name: Vitamin K1 (phytonadione)
 terms: ["phytonadione", "vitamin K"]
 class: "Vitamin K"
 classZh: "維生素 K"
+groups: ["抗凝血反轉劑", "維生素與保健品", "解毒劑"]
 routes: ["PO", "IV", "SC"]
 source:
   chapter: 34

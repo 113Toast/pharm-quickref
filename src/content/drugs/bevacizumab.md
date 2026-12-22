@@ -2,6 +2,7 @@
 name: Bevacizumab
 class: "Anti-VEGF monoclonal antibody"
 classZh: "標靶治療（抗 VEGF）"
+groups: ["標靶與免疫治療"]
 routes: ["IV", "Intravitreal"]
 highAlert: true
 source:

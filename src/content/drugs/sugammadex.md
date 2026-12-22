@@ -2,6 +2,7 @@
 name: Sugammadex
 class: "Selective relaxant binding agent (γ-cyclodextrin)"
 classZh: "肌肉鬆弛劑拮抗劑"
+groups: ["神經肌肉阻斷劑與反轉劑"]
 routes: ["IV"]
 source:
   chapter: 27

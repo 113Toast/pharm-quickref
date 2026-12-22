@@ -2,6 +2,7 @@
 name: Fluorouracil (5-FU)
 class: "Pyrimidine antimetabolite"
 classZh: "化療（抗代謝）"
+groups: ["化療藥"]
 routes: ["IV", "Topical"]
 highAlert: true
 source:

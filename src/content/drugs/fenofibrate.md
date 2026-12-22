@@ -2,7 +2,8 @@
 name: Fenofibrate
 aliases: ["Fibrate", "PPAR-α agonist", "Tricor"]
 class: "Fibric acid derivative"
-classZh: "降血脂藥"
+classZh: "降血脂藥（fibrate）"
+groups: ["降血脂藥"]
 routes: ["PO"]
 doses:
   - { id: book1, label: "Tricor", route: "PO", dose: "48 mg 錠 1–3 顆，或 145 mg 1 顆，QD", ref: "Katzung Ch35 p.668" }

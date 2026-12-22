@@ -2,6 +2,7 @@
 name: Ursodiol
 class: "Hydrophilic bile acid"
 classZh: "膽酸製劑"
+groups: ["肝膽與胰臟用藥"]
 routes: ["PO"]
 source:
   chapter: 62

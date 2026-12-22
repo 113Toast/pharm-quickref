@@ -3,6 +3,7 @@ name: Codeine
 aliases: ["Codeine phosphate"]
 class: "Weak opioid agonist (prodrug) / antitussive"
 classZh: "鴉片類止痛藥"
+groups: ["鴉片類止痛藥"]
 routes: ["PO"]
 doses:
   - { id: naive, label: "中度疼痛", route: "PO", dose: "25–50 mg", ref: "MD Anderson 癌痛流程" }

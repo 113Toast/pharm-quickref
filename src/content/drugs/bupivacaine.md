@@ -2,6 +2,7 @@
 name: Bupivacaine
 class: "Amide local anesthetic"
 classZh: "局部麻醉劑"
+groups: ["局部麻醉劑"]
 routes: ["Infiltration", "Epidural", "Perineural"]
 source:
   chapter: 26

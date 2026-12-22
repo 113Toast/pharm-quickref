@@ -2,6 +2,7 @@
 name: Sevoflurane
 class: "Volatile inhalational anesthetic"
 classZh: "全身麻醉劑"
+groups: ["全身麻醉與鎮靜藥"]
 routes: ["Inhalation"]
 highAlert: true
 source:

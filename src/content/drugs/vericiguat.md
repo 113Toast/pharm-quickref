@@ -2,6 +2,7 @@
 name: Vericiguat
 class: "Soluble guanylate cyclase stimulator"
 classZh: "心衰竭用藥（sGC 刺激劑）"
+groups: ["強心劑與心衰竭用藥"]
 routes: ["PO"]
 doses:
   - { id: hf, label: HFrEF, route: PO, start: "2.5 mg QD", dose: "每 2 週加倍到 10 mg QD", ref: "2022 VA 心衰竭速查" }

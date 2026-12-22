@@ -2,6 +2,7 @@
 name: Mirabegron
 class: "β3-adrenoceptor agonist"
 classZh: "膀胱過動症用藥（β3 致效劑）"
+groups: ["膀胱過動與尿滯留用藥"]
 routes: ["PO"]
 doses:
   - { id: oab, label: "膀胱過動症", route: "PO", start: "25 mg QD", dose: "25–50 mg QD", note: "嚴重腎功能差或中度肝功能差最多 25 mg", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }

@@ -1,7 +1,8 @@
 ---
 name: Cefadroxil
 class: "Cephalosporin (first generation)"
-classZh: "抗生素（頭孢菌素）"
+classZh: "β-lactam：頭孢菌素"
+groups: ["頭孢菌素"]
 routes: ["PO"]
 doses:
   - { id: gas, label: "A 群鏈球菌咽炎，PCN 過敏", route: "PO", dose: "30 mg/kg QD（最多 1 g）", ref: "上呼吸道感染講義" }

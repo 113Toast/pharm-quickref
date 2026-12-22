@@ -2,7 +2,8 @@
 name: Nifedipine
 aliases: ["CCB", "Dihydropyridine", "DHP"]
 class: "Dihydropyridine calcium channel blocker"
-classZh: "鈣離子通道阻斷劑（DHP）"
+classZh: "鈣離子阻斷劑（DHP）"
+groups: ["鈣離子阻斷劑", "硝酸鹽與抗心絞痛藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: htn, label: "高血壓（長效劑型）", route: "PO", dose: "30–90 mg QD", ref: "2017 ACC/AHA", verify: "2025 版範圍需對照原表" }

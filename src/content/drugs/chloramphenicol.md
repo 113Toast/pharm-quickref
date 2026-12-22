@@ -2,6 +2,7 @@
 name: Chloramphenicol
 class: "Chloramphenicol"
 classZh: "抗生素"
+groups: ["其他抗生素"]
 routes: ["IV", "PO", "Topical"]
 source:
   chapter: 44

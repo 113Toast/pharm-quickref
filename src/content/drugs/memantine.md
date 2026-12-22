@@ -2,6 +2,7 @@
 name: Memantine
 class: "NMDA receptor antagonist"
 classZh: "失智症用藥"
+groups: ["失智症用藥"]
 routes: ["PO"]
 doses:
   - { id: ad, label: "中重度阿茲海默症", route: "PO", start: "5 mg/day", dose: "每週加 5 mg，到 20 mg/day", note: "中度腎功能不全最多 10 mg/day", ref: "MIMS 2026" }

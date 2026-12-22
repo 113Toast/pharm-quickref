@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { SYSTEMS } from '../content.config';
+import { SYSTEMS } from '../data/taxonomy.mjs';
 const list = (await getCollection('diseases')).sort((a, b) => a.data.order - b.data.order);
 const groups = SYSTEMS.map((s) => [s, list.filter((d) => d.data.system === s)] as const).filter(([, l]) => l.length);
 ---

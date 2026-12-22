@@ -2,6 +2,7 @@
 name: Bicalutamide
 class: "Nonsteroidal androgen receptor antagonist (1st generation)"
 classZh: "抗雄性素"
+groups: ["荷爾蒙治療"]
 routes: ["PO"]
 source:
   chapter: 40

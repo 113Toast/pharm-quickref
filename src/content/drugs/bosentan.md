@@ -2,6 +2,7 @@
 name: Bosentan
 class: "Endothelin receptor antagonist"
 classZh: "肺動脈高壓（內皮素拮抗劑）"
+groups: ["肺動脈高壓用藥"]
 routes: ["PO"]
 source:
   chapter: 17

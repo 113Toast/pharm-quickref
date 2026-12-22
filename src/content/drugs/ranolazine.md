@@ -2,6 +2,7 @@
 name: Ranolazine
 class: "Late sodium current inhibitor"
 classZh: "其他抗心絞痛藥"
+groups: ["硝酸鹽與抗心絞痛藥"]
 routes: ["PO"]
 source:
   chapter: 12

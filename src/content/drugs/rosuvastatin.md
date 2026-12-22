@@ -2,7 +2,8 @@
 name: Rosuvastatin
 aliases: ["Statin", "Crestor"]
 class: "HMG-CoA reductase inhibitor (statin)"
-classZh: "降血脂藥"
+classZh: "Statin"
+groups: ["降血脂藥"]
 routes: ["PO"]
 doses:
   - { id: range, label: "劑量範圍", route: "PO", dose: "5–40 mg QD，任何時間", ref: "Katzung Ch35 p.665–667" }

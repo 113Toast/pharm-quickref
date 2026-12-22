@@ -3,6 +3,7 @@ name: Pyridostigmine
 aliases: ["Cholinesterase inhibitor", "Mestinon", "Carbamate"]
 class: "Cholinesterase inhibitor (carbamate, quaternary)"
 classZh: "膽鹼酯酶抑制劑"
+groups: ["重症肌無力用藥（膽鹼酯酶抑制劑）"]
 routes: ["PO"]
 source:
   chapter: 7

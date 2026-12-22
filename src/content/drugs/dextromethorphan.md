@@ -2,6 +2,7 @@
 name: Dextromethorphan
 class: "Antitussive (NMDA antagonist, σ agonist)"
 classZh: "止咳藥"
+groups: ["咳嗽、化痰與鼻塞用藥"]
 routes: ["PO"]
 source:
   chapter: 31

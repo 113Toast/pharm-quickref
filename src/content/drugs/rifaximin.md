@@ -2,6 +2,7 @@
 name: Rifaximin
 class: "Rifamycin (non-absorbable)"
 classZh: "腸道抗生素"
+groups: ["其他抗生素", "肝膽與胰臟用藥"]
 routes: ["PO"]
 doses:
   - { id: he, label: "肝腦病變", route: "PO", dose: "550 mg BID", ref: "肝硬化講義" }

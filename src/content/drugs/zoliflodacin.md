@@ -2,6 +2,7 @@
 name: Zoliflodacin
 class: "Spiropyrimidinetrione (topoisomerase II inhibitor)"
 classZh: "抗生素（新類別）"
+groups: ["其他抗生素"]
 routes: ["PO"]
 source:
   chapter: 46

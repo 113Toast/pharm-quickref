@@ -2,7 +2,8 @@
 name: Polyethylene glycol
 aliases: ["PEG", "PEG 3350", "Macrogol", "Forlax", "Klean-Prep", "Osmotic laxative", "滲透性瀉劑"]
 class: "Osmotic laxative"
-classZh: "瀉劑與止瀉藥"
+classZh: "瀉劑（滲透性）"
+groups: ["便秘用藥"]
 routes: ["PO"]
 doses:
   - { id: constipation, label: "慢性便秘", route: "PO", dose: "17 g 溶於 240 mL 水或果汁，QD", ref: "Katzung Ch62 p.1165" }

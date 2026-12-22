@@ -3,6 +3,7 @@ name: Ginkgo biloba
 terms: ["銀杏"]
 class: "Herbal supplement"
 classZh: "保健品（銀杏）"
+groups: ["維生素與保健品"]
 routes: ["PO"]
 source:
   chapter: 65

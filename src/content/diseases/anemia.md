@@ -1,7 +1,7 @@
 ---
 title: "貧血"
 titleEn: "Anemia"
-system: "血液與腫瘤"
+system: "血液與凝血"
 order: 1
 summary: "先看 MCV、ferritin、TSAT、網狀紅血球找原因。成人 ferritin <50 ng/mL 考慮缺鐵：口服元素鐵每天一次，不耐受改隔日；口服無效、吸收不良或要快速補充改 IV。B12 缺乏有神經症狀先補 B12。CKD 貧血先補鐵再考慮 ESA，目標 Hb <11.5 g/dL。"
 aliases: ["Anemia", "貧血", "缺鐵", "IDA", "Iron deficiency", "鐵劑", "IV iron", "Ferinject", "Venofer", "B12", "巨球性貧血", "葉酸缺乏", "腎性貧血", "ESA", "EPO", "Ferritin", "TSAT", "HIF-PHI"]

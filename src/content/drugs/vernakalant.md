@@ -2,6 +2,7 @@
 name: Vernakalant
 class: "Atrial-selective antiarrhythmic (multichannel blocker)"
 classZh: "抗心律不整藥"
+groups: ["抗心律不整藥"]
 routes: ["IV"]
 source:
   chapter: 14

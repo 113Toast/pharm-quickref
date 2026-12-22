@@ -3,6 +3,7 @@ name: Isoproterenol
 aliases: ["Isoprenaline", "Isuprel"]
 class: "Nonselective β agonist"
 classZh: "擬交感藥（升壓劑）"
+groups: ["升壓劑"]
 routes: ["IV"]
 terms: ["isoprenaline"]
 source:

@@ -1,7 +1,8 @@
 ---
 name: Isavuconazonium sulfate
 class: "Triazole antifungal (prodrug)"
-classZh: "抗黴菌（azole）"
+classZh: "抗黴菌藥（azole）"
+groups: ["抗黴菌藥"]
 routes: ["IV", "PO"]
 source:
   chapter: 48

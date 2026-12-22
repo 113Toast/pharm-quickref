@@ -2,6 +2,7 @@
 name: Doravirine
 class: "Non-nucleoside reverse transcriptase inhibitor (NNRTI)"
 classZh: "抗 HIV（NNRTI）"
+groups: ["抗 HIV 藥"]
 routes: ["PO"]
 source:
   chapter: 49

@@ -1,17 +1,14 @@
 ---
 import { getCollection } from 'astro:content';
+import { buildTree, groupSystem } from '../data/taxonomy.mjs';
 interface Props { current?: string; section?: string }
 const { current = '', section = '' } = Astro.props;
-const drugs = (await getCollection('drugs')).sort((a, b) => a.data.name.localeCompare(b.data.name));
-import { SYSTEMS } from '../content.config';
-const dis = (await getCollection('diseases')).sort((a, b) => a.data.order - b.data.order);
-const sys = SYSTEMS.map((s) => [s, dis.filter((d) => d.data.system === s)] as const).filter(([, l]) => l.length);
-const groups = new Map<string, typeof drugs>();
-for (const d of drugs) {
-  if (!groups.has(d.data.classZh)) groups.set(d.data.classZh, []);
-  groups.get(d.data.classZh)!.push(d);
-}
-const keys = [...groups.keys()].sort((a, b) => a.localeCompare(b, 'zh-Hant'));
+const drugs = await getCollection('drugs');
+const dis = await getCollection('diseases');
+const tree = buildTree(drugs, dis);
+// 只展開目前這一頁所在的位置；同時屬於多類的藥，展開主要分類
+const mainGroup = section === 'drugs' ? drugs.find((d) => d.id === current)?.data.groups[0] : undefined;
+const curSystem = mainGroup ? groupSystem(mainGroup) : section === 'diseases' ? dis.find((d) => d.id === current)?.data.system : undefined;
 const nav = [
   ['home', '/index.html', '搜尋'],
   ['drugs', '/drugs.html', `藥物 ${drugs.length}`],
@@ -23,30 +20,32 @@ const nav = [
   <ul class="main-nav">
     {nav.map(([k, href, label]) => <li><a href={href} class:list={{ on: section === k }}>{label}</a></li>)}
   </ul>
-  <p class="side-h">治療學</p>
+  <p class="side-h">依科別瀏覽</p>
   <ul class="tree">
-    {sys.map(([s, list]) => (
+    {tree.map((t) => (
       <li>
-        <details open={list.some((d) => d.id === current)}>
-          <summary>{s} <span class="n">{list.length}</span></summary>
-          <ul>{list.map((d) => <li><a href={`/diseases/${d.id}.html`} class:list={{ on: d.id === current }}>{d.data.title}</a></li>)}</ul>
+        <details open={t.system === curSystem}>
+          <summary>{t.system}</summary>
+          <ul>
+            {t.diseases.length > 0 && (
+              <li>
+                <details open={section === 'diseases' && t.system === curSystem}>
+                  <summary>治療學 <span class="n">{t.diseases.length}</span></summary>
+                  <ul>{t.diseases.map((d) => <li><a href={`/diseases/${d.id}.html`} class:list={{ on: section === 'diseases' && d.id === current }}>{d.data.title}</a></li>)}</ul>
+                </details>
+              </li>
+            )}
+            {t.groups.map((g) => (
+              <li>
+                <details open={g.name === mainGroup}>
+                  <summary>{g.name} <span class="n">{g.drugs.length}</span></summary>
+                  <ul>{g.drugs.map((d) => <li><a href={`/drugs/${d.id}.html`} class:list={{ on: g.name === mainGroup && d.id === current }}>{d.data.name}</a></li>)}</ul>
+                </details>
+              </li>
+            ))}
+          </ul>
         </details>
       </li>
     ))}
-  </ul>
-  <p class="side-h">藥物分類</p>
-  <ul class="tree">
-    {keys.map((k) => {
-      const list = groups.get(k)!;
-      const open = list.some((d) => d.id === current);
-      return (
-        <li>
-          <details open={open}>
-            <summary>{k} <span class="n">{list.length}</span></summary>
-            <ul>{list.map((d) => <li><a href={`/drugs/${d.id}.html`} class:list={{ on: d.id === current }}>{d.data.name}</a></li>)}</ul>
-          </details>
-        </li>
-      );
-    })}
   </ul>
 </nav>

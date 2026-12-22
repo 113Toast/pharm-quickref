@@ -2,6 +2,7 @@
 name: Eptinezumab
 class: "Anti-CGRP monoclonal antibody"
 classZh: "偏頭痛預防（抗 CGRP 抗體）"
+groups: ["偏頭痛預防"]
 routes: ["IV"]
 doses:
   - { id: migraine, label: "偏頭痛預防", route: "IV", dose: "100–300 mg 每 3 個月", ref: "J Headache Pain 2021 綜論" }

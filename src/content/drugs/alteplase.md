@@ -4,6 +4,7 @@ aliases: ["Actilyse", "Activase", "t-PA", "Reteplase"]
 terms: ["rt-PA"]
 class: "Recombinant tissue plasminogen activator (fibrinolytic)"
 classZh: "血栓溶解劑"
+groups: ["血栓溶解劑"]
 routes: ["IV"]
 highAlert: true
 doses:

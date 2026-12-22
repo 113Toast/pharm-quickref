@@ -3,6 +3,7 @@ name: Idarucizumab
 aliases: ["Praxbind"]
 class: "Humanized monoclonal antibody Fab (dabigatran reversal)"
 classZh: "抗凝血反轉劑"
+groups: ["抗凝血反轉劑", "解毒劑"]
 routes: ["IV"]
 highAlert: true
 doses:

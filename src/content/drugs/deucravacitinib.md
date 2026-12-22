@@ -2,6 +2,7 @@
 name: Deucravacitinib
 class: "Allosteric TYK2 inhibitor"
 classZh: "乾癬用藥（TYK2 抑制劑）"
+groups: ["乾癬用藥"]
 routes: ["PO"]
 doses:
   - { id: psoriasis, label: "乾癬", route: "PO", dose: "6 mg QD", ref: "AAFP 乾癬綜論 2023" }

@@ -2,7 +2,8 @@
 name: Amphotericin B
 aliases: ["AmB", "Fungizone", "AmBisome", "Liposomal amphotericin B", "Abelcet", "Polyene", "兩性黴素"]
 class: "Polyene antifungal"
-classZh: "抗黴菌藥"
+classZh: "抗黴菌藥（polyene）"
+groups: ["抗黴菌藥"]
 routes: ["IV", "鞘內", "局部"]
 terms: ["amphotericin"]
 highAlert: true

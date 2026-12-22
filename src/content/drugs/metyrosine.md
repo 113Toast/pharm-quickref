@@ -3,6 +3,7 @@ name: Metyrosine
 aliases: ["α-methyltyrosine", "Demser"]
 class: "Tyrosine hydroxylase inhibitor"
 classZh: "α 阻斷劑"
+groups: ["其他降血壓藥"]
 routes: ["PO"]
 source:
   chapter: 10

@@ -2,6 +2,7 @@
 name: Voclosporin
 class: "Calcineurin inhibitor"
 classZh: "免疫抑制劑（calcineurin 抑制劑）"
+groups: ["免疫抑制劑（移植與自體免疫）"]
 routes: ["PO"]
 doses:
   - { id: ln, label: "狼瘡腎炎", route: "PO", dose: "23.7 mg BID", note: "不可併強效 CYP3A4 抑制劑", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }

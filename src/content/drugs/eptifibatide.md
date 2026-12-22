@@ -1,7 +1,8 @@
 ---
 name: Eptifibatide
 class: "Glycoprotein IIb/IIIa receptor antagonist"
-classZh: "抗血小板劑（GP IIb/IIIa）"
+classZh: "抗血小板藥（GP IIb/IIIa）"
+groups: ["抗血小板藥"]
 routes: ["IV"]
 highAlert: true
 source:

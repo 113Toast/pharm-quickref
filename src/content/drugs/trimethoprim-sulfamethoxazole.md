@@ -4,6 +4,7 @@ aliases: ["TMP-SMX", "TMP-SMZ", "Co-trimoxazole", "Bactrim", "Baktar", "Sulfonam
 terms: ["SMX-TMP", "SMX/TMP", "TMP/SMX"]
 class: "Folate antagonist combination"
 classZh: "磺胺類／葉酸拮抗劑"
+groups: ["其他抗生素", "抗 MRSA 藥（vancomycin 等）", "抗寄生蟲與抗瘧藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: cystitis, label: "膀胱炎、複雜性 UTI", route: "PO", dose: "DS 1 錠（160/800 mg）BID", ref: "泌尿道感染講義" }

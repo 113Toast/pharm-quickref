@@ -3,6 +3,7 @@ name: Minocycline
 aliases: ["Tetracycline"]
 class: "Tetracycline"
 classZh: "四環黴素類"
+groups: ["四環黴素類"]
 routes: ["PO", "IV"]
 doses:
   - { id: book1, label: "一般劑量", route: "PO／IV", dose: "100 mg BID", ref: "Katzung Ch44 p.856–859" }

@@ -3,6 +3,7 @@ name: Probenecid
 aliases: ["Benemid", "Lesinurad"]
 class: "Uricosuric agent"
 classZh: "痛風藥"
+groups: ["痛風藥"]
 routes: ["PO"]
 doses:
   - { id: gout, label: "痛風（排泄不足型）", route: "PO", start: "0.5 g/day 分次", dose: "1 週後 1 g/day", ref: "Katzung Ch36 p.697–698" }

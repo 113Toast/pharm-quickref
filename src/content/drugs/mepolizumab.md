@@ -3,6 +3,7 @@ name: Mepolizumab
 aliases: ["Anti-IL-5", "Nucala", "Reslizumab", "Cinqair", "Biologic"]
 class: "Anti-IL-5 monoclonal antibody"
 classZh: "氣喘生物製劑"
+groups: ["氣喘生物製劑"]
 routes: ["SC", "IV"]
 doses:
   - { id: asthma, label: "嚴重嗜酸性球氣喘（≥12 歲）", route: "SC", dose: "100 mg 每 4 週", ref: "GINA 2026" }

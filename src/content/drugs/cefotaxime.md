@@ -3,6 +3,7 @@ name: Cefotaxime
 aliases: ["Claforan"]
 class: "Third-generation cephalosporin"
 classZh: "β-lactam：頭孢菌素"
+groups: ["頭孢菌素"]
 routes: ["IV", "IM"]
 doses:
   - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "2 g q4–6h", ref: "2004 IDSA" }

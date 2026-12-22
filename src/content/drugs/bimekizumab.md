@@ -2,6 +2,7 @@
 name: Bimekizumab
 class: "Anti-IL-17A and IL-17F monoclonal antibody"
 classZh: "生物製劑（乾癬）"
+groups: ["乾癬用藥"]
 routes: ["SC"]
 doses:
   - { id: psoriasis, label: "乾癬", route: "SC", start: "320 mg 第 0、4、8、12、16 週", dose: "320 mg 每 8 週", ref: "McMaster Textbook 表 4.5-2" }

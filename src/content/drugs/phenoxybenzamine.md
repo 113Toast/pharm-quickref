@@ -3,6 +3,7 @@ name: Phenoxybenzamine
 aliases: ["Dibenzyline", "Irreversible α-blocker", "Pheochromocytoma"]
 class: "Irreversible nonselective α antagonist"
 classZh: "α 阻斷劑"
+groups: ["其他降血壓藥"]
 routes: ["PO"]
 doses:
   - { id: "std", label: "一般", route: "PO", dose: "10 mg/day 起，每隔數天增加，術前 1–3 週；多數 < 100 mg/day 即足夠", ref: "Katzung Ch10 p.163–165" }

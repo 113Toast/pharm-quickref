@@ -4,6 +4,7 @@ aliases: ["Trexall", "Otrexup"]
 terms: ["MTX"]
 class: "Antimetabolite / csDMARD"
 classZh: "免疫抑制劑"
+groups: ["類風濕性關節炎用藥（DMARD）", "發炎性腸道疾病用藥", "化療藥", "免疫抑制劑（移植與自體免疫）", "乾癬用藥"]
 routes: ["PO", "SC", "IM"]
 highAlert: true
 doses:

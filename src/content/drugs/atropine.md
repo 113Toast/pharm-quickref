@@ -3,6 +3,7 @@ name: Atropine
 aliases: ["Antimuscarinic", "Anticholinergic", "抗膽鹼藥"]
 class: "Muscarinic antagonist (tertiary amine)"
 classZh: "抗膽鹼藥"
+groups: ["解毒劑", "抗心律不整藥"]
 routes: ["IV", "IM", "PO", "眼用"]
 doses:
   - { id: brady, label: "有症狀心搏過緩", route: "IV", dose: "1 mg q3–5 min，最多 3 mg", ref: "2025 AHA ACLS" }

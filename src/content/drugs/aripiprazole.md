@@ -1,7 +1,8 @@
 ---
 name: Aripiprazole
 class: "Second-generation (atypical) antipsychotic"
-classZh: "第二代抗精神病藥"
+classZh: "抗精神病藥（第二代）"
+groups: ["抗精神病藥"]
 routes: ["PO", "IM"]
 doses:
   - { id: scz, label: "思覺失調症", route: "PO", start: "5 mg/day", dose: "第 2 階 15 mg/day → 第 3 階 20 mg/day，仿單上限 30 mg/day", ref: "2025 INTEGRATE" }

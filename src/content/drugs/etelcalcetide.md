@@ -2,6 +2,7 @@
 name: Etelcalcetide
 class: "Calcimimetic (IV peptide)"
 classZh: "擬鈣劑"
+groups: ["維生素 D 與副甲狀腺用藥"]
 routes: ["IV"]
 doses:
   - { id: hd, label: "透析病人", route: "IV", start: "5 mg 每週 3 次（透析後）", dose: "每 4 週調整 2.5–5 mg，範圍 2.5–15 mg", ref: "FDA 仿單", verify: "Katzung 未列劑量" }

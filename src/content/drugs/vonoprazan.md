@@ -1,7 +1,8 @@
 ---
 name: Vonoprazan
 class: "Potassium-competitive acid blocker (P-CAB)"
-classZh: "制酸劑（P-CAB）"
+classZh: "胃酸抑制劑（P-CAB）"
+groups: ["胃酸抑制劑（PPI、H2 阻斷劑）"]
 routes: ["PO"]
 doses:
   - { id: hp, label: "H. pylori，併 amoxicillin", route: "PO", dose: "20 mg BID", ref: "2024 ACG" }

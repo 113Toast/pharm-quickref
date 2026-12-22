@@ -3,6 +3,7 @@ name: Icosapent ethyl
 terms: ["icosapent"]
 class: "Omega-3 fatty acid (EPA ethyl ester)"
 classZh: "降三酸甘油酯"
+groups: ["降血脂藥"]
 routes: ["PO"]
 source:
   chapter: 35

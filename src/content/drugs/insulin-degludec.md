@@ -4,6 +4,7 @@ aliases: ["Basal insulin", "Tresiba", "Ryzodeg", "Insulin icodec"]
 brands: ["Tresiba", "Ryzodeg"]
 class: "Ultra-long-acting insulin analog"
 classZh: "胰島素"
+groups: ["胰島素與升糖素"]
 routes: ["SC"]
 highAlert: true
 source:

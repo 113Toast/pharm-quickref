@@ -3,6 +3,7 @@ name: Febuxostat
 aliases: ["Feburic", "Uloric"]
 class: "Nonpurine xanthine oxidase inhibitor"
 classZh: "痛風藥"
+groups: ["痛風藥"]
 routes: ["PO"]
 doses:
   - { id: ckd, label: "CrCl <30", route: "PO", dose: "最多 40 mg/day", ref: "CKD 講義" }

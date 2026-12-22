@@ -2,6 +2,7 @@
 name: Nirsevimab
 class: "Anti-RSV F protein monoclonal antibody"
 classZh: "RSV 預防（單株抗體）"
+groups: ["流感與 RSV 用藥"]
 routes: ["IM"]
 source:
   chapter: 49

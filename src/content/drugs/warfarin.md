@@ -4,6 +4,7 @@ aliases: ["Coumarin", "VKA", "Vitamin K antagonist"]
 brands: ["Coumadin（美國）"]
 class: "Vitamin K antagonist"
 classZh: "抗凝血劑（口服）"
+groups: ["抗凝血劑"]
 routes: ["PO"]
 highAlert: true
 doses:

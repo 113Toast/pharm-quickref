@@ -4,6 +4,7 @@ aliases: ["Imuran"]
 terms: ["AZA"]
 class: "Purine antimetabolite (thiopurine)"
 classZh: "免疫抑制劑"
+groups: ["免疫抑制劑（移植與自體免疫）", "發炎性腸道疾病用藥", "類風濕性關節炎用藥（DMARD）"]
 routes: ["PO"]
 doses:
   - { id: ibd, label: "IBD 維持", route: "PO", dose: "2–3 mg/kg/day", ref: "IBD 講義" }

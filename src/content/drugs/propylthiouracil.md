@@ -3,6 +3,7 @@ name: Propylthiouracil
 terms: ["PTU"]
 class: "Thioamide antithyroid"
 classZh: "抗甲狀腺藥"
+groups: ["甲狀腺用藥"]
 routes: ["PO", "PR"]
 doses:
   - { id: graves, label: "甲狀腺機能亢進（懷孕第一期）", route: "PO", start: "50–150 mg TID", dose: "穩定後 50 mg BID–TID", ref: "2016 ATA" }

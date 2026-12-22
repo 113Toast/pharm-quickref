@@ -2,6 +2,7 @@
 name: Glucarpidase
 class: "Recombinant carboxypeptidase G2"
 classZh: "MTX 解毒劑"
+groups: ["化療輔助與保護藥", "解毒劑"]
 routes: ["IV"]
 source:
   chapter: 54

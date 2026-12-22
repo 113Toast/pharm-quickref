@@ -2,6 +2,7 @@
 name: Risedronate
 class: "Bisphosphonate (amino)"
 classZh: "雙磷酸鹽"
+groups: ["骨質疏鬆用藥"]
 routes: ["PO"]
 doses:
   - { id: op, label: "骨質疏鬆", route: "PO", dose: "35 mg 每週 1 次（或 5 mg QD）", note: "台灣另有每月 150 mg", ref: "Katzung Ch42 p.827" }

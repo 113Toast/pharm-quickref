@@ -2,6 +2,7 @@
 name: Protamine sulfate
 class: "Heparin antagonist"
 classZh: "肝素拮抗劑"
+groups: ["抗凝血反轉劑", "解毒劑"]
 routes: ["IV"]
 highAlert: true
 doses:

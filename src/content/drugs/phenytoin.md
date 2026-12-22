@@ -3,6 +3,7 @@ name: Phenytoin
 aliases: ["Dilantin", "Diphenylhydantoin", "Fosphenytoin", "Cerebyx"]
 class: "Sodium channel–blocking antiseizure medication (hydantoin)"
 classZh: "抗癲癇藥"
+groups: ["抗癲癇藥"]
 routes: ["PO", "IV"]
 highAlert: true
 doses:

@@ -2,6 +2,7 @@
 name: Peramivir
 class: "Neuraminidase inhibitor"
 classZh: "抗流感"
+groups: ["流感與 RSV 用藥"]
 routes: ["IV"]
 source:
   chapter: 49

@@ -1,7 +1,8 @@
 ---
 name: Lansoprazole
 class: "Proton pump inhibitor"
-classZh: "制酸劑（PPI）"
+classZh: "胃酸抑制劑（PPI）"
+groups: ["胃酸抑制劑（PPI、H2 阻斷劑）"]
 routes: ["PO"]
 doses:
   - { id: gerd, label: "GERD", route: "PO", dose: "15–30 mg QD", ref: "GERD 講義" }

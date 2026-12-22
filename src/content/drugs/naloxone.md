@@ -3,6 +3,7 @@ name: Naloxone
 aliases: ["Narcan", "Naltrexone", "Nalmefene"]
 class: "Pure opioid antagonist"
 classZh: "解毒劑"
+groups: ["解毒劑"]
 routes: ["IV", "IM", "SC", "鼻噴"]
 doses:
   - { id: opioid, label: "鴉片類過量，呼吸 ≤8 次/分且叫不醒", route: "IV", dose: "0.02 mg 慢推，每 2 分鐘重複到呼吸改善", note: "0.4 mg 加 NS 稀釋成 10 mL（0.04 mg/mL），每次 0.5 mL", ref: "MD Anderson 癌痛流程" }

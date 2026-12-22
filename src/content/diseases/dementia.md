@@ -1,7 +1,7 @@
 ---
 title: "失智症"
 titleEn: "Dementia"
-system: "神經與精神"
+system: "神經"
 order: 5
 summary: "先排除可逆原因與抗膽鹼藥。輕中度阿茲海默症用乙醯膽鹼酯酶抑制劑，中重度加或改 memantine。健保依 MMSE 或 CDR 給付並定期重評。躁動先找原因、非藥物處理；抗精神病藥會增加死亡。抗類澱粉抗體只給早期病人，要做 MRI 監測 ARIA。"
 aliases: ["Dementia", "失智症", "阿茲海默症", "Alzheimer", "AD", "MMSE", "CDR", "BPSD", "Lecanemab", "Leqembi", "Donanemab", "Kisunla", "ARIA", "路易氏體失智", "血管性失智", "AChEI"]

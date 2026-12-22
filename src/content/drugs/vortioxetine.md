@@ -2,6 +2,7 @@
 name: Vortioxetine
 class: "Serotonin modulator (multimodal)"
 classZh: "抗憂鬱藥（多模式）"
+groups: ["抗憂鬱藥"]
 routes: ["PO"]
 doses:
   - { id: mdd, label: "重鬱症", route: "PO", start: "5–10 mg QD", dose: "10–20 mg QD，最多 20 mg/day", ref: "BC 憂鬱症指引 2026 草案" }

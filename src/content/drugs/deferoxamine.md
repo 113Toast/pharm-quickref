@@ -2,6 +2,7 @@
 name: Deferoxamine
 class: "Iron chelator"
 classZh: "鐵螯合劑／解毒劑"
+groups: ["重金屬螯合劑"]
 routes: ["IV", "IM", "SC"]
 doses:
   - { id: iron, label: "嚴重鐵中毒（循環衰竭）", route: "IV", start: "1000 mg，速率最多 15 mg/kg/h", dose: "500 mg 輸注 4–12 小時，速率最多 125 mg/h", note: "24 小時最多 6000 mg；100 mg 約結合鐵 8.5 mg", ref: "FDA 仿單" }

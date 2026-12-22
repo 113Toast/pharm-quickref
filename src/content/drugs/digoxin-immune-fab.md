@@ -3,6 +3,7 @@ name: Digoxin immune fab
 aliases: ["DigiFab", "Digoxin antibody", "毛地黃抗體"]
 class: "Antidote (antibody fragment)"
 classZh: "解毒劑"
+groups: ["解毒劑"]
 routes: ["IV"]
 doses:
   - { id: acute, label: "急性過量，知道吃多少", route: "IV", dose: "每吃下 0.5 mg digoxin 給 1 瓶（40 mg）", ref: "2025 AHA 特殊情況急救（中毒表 4）" }

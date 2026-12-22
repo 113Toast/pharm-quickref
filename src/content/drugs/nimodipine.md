@@ -1,7 +1,8 @@
 ---
 name: Nimodipine
 class: "Dihydropyridine calcium channel blocker"
-classZh: "鈣離子阻斷劑（腦血管）"
+classZh: "鈣離子阻斷劑（DHP）"
+groups: ["鈣離子阻斷劑"]
 routes: ["PO"]
 doses:
   - { id: sah, label: "SAH 預防血管痙攣", route: "PO", dose: "60 mg q4h × 21 天", ref: "需查證", verify: "講義未提" }

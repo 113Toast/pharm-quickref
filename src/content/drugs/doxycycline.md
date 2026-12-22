@@ -3,6 +3,7 @@ name: Doxycycline
 aliases: ["Tetracycline", "四環黴素類"]
 class: "Tetracycline"
 classZh: "四環黴素類"
+groups: ["四環黴素類", "抗 MRSA 藥（vancomycin 等）", "抗寄生蟲與抗瘧藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: chlamydia, label: "披衣菌、淋病併用", route: "PO", dose: "100 mg BID × 7 天", ref: "2021 CDC" }

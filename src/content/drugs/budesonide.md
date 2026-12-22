@@ -3,6 +3,7 @@ name: Budesonide
 aliases: ["ICS", "Inhaled corticosteroid", "Pulmicort", "Beclomethasone", "Ciclesonide", "Mometasone"]
 class: "Inhaled corticosteroid (ICS)"
 classZh: "氣喘／COPD 用藥"
+groups: ["吸入類固醇與抗發炎藥", "發炎性腸道疾病用藥"]
 routes: ["吸入"]
 doses:
   - { id: uc, label: "UC 輕中度（MMX 劑型）", route: "PO", dose: "9 mg/day，≤8 週", ref: "IBD 講義" }

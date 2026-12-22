@@ -2,6 +2,7 @@
 name: Opicapone
 class: "COMT inhibitor"
 classZh: "巴金森病用藥（COMT 抑制劑）"
+groups: ["巴金森病用藥"]
 routes: ["PO"]
 doses:
   - { id: pd, label: "藥效波動", route: "PO", dose: "50 mg HS", ref: "Parkinson's Foundation 2025" }

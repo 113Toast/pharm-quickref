@@ -3,6 +3,7 @@ name: Ferrous sulfate
 terms: ["ferrous fumarate", "ferrous gluconate", "iron"]
 class: "Oral iron (ferrous salt)"
 classZh: "鐵劑"
+groups: ["貧血用藥（鐵劑、B12、葉酸、ESA）"]
 routes: ["PO"]
 doses:
   - { id: ida, label: "缺鐵性貧血（成人）", route: "PO", dose: "元素鐵 60–110 mg，QD；不耐受改隔日", ref: "2025 Lancet Haematol 共識" }

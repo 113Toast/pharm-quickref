@@ -3,6 +3,7 @@ name: Clarithromycin
 aliases: ["Macrolide", "Klaricid"]
 class: "Macrolide"
 classZh: "巨環內酯類"
+groups: ["巨環內酯類與 clindamycin", "抗結核與抗分枝桿菌藥"]
 routes: ["PO"]
 doses:
   - { id: hp, label: "H. pylori 三合一", route: "PO", dose: "500 mg BID", note: "只在藥敏確認敏感時用", ref: "消化性潰瘍講義" }

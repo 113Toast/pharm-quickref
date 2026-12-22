@@ -2,6 +2,7 @@
 name: Hydroxyzine
 class: "First-generation H1 antihistamine (piperazine)"
 classZh: "抗組織胺／抗焦慮"
+groups: ["抗組織胺", "抗焦慮藥與 benzodiazepine"]
 routes: ["PO", "IM"]
 doses:
   - { id: anxiety, label: "焦慮，短期需要時", route: "PO", dose: "25–100 mg/day 分次", ref: "焦慮症用藥綜論 PMC7786299" }

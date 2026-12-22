@@ -2,7 +2,8 @@
 name: Gliclazide
 aliases: ["Sulfonylurea", "Diamicron"]
 class: "Second-generation sulfonylurea"
-classZh: "口服降血糖藥"
+classZh: "降血糖藥（sulfonylurea）"
+groups: ["口服降血糖藥"]
 routes: ["PO"]
 doses:
   - { id: book1, label: "一般劑量", route: "PO", dose: "起始 40–80 mg/day，最多 320 mg/day，高劑量分 BID", ref: "Katzung Ch41 p.797" }

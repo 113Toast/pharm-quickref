@@ -2,6 +2,7 @@
 name: Finasteride
 class: "5α-reductase inhibitor"
 classZh: "攝護腺肥大用藥（5α 還原酶抑制劑）"
+groups: ["攝護腺肥大用藥"]
 routes: ["PO"]
 doses:
   - { id: bph, label: "攝護腺肥大", route: "PO", dose: "5 mg QD", ref: "Katzung Ch40 p.781" }

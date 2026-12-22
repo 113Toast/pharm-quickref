@@ -3,6 +3,7 @@ name: Ustekinumab
 aliases: ["Stelara", "Risankizumab", "Skyrizi"]
 class: "Anti-IL-12/IL-23 (p40) monoclonal antibody"
 classZh: "生物製劑"
+groups: ["乾癬用藥", "發炎性腸道疾病用藥", "免疫生物製劑（抗 TNF、IL-6 等）"]
 routes: ["IV", "SC"]
 doses:
   - { id: induction, label: "誘導", route: "IV", dose: "依體重單次輸注", ref: "Katzung Ch62 p.1178", verify: "體重分級劑量需查仿單" }

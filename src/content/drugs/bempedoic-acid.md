@@ -2,7 +2,8 @@
 name: Bempedoic acid
 aliases: ["ATP citrate lyase inhibitor", "Nexletol"]
 class: "ATP citrate lyase inhibitor"
-classZh: "降血脂藥"
+classZh: "降血脂藥（ACL 抑制劑）"
+groups: ["降血脂藥"]
 routes: ["PO"]
 source:
   chapter: 35

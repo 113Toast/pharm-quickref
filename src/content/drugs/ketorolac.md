@@ -3,6 +3,7 @@ name: Ketorolac
 aliases: ["Toradol"]
 class: "NSAID analgesic"
 classZh: "NSAID"
+groups: ["NSAID 與 acetaminophen"]
 routes: ["IV", "IM", "PO", "鼻噴", "眼用"]
 highAlert: false
 doses:

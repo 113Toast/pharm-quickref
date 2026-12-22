@@ -3,6 +3,7 @@ name: Lidocaine
 aliases: ["Lignocaine", "Class Ib antiarrhythmic"]
 class: "Class 1B antiarrhythmic"
 classZh: "抗心律不整藥"
+groups: ["抗心律不整藥", "局部麻醉劑"]
 routes: ["IV"]
 highAlert: true
 doses:

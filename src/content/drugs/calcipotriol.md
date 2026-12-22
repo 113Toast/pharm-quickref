@@ -3,6 +3,7 @@ name: Calcipotriol
 terms: ["calcipotriene"]
 class: "Topical vitamin D analog"
 classZh: "外用乾癬藥（維生素 D 類似物）"
+groups: ["乾癬用藥"]
 routes: ["Topical"]
 doses:
   - { id: psoriasis, label: "乾癬", route: "外用", dose: "每天 1–2 次", note: "體表面積 <30% 時每週最多 75 g", ref: "AAFP 乾癬綜論 2023" }

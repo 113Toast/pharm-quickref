@@ -2,6 +2,7 @@
 name: Ketamine
 class: "NMDA receptor antagonist (dissociative anesthetic)"
 classZh: "全身麻醉劑"
+groups: ["全身麻醉與鎮靜藥"]
 routes: ["IV", "IM"]
 highAlert: true
 source:

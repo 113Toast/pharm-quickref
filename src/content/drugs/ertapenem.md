@@ -3,6 +3,7 @@ name: Ertapenem
 aliases: ["Carbapenem", "Group 1 carbapenem"]
 class: "Carbapenem"
 classZh: "β-lactam：Carbapenem／Monobactam"
+groups: ["Carbapenem 與 monobactam"]
 routes: ["IV", "IM"]
 doses:
   - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "1 g", ref: "2013 ASHP/IDSA" }

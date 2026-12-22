@@ -2,6 +2,7 @@
 name: Mirtazapine
 class: "Tetracyclic antidepressant (α2 antagonist)"
 classZh: "抗憂鬱藥（四環）"
+groups: ["抗憂鬱藥"]
 routes: ["PO"]
 doses:
   - { id: mdd, label: "重鬱症", route: "PO", start: "15 mg HS", dose: "15–30 mg HS，最多 45 mg/day", ref: "BC 憂鬱症指引 2026 草案" }

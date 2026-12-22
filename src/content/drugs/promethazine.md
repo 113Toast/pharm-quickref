@@ -2,6 +2,7 @@
 name: Promethazine
 class: "First-generation H1 antihistamine"
 classZh: "抗組織胺（第一代）"
+groups: ["抗組織胺", "止吐與促蠕動藥"]
 routes: ["PO", "IM", "IV", "PR"]
 source:
   chapter: 16

@@ -1,7 +1,8 @@
 ---
 name: Meperidine
 class: "Phenylpiperidine opioid agonist"
-classZh: "鴉片類止痛劑"
+classZh: "鴉片類止痛藥"
+groups: ["鴉片類止痛藥"]
 routes: ["IM", "IV", "PO"]
 highAlert: true
 source:

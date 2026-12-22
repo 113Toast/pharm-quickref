@@ -2,6 +2,7 @@
 name: Mifepristone
 class: "Progesterone and glucocorticoid receptor antagonist"
 classZh: "黃體素拮抗劑"
+groups: ["引產、產後出血與流產用藥"]
 routes: ["PO"]
 source:
   chapter: 40

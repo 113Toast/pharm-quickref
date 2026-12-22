@@ -3,6 +3,7 @@ name: Acetylcysteine
 terms: ["N-acetylcysteine", "NAC"]
 class: "Antidote (glutathione precursor) / mucolytic"
 classZh: "解毒劑／化痰"
+groups: ["解毒劑", "咳嗽、化痰與鼻塞用藥"]
 routes: ["IV", "PO", "Inhalation"]
 doses:
   - { id: iv, label: "Acetaminophen 中毒，21 小時方案", route: "IV", start: "150 mg/kg 輸注 60 分鐘", dose: "再 50 mg/kg 輸注 4 小時 → 100 mg/kg 輸注 16 小時", note: "體重以 100 kg 為上限計算（15 g → 5 g → 10 g）", ref: "FDA 仿單" }

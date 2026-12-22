@@ -3,6 +3,7 @@ name: Insulin
 terms: ["insulin glargine", "insulin aspart", "insulin lispro", "NPH", "regular insulin", "insulin degludec"]
 class: "Hormone (insulin and analogs)"
 classZh: "胰島素"
+groups: ["胰島素與升糖素"]
 routes: ["SC", "IV"]
 highAlert: true
 doses:

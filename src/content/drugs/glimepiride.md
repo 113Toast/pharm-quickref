@@ -2,7 +2,8 @@
 name: Glimepiride
 aliases: ["Sulfonylurea", "SU", "Amaryl"]
 class: "Second-generation sulfonylurea"
-classZh: "口服降血糖藥"
+classZh: "降血糖藥（sulfonylurea）"
+groups: ["口服降血糖藥"]
 routes: ["PO"]
 doses:
   - { id: t2dm, label: "第二型糖尿病", route: "PO", start: "1 mg QD", dose: "最多 8 mg/day", ref: "Katzung Ch41 p.796–797" }

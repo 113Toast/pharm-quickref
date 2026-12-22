@@ -2,7 +2,8 @@
 name: Posaconazole
 aliases: ["Azole", "Triazole", "Noxafil", "Isavuconazole", "Isavuconazonium", "Cresemba"]
 class: "Triazole antifungal (broad spectrum)"
-classZh: "抗黴菌藥"
+classZh: "抗黴菌藥（azole）"
+groups: ["抗黴菌藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: suspension, label: "Posaconazole 口服液", route: "PO", dose: "800 mg/day，分 2 或 4 次，隨高脂餐", ref: "Katzung Ch48 p.904" }

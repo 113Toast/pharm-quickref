@@ -3,6 +3,7 @@ name: Budesonide-formoterol
 aliases: ["ICS-LABA", "SMART", "MART", "Symbicort", "Maintenance and reliever therapy"]
 class: "ICS + LABA combination"
 classZh: "氣喘／COPD 用藥"
+groups: ["吸入類固醇與抗發炎藥", "支氣管擴張劑"]
 routes: ["吸入"]
 doses:
   - { id: air, label: "氣喘第 1–2 階（只在需要時用）", route: "吸入", dose: "160/4.5 mcg，有症狀時 1 吸", note: "24 小時內超過 12 吸要就醫；≥12 歲", ref: "GINA 2026" }

@@ -2,7 +2,8 @@
 name: Levofloxacin
 aliases: ["Fluoroquinolone", "Respiratory fluoroquinolone", "Cravit"]
 class: "Fluoroquinolone (respiratory)"
-classZh: "氟喹諾酮類"
+classZh: "喹諾酮類"
+groups: ["喹諾酮類", "抗結核與抗分枝桿菌藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: hp, label: "H. pylori 救援三合一", route: "PO", dose: "500 mg QD", note: "只在藥敏確認敏感時用", ref: "2024 ACG" }

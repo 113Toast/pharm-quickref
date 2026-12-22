@@ -2,6 +2,7 @@
 name: Mefloquine
 class: "Antimalarial"
 classZh: "抗瘧藥"
+groups: ["抗寄生蟲與抗瘧藥"]
 routes: ["PO"]
 source:
   chapter: 52

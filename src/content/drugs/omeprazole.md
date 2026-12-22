@@ -2,7 +2,8 @@
 name: Omeprazole
 aliases: ["PPI", "Proton pump inhibitor", "氫離子幫浦抑制劑", "Esomeprazole", "Lansoprazole", "Dexlansoprazole", "Rabeprazole", "Losec", "Nexium", "Takepron", "Pariet"]
 class: "Proton pump inhibitor"
-classZh: "制酸劑與胃黏膜保護"
+classZh: "胃酸抑制劑（PPI）"
+groups: ["胃酸抑制劑（PPI、H2 阻斷劑）"]
 routes: ["PO", "IV"]
 doses:
   - { id: gerd, label: "GERD", route: "PO", dose: "20 mg QD", ref: "GERD 講義" }

@@ -3,6 +3,7 @@ name: Epinephrine
 aliases: ["Adrenaline", "腎上腺素", "EpiPen", "Bosmin"]
 class: "α and β adrenoceptor agonist (catecholamine)"
 classZh: "擬交感藥（升壓劑）"
+groups: ["升壓劑", "過敏性休克與血管性水腫用藥"]
 routes: ["IM", "IV", "SC", "局部"]
 doses:
   - { id: arrest, label: "心搏停止", route: "IV", dose: "1 mg q3–5 min", ref: "2025 AHA ACLS" }

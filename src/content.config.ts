@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { GROUPS, SYSTEMS } from './data/taxonomy.mjs';
 
 // 出處：每一筆資料都必須標書名、章、頁碼
 const source = z.object({
@@ -30,7 +31,8 @@ const drugs = defineCollection({
     aliases: z.array(z.string()).default([]), // 其他英文名、縮寫
     brands: z.array(z.string()).default([]),  // 商品名（書上有提到才列；台灣商品名需查證）
     class: z.string(),                        // 英文分類
-    classZh: z.string(),                      // 中文分類
+    classZh: z.string(),                      // 中文機轉或細分類（只顯示在藥物頁與搜尋結果）
+    groups: z.array(z.enum(GROUPS as [string, ...string[]])).min(1), // 導覽用藥類，第一個是主要分類（清單在 data/taxonomy.mjs）
     routes: z.array(z.string()).default([]),  // PO / IV / SC / SL / 外用…
     highAlert: z.boolean().default(false),    // 高警訊藥品（依醫院清單，需查證）
     terms: z.array(z.string()).default([]),   // 額外的內文連結用詞（英文名、別名、商品名會自動納入）
@@ -43,14 +45,12 @@ const drugs = defineCollection({
 
 // 治療學：疾病頁。內容來自使用者上傳的課堂講義（只做重點改寫），缺漏處依最新指引補齊。
 // 內文用〔講義〕〔2025 AHA/ACC〕這類標記標出每段的來源。
-export const SYSTEMS = ['心血管', '感染症', '消化與肝膽', '腎臟與電解質', '內分泌與代謝', '呼吸', '神經與精神', '血液與腫瘤', '其他'] as const;
-
 const diseases = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/diseases' }),
   schema: z.object({
     title: z.string(),
     titleEn: z.string().optional(),
-    system: z.enum(SYSTEMS),
+    system: z.enum(SYSTEMS as [string, ...string[]]),
     order: z.number().default(50),            // 同系統內排序
     summary: z.string(),
     aliases: z.array(z.string()).default([]),  // 搜尋用

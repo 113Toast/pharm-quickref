@@ -3,6 +3,7 @@ name: Allopurinol
 aliases: ["Zyloric", "Zyloprim"]
 class: "Xanthine oxidase inhibitor (purine analog)"
 classZh: "痛風藥"
+groups: ["痛風藥"]
 routes: ["PO"]
 doses:
   - { id: ckd, label: "CKD 合併痛風", route: "PO", start: "50–100 mg/day", dose: "慢慢加量", ref: "CKD 講義" }

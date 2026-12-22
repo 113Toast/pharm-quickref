@@ -2,7 +2,8 @@
 name: Olanzapine
 aliases: ["Zyprexa"]
 class: "Second-generation antipsychotic"
-classZh: "精神科用藥"
+classZh: "抗精神病藥（第二代）"
+groups: ["抗精神病藥", "止吐與促蠕動藥", "情緒穩定劑"]
 routes: ["PO", "IM"]
 doses:
   - { id: cinv, label: "CINV", route: "PO", dose: "5–10 mg/day", note: "有嗜睡疑慮可用 5 mg", ref: "2020 ASCO", verify: "需查證" }

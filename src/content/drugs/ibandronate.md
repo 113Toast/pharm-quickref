@@ -2,6 +2,7 @@
 name: Ibandronate
 class: "Bisphosphonate (amino)"
 classZh: "雙磷酸鹽"
+groups: ["骨質疏鬆用藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: op, label: "骨質疏鬆", route: "PO／IV", dose: "150 mg PO 每月，或 3 mg IV 每 3 個月", ref: "Katzung Ch42 p.827" }

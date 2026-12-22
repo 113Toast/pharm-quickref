@@ -2,6 +2,7 @@
 name: Capecitabine
 class: "Oral fluoropyrimidine prodrug"
 classZh: "化療（口服抗代謝）"
+groups: ["化療藥"]
 routes: ["PO"]
 highAlert: true
 source:

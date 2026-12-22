@@ -2,6 +2,7 @@
 name: Sotalol
 class: "Class 2 + Class 3 antiarrhythmic"
 classZh: "抗心律不整藥"
+groups: ["抗心律不整藥"]
 routes: ["PO"]
 highAlert: true
 doses:

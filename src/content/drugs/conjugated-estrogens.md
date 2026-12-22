@@ -3,6 +3,7 @@ name: Conjugated estrogens
 terms: ["Premarin"]
 class: "Estrogen (mixture)"
 classZh: "雌激素"
+groups: ["女性荷爾蒙與更年期用藥"]
 routes: ["PO", "Vaginal"]
 doses:
   - { id: menopause, label: "更年期", route: "PO", start: "低劑量開始", dose: "0.3–1.25 mg/day", ref: "Katzung Ch40 表 40-1" }

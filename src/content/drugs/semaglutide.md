@@ -3,6 +3,7 @@ name: Semaglutide
 aliases: ["GLP-1 receptor agonist", "Ozempic", "Rybelsus", "Wegovy"]
 class: "GLP-1 receptor agonist"
 classZh: "GLP-1 受體致效劑"
+groups: ["GLP-1 受體致效劑", "口服降血糖藥"]
 routes: ["SC", "PO"]
 doses:
   - { id: t2dm, label: "第二型糖尿病", route: "SC", start: "0.25 mg 每週 × 4 週", dose: "0.5 mg 每週；可加到 1 mg，再 4 週後可到 2 mg", ref: "Katzung Ch41 p.800" }

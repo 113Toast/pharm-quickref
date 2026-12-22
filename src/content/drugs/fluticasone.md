@@ -3,6 +3,7 @@ name: Fluticasone
 aliases: ["ICS", "Inhaled corticosteroid", "Flixotide", "Fluticasone propionate", "Fluticasone furoate"]
 class: "Inhaled corticosteroid (ICS)"
 classZh: "氣喘／COPD 用藥"
+groups: ["吸入類固醇與抗發炎藥"]
 routes: ["吸入"]
 doses:
   - { id: asthma-low, label: "氣喘，成人低劑量（propionate）", route: "吸入", dose: "100–250 mcg/day", ref: "GINA 2026" }

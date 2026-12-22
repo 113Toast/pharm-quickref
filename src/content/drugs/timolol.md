@@ -3,6 +3,7 @@ name: Timolol
 aliases: ["Ophthalmic β-blocker", "Timoptic", "Betaxolol", "Levobunolol", "Carteolol", "青光眼眼藥"]
 class: "Nonselective β antagonist (ophthalmic)"
 classZh: "β 阻斷劑"
+groups: ["β 阻斷劑", "偏頭痛預防", "青光眼用藥"]
 routes: ["眼用", "PO"]
 source:
   chapter: 10

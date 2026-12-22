@@ -2,6 +2,7 @@
 name: Granisetron
 class: "5-HT3 receptor antagonist"
 classZh: "止吐劑（5-HT3 拮抗劑）"
+groups: ["止吐與促蠕動藥"]
 routes: ["PO", "IV", "Transdermal"]
 source:
   chapter: 62

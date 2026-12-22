@@ -2,7 +2,8 @@
 name: Famotidine
 aliases: ["H2 blocker", "H2-receptor antagonist", "H2RA", "Cimetidine", "Nizatidine", "Gaster", "Tagamet"]
 class: "H2-receptor antagonist"
-classZh: "制酸劑與胃黏膜保護"
+classZh: "胃酸抑制劑（H2 阻斷劑）"
+groups: ["胃酸抑制劑（PPI、H2 阻斷劑）"]
 routes: ["PO", "IV"]
 doses:
   - { id: pud, label: "消化性潰瘍", route: "PO", dose: "20 mg BID 或 40 mg HS", ref: "消化性潰瘍講義" }

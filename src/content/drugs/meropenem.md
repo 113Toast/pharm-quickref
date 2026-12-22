@@ -3,6 +3,7 @@ name: Meropenem
 aliases: ["Carbapenem", "Meropenem/vaborbactam"]
 class: "Carbapenem"
 classZh: "β-lactam：Carbapenem／Monobactam"
+groups: ["Carbapenem 與 monobactam"]
 routes: ["IV"]
 doses:
   - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "2 g q8h", ref: "2004 IDSA" }

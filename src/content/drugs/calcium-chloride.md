@@ -3,6 +3,7 @@ name: Calcium chloride
 terms: ["CaCl2"]
 class: "Calcium salt"
 classZh: "鈣劑（解毒）"
+groups: ["電解質補充劑", "解毒劑"]
 routes: ["IV"]
 doses:
   - { id: ccb, label: "鈣離子阻斷劑中毒", route: "IV", dose: "2000 mg，之後 20–40 mg/kg/h", note: "走中心靜脈或大靜脈", ref: "2025 AHA 特殊情況急救（中毒表 4）" }

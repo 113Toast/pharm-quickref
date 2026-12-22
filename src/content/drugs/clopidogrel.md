@@ -2,7 +2,8 @@
 name: Clopidogrel
 aliases: ["P2Y12 inhibitor", "Thienopyridine"]
 class: "P2Y12 receptor antagonist (thienopyridine)"
-classZh: "抗血小板藥"
+classZh: "抗血小板藥（P2Y12 抑制劑）"
+groups: ["抗血小板藥"]
 routes: ["PO"]
 doses:
   - { id: stroke-load, label: "中風 DAPT", route: "PO", start: "負荷 300–600 mg", dose: "75 mg QD", ref: "腦中風講義" }

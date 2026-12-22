@@ -2,7 +2,8 @@
 name: Cholestyramine
 aliases: ["Bile acid sequestrant", "Colestipol", "Colesevelam", "膽酸結合樹脂"]
 class: "Bile acid–binding resin"
-classZh: "降血脂藥"
+classZh: "降血脂藥（膽酸結合劑）"
+groups: ["降血脂藥", "止瀉藥"]
 routes: ["PO"]
 doses:
   - { id: book1, label: "Cholestyramine、colestipol 顆粒", route: "PO", dose: "4–5 g/day 起，逐步增加至 20 g/day（最多 30–32 g/day）；兒童 10–20 g/day", ref: "Katzung Ch35 p.669–670" }

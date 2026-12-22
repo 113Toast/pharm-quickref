@@ -1,7 +1,8 @@
 ---
 name: Ranitidine
 class: "H2 receptor antagonist"
-classZh: "制酸劑（H2 阻斷劑）"
+classZh: "胃酸抑制劑（H2 阻斷劑）"
+groups: ["胃酸抑制劑（PPI、H2 阻斷劑）"]
 routes: ["PO"]
 source:
   chapter: 62

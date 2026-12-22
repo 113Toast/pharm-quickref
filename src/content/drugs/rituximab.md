@@ -3,6 +3,7 @@ name: Rituximab
 aliases: ["Mabthera"]
 class: "Anti-CD20 monoclonal antibody"
 classZh: "單株抗體（抗 CD20）"
+groups: ["標靶與免疫治療", "類風濕性關節炎用藥（DMARD）", "免疫生物製劑（抗 TNF、IL-6 等）"]
 routes: ["IV", "SC"]
 highAlert: true
 doses:

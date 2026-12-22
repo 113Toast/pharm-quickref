@@ -2,6 +2,7 @@
 name: Ivabradine
 class: "If (funny current) inhibitor"
 classZh: "其他抗心絞痛藥"
+groups: ["強心劑與心衰竭用藥", "硝酸鹽與抗心絞痛藥"]
 routes: ["PO"]
 doses:
   - { id: hf, label: "HFrEF（竇性心律、心跳 ≥70）", route: "PO", start: "2.5–5 mg BID", dose: "最高 7.5 mg BID", note: "2 週後依心跳調：>60 加 2.5 mg；50–60 維持；<50 或有症狀減 2.5 mg", ref: "2022 VA 心衰竭速查" }

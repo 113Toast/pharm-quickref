@@ -3,6 +3,7 @@ name: Ethambutol
 aliases: ["EMB", "抗結核藥"]
 class: "Antimycobacterial (arabinosyl transferase inhibitor)"
 classZh: "抗結核藥"
+groups: ["抗結核與抗分枝桿菌藥"]
 routes: ["PO"]
 doses:
   - { id: tb, label: "結核加強期（併 INH、RIF、PZA）", route: "PO", dose: "15–25 mg/kg QD（高劑量用於結核性腦膜炎）", ref: "Katzung Ch47 p.890" }

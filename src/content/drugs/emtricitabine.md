@@ -2,7 +2,8 @@
 name: Emtricitabine
 aliases: ["FTC", "Emtriva"]
 class: "Nucleoside reverse transcriptase inhibitor (NRTI)"
-classZh: "抗病毒藥"
+classZh: "抗 HIV（NRTI）"
+groups: ["抗 HIV 藥"]
 routes: ["PO"]
 source:
   chapter: 49

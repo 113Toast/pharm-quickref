@@ -3,6 +3,7 @@ name: Dabigatran
 aliases: ["Dabigatran etexilate", "DOAC", "NOAC", "Direct thrombin inhibitor"]
 class: "Oral direct thrombin inhibitor"
 classZh: "抗凝血劑（口服）"
+groups: ["抗凝血劑"]
 routes: ["PO"]
 highAlert: true
 doses:

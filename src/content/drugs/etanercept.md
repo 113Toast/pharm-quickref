@@ -3,6 +3,7 @@ name: Etanercept
 aliases: ["Enbrel"]
 class: "TNF-α inhibitor (soluble receptor fusion protein)"
 classZh: "生物製劑（抗 TNF）"
+groups: ["免疫生物製劑（抗 TNF、IL-6 等）", "類風濕性關節炎用藥（DMARD）", "乾癬用藥"]
 routes: ["SC"]
 doses:
   - { id: ra, label: "類風濕性關節炎", route: "SC", dose: "50 mg 每週", ref: "Katzung Ch36 p.692" }

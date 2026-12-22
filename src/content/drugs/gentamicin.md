@@ -3,6 +3,7 @@ name: Gentamicin
 aliases: ["Aminoglycoside", "胺基醣苷類"]
 class: "Aminoglycoside"
 classZh: "胺基醣苷類"
+groups: ["胺基醣苷類"]
 routes: ["IV", "IM", "外用", "眼用"]
 highAlert: true
 doses:

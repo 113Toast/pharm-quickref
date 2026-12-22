@@ -3,6 +3,7 @@ name: Topiramate
 aliases: ["Topamax", "Zonisamide"]
 class: "Broad-spectrum antiseizure medication (sulfamate)"
 classZh: "抗癲癇藥"
+groups: ["抗癲癇藥", "偏頭痛預防"]
 routes: ["PO"]
 doses:
   - { id: epilepsy, label: "癲癇", route: "PO", start: "25–50 mg/day，慢慢加量", dose: "維持 200–400 mg/day 分 2 次", ref: "Katzung Ch24 p.447" }

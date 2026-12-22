@@ -3,6 +3,7 @@ name: Tramadol
 aliases: ["Ultram", "Tramal"]
 class: "Weak μ agonist + SNRI (centrally acting analgesic)"
 classZh: "鴉片類止痛藥"
+groups: ["鴉片類止痛藥"]
 routes: ["PO"]
 doses:
   - { id: naive, label: "中度疼痛", route: "PO", dose: "30–60 mg", note: "CrCl <30：q12h，最多 200 mg/day", ref: "MD Anderson 癌痛流程", verify: "台灣常用規格 50 mg" }

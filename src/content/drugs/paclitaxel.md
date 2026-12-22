@@ -2,6 +2,7 @@
 name: Paclitaxel
 class: "Taxane (microtubule stabilizer)"
 classZh: "化療（taxane）"
+groups: ["化療藥"]
 routes: ["IV"]
 highAlert: true
 source:

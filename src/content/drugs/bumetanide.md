@@ -3,6 +3,7 @@ name: Bumetanide
 aliases: ["Loop diuretic"]
 class: "Loop diuretic"
 classZh: "環利尿劑"
+groups: ["利尿劑"]
 routes: ["PO", "IV"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", dose: "0.5–2 mg/day，分 2 次", ref: "2025 AHA/ACC" }

@@ -1,7 +1,8 @@
 ---
 name: Ticagrelor
 class: "P2Y12 receptor antagonist (cyclopentyltriazolopyrimidine)"
-classZh: "抗血小板劑（P2Y12 抑制劑）"
+classZh: "抗血小板藥（P2Y12 抑制劑）"
+groups: ["抗血小板藥"]
 routes: ["PO"]
 doses:
   - { id: acs, label: "急性冠心症", route: "PO", start: "負荷 180 mg", dose: "90 mg BID", note: "併用的 aspirin 每日不超過 100 mg", ref: "2025 ACC/AHA ACS" }

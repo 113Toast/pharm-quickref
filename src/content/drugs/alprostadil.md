@@ -2,6 +2,7 @@
 name: Alprostadil (PGE1)
 class: "Prostaglandin E1"
 classZh: "前列腺素"
+groups: ["勃起功能障礙用藥"]
 routes: ["IV", "Intracavernosal", "Intraurethral"]
 highAlert: true
 source:

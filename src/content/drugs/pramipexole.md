@@ -2,6 +2,7 @@
 name: Pramipexole
 class: "Non-ergot dopamine agonist"
 classZh: "巴金森病用藥（多巴胺致效劑）"
+groups: ["巴金森病用藥"]
 routes: ["PO"]
 doses:
   - { id: pd, label: "巴金森病", route: "PO", start: "0.125 mg TID", dose: "每週加倍或加量，0.5–1.5 mg TID", note: "腎功能不全減量", ref: "Katzung Ch28 p.524" }

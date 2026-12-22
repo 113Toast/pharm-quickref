@@ -2,7 +2,8 @@
 name: Misoprostol
 aliases: ["Cytotec", "PGE1 analog", "Prostaglandin analog"]
 class: "Prostaglandin E1 analog"
-classZh: "制酸劑與胃黏膜保護"
+classZh: "胃黏膜保護劑"
+groups: ["胃黏膜保護劑", "引產、產後出血與流產用藥"]
 routes: ["PO"]
 doses:
   - { id: pud, label: "NSAID 潰瘍預防", route: "PO", dose: "100–200 mcg QID", ref: "消化性潰瘍講義" }

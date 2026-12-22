@@ -4,6 +4,7 @@ aliases: ["Andexxa", "Ondexxya"]
 terms: ["andexanet", "Andexxa"]
 class: "Factor Xa inhibitor reversal agent (decoy protein)"
 classZh: "抗凝血反轉劑"
+groups: ["抗凝血反轉劑", "解毒劑"]
 routes: ["IV"]
 highAlert: true
 doses:

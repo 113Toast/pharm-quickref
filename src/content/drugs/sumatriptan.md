@@ -2,6 +2,7 @@
 name: Sumatriptan
 class: "5-HT1B/1D agonist (triptan)"
 classZh: "偏頭痛急性治療（triptan）"
+groups: ["偏頭痛急性治療"]
 routes: ["PO", "SC", "Intranasal"]
 doses:
   - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "50–100 mg，2 小時後可再 1 次，最多 200 mg/day", note: "皮下 6 mg；鼻噴 20 mg；口服可從 25 mg 開始", ref: "Katzung Ch16 表 16-6", verify: "間隔依一般仿單，需查證" }

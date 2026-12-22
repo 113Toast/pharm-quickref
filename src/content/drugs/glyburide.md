@@ -2,7 +2,8 @@
 name: Glyburide
 aliases: ["Glibenclamide", "Sulfonylurea", "Daonil"]
 class: "Second-generation sulfonylurea"
-classZh: "口服降血糖藥"
+classZh: "降血糖藥（sulfonylurea）"
+groups: ["口服降血糖藥"]
 routes: ["PO"]
 doses:
   - { id: book1, label: "一般劑量", route: "PO", dose: "起始 ≤ 2.5 mg/day；維持 5–10 mg/day 早上一次；不建議 > 20 mg/day", ref: "Katzung Ch41 p.796–797" }

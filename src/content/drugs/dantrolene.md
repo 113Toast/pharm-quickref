@@ -2,6 +2,7 @@
 name: Dantrolene
 class: "Ryanodine receptor antagonist"
 classZh: "肌肉鬆弛劑（直接作用）"
+groups: ["解痙與肌肉鬆弛劑", "解毒劑"]
 routes: ["IV", "PO"]
 source:
   chapter: 27

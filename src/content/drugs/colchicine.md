@@ -3,6 +3,7 @@ name: Colchicine
 aliases: ["Colcrys"]
 class: "Antimitotic anti-inflammatory (tubulin binder)"
 classZh: "痛風藥"
+groups: ["痛風藥"]
 routes: ["PO"]
 highAlert: true
 doses:

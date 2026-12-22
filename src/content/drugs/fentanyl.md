@@ -3,6 +3,7 @@ name: Fentanyl
 aliases: ["Duragesic", "Sublimaze", "Sufentanil", "Remifentanil"]
 class: "Potent synthetic μ-opioid agonist"
 classZh: "鴉片類止痛藥"
+groups: ["鴉片類止痛藥", "全身麻醉與鎮靜藥"]
 routes: ["IV", "經皮貼片", "頰黏膜"]
 highAlert: true
 doses:

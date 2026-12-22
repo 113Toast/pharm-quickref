@@ -2,7 +2,8 @@
 name: Ciprofloxacin
 aliases: ["Fluoroquinolone", "FQ", "氟喹諾酮"]
 class: "Fluoroquinolone"
-classZh: "氟喹諾酮類"
+classZh: "喹諾酮類"
+groups: ["喹諾酮類"]
 routes: ["PO", "IV"]
 doses:
   - { id: sbp, label: "SBP 預防", route: "PO", dose: "500 mg/day", ref: "2021 AASLD" }

@@ -3,6 +3,7 @@ name: Tigecycline
 aliases: ["Glycylcycline", "Tygacil"]
 class: "Glycylcycline"
 classZh: "四環黴素類"
+groups: ["四環黴素類"]
 routes: ["IV"]
 doses:
   - { id: book1, label: "一般劑量", route: "IV", dose: "負荷 100 mg，之後 50 mg q12h", ref: "Katzung Ch44 p.856–858" }

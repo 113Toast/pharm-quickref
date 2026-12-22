@@ -1,7 +1,7 @@
 ---
 title: "靜脈血栓栓塞（VTE）"
 titleEn: "Venous thromboembolism: DVT & PE"
-system: "心血管"
+system: "血液與凝血"
 order: 70
 summary: "多數能口服的病人優先 DOAC：rivaroxaban、apixaban 可直接口服起始；dabigatran、edoxaban 要先打 5–10 天注射抗凝。至少治療 3 個月，之後依誘發因子與出血風險決定是否延長（可用減量 DOAC）。UFH 看 aPTT，解毒用 protamine；HIT 立即停所有 heparin 改 argatroban。2026 AHA/ACC 把 PE 改分 A–E 五類。"
 aliases: ["VTE", "DVT", "深層靜脈血栓", "PE", "肺栓塞", "UFH", "Heparin nomogram", "aPTT", "LMWH", "Enoxaparin", "Fondaparinux", "DOAC", "HIT", "4T score", "Argatroban", "Bivalirudin", "Warfarin", "INR", "Protamine", "Idarucizumab", "Wells score", "癌症相關血栓", "橋接", "抗凝血劑", "抗凝血劑監測與反轉", "Anticoagulation reversal", "DOAC reversal", "出血", "Bleeding", "4F-PCC", "Andexanet"]

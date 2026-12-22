@@ -2,6 +2,7 @@
 name: Raloxifene
 class: "Selective estrogen receptor modulator (SERM)"
 classZh: "選擇性雌激素受體調節劑"
+groups: ["骨質疏鬆用藥"]
 routes: ["PO"]
 doses:
   - { id: op, label: "骨質疏鬆", route: "PO", dose: "60 mg QD", ref: "FDA 仿單", verify: "需對照仿單" }

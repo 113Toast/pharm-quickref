@@ -2,6 +2,7 @@
 name: Trazodone
 class: "Serotonin antagonist and reuptake inhibitor"
 classZh: "抗憂鬱藥（5-HT2 拮抗）"
+groups: ["抗憂鬱藥", "安眠藥"]
 routes: ["PO"]
 doses:
   - { id: mdd, label: "重鬱症", route: "PO", dose: "150–300 mg/day", ref: "Katzung Ch30 p.573" }

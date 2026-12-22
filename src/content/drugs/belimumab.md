@@ -2,6 +2,7 @@
 name: Belimumab
 class: "Anti-BLyS (BAFF) monoclonal antibody"
 classZh: "生物製劑（抗 BLyS）"
+groups: ["免疫生物製劑（抗 TNF、IL-6 等）", "免疫抑制劑（移植與自體免疫）"]
 routes: ["IV", "SC"]
 doses:
   - { id: sle, label: "狼瘡與狼瘡腎炎", route: "IV 或 SC", dose: "IV 10 mg/kg 每 2 週 × 3 次，再每 4 週；或 SC 200 mg 每週", note: "腎炎 SC 起始量較高，需查仿單", ref: "2025 ACR SLE 表 5" }

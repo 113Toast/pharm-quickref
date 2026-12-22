@@ -3,6 +3,7 @@ name: Amikacin
 aliases: ["Aminoglycoside"]
 class: "Aminoglycoside"
 classZh: "胺基醣苷類"
+groups: ["胺基醣苷類", "抗結核與抗分枝桿菌藥"]
 routes: ["IV", "IM"]
 highAlert: true
 doses:

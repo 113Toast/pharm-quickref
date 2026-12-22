@@ -2,7 +2,8 @@
 name: Cilostazol
 aliases: ["Pletal"]
 class: "Phosphodiesterase-3 inhibitor (antiplatelet, vasodilator)"
-classZh: "抗血小板藥"
+classZh: "抗血小板藥（PDE 抑制劑）"
+groups: ["抗血小板藥"]
 routes: ["PO"]
 source:
   chapter: 34

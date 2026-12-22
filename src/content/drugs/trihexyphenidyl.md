@@ -2,6 +2,7 @@
 name: Trihexyphenidyl
 class: "Centrally acting antimuscarinic"
 classZh: "巴金森病用藥（抗膽鹼）"
+groups: ["巴金森病用藥"]
 routes: ["PO"]
 doses:
   - { id: pd, label: "以顫抖為主的年輕病人", route: "PO", start: "1 mg BID", dose: "1 mg BID–2 mg TID", note: "課本 6–20 mg/day", ref: "VA PADRECC 口袋卡" }

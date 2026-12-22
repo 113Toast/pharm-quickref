@@ -2,6 +2,7 @@
 name: Psyllium
 class: "Bulk-forming laxative"
 classZh: "瀉劑（膨脹性）"
+groups: ["便秘用藥"]
 routes: ["PO"]
 source:
   chapter: 62

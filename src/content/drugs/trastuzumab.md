@@ -2,6 +2,7 @@
 name: Trastuzumab
 class: "Anti-HER2 monoclonal antibody"
 classZh: "標靶治療（抗 HER2）"
+groups: ["標靶與免疫治療"]
 routes: ["IV", "SC"]
 source:
   chapter: 54

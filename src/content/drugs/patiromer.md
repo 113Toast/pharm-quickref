@@ -2,6 +2,7 @@
 name: Patiromer
 class: "Potassium binder (polymer)"
 classZh: "降鉀劑"
+groups: ["降鉀劑與降磷劑"]
 routes: ["PO"]
 source:
   chapter: 15

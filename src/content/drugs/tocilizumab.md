@@ -3,6 +3,7 @@ name: Tocilizumab
 aliases: ["Actemra"]
 class: "Anti-IL-6 receptor monoclonal antibody"
 classZh: "生物製劑（抗 IL-6 受體）"
+groups: ["免疫生物製劑（抗 TNF、IL-6 等）", "類風濕性關節炎用藥（DMARD）"]
 routes: ["IV", "SC"]
 doses:
   - { id: ra, label: "類風濕性關節炎", route: "IV／SC", dose: "IV 4–8 mg/kg 每 4 週（最多 800 mg）；SC 162 mg 每 1–2 週", ref: "Katzung Ch36 p.692" }

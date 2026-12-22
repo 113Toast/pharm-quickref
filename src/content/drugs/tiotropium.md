@@ -3,6 +3,7 @@ name: Tiotropium
 aliases: ["LAMA", "Spiriva", "Umeclidinium", "Aclidinium", "Glycopyrrolate inhaled", "Incruse"]
 class: "Long-acting muscarinic antagonist (LAMA)"
 classZh: "氣喘／COPD 用藥"
+groups: ["支氣管擴張劑"]
 routes: ["吸入"]
 doses:
   - { id: book1, label: "Tiotropium", route: "吸入", dose: "18 mcg（乾粉）QD（作用 24 小時）", ref: "Katzung Ch20 p.371–372, 376, 378" }

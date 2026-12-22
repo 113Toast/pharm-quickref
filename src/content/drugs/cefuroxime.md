@@ -3,6 +3,7 @@ name: Cefuroxime
 aliases: ["Cefuroxime axetil", "2nd generation cephalosporin", "第二代頭孢"]
 class: "Second-generation cephalosporin"
 classZh: "β-lactam：頭孢菌素"
+groups: ["頭孢菌素"]
 routes: ["PO", "IV"]
 doses:
   - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "1.5 g", ref: "2013 ASHP/IDSA" }

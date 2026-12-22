@@ -3,6 +3,7 @@ name: Methimazole
 terms: ["MMI", "carbimazole"]
 class: "Thioamide antithyroid"
 classZh: "抗甲狀腺藥"
+groups: ["甲狀腺用藥"]
 routes: ["PO"]
 doses:
   - { id: graves, label: "Graves 病", route: "PO", start: "FT4 為上限 1–1.5 倍 5–10 mg/day；1.5–2 倍 10–20；2–3 倍 30–40", dose: "穩定後減到 5–10 mg/day", ref: "2016 ATA" }

@@ -2,7 +2,8 @@
 name: Finerenone
 aliases: ["Kerendia"]
 class: "Nonsteroidal mineralocorticoid receptor antagonist"
-classZh: "利尿劑"
+classZh: "保鉀利尿劑（MRA）"
+groups: ["利尿劑"]
 routes: ["PO"]
 doses:
   - { id: ckd, label: "糖尿病合併 CKD", route: "PO", start: "eGFR ≥60 用 20 mg QD；25–59 用 10 mg QD", dose: "目標 20 mg QD（K ≤4.8 才加量）", note: "K >5.0 或 eGFR <25 不要開始", ref: "FDA 仿單 2026" }

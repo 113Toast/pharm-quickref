@@ -2,7 +2,8 @@
 name: Nicardipine
 aliases: ["Cardene", "Perdipine"]
 class: "Dihydropyridine calcium channel blocker"
-classZh: "鈣離子阻斷劑"
+classZh: "鈣離子阻斷劑（DHP）"
+groups: ["鈣離子阻斷劑"]
 routes: ["IV", "PO"]
 doses:
   - { id: stroke, label: "急性缺血性中風降壓", route: "IV", start: "5 mg/h", dose: "每 5–15 分鐘加 2.5，最高 15 mg/h", ref: "腦中風講義" }

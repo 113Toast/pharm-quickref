@@ -2,7 +2,8 @@
 name: Haloperidol
 aliases: ["Haldol"]
 class: "First-generation antipsychotic (butyrophenone)"
-classZh: "精神科用藥"
+classZh: "抗精神病藥（第一代）"
+groups: ["抗精神病藥"]
 routes: ["PO", "IM", "IV"]
 doses:
   - { id: scz, label: "思覺失調症", route: "PO", dose: "2–60 mg/day", note: "最低有效 2 mg/day；高劑量錐體外症狀多", ref: "Katzung Ch29 p.547" }

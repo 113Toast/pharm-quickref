@@ -2,6 +2,7 @@
 name: Lemborexant
 class: "Dual orexin receptor antagonist (DORA)"
 classZh: "安眠藥（orexin 拮抗劑）"
+groups: ["安眠藥"]
 routes: ["PO"]
 doses:
   - { id: insomnia, label: "失眠", route: "PO", dose: "5 mg HS，最多 10 mg", ref: "MIMS Hong Kong 失眠用藥" }

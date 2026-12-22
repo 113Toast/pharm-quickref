@@ -2,6 +2,7 @@
 name: Sildenafil
 class: "Phosphodiesterase-5 inhibitor"
 classZh: "PDE5 抑制劑"
+groups: ["勃起功能障礙用藥", "肺動脈高壓用藥"]
 routes: ["PO", "IV"]
 source:
   chapter: 12

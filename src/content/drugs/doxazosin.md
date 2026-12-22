@@ -3,6 +3,7 @@ name: Doxazosin
 aliases: ["Prazosin", "Terazosin", "α1 blocker"]
 class: "Selective α1 blocker"
 classZh: "α1 阻斷劑"
+groups: ["其他降血壓藥", "攝護腺肥大用藥"]
 routes: ["PO"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", start: "1 mg QD", dose: "1–16 mg QD", ref: "2025 AHA/ACC" }

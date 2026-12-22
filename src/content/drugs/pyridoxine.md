@@ -3,6 +3,7 @@ name: Pyridoxine
 aliases: ["Vitamin B6", "維生素 B6"]
 class: "Vitamin"
 classZh: "維生素"
+groups: ["維生素與保健品", "解毒劑"]
 routes: ["PO", "IV"]
 doses:
   - { id: inh-prophylaxis, label: "預防 INH 神經病變（高風險者）", route: "PO", dose: "25–50 mg/day", ref: "Katzung Ch47 p.888" }

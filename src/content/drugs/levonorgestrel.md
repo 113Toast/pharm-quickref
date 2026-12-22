@@ -2,6 +2,7 @@
 name: Levonorgestrel
 class: "Progestin (19-nortestosterone derivative)"
 classZh: "黃體素（避孕）"
+groups: ["避孕藥"]
 routes: ["PO", "IUD"]
 doses:
   - { id: ec, label: "緊急避孕", route: "PO", dose: "1.5 mg 單次", note: "或 0.75 mg 兩次，間隔 12 小時", ref: "2024 CDC SPR" }

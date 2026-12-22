@@ -1,7 +1,8 @@
 ---
 name: Risperidone
 class: "Second-generation (atypical) antipsychotic"
-classZh: "第二代抗精神病藥"
+classZh: "抗精神病藥（第二代）"
+groups: ["抗精神病藥"]
 routes: ["PO", "IM"]
 doses:
   - { id: scz, label: "思覺失調症", route: "PO", start: "1 mg/day", dose: "第 2 階 2 mg/day → 第 3 階 4 mg/day，仿單上限 16 mg/day", ref: "2025 INTEGRATE" }

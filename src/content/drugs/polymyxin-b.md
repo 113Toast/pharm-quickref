@@ -3,7 +3,8 @@ name: Polymyxin B
 aliases: ["Colistin", "Polymyxin E", "Colistimethate"]
 terms: ["polymyxin"]
 class: "Polymyxin (cationic peptide)"
-classZh: "其他抗菌藥"
+classZh: "Polymyxin 類"
+groups: ["其他抗生素"]
 routes: ["IV", "外用", "吸入"]
 highAlert: true
 source:

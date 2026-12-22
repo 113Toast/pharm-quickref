@@ -2,7 +2,8 @@
 name: Itraconazole
 aliases: ["Azole", "Triazole", "Sporanox"]
 class: "Triazole antifungal"
-classZh: "抗黴菌藥"
+classZh: "抗黴菌藥（azole）"
+groups: ["抗黴菌藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: std, label: "一般範圍", route: "PO 或 IV", dose: "100–400 mg/day", ref: "Katzung Ch48 p.903" }

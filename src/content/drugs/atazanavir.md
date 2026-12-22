@@ -2,6 +2,7 @@
 name: Atazanavir
 class: "HIV protease inhibitor"
 classZh: "抗 HIV（蛋白酶抑制劑）"
+groups: ["抗 HIV 藥"]
 routes: ["PO"]
 source:
   chapter: 49

@@ -1,7 +1,8 @@
 ---
 name: Eravacycline
 class: "Fluorocycline (tetracycline class)"
-classZh: "抗生素（四環素類）"
+classZh: "四環黴素類"
+groups: ["四環黴素類"]
 routes: ["IV"]
 source:
   chapter: 44

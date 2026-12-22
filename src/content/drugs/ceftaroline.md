@@ -3,6 +3,7 @@ name: Ceftaroline fosamil
 aliases: ["Ceftaroline", "Anti-MRSA cephalosporin", "5th generation cephalosporin"]
 class: "Anti-MRSA cephalosporin"
 classZh: "β-lactam：頭孢菌素"
+groups: ["頭孢菌素", "抗 MRSA 藥（vancomycin 等）"]
 routes: ["IV"]
 doses:
   - { id: book1, label: "核准適應症", route: "IV", dose: "600 mg q12h", ref: "Katzung Ch43 p.842, 844–845" }

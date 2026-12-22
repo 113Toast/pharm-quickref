@@ -2,6 +2,7 @@
 name: Carboplatin
 class: "Platinum alkylating-like agent"
 classZh: "化療（鉑類）"
+groups: ["化療藥"]
 routes: ["IV"]
 source:
   chapter: 54

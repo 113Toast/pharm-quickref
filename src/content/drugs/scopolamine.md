@@ -3,6 +3,7 @@ name: Scopolamine
 aliases: ["Hyoscine", "Transderm Scop", "Buscopan", "Hyoscine butylbromide"]
 class: "Muscarinic antagonist (tertiary amine)"
 classZh: "抗膽鹼藥"
+groups: ["止吐與促蠕動藥"]
 routes: ["經皮", "PO", "IM", "IV"]
 doses:
   - { id: motion, label: "動暈症（貼片）", route: "外用", dose: "1 mg 貼片，每 3 天換一片", note: "出發前 4 小時貼耳後", ref: "噁心嘔吐講義" }

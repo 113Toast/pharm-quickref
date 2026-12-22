@@ -1,7 +1,7 @@
 ---
 title: "慢性阻塞性肺病"
 titleEn: "Chronic obstructive pulmonary disease (COPD)"
-system: "呼吸"
+system: "呼吸與過敏"
 order: 6
 summary: "用症狀（mMRC、CAT）與過去一年急性惡化分 A、B、E 組；1 次中度惡化就算 E。GOLD 2027：A 組起始改為 LAMA；B、E 組用 LABA＋LAMA，E 組嗜酸性球 ≥300 可直接三合一。不建議 LABA＋ICS。急性惡化：SABA±SAMA、prednisone 5 天、痰變膿才給抗生素、氧氣目標 88–92%。"
 aliases: ["COPD", "慢性阻塞性肺病", "肺阻塞", "GOLD", "LAMA", "LABA/LAMA", "三合一吸入劑", "Triple therapy", "AECOPD", "COPD 急性惡化", "肺氣腫", "慢性支氣管炎"]

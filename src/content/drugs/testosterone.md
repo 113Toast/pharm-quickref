@@ -2,6 +2,7 @@
 name: Testosterone
 class: "Androgen"
 classZh: "雄性素"
+groups: ["垂體荷爾蒙與雄性素"]
 routes: ["IM", "Transdermal", "PO"]
 source:
   chapter: 40

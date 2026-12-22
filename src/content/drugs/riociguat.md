@@ -2,6 +2,7 @@
 name: Riociguat
 class: "Soluble guanylate cyclase stimulator"
 classZh: "肺動脈高壓（sGC 刺激劑）"
+groups: ["肺動脈高壓用藥"]
 routes: ["PO"]
 source:
   chapter: 12

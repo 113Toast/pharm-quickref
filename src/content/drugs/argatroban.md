@@ -2,7 +2,8 @@
 name: Argatroban
 aliases: ["Novastan"]
 class: "Parenteral direct thrombin inhibitor"
-classZh: "抗凝血劑"
+classZh: "抗凝血劑（直接凝血酶抑制劑）"
+groups: ["抗凝血劑"]
 routes: ["IV"]
 highAlert: true
 doses:

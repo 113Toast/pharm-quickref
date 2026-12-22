@@ -2,6 +2,7 @@
 name: Mupirocin
 class: "Topical antibiotic (pseudomonic acid)"
 classZh: "外用抗生素"
+groups: ["外用抗感染藥", "抗 MRSA 藥（vancomycin 等）"]
 routes: ["Topical", "Intranasal"]
 source:
   chapter: 61

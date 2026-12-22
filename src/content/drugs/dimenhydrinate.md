@@ -2,6 +2,7 @@
 name: Dimenhydrinate
 class: "First-generation H1 antihistamine"
 classZh: "抗組織胺（第一代）"
+groups: ["抗組織胺", "止吐與促蠕動藥"]
 routes: ["PO"]
 source:
   chapter: 16

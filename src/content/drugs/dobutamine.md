@@ -3,6 +3,7 @@ name: Dobutamine
 aliases: ["β1 agonist", "Inotrope"]
 class: "β1-selective adrenoceptor agonist"
 classZh: "心衰竭用藥（強心劑）"
+groups: ["強心劑與心衰竭用藥", "升壓劑"]
 routes: ["IV"]
 highAlert: true
 doses:

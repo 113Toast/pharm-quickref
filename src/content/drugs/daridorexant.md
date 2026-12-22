@@ -2,6 +2,7 @@
 name: Daridorexant
 class: "Dual orexin receptor antagonist (DORA)"
 classZh: "安眠藥（orexin 拮抗劑）"
+groups: ["安眠藥"]
 routes: ["PO"]
 doses:
   - { id: insomnia, label: "失眠", route: "PO", dose: "25–50 mg，睡前 30 分鐘內", ref: "MIMS Hong Kong 失眠用藥" }

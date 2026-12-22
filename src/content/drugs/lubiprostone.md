@@ -2,7 +2,8 @@
 name: Lubiprostone
 aliases: ["Amitiza", "Linaclotide", "Plecanatide", "Linzess", "Chloride channel activator"]
 class: "Chloride secretion activator"
-classZh: "瀉劑與止瀉藥"
+classZh: "便秘用藥（氯離子通道活化劑）"
+groups: ["便秘用藥"]
 routes: ["PO"]
 doses:
   - { id: cic, label: "慢性便秘", route: "PO", dose: "24 mcg BID", ref: "Katzung Ch62 p.1165" }

@@ -1,7 +1,8 @@
 ---
 name: Valsartan
 class: "Angiotensin II receptor blocker (ARB)"
-classZh: "降血壓藥（ARB）"
+classZh: "血管張力素受體阻斷劑（ARB）"
+groups: ["RAAS 抑制劑（ACEI、ARB、ARNI）"]
 routes: ["PO"]
 doses:
   - { id: hf, label: HFrEF, route: PO, start: "20–40 mg BID", dose: "160 mg BID", ref: "2022 AHA/ACC/HFSA" }

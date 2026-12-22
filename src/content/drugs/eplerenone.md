@@ -3,7 +3,8 @@ name: Eplerenone
 aliases: ["MRA", "Aldosterone antagonist"]
 brands: ["Inspra（美國）"]
 class: "Mineralocorticoid receptor antagonist"
-classZh: "保鉀利尿劑"
+classZh: "保鉀利尿劑（MRA）"
+groups: ["利尿劑", "強心劑與心衰竭用藥"]
 routes: ["PO"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", dose: "50–100 mg/day，分 1–2 次", ref: "2025 AHA/ACC" }

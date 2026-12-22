@@ -2,6 +2,7 @@
 name: Povidone-iodine
 class: "Antiseptic (iodophor)"
 classZh: "消毒劑（碘）"
+groups: ["消毒劑"]
 routes: ["Topical"]
 source:
   chapter: 50

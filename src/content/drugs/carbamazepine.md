@@ -3,6 +3,7 @@ name: Carbamazepine
 aliases: ["Tegretol", "Oxcarbazepine", "Trileptal", "Eslicarbazepine"]
 class: "Sodium channel–blocking antiseizure medication (iminostilbene)"
 classZh: "抗癲癇藥"
+groups: ["抗癲癇藥", "情緒穩定劑", "神經痛用藥"]
 routes: ["PO"]
 highAlert: false
 doses:

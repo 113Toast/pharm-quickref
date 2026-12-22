@@ -2,7 +2,8 @@
 name: Loperamide
 aliases: ["Imodium", "Diphenoxylate", "Lomotil", "Diphenoxylate-atropine", "Eluxadoline", "止瀉藥"]
 class: "Peripheral opioid agonist (antidiarrheal)"
-classZh: "瀉劑與止瀉藥"
+classZh: "止瀉劑（鴉片類）"
+groups: ["止瀉藥"]
 routes: ["PO"]
 doses:
   - { id: diarrhea, label: "腹瀉", route: "PO", start: "4 mg", dose: "每次稀便後 2 mg，最多 16 mg/day", ref: "便秘腹瀉講義" }

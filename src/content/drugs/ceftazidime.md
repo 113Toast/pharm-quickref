@@ -3,6 +3,7 @@ name: Ceftazidime
 aliases: ["3rd generation cephalosporin", "Antipseudomonal cephalosporin"]
 class: "Third-generation cephalosporin (antipseudomonal)"
 classZh: "β-lactam：頭孢菌素"
+groups: ["頭孢菌素"]
 routes: ["IV"]
 doses:
   - { id: ie, label: "綠膿桿菌心內膜炎", route: "IV", dose: "2 g q8h", ref: "心內膜炎講義" }

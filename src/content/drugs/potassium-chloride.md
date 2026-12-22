@@ -3,6 +3,7 @@ name: Potassium chloride
 terms: ["KCl"]
 class: "Electrolyte replacement"
 classZh: "鉀補充劑"
+groups: ["電解質補充劑"]
 routes: ["PO", "IV"]
 highAlert: true
 source:

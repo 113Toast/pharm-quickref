@@ -1,7 +1,8 @@
 ---
 name: Clotrimazole
 class: "Imidazole antifungal (topical)"
-classZh: "抗黴菌（外用 azole）"
+classZh: "抗黴菌藥（外用 azole）"
+groups: ["抗黴菌藥", "外用抗感染藥"]
 routes: ["Topical", "Vaginal", "Buccal"]
 source:
   chapter: 48

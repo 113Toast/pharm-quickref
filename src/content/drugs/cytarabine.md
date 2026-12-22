@@ -2,6 +2,7 @@
 name: Cytarabine (Ara-C)
 class: "Pyrimidine antimetabolite (cytidine analog)"
 classZh: "化療（抗代謝）"
+groups: ["化療藥"]
 routes: ["IV", "SC", "Intrathecal"]
 highAlert: true
 source:

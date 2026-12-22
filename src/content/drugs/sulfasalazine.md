@@ -3,6 +3,7 @@ name: Sulfasalazine
 aliases: ["Salazopyrin", "Azulfidine"]
 class: "Aminosalicylate prodrug / csDMARD"
 classZh: "IBD 用藥"
+groups: ["發炎性腸道疾病用藥", "類風濕性關節炎用藥（DMARD）"]
 routes: ["PO"]
 doses:
   - { id: uc, label: "UC 廣泛型誘導", route: "PO", start: "500 mg/day", dose: "4–6 g/day", ref: "IBD 講義" }

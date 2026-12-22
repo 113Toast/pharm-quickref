@@ -3,6 +3,7 @@ name: Flumazenil
 terms: ["Anexate"]
 class: "Benzodiazepine receptor antagonist"
 classZh: "解毒劑（BZD 拮抗）"
+groups: ["解毒劑"]
 routes: ["IV"]
 doses:
   - { id: bzd, label: "Benzodiazepine 過量", route: "IV", dose: "0.2 mg，慢慢加到最多 1 mg", note: "課本總量上限 3 mg；有抽搐風險者禁用", ref: "2025 AHA 特殊情況急救（中毒表 4）" }

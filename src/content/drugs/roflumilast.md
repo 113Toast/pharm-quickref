@@ -3,6 +3,7 @@ name: Roflumilast
 aliases: ["PDE4 inhibitor", "Daxas", "Daliresp"]
 class: "Selective PDE4 inhibitor"
 classZh: "氣喘／COPD 用藥"
+groups: ["吸入類固醇與抗發炎藥"]
 routes: ["PO"]
 doses:
   - { id: copd, label: "COPD，預防急性惡化", route: "PO", start: "250 mcg QD × 4 週（減少停藥，非治療劑量）", dose: "500 mcg QD", ref: "FDA 仿單" }

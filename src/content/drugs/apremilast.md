@@ -3,6 +3,7 @@ name: Apremilast
 aliases: ["Otezla"]
 class: "Phosphodiesterase-4 inhibitor"
 classZh: "乾癬用藥（PDE4 抑制劑）"
+groups: ["乾癬用藥"]
 routes: ["PO"]
 doses:
   - { id: psoriasis, label: "乾癬", route: "PO", start: "10 mg/day，5 天內加到足量", dose: "30 mg BID", note: "GFR <30 用 30 mg QD", ref: "AAFP 乾癬綜論 2023" }

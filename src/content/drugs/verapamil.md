@@ -2,7 +2,8 @@
 name: Verapamil
 aliases: ["CCB", "Non-DHP"]
 class: "Non-dihydropyridine calcium channel blocker"
-classZh: "鈣離子通道阻斷劑（非 DHP）"
+classZh: "鈣離子阻斷劑（非 DHP）"
+groups: ["鈣離子阻斷劑", "硝酸鹽與抗心絞痛藥", "抗心律不整藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: htn, label: "高血壓（SR）", route: "PO", dose: "120–360 mg/day，分 1–2 次", ref: "2017 ACC/AHA", verify: "2025 版範圍需對照原表" }

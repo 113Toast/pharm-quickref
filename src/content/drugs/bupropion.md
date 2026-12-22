@@ -2,6 +2,7 @@
 name: Bupropion
 class: "Norepinephrine–dopamine reuptake inhibitor (aminoketone)"
 classZh: "抗憂鬱藥／戒菸"
+groups: ["抗憂鬱藥", "戒菸、戒酒與成癮治療"]
 routes: ["PO"]
 doses:
   - { id: mdd, label: "重鬱症", route: "PO", start: "XL 150 mg QD", dose: "150–300 mg QD，最多 300 mg/day", note: "癲癇、厭食症或暴食症禁用", ref: "BC 憂鬱症指引 2026 草案" }

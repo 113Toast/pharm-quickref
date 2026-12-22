@@ -2,6 +2,7 @@
 name: Dofetilide
 class: "Class 3 antiarrhythmic (IKr blocker)"
 classZh: "抗心律不整藥"
+groups: ["抗心律不整藥"]
 routes: ["PO"]
 highAlert: true
 doses:

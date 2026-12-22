@@ -2,6 +2,7 @@
 name: Linaclotide
 class: "Guanylate cyclase-C agonist"
 classZh: "便秘用藥（GC-C 致效劑）"
+groups: ["便秘用藥"]
 routes: ["PO"]
 doses:
   - { id: cic, label: "慢性便秘", route: "PO", dose: "145 mcg QD", ref: "便秘腹瀉講義" }

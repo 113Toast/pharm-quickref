@@ -3,6 +3,7 @@ name: Hydrocortisone
 aliases: ["Cortisol", "Solu-Cortef", "Hydrocortisone sodium succinate", "Cortisone", "氫化可體松"]
 class: "Short-acting glucocorticoid (with mineralocorticoid activity)"
 classZh: "類固醇"
+groups: ["全身性類固醇"]
 routes: ["PO", "IV", "IM", "外用", "灌腸"]
 doses:
   - { id: ibd, label: "IBD 重度住院", route: "IV", dose: "100 mg q6–8h（約 300 mg/day）", ref: "IBD 講義" }

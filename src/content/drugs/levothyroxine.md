@@ -3,6 +3,7 @@ name: Levothyroxine
 terms: ["T4", "L-thyroxine"]
 class: "Thyroid hormone (synthetic T4)"
 classZh: "甲狀腺素"
+groups: ["甲狀腺用藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: hypo, label: "甲狀腺低下，<60 歲且無心臟病", route: "PO", dose: "1.5–1.8 mcg/kg/day", ref: "2021 AAFP" }

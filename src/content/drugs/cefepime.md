@@ -3,6 +3,7 @@ name: Cefepime
 aliases: ["4th generation cephalosporin", "第四代頭孢"]
 class: "Fourth-generation cephalosporin"
 classZh: "β-lactam：頭孢菌素"
+groups: ["頭孢菌素"]
 routes: ["IV"]
 doses:
   - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "2 g q8h", ref: "2004 IDSA" }

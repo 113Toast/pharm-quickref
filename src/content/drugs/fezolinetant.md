@@ -2,6 +2,7 @@
 name: Fezolinetant
 class: "Neurokinin receptor antagonist"
 classZh: "更年期熱潮紅用藥（非荷爾蒙）"
+groups: ["女性荷爾蒙與更年期用藥"]
 routes: ["PO"]
 doses:
   - { id: menopause, label: "熱潮紅", route: "PO", dose: "45 mg QD", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }

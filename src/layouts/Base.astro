@@ -27,7 +27,7 @@ const full = title === '藥師速查' ? title : `${title}｜藥師速查`;
     html{scroll-padding-top:16px}
     header.top{background:var(--band);color:var(--band-ink)}
     input[type=search]{width:100%;font-size:16px;padding:10px 14px;border-radius:10px;border:1px solid transparent;background:#fff;color:#14202b;min-height:44px}
-    input[type=search]:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ffb199;outline-offset:2px}
+    input[type=search]:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #ffb199;outline-offset:2px}
     main{padding-block:20px 40px}
     h1{font-size:clamp(28px,6vw,40px);line-height:1.1;margin:.2em 0 .3em}
     h2{font-size:20px;margin:1.6em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
@@ -46,6 +46,22 @@ const full = title === '藥師速查' ? title : `${title}｜藥師速查`;
     table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
     th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
     th{background:var(--soft);font-weight:600}
+    .acc summary{display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer;list-style:none;min-height:48px;padding:8px 4px}
+    .acc summary::-webkit-details-marker{display:none}
+    .acc summary::after{content:"";flex:none;width:8px;height:8px;margin-right:4px;border:solid var(--mute);border-width:0 2px 2px 0;transform:rotate(45deg)}
+    .acc details[open]>summary::after{transform:rotate(225deg)}
+    .acc summary>:first-child{flex:1}
+    .acc summary .n{flex:none;color:var(--mute);font-size:14px}
+    .acc .sys{border-bottom:1px solid var(--line)}
+    .acc .sys>summary{font-size:17px}
+    .acc .sys[open]{padding-bottom:12px}
+    .acc h3{margin:8px 4px 0;font-size:14px;color:var(--mute)}
+    .acc h4{margin:4px 0 6px;font-size:14px;font-weight:600}
+    .acc .grp{margin-left:12px;border-top:1px solid var(--line)}
+    .acc h3+.grp{border-top:0}
+    .acc .grp .chips{margin:0 0 12px}
+    .acc .chips{gap:8px}
+    .acc .chip{padding:8px 14px;font-size:15px}
     .verify{color:var(--accent);font-weight:600}
     .ref{display:inline-block;font-size:12px;line-height:1.5;padding:0 6px;margin:0 2px;border-radius:6px;vertical-align:1px;white-space:nowrap;font-weight:500}
     .ref.lec{background:light-dark(#e8eef6,#1c2a3a);color:light-dark(#38536e,#a9c2dc)}

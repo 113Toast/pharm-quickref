@@ -2,6 +2,7 @@
 name: Propafenone
 class: "Class 1C antiarrhythmic (weak β-blocking)"
 classZh: "抗心律不整藥"
+groups: ["抗心律不整藥"]
 routes: ["PO"]
 doses:
   - { id: af, label: "維持竇性節律（IR）", route: "PO", start: "150 mg q8h", dose: "每 3–4 天以上調升，225 mg q8h，最多 300 mg q8h", ref: "FDA 仿單" }

@@ -2,7 +2,8 @@
 name: Dolutegravir
 aliases: ["Tivicay", "DTG"]
 class: "Integrase strand transfer inhibitor (INSTI)"
-classZh: "抗病毒藥"
+classZh: "抗 HIV（INSTI）"
+groups: ["抗 HIV 藥"]
 routes: ["PO"]
 source:
   chapter: 49

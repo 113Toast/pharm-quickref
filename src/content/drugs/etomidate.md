@@ -2,6 +2,7 @@
 name: Etomidate
 class: "Imidazole intravenous anesthetic"
 classZh: "全身麻醉劑"
+groups: ["全身麻醉與鎮靜藥"]
 routes: ["IV"]
 highAlert: true
 source:

@@ -2,7 +2,8 @@
 name: Asenapine
 aliases: ["Saphris"]
 class: "Second-generation antipsychotic"
-classZh: "第二代抗精神病藥"
+classZh: "抗精神病藥（第二代）"
+groups: ["抗精神病藥"]
 routes: ["SL", "Transdermal"]
 doses:
   - { id: bipolar, label: "躁期", route: "SL", dose: "5–10 mg BID", note: "舌下溶解，10 分鐘內不可飲食", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }

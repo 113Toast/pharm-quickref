@@ -3,6 +3,7 @@ name: Naproxen
 aliases: ["Naprosyn", "Aleve"]
 class: "Nonselective COX inhibitor (propionic acid NSAID)"
 classZh: "NSAID"
+groups: ["NSAID 與 acetaminophen", "偏頭痛急性治療", "痛風藥"]
 routes: ["PO", "外用"]
 doses:
   - { id: anti-inflammatory, label: "抗發炎", route: "PO", dose: "375–750 mg BID", ref: "Katzung Ch36 p.677" }

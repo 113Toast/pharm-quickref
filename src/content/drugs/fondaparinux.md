@@ -2,6 +2,7 @@
 name: Fondaparinux
 class: "Synthetic pentasaccharide (indirect Xa inhibitor)"
 classZh: "抗凝血劑（肝素類）"
+groups: ["抗凝血劑"]
 routes: ["SC"]
 doses:
   - { id: vte, label: "VTE 治療", route: "SC", dose: "<50 kg 5 mg；50–100 kg 7.5 mg；>100 kg 10 mg，皆 QD", ref: "FDA 仿單" }

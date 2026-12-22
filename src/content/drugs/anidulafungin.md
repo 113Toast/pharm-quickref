@@ -1,7 +1,8 @@
 ---
 name: Anidulafungin
 class: "Echinocandin"
-classZh: "抗黴菌（echinocandin）"
+classZh: "抗黴菌藥（echinocandin）"
+groups: ["抗黴菌藥"]
 routes: ["IV"]
 source:
   chapter: 48

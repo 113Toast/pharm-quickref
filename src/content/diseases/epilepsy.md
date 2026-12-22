@@ -1,7 +1,7 @@
 ---
 title: "癲癇"
 titleEn: "Epilepsy and status epilepticus"
-system: "神經與精神"
+system: "神經"
 order: 1
 summary: "先分發作型態再選藥：局部發作首選 lamotrigine 或 levetiracetam；失神首選 ethosuximide；carbamazepine、phenytoin、gabapentin 會讓失神與肌躍型惡化。可能懷孕者避免 valproate。抽搐超過 5 分鐘就當癲癇重積：先給足量 benzodiazepine，再接 levetiracetam、valproate 或 fosphenytoin。"
 aliases: ["Epilepsy", "癲癇", "Seizure", "抽搐", "Status epilepticus", "癲癇重積", "SE", "ASM", "AED", "抗癲癇藥", "失神發作", "Absence", "Focal seizure", "子癇", "Eclampsia"]

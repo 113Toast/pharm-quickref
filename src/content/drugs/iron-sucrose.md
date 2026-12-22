@@ -3,6 +3,7 @@ name: Iron sucrose
 terms: ["iron sucrose", "IV iron"]
 class: "Parenteral iron"
 classZh: "靜脈鐵劑"
+groups: ["貧血用藥（鐵劑、B12、葉酸、ESA）"]
 routes: ["IV"]
 doses:
   - { id: hd, label: "血液透析", route: "IV", dose: "每次透析 100 mg，總量 1000 mg", ref: "FDA 仿單" }

@@ -3,6 +3,7 @@ name: Cefotetan
 aliases: ["Cefotan"]
 class: "Cephamycin (second-generation cephalosporin)"
 classZh: "β-lactam：頭孢菌素"
+groups: ["頭孢菌素"]
 routes: ["IV"]
 doses:
   - { id: pid, label: "PID 住院", route: "IV", dose: "2 g q12h", ref: "2021 CDC" }

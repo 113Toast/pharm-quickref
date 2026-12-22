@@ -2,7 +2,8 @@
 name: Fluvastatin
 aliases: ["Lescol"]
 class: "HMG-CoA reductase inhibitor (statin)"
-classZh: "降血脂藥"
+classZh: "Statin"
+groups: ["降血脂藥"]
 routes: ["PO"]
 doses:
   - { id: mod, label: "中強度", route: "PO", dose: "XL 80 mg", ref: "2018 ACC/AHA（2026 版需對照）" }

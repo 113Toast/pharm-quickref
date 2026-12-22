@@ -2,7 +2,8 @@
 name: Amlodipine
 aliases: ["CCB", "Dihydropyridine", "DHP"]
 class: "Dihydropyridine calcium channel blocker"
-classZh: "鈣離子通道阻斷劑（DHP）"
+classZh: "鈣離子阻斷劑（DHP）"
+groups: ["鈣離子阻斷劑", "硝酸鹽與抗心絞痛藥"]
 routes: ["PO"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", dose: "2.5–10 mg QD", ref: "2025 AHA/ACC" }

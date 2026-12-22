@@ -2,7 +2,8 @@
 name: Midazolam
 aliases: ["Dormicum", "Versed"]
 class: "Benzodiazepine (short-acting)"
-classZh: "鎮靜安眠藥"
+classZh: "Benzodiazepine"
+groups: ["全身麻醉與鎮靜藥", "抗癲癇藥", "抗焦慮藥與 benzodiazepine"]
 routes: ["IV", "IM", "鼻噴", "頰黏膜"]
 highAlert: true
 doses:

@@ -3,6 +3,7 @@ name: Terbinafine
 aliases: ["Allylamine", "Lamisil", "Naftifine", "Griseofulvin"]
 class: "Allylamine antifungal"
 classZh: "抗黴菌藥"
+groups: ["抗黴菌藥", "外用抗感染藥"]
 routes: ["PO", "局部"]
 doses:
   - { id: onychomycosis, label: "甲癬", route: "PO", dose: "250 mg QD × 12 週", ref: "Katzung Ch48 p.907" }

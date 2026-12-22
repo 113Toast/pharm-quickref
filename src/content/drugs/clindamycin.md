@@ -3,6 +3,7 @@ name: Clindamycin
 aliases: ["Lincosamide", "Dalacin"]
 class: "Lincosamide"
 classZh: "其他蛋白質合成抑制劑"
+groups: ["巨環內酯類與 clindamycin", "抗 MRSA 藥（vancomycin 等）"]
 routes: ["PO", "IV"]
 doses:
   - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "900 mg", ref: "2013 ASHP/IDSA" }

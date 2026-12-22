@@ -2,7 +2,8 @@
 name: Gemfibrozil
 aliases: ["Fibrate", "Lopid"]
 class: "Fibric acid derivative"
-classZh: "降血脂藥"
+classZh: "降血脂藥（fibrate）"
+groups: ["降血脂藥"]
 routes: ["PO"]
 doses:
   - { id: book1, label: "一般劑量", route: "PO", dose: "600 mg QD–BID，隨餐吸收較好", ref: "Katzung Ch35 p.667–668" }

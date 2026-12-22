@@ -2,6 +2,7 @@
 name: Galcanezumab
 class: "Anti-CGRP monoclonal antibody"
 classZh: "偏頭痛預防（抗 CGRP 抗體）"
+groups: ["偏頭痛預防"]
 routes: ["SC"]
 doses:
   - { id: migraine, label: "偏頭痛預防", route: "SC", start: "240 mg 一次", dose: "120 mg 每月", ref: "J Headache Pain 2021 綜論" }

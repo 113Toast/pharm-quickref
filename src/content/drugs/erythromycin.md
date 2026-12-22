@@ -3,6 +3,7 @@ name: Erythromycin
 aliases: ["Macrolide", "巨環內酯類"]
 class: "Macrolide"
 classZh: "巨環內酯類"
+groups: ["巨環內酯類與 clindamycin", "止吐與促蠕動藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: book1, label: "Base／stearate", route: "PO", dose: "0.25–0.5 g q6h（兒童 40 mg/kg/day）", ref: "Katzung Ch44 p.859–860" }

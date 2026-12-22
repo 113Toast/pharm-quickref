@@ -3,6 +3,7 @@ name: Linezolid
 aliases: ["Oxazolidinone", "Zyvox", "Tedizolid"]
 class: "Oxazolidinone"
 classZh: "其他蛋白質合成抑制劑"
+groups: ["抗 MRSA 藥（vancomycin 等）", "抗結核與抗分枝桿菌藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: vre-ie, label: "VRE 心內膜炎", route: "PO／IV", dose: "600 mg q12h，≥6 週", ref: "心內膜炎講義" }

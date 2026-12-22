@@ -2,6 +2,7 @@
 name: Basiliximab
 class: "Anti-IL-2 receptor (CD25) monoclonal antibody"
 classZh: "免疫抑制劑（抗 CD25）"
+groups: ["免疫抑制劑（移植與自體免疫）"]
 routes: ["IV"]
 doses:
   - { id: kidney, label: "腎移植誘導，低風險", route: "IV", dose: "20 mg × 2 次：手術前 2 小時內、術後第 4 天", note: "兒童 <35 kg 每次 10 mg", ref: "FDA 仿單" }

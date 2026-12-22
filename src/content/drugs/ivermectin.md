@@ -2,6 +2,7 @@
 name: Ivermectin
 class: "Anthelmintic"
 classZh: "抗寄生蟲（蠕蟲）"
+groups: ["抗寄生蟲與抗瘧藥"]
 routes: ["PO"]
 source:
   chapter: 53

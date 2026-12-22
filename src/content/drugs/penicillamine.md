@@ -2,6 +2,7 @@
 name: Penicillamine
 class: "Chelating agent"
 classZh: "重金屬螯合劑"
+groups: ["重金屬螯合劑"]
 routes: ["PO"]
 source:
   chapter: 57
