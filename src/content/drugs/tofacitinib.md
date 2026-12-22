@@ -8,6 +8,8 @@ doses:
   - { id: uc-induction, label: "UC 誘導", route: "PO", dose: "10 mg BID × 8 週", ref: "Katzung Ch62 p.1178" }
   - { id: uc-maint, label: "UC 維持", route: "PO", dose: "5–10 mg BID", ref: "Katzung Ch62 p.1178" }
   - { id: upadacitinib, label: "Upadacitinib（UC）", route: "PO", start: "45 mg QD × 8 週", dose: "維持 15 mg QD", ref: "Katzung Ch62 p.1178" }
+  - { id: ra, label: "類風濕性關節炎", route: "PO", dose: "5 mg BID", note: "不要用 10 mg BID", ref: "Katzung Ch36 p.687" }
+  - { id: upa-ra, label: "Upadacitinib（類風濕）", route: "PO", dose: "15 mg QD", ref: "Katzung Ch36 p.687" }
 source:
   chapter: 62
   chapterTitle: "Drugs Used in the Treatment of Gastrointestinal Diseases"

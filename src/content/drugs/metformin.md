@@ -7,6 +7,7 @@ routes: ["PO"]
 doses:
   - { id: ckd, label: "eGFR 30–45", route: "PO", dose: "最多 1000 mg/day（如 500 mg BID）", note: "<30 禁用", ref: "CKD 講義、Katzung Ch41" }
   - { id: t2dm, label: "第二型糖尿病", route: "PO", start: "500 mg QD 隨餐，逐步增加", dose: "1000 mg BID；最多 2550 mg/day（超過 2000 mg 效益有限）", note: "老人用較低劑量；eGFR <45 不要新開始", ref: "Katzung Ch41 p.797–798" }
+  - { id: ap, label: "抗精神病藥引起的體重增加", route: "PO", start: "500 mg QD", dose: "每 2 週加 500 mg，目標 1000 mg QD–BID", note: "先查腎功能；每年驗 B12", ref: "2025 INTEGRATE" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"

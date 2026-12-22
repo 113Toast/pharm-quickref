@@ -6,6 +6,7 @@ classZh: "精神科用藥"
 routes: ["PO", "IM"]
 doses:
   - { id: cinv, label: "CINV", route: "PO", dose: "5–10 mg/day", note: "有嗜睡疑慮可用 5 mg", ref: "2020 ASCO", verify: "需查證" }
+  - { id: scz, label: "思覺失調症", route: "PO", start: "5 mg/day", dose: "第 2 階 10 mg/day → 第 3 階 15 mg/day，仿單上限 20 mg/day", ref: "2025 INTEGRATE" }
 source:
   chapter: 29
   chapterTitle: "Antipsychotic Agents & Lithium"

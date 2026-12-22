@@ -5,7 +5,7 @@ class: "Selective serotonin reuptake inhibitor (SSRI)"
 classZh: "抗憂鬱藥"
 routes: ["PO"]
 doses:
-  - { id: mdd, label: "憂鬱症常用範圍", route: "PO", dose: "50–200 mg/day", ref: "Katzung Ch30 p.573" }
+  - { id: mdd, label: "重鬱症", route: "PO", start: "25–50 mg QD", dose: "50–100 mg QD，最多 200 mg/day", ref: "BC 憂鬱症指引 2026 草案" }
 source:
   chapter: 30
   chapterTitle: "Antidepressant Agents"
@@ -31,3 +31,6 @@ updated: "2026-12-22"
 
 ## 藥師重點
 - 心臟病病人常用的 SSRI 選擇之一。<span class="verify">需查證</span>
+
+## 與課本差異
+- **憂鬱症劑量**：課本常用範圍 50–200 mg/day；改列 BC 指引 2026 草案的起始量、常用量與上限〔Katzung Ch30 p.573〕。

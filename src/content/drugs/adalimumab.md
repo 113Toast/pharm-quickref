@@ -7,6 +7,7 @@ routes: ["SC"]
 doses:
   - { id: induction, label: "IBD 誘導", route: "SC", dose: "160 mg（分次），第 2 週 80 mg", ref: "Katzung Ch62 p.1176" }
   - { id: maint, label: "IBD 維持", route: "SC", dose: "40 mg q2 週", ref: "Katzung Ch62 p.1176" }
+  - { id: ra, label: "類風濕性關節炎", route: "SC", dose: "40 mg 每 2 週", ref: "Katzung Ch36 p.690" }
 source:
   chapter: 62
   chapterTitle: "Drugs Used in the Treatment of Gastrointestinal Diseases"

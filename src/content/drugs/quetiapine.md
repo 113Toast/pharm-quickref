@@ -4,6 +4,9 @@ aliases: ["Seroquel"]
 class: "Second-generation antipsychotic"
 classZh: "精神科用藥"
 routes: ["PO"]
+doses:
+  - { id: scz, label: "思覺失調症", route: "PO", start: "50 mg/day", dose: "第 2 階 400 mg/day → 第 3 階 600 mg/day，仿單上限 750 mg/day", note: "第 1–4 天 50、100、200、300 mg", ref: "2025 INTEGRATE" }
+  - { id: mdd-aug, label: "重鬱症增強治療（XR）", route: "PO", dose: "50–150 mg HS，最多 300 mg/day", ref: "BC 憂鬱症指引 2026 草案" }
 source:
   chapter: 29
   chapterTitle: "Antipsychotic Agents & Lithium"
@@ -19,7 +22,7 @@ updated: "2026-12-22"
 - 思覺失調、雙極性躁期；**雙極性鬱期**（與 lurasidone 同為常用選擇）。
 
 ## 給藥途徑與劑量
-- 書中未載，需查仿單。
+{{doses}}
 
 ## 主要副作用
 - 嗜睡、姿勢性低血壓、體重與代謝副作用；錐體外症狀很少。

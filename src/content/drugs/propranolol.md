@@ -8,6 +8,7 @@ doses:
   - { id: varices, label: "食道靜脈曲張預防", route: "PO", dose: "20–160 mg BID；有腹水最多 80 mg BID", note: "調到心跳 55–60、收縮壓 ≥90", ref: "2020 門脈高壓綜論" }
   - { id: thyroid, label: "甲狀腺機能亢進症狀", route: "PO", dose: "10–40 mg，每天 3–4 次", ref: "2016 ATA" }
   - { id: storm, label: "甲狀腺風暴", route: "PO", dose: "60–80 mg q4–6h", note: "依心跳與血壓調整", ref: "MSD Manual" }
+  - { id: akathisia, label: "靜坐不能", route: "PO", dose: "10–30 mg，每天 2–3 次", ref: "2025 INTEGRATE" }
 source:
   chapter: 10
   chapterTitle: "Adrenoceptor Antagonist Drugs"
