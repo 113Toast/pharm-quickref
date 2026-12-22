@@ -205,5 +205,5 @@ main > .tabs a { text-decoration: underline; text-decoration-color: var(--c-cont
 }
 @media (min-width: 601px) and (max-width: 959px) {
   .doses .d-dose { font-size: var(--t-lg); }
-  .doses td { overflow-wrap: anywhere; }
+  .doses td:not(.d-dose) { overflow-wrap: anywhere; } /* 劑量單位不可從中間斷開 */
 }
