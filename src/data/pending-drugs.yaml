@@ -56,11 +56,9 @@ allopurinol:
 alteplase: { terms: ["rt-PA"] }
 alvimopan:
 amitriptyline:
-amphotericin B: { terms: ["amphotericin"] }
 aprepitant:
 atazanavir:
 atovaquone:
-bedaquiline:
 bictegravir:
 bisacodyl:
 bismuth subsalicylate: { terms: ["bismuth"] }
@@ -88,7 +86,6 @@ colistin:
 conivaptan:
 cycloserine:
 cyclosporine:
-dapsone:
 darunavir:
 delamanid:
 denosumab:
@@ -115,14 +112,12 @@ eravacycline:
 ertugliflozin:
 esomeprazole:
 etelcalcetide:
-ethambutol:
 etrasimod:
 evinacumab:
 evocalcet:
 famciclovir:
 famotidine:
 febuxostat:
-fluconazole:
 fluoxetine:
 fluvastatin:
 fosaprepitant:
@@ -141,9 +136,6 @@ ibuprofen:
 icosapent ethyl: { terms: ["icosapent"] }
 infliximab:
 insulin:
-isoniazid:
-itraconazole:
-ketoconazole:
 lactulose:
 lamivudine:
 lansoprazole:
@@ -203,21 +195,15 @@ plecanatide:
 polymyxin B: { terms: ["polymyxin"] }
 prednisone:
 pregabalin:
-pretomanid:
 probenecid:
 prochlorperazine:
 promethazine:
 prucalopride:
 psyllium:
-pyrazinamide:
-pyridoxine:
 quinidine:
 rabeprazole:
 ramosetron:
 ranitidine:
-rifabutin:
-rifampin: { terms: ["rifampicin"] }
-rifapentine:
 rifaximin:
 rilpivirine:
 risankizumab:
@@ -256,7 +242,6 @@ vedolizumab:
 velpatasvir:
 vernakalant:
 vonoprazan:
-voriconazole:
 voxilaprevir:
 zoledronic acid:
 zoliflodacin:
