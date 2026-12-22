@@ -4,12 +4,14 @@ aliases: ["Cefalexin", "1st generation cephalosporin"]
 class: "First-generation cephalosporin (oral)"
 classZh: "β-lactam：頭孢菌素"
 routes: ["PO"]
+doses:
+  - { id: gas, label: "A 群鏈球菌咽炎，PCN 過敏", route: "PO", dose: "20 mg/kg BID（每劑最多 500 mg）", ref: "上呼吸道感染講義" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "841–842, 845"
 related: ["cefazolin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,6 +22,12 @@ updated: "2026-12-21"
 - 不能耐受 amoxicillin 者的心內膜炎預防替代之一（Ch44 p.860）。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 途徑 | 成人 | 兒童 | CrCl≈50 | CrCl≈10 |
 |---|---|---|---|---|
 | PO | 0.25–0.5 g QID | 25–100 mg/kg/day 分 4 次 | 50% | 25% |

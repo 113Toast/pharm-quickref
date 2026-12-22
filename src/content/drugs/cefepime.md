@@ -4,12 +4,15 @@ aliases: ["4th generation cephalosporin", "第四代頭孢"]
 class: "Fourth-generation cephalosporin"
 classZh: "β-lactam：頭孢菌素"
 routes: ["IV"]
+doses:
+  - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "2 g q8h", ref: "2004 IDSA" }
+  - { id: ie, label: "急性心內膜炎經驗性", route: "IV", dose: "2 g q8h", ref: "心內膜炎講義" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "842, 844–845"
 related: ["ceftazidime", "piperacillin-tazobactam", "meropenem"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,6 +24,12 @@ updated: "2026-12-21"
 - *Enterobacter* 感染（優於第三代）。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 情境 | 途徑 | 劑量 |
 |---|---|---|
 | 標準 | IV | 1–2 g q12h |

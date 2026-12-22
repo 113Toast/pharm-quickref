@@ -4,12 +4,14 @@ aliases: ["Fluoroquinolone", "Respiratory fluoroquinolone", "Avelox"]
 class: "Fluoroquinolone (respiratory)"
 classZh: "氟喹諾酮類"
 routes: ["PO", "IV"]
+doses:
+  - { id: sinusitis, label: "鼻竇炎（替代）", route: "PO", dose: "400 mg QD", ref: "上呼吸道感染講義" }
 source:
   chapter: 46
   chapterTitle: "Sulfonamides, Trimethoprim, & Quinolones"
   pages: "880–884"
 related: ["levofloxacin", "ciprofloxacin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,6 +24,12 @@ updated: "2026-12-21"
 - **尿中濃度低，不適合 UTI**。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 途徑 | 劑量 | 頻次 |
 |---|---|---|
 | PO | 400 mg | QD（表 46–1） |

@@ -4,12 +4,14 @@ aliases: ["Oxazolidinone", "Zyvox", "Tedizolid"]
 class: "Oxazolidinone"
 classZh: "其他蛋白質合成抑制劑"
 routes: ["PO", "IV"]
+doses:
+  - { id: vre-ie, label: "VRE 心內膜炎", route: "PO／IV", dose: "600 mg q12h，≥6 週", ref: "心內膜炎講義" }
 source:
   chapter: 44
   chapterTitle: "Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, Oxazolidinones, & Pleuromutilins"
   pages: "864"
 related: ["vancomycin", "daptomycin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,6 +23,12 @@ updated: "2026-12-21"
 - 仿單外：多重抗藥結核、Nocardia。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 途徑 | 劑量 | 頻次 |
 |---|---|---|
 | PO／IV | 600 mg | BID |

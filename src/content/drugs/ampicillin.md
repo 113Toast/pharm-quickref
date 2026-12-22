@@ -5,12 +5,17 @@ terms: ["ampicillin-sulbactam", "amp/sulbactam"]
 class: "Aminopenicillin (± sulbactam)"
 classZh: "β-lactam：青黴素類"
 routes: ["IV", "PO"]
+doses:
+  - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "2 g q4h", ref: "2004 IDSA" }
+  - { id: ie-efs, label: "E. faecalis 心內膜炎，併 ceftriaxone", route: "IV", dose: "2 g q4h", ref: "心內膜炎講義" }
+  - { id: ie-gent, label: "腸球菌心內膜炎，併 gentamicin", route: "IV", dose: "200 mg/kg/day 分 q4–6h", ref: "心內膜炎講義" }
+  - { id: sulbactam, label: "Ampicillin-sulbactam，亞急性心內膜炎", route: "IV", dose: "3 g q6h", ref: "心內膜炎講義" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "840, 846"
 related: ["amoxicillin", "amoxicillin-clavulanate", "gentamicin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -24,10 +29,15 @@ updated: "2026-12-21"
 - 腸球菌心內膜炎：ampicillin + ceftriaxone 腎毒性較 aminoglycoside 組合低（Ch45 p.872）。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 情境 | 途徑 | 劑量 |
 |---|---|---|
 | 嚴重感染 | IV | 4–12 g/day |
-| Ampicillin/sulbactam | IV | 書中未載，需查仿單 |
 
 - t½ 約 1 小時；腎功能不全需調整（數值需查仿單）。
 

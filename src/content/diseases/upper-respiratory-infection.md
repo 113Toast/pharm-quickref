@@ -2,8 +2,9 @@
 title: "上呼吸道感染與支氣管炎"
 titleEn: "Otitis media, pharyngitis, sinusitis, bronchitis, bronchiolitis"
 system: "感染症"
+singleSource: true
 order: 15
-summary: "大多是病毒，抗生素只給有細菌證據者。急性中耳炎：高劑量 amoxicillin 80–90 mg/kg/day。A 群鏈球菌咽炎：penicillin 或 amoxicillin 10 天（benzathine PCN 單次）。急性細菌性鼻竇炎：amoxicillin-clavulanate，成人 5–7 天。急性支氣管炎與細支氣管炎以支持療法為主。"
+summary: "大多是病毒，抗生素只給有細菌證據者。急性中耳炎：高劑量 amoxicillin {{amoxicillin.aom}}。A 群鏈球菌咽炎：penicillin 或 amoxicillin 10 天（benzathine PCN 單次）。急性細菌性鼻竇炎：amoxicillin-clavulanate，成人 5–7 天。急性支氣管炎與細支氣管炎以支持療法為主。"
 aliases: ["URI", "上呼吸道感染", "中耳炎", "AOM", "咽炎", "Pharyngitis", "GABHS", "鏈球菌咽炎", "鼻竇炎", "Sinusitis", "急性支氣管炎", "Acute bronchitis", "慢性支氣管炎", "AECB", "細支氣管炎", "Bronchiolitis", "RSV"]
 terms: ["中耳炎", "鼻竇炎", "咽炎", "支氣管炎"]
 lecture:
@@ -19,7 +20,7 @@ guidelines:
     year: 2012
 drugs: []
 related: ["pneumonia"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 急性中耳炎（AOM）
@@ -30,10 +31,10 @@ updated: "2026-12-21"
 
 | 情境 | 藥物 | 劑量 |
 |---|---|---|
-| 初次，第一線 | amoxicillin | **80–90 mg/kg/day 分 BID** |
-| 30 天內用過 amoxicillin、合併化膿性結膜炎、amoxicillin 反覆無效 | 高劑量 amoxicillin-clavulanate | amoxicillin 90 + clavulanate 6.4 mg/kg/day 分 BID |
-| 非嚴重 PCN 過敏 | cefuroxime、cefpodoxime | 30、10 mg/kg/day 分 BID |
-| 無法口服或過敏 | ceftriaxone | 50 mg/kg IM/IV × 1–3 天 |
+| 初次，第一線 | amoxicillin | **{{amoxicillin.aom}}** |
+| 30 天內用過 amoxicillin、合併化膿性結膜炎、amoxicillin 反覆無效 | 高劑量 amoxicillin-clavulanate | {{amoxicillin-clavulanate.aom}} |
+| 非嚴重 PCN 過敏 | cefuroxime、cefpodoxime | cefuroxime {{cefuroxime.aom}}；cefpodoxime {{cefpodoxime.aom}} |
+| 無法口服或過敏 | ceftriaxone | {{ceftriaxone.aom}}（IM/IV） |
 | 48–72 小時治療失敗 | amoxicillin-clavulanate 或 ceftriaxone 3 天；再不行 clindamycin ± 二或三代 cephalosporin | — |
 
 〔講義〕
@@ -47,14 +48,14 @@ updated: "2026-12-21"
 
 | 藥物 | 劑量 | 療程 |
 |---|---|---|
-| Penicillin V | 兒童 250 mg BID–TID；成人 250 mg q6h 或 500 mg BID | 10 天 |
-| Benzathine penicillin G IM | <27 kg 60 萬單位；≥27 kg 120 萬單位 | 單次 |
-| Amoxicillin | 50 mg/kg QD（max 1 g）或 25 mg/kg BID（max 500 mg） | 10 天 |
-| PCN 過敏：cephalexin | 20 mg/kg/dose BID（max 500 mg） | 10 天 |
-| PCN 過敏：cefadroxil | 30 mg/kg QD（max 1 g） | 10 天 |
-| PCN 過敏：clindamycin | 7 mg/kg/dose TID（max 300 mg） | 10 天 |
-| PCN 過敏：azithromycin | 12 mg/kg QD × 1 天，再 6 mg/kg × 4 天 | 5 天 |
-| PCN 過敏：clarithromycin | 15 mg/kg/day 分 q12h（max 250 mg q12h） | 10 天 |
+| Penicillin V | {{penicillin-g.gas-v}} | 10 天 |
+| Benzathine penicillin G IM | {{penicillin-g.gas}} | 單次 |
+| Amoxicillin | {{amoxicillin.gas}} | 10 天 |
+| PCN 過敏：cephalexin | {{cephalexin.gas}} | 10 天 |
+| PCN 過敏：cefadroxil | {{cefadroxil.gas}} | 10 天 |
+| PCN 過敏：clindamycin | {{clindamycin.gas}} | 10 天 |
+| PCN 過敏：azithromycin | {{azithromycin.gas}} | 5 天 |
+| PCN 過敏：clarithromycin | {{clarithromycin.gas}} | 10 天 |
 
 〔講義〕
 - 嚴重（立即型）PCN 過敏避免 cephalosporin，改 clindamycin 或 macrolide〔2012 IDSA〕。
@@ -70,10 +71,10 @@ updated: "2026-12-21"
 
 | 情境 | 藥物 |
 |---|---|
-| 第一線 | amoxicillin-clavulanate 500/125 mg TID 或 875/125 mg BID |
-| 高劑量情況* | amoxicillin-clavulanate 2000/125 mg BID |
-| 成人替代或 β-lactam 過敏 | doxycycline 100 mg q12h（兒童避免）；levofloxacin 500 mg QD；moxifloxacin 400 mg QD |
-| 需住院的重症 | ceftriaxone 1–2 g IV q12–24h，或 levofloxacin、moxifloxacin |
+| 第一線 | amoxicillin-clavulanate {{amoxicillin-clavulanate.sinusitis}} |
+| 高劑量情況* | amoxicillin-clavulanate {{amoxicillin-clavulanate.sinusitis-high}} |
+| 成人替代或 β-lactam 過敏 | doxycycline {{doxycycline.sinusitis}}（兒童避免）；levofloxacin {{levofloxacin.sinusitis}}；moxifloxacin {{moxifloxacin.sinusitis}} |
+| 需住院的重症 | ceftriaxone {{ceftriaxone.sinusitis}} IV，或 levofloxacin、moxifloxacin |
 
 〔講義〕
 - \* 高劑量情況：當地 PCN 不敏感肺炎鏈球菌 ≥10%、重症、上托兒所、<2 或 >65 歲、近期住院、1 個月內用過抗生素、免疫低下〔講義〕。

@@ -4,12 +4,15 @@ aliases: ["Cefuroxime axetil", "2nd generation cephalosporin", "第二代頭孢"
 class: "Second-generation cephalosporin"
 classZh: "β-lactam：頭孢菌素"
 routes: ["PO", "IV"]
+doses:
+  - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "1.5 g", ref: "2013 ASHP/IDSA" }
+  - { id: aom, label: "急性中耳炎（兒童）", route: "PO", dose: "30 mg/kg/day 分 BID", ref: "上呼吸道感染講義" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "842–843, 845"
 related: ["cefazolin", "ceftriaxone"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,6 +24,12 @@ updated: "2026-12-21"
 - 雖可通過血腦屏障，但治療腦膜炎**不如 ceftriaxone**。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 劑型 | 途徑 | 成人 | 兒童 | CrCl≈50 | CrCl≈10 |
 |---|---|---|---|---|---|
 | Cefuroxime axetil | PO | 250–500 mg BID | 20–40 mg/kg/day（最多 1 g/day） | 需查證 | 需查證 |

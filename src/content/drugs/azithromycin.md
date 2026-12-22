@@ -4,12 +4,15 @@ aliases: ["Macrolide", "Azalide", "Zithromax"]
 class: "Macrolide (azalide)"
 classZh: "巨環內酯類"
 routes: ["PO", "IV"]
+doses:
+  - { id: chlamydia, label: "披衣菌（孕婦首選；其他人替代）", route: "PO", dose: "1 g 單次", ref: "2021 CDC" }
+  - { id: gas, label: "A 群鏈球菌咽炎，PCN 過敏", route: "PO", dose: "12 mg/kg QD × 1 天，再 6 mg/kg QD × 4 天", ref: "上呼吸道感染講義" }
 source:
   chapter: 44
   chapterTitle: "Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, Oxazolidinones, & Pleuromutilins"
   pages: "861"
 related: ["clarithromycin", "erythromycin", "doxycycline", "ceftriaxone"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,10 +25,15 @@ updated: "2026-12-21"
 - 不能耐受 amoxicillin 者的心內膜炎預防替代之一。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 情境 | 途徑 | 劑量 |
 |---|---|---|
 | 社區型肺炎 | PO | 第 1 天 500 mg，第 2–5 天 250 mg QD |
-| 披衣菌（替代） | PO | 1 g 單次 |
 | IV | IV | 書中未載，需查仿單 |
 
 ## 主要副作用

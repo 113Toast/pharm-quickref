@@ -2,6 +2,7 @@
 title: "病毒性肝炎（B 型與 C 型）"
 titleEn: "Viral hepatitis B and C"
 system: "消化與肝膽"
+singleSource: true
 order: 60
 summary: "B 肝：entecavir、TDF、TAF 為首選；肝硬化不可停藥。HBeAg 陽性轉陰且 DNA 測不到後鞏固 ≥1 年；HBeAg 陰性治療 ≥2 年且 DNA 連 3 次測不到（台灣健保規則）。2025 AASLD/IDSA：最好治到 HBsAg 消失；孕婦 DNA >200,000 IU/mL 第 28 週起 TDF／TAF。C 肝：DAA 治癒率 >95%，無肝硬化初治 GLE/PIB 8 週或 SOF/VEL 12 週；停藥後 12 週測不到（SVR12）即治癒。"
 aliases: ["病毒性肝炎", "Viral hepatitis", "B 肝", "HBV", "Hepatitis B", "C 肝", "HCV", "Hepatitis C", "A 肝", "D 肝", "E 肝", "Entecavir", "Baraclude", "Tenofovir", "TDF", "TAF", "Viread", "Vemlidy", "Peginterferon", "DAA", "Glecaprevir", "Pibrentasvir", "Maviret", "Sofosbuvir", "Velpatasvir", "Epclusa", "SVR12", "HBsAg", "HBeAg", "B 肝再活化"]
@@ -17,7 +18,7 @@ guidelines:
     note: "線上版持續更新"
 drugs: []
 related: ["cirrhosis", "hiv"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 各型比較
@@ -43,7 +44,7 @@ updated: "2026-12-21"
 
 〔講義〕
 
-| | TDF 300 mg | TAF 25 mg |
+| | TDF {{tenofovir.tdf}} | TAF {{tenofovir.taf}} |
 |---|---|---|
 | 腎與骨毒性 | 較高（Fanconi、骨鬆） | 較低 |
 | 孕婦 | 首選，資料最多 | 資料較少 |
@@ -52,7 +53,7 @@ updated: "2026-12-21"
 
 〔講義〕
 - 2025 AASLD/IDSA：entecavir、TDF、TAF 皆為首選；依腎骨風險、懷孕、HIV 合併感染等選擇〔2025 AASLD/IDSA〕。
-- Entecavir 0.5 mg；曾對 lamivudine 抗藥者 1 mg，空腹服用 <span class="verify">需查證仿單</span>。
+- Entecavir {{entecavir.hbv}}；曾對 lamivudine 抗藥者 {{entecavir.hbv-lam}} <span class="verify">需查證仿單</span>。
 - TAF 在孕婦的資料已增加，2025 AASLD/IDSA 孕婦預防用藥寫 TDF 或 TAF〔2025 AASLD/IDSA〕。
 
 ## 誰需要治療
@@ -95,8 +96,8 @@ updated: "2026-12-21"
 **簡化治療**（成人、無肝硬化、未治療過）〔2026 AASLD/IDSA〕：
 | 方案 | 療程 |
 |---|---|
-| **Glecaprevir/pibrentasvir**（300/120 mg，隨餐） | 8 週 |
-| **Sofosbuvir/velpatasvir**（400/100 mg） | 12 週 |
+| **Glecaprevir/pibrentasvir**（{{glecaprevir.hcv}}） | 8 週 |
+| **Sofosbuvir/velpatasvir**（{{sofosbuvir.hcv}}） | 12 週 |
 
 - 不適用：曾治療過、肝硬化（FIB-4 >3.25 推定）、HBsAg 陽性、懷孕、肝癌、肝移植後〔2026 AASLD/IDSA〕。
 - 治療前：FIB-4、CBC、肝功能、eGFR、HCV RNA、HIV、HBsAg〔2026 AASLD/IDSA〕。

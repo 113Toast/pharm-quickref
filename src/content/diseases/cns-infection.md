@@ -2,8 +2,9 @@
 title: "中樞神經感染（腦膜炎、腦膿瘍）"
 titleEn: "CNS infections: meningitis, shunt infection, brain abscess"
 system: "感染症"
+singleSource: true
 order: 30
-summary: "疑似細菌性腦膜炎：不要為了等影像或腰椎穿刺延遲抗生素。2–50 歲 ceftriaxone／cefotaxime + vancomycin；>50 歲、免疫低下或懷孕再加 ampicillin 涵蓋 Listeria。Dexamethasone 0.15 mg/kg q6h × 4 天，在第一劑抗生素前或同時給。療程依菌：腦膜炎雙球菌 7 天、肺炎鏈球菌 10–14 天、Listeria ≥21 天；腦膿瘍 6–8 週。"
+summary: "疑似細菌性腦膜炎：不要為了等影像或腰椎穿刺延遲抗生素。2–50 歲 ceftriaxone／cefotaxime + vancomycin；>50 歲、免疫低下或懷孕再加 ampicillin 涵蓋 Listeria。Dexamethasone {{dexamethasone.meningitis}}，在第一劑抗生素前或同時給。療程依菌：腦膜炎雙球菌 7 天、肺炎鏈球菌 10–14 天、Listeria ≥21 天；腦膿瘍 6–8 週。"
 aliases: ["腦膜炎", "Meningitis", "細菌性腦膜炎", "CNS 感染", "中樞神經感染", "腦膿瘍", "Brain abscess", "VP shunt", "分流感染", "Listeria", "CSF", "腦脊髓液", "Dexamethasone 腦膜炎", "腦炎"]
 terms: ["腦膜炎", "腦膿瘍"]
 lecture:
@@ -21,7 +22,7 @@ guidelines:
     year: 2024
 drugs: []
 related: ["pneumonia", "endocarditis"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 三個原則
@@ -79,13 +80,13 @@ updated: "2026-12-21"
 ## 成人常用劑量（腦膜炎劑量，腎功能正常）
 | 藥物 | 劑量 |
 |---|---|
-| Ceftriaxone | 2 g IV q12h |
-| Cefotaxime | 2 g IV q4–6h |
-| Ampicillin | 2 g IV q4h |
-| Vancomycin | 15–20 mg/kg IV q8–12h，依 AUC 或谷濃度調整 |
-| Cefepime | 2 g IV q8h |
-| Meropenem | 2 g IV q8h |
-| Penicillin G | 400 萬單位 IV q4h |
+| Ceftriaxone | {{ceftriaxone.meningitis}} IV |
+| Cefotaxime | {{cefotaxime.meningitis}} IV |
+| Ampicillin | {{ampicillin.meningitis}} IV |
+| Vancomycin | {{vancomycin.meningitis}} IV |
+| Cefepime | {{cefepime.meningitis}} IV |
+| Meropenem | {{meropenem.meningitis}} IV |
+| Penicillin G | {{penicillin-g.meningitis}} IV |
 
 〔2004 IDSA〕 <span class="verify">講義未列劑量，依指引補上，需查證院內與仿單</span>
 
@@ -106,7 +107,7 @@ updated: "2026-12-21"
 - 病原菌不明、臨床已恢復：WHO 2025 可在 7 天停〔講義〕。
 
 ## Dexamethasone
-- **0.15 mg/kg（成人常用 10 mg）IV q6h × 4 天**〔講義〕。
+- **Dexamethasone {{dexamethasone.meningitis}} IV**〔講義〕。
 - **第一劑抗生素前或同時給**，但不可因此延遲抗生素〔講義〕。
 - 已先給抗生素：仍盡快補給（NICE：12 小時內）〔講義〕。
 - 確認菌種後：肺炎鏈球菌或 Hib 完成療程；其他菌通常停用〔講義〕。

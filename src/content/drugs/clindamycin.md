@@ -4,12 +4,15 @@ aliases: ["Lincosamide", "Dalacin"]
 class: "Lincosamide"
 classZh: "其他蛋白質合成抑制劑"
 routes: ["PO", "IV"]
+doses:
+  - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "900 mg", ref: "2013 ASHP/IDSA" }
+  - { id: gas, label: "A 群鏈球菌咽炎，PCN 過敏", route: "PO", dose: "7 mg/kg TID（每劑最多 300 mg）", ref: "上呼吸道感染講義" }
 source:
   chapter: 44
   chapterTitle: "Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, Oxazolidinones, & Pleuromutilins"
   pages: "860, 862"
 related: ["erythromycin", "linezolid"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -23,6 +26,12 @@ updated: "2026-12-21"
 - 厭氧菌感染；穿刺傷（可併用 aminoglycoside 或頭孢）。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 途徑 | 成人 | 兒童 |
 |---|---|---|
 | PO | 0.15–0.3 g q8h | 10–20 mg/kg/day |

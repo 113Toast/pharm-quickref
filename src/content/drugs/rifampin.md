@@ -6,6 +6,7 @@ classZh: "抗結核藥"
 routes: ["PO", "IV"]
 terms: ["rifampicin"]
 doses:
+  - { id: ie, label: "人工瓣膜葡萄球菌心內膜炎", route: "PO／IV", dose: "900 mg/day（通常分 3 次）", ref: "心內膜炎講義" }
   - { id: tb, label: "活動性結核（併其他藥）", route: "PO", dose: "600 mg QD（10 mg/kg/day）；部分療程每週 2 次", ref: "Katzung Ch47 p.889" }
   - { id: ltbi, label: "潛伏結核（單用，優先）", route: "PO", dose: "600 mg QD × 4 個月", ref: "Katzung Ch47 p.889" }
   - { id: meningococcal, label: "腦膜炎雙球菌帶菌清除", route: "PO", dose: "600 mg BID × 2 天", ref: "Katzung Ch47 p.889" }

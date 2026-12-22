@@ -5,12 +5,14 @@ class: "Aminoglycoside"
 classZh: "胺基醣苷類"
 routes: ["IV", "IM", "吸入", "眼用"]
 highAlert: true
+doses:
+  - { id: daily, label: "每日一次給藥、綠膿桿菌心內膜炎", route: "IV", dose: "5–7 mg/kg q24h", note: "CrCl >60；心內膜炎 peak 15–20、trough <2", ref: "Katzung Ch45、心內膜炎講義" }
 source:
   chapter: 45
   chapterTitle: "Aminoglycosides & Spectinomycin"
   pages: "870–871, 873"
 related: ["gentamicin", "amikacin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,9 +24,14 @@ updated: "2026-12-21"
 - 眼用 0.3% 藥膏、眼藥水：表淺眼部感染。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 情境 | 途徑 | 劑量 |
 |---|---|---|
-| 每日一次（CrCl > 60） | IV/IM | 5–7 mg/kg q24h |
 | 傳統 | IV/IM | 5–7 mg/kg/day 分 q8h |
 | 囊性纖維化 | 吸入 | 300 mg BID，用 28 天停 28 天循環 |
 

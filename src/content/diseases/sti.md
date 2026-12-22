@@ -2,8 +2,9 @@
 title: "性傳染病"
 titleEn: "Sexually transmitted infections"
 system: "感染症"
+singleSource: true
 order: 45
-summary: "淋病：ceftriaxone 500 mg IM 單次（FQ 已不用）；未排除披衣菌就加 doxycycline 100 mg BID × 7 天。早期梅毒：benzathine penicillin G 240 萬單位 IM 單次；晚期或不明：每週 1 次 × 3 週；神經梅毒：水性 penicillin G IV 10–14 天。孕婦梅毒過敏只能減敏後用 penicillin。孕婦避免 tetracycline、FQ、高劑量口服 fluconazole。"
+summary: "淋病：ceftriaxone IM {{ceftriaxone.gonorrhea}}（FQ 已不用）；未排除披衣菌就加 doxycycline {{doxycycline.chlamydia}}。早期梅毒：benzathine penicillin G IM {{penicillin-g.syphilis}}；晚期或不明：{{penicillin-g.syphilis-late}}；神經梅毒：水性 penicillin G IV 10–14 天。孕婦梅毒過敏只能減敏後用 penicillin。孕婦避免 tetracycline、FQ、高劑量口服 fluconazole。"
 aliases: ["STD", "STI", "性病", "淋病", "Gonorrhea", "披衣菌", "Chlamydia", "梅毒", "Syphilis", "Benzathine penicillin", "PID", "骨盆腔發炎", "皰疹", "HSV", "陰道炎", "BV", "細菌性陰道炎", "念珠菌", "滴蟲", "Trichomonas", "HPV", "Doxy-PEP", "Jarisch-Herxheimer"]
 terms: ["性傳染病", "淋病", "梅毒", "披衣菌", "骨盆腔發炎"]
 lecture:
@@ -16,7 +17,7 @@ guidelines:
     year: 2024
 drugs: []
 related: ["hiv"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 以症候群思考
@@ -34,15 +35,15 @@ updated: "2026-12-21"
 | 潛伏期 | 1–7 天 | 2–3 週 |
 | 男性分泌物 | 大量化膿 | 少量黏液 |
 | 無症狀 | 女性很高 | 男女都高 |
-| 首選 | **ceftriaxone 500 mg IM 單次** | **doxycycline 100 mg BID × 7 天**；或 azithromycin 1 g 單次 |
+| 首選 | **ceftriaxone IM {{ceftriaxone.gonorrhea}}** | **doxycycline {{doxycycline.chlamydia}}**；或 azithromycin {{azithromycin.chlamydia}} |
 
 〔講義〕
 - CDC 2021 把 doxycycline 列為披衣菌首選，azithromycin 為替代〔2021 CDC〕。
-- 體重 ≥150 kg：ceftriaxone 改 1 g〔2021 CDC〕。
+- 體重 ≥150 kg：ceftriaxone 要加量，見藥物頁〔2021 CDC〕。
 - **FQ 因抗藥已不用於淋病**；cefixime 敏感性下降〔講義〕。
 - 未排除披衣菌時同時給 doxycycline 7 天；azithromycin 已不再是首選併用藥〔講義〕。
 - 咽部淋病只有 ceftriaxone；**7–14 天後要複檢**〔講義〕。
-- 嚴重 β-lactam 過敏：gentamicin IM 單次 + azithromycin〔講義〕。
+- 嚴重 β-lactam 過敏：gentamicin IM {{gentamicin.gonorrhea}}〔講義〕。
 - 反覆或持續：考慮 Mycoplasma genitalium 或滴蟲〔講義〕。
 - 新口服淋病藥（gepotidacin、zoliflodacin）已在美國核准 <span class="verify">需查證核准情形與台灣可近性</span>。
 
@@ -52,11 +53,11 @@ updated: "2026-12-21"
 
 | 場所 | 處方 |
 |---|---|
-| 門診（輕中度） | ceftriaxone 500 mg IM 單次 + doxycycline 100 mg BID × 14 天 + **metronidazole 500 mg BID × 14 天** |
-| 住院（中重度） | cefotetan 2 g IV q12h 或 cefoxitin 2 g IV q6h + doxycycline 100 mg q12h；出院後 doxycycline 完成 14 天 |
+| 門診（輕中度） | ceftriaxone IM {{ceftriaxone.gonorrhea}} + doxycycline {{doxycycline.pid}} + **metronidazole {{metronidazole.pid}}** |
+| 住院（中重度） | 首選 ceftriaxone IV {{ceftriaxone.pid}} + doxycycline {{doxycycline.pid}} + metronidazole {{metronidazole.pid}}；或 cefotetan IV {{cefotetan.pid}} 或 cefoxitin IV {{cefoxitin.pid}}，加 doxycycline |
 
 〔講義〕
-- CDC 2021 起門診方案已常規包含 metronidazole〔2021 CDC〕。
+- CDC 2021 起門診方案已常規包含 metronidazole；住院方案的 ceftriaxone 組合也依此補上〔2021 CDC〕。
 
 ## 梅毒
 | 分期 | 表現 |
@@ -73,9 +74,9 @@ updated: "2026-12-21"
 
 | 類型 | 治療 |
 |---|---|
-| 早期（一期、二期、早期潛伏） | **benzathine penicillin G 240 萬單位 IM 單次** |
-| 晚期潛伏、三期、時間不明 | 240 萬單位 IM **每週 1 次 × 3 週** |
-| 神經梅毒 | **水性結晶 penicillin G 1800–2400 萬單位/day IV**，10–14 天 |
+| 早期（一期、二期、早期潛伏） | **benzathine penicillin G IM {{penicillin-g.syphilis}}** |
+| 晚期潛伏、三期、時間不明 | benzathine penicillin G IM {{penicillin-g.syphilis-late}} |
+| 神經梅毒 | **水性結晶 penicillin G IV** {{penicillin-g.neurosyphilis}} |
 
 〔講義〕
 - **不能用 benzathine 治神經梅毒**（CSF 濃度不足）<span class="verify">講義未明寫，需查證</span>。
@@ -91,9 +92,9 @@ updated: "2026-12-21"
 ## 生殖器皰疹
 | 情境 | 處方 |
 |---|---|
-| 初次發作（7–10 天） | acyclovir 400 mg TID、valacyclovir 1 g BID 或 famciclovir 250 mg TID |
-| 復發（症狀 24 小時內開始） | valacyclovir 500 mg BID × 3 天或 1 g QD × 5 天 |
-| 每日抑制（每年 ≥6 次） | valacyclovir 500 mg QD 或 acyclovir 400 mg BID；復發減少 70–80% |
+| 初次發作（7–10 天） | acyclovir {{acyclovir.hsv-first}}、valacyclovir {{valacyclovir.hsv-first}} 或 famciclovir {{famciclovir.hsv-first}} |
+| 復發（症狀 24 小時內開始） | valacyclovir {{valacyclovir.hsv-rec}} |
+| 每日抑制（每年 ≥6 次） | valacyclovir {{valacyclovir.hsv-supp}} 或 acyclovir {{acyclovir.hsv-supp}}；復發減少 70–80% |
 
 〔講義〕
 
@@ -104,11 +105,12 @@ updated: "2026-12-21"
 | 氣味 | 無 | 惡臭 | 魚腥味 |
 | pH | 4.0–4.5 | 5.0–6.0 | >4.5 |
 | 顯微鏡 | 假菌絲 | 活動鞭毛蟲 | clue cells |
-| 治療 | 局部 azole 1–7 天或 fluconazole 150 mg 單次 | metronidazole 或 tinidazole；**伴侶同治** | metronidazole 500 mg BID × 7 天或陰道凝膠；伴侶不需治療 |
+| 治療 | 局部 azole 1–7 天或 fluconazole {{fluconazole.vvc}} | metronidazole 或 tinidazole；**伴侶同治** | metronidazole {{metronidazole.bv}}或陰道凝膠；伴侶不需治療 |
 
 〔講義〕
-- **滴蟲**：講義寫 metronidazole 或 tinidazole 2 g 單次〔講義〕。
-  - CDC 2021 改為**女性 metronidazole 500 mg BID × 7 天**；男性 2 g 單次〔2021 CDC〕。
+- **滴蟲**〔2021 CDC〕：
+  - 女性 metronidazole {{metronidazole.bv}}；男性 metronidazole {{metronidazole.trich-m}}。
+  - 替代：tinidazole {{tinidazole.trich}}。講義寫男女都可單次治療〔講義〕，現依 CDC。
   - 女性治療後 3 個月複檢〔講義〕。
 - **複雜型念珠菌**（每年 >4 次、糖尿病控制差、懷孕）：局部 7 天；反覆者 fluconazole 維持 6 個月〔講義〕。
 - **孕婦禁用高劑量口服 fluconazole**，只用局部〔講義〕。
@@ -118,7 +120,7 @@ updated: "2026-12-21"
 - **FQ**：避免〔講義〕。
 - **Erythromycin estolate**：孕婦肝毒性〔講義〕。
 - 孕婦披衣菌〔講義〕：
-  - 用 azithromycin 1 g 單次或 amoxicillin 500 mg TID × 7 天。
+  - 用 azithromycin {{azithromycin.chlamydia}} 或 amoxicillin {{amoxicillin.chlamydia}}。
   - **療程結束 3 週後一定要 NAAT 複檢**（太早會因死菌偽陽性）。
 
 ## 預防
@@ -127,6 +129,6 @@ updated: "2026-12-21"
 - 殺精劑與陰道灌洗都無效甚至有害〔講義〕。
 - **Doxy-PEP**〔2024 CDC〕：
   - 對象：過去 12 個月曾有細菌性性病的 MSM 與跨性別女性。
-  - 用法：無套性行為後 72 小時內吞 doxycycline 200 mg 一次。
+  - 用法：無套性行為後服 doxycycline {{doxycycline.pep}}。
   - 可減少梅毒、披衣菌與淋病。
   - 台灣適用性 <span class="verify">需查證</span>。

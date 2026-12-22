@@ -4,12 +4,21 @@ aliases: ["Benzylpenicillin", "Benzathine penicillin G", "Procaine penicillin G"
 class: "Natural penicillin (β-lactam)"
 classZh: "β-lactam：青黴素類"
 routes: ["IV", "IM", "PO"]
+doses:
+  - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "400 萬單位 q4h", ref: "2004 IDSA" }
+  - { id: ie, label: "鏈球菌心內膜炎", route: "IV", dose: "1200–1800 萬單位/day，分 4–6 次或連續輸注", ref: "心內膜炎講義" }
+  - { id: ie-r, label: "相對抗藥鏈球菌心內膜炎", route: "IV", dose: "2400 萬單位/day", ref: "心內膜炎講義" }
+  - { id: neurosyphilis, label: "神經梅毒", route: "IV", dose: "1800–2400 萬單位/day（300–400 萬單位 q4h 或連續輸注）× 10–14 天", ref: "2021 CDC" }
+  - { id: syphilis, label: "早期梅毒（benzathine）", route: "IM", dose: "240 萬單位單次", ref: "2021 CDC" }
+  - { id: syphilis-late, label: "晚期潛伏、時間不明（benzathine）", route: "IM", dose: "240 萬單位，每週 1 次 × 3 週", ref: "2021 CDC" }
+  - { id: gas, label: "A 群鏈球菌咽炎（benzathine）", route: "IM", dose: "≥27 kg 120 萬單位；<27 kg 60 萬單位，單次", ref: "上呼吸道感染講義" }
+  - { id: gas-v, label: "A 群鏈球菌咽炎（penicillin V）", route: "PO", dose: "成人 250 mg q6h 或 500 mg BID；兒童 250 mg BID–TID", ref: "上呼吸道感染講義" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "836–840"
 related: ["amoxicillin", "oxacillin", "ceftriaxone"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,13 +30,18 @@ updated: "2026-12-21"
 - Penicillin V（口服）只用於輕微感染（吸收差、需 QID、抗菌譜窄），多以 amoxicillin 取代。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 劑型 | 途徑 | 劑量 | 用途 |
 |---|---|---|---|
 | Penicillin G | IV | 4–24 百萬單位/day，分 4–6 次（或連續輸注） | 依菌種、部位、嚴重度 |
 | Penicillin G | IV | 1–4 百萬單位 q4–6h | 成人一般劑量（表 43–1） |
 | Penicillin V | PO | 0.25–0.5 g QID | 輕微感染 |
-| Benzathine penicillin G | IM | 1.2 百萬單位單次 | A 群鏈球菌咽炎；每 3–4 週一次可預防再感染 |
-| Benzathine penicillin G | IM | 2.4 百萬單位，每週一次 × 1–3 週 | 梅毒 |
+| Benzathine penicillin G | IM | 1.2 百萬單位，每 3–4 週一次 | 預防 A 群鏈球菌再感染 |
 
 - **腎功能調整**（表 43–1）：CrCl ≈ 50 → 50–75%；CrCl ≈ 10 → 25%。
 - t½ 約 30 分鐘（腎衰竭可達 10 小時）；約 90% 經腎小管分泌排除。

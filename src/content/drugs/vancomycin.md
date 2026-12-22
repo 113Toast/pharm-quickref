@@ -5,12 +5,17 @@ class: "Glycopeptide"
 classZh: "醣肽類／脂肽類（抗 MRSA）"
 routes: ["IV", "PO"]
 highAlert: true
+doses:
+  - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "15–20 mg/kg q8–12h，依 AUC 或谷濃度調整", ref: "2004 IDSA" }
+  - { id: auc, label: "嚴重 MRSA 感染，依 AUC 調整", route: "IV", start: "負荷 20–35 mg/kg，上限 3 g", dose: "15–20 mg/kg q8–12h（實際體重）", note: "AUC₂₄ 400–600；每劑輸注 ≥1 小時", ref: "2020 ASHP/IDSA（心內膜炎講義）" }
+  - { id: ie, label: "心內膜炎起始（β-lactam 過敏等）", route: "IV", dose: "30 mg/kg/day 分 2 次", ref: "心內膜炎講義" }
+  - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "15 mg/kg", ref: "2013 ASHP/IDSA" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "847–849"
 related: ["teicoplanin", "daptomycin", "linezolid", "piperacillin-tazobactam", "gentamicin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -26,6 +31,12 @@ updated: "2026-12-21"
 - MSSA 嚴重感染時療效**不如抗葡萄球菌 penicillin**。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 情境 | 途徑 | 劑量 |
 |---|---|---|
 | 傳統成人 | IV | 1 g q12h（約 30 mg/kg/day），嚴重感染常不足 |

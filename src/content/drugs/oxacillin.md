@@ -4,12 +4,14 @@ aliases: ["Nafcillin", "Dicloxacillin", "Cloxacillin", "Antistaphylococcal penic
 class: "Penicillinase-resistant penicillin"
 classZh: "β-lactam：青黴素類"
 routes: ["IV", "IM"]
+doses:
+  - { id: ie, label: "MSSA 心內膜炎", route: "IV", dose: "12 g/day 分 4–6 次", ref: "心內膜炎講義" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "838–840"
 related: ["cefazolin", "vancomycin", "penicillin-g"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,6 +22,12 @@ updated: "2026-12-21"
 - 對 Listeria、腸球菌、**MRSA** 無效。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 藥物 | 途徑 | 成人劑量 |
 |---|---|---|
 | Oxacillin／Nafcillin | IV | 1–2 g q4–6h（8–12 g/day） |

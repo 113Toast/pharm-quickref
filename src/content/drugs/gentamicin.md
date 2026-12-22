@@ -5,12 +5,17 @@ class: "Aminoglycoside"
 classZh: "胺基醣苷類"
 routes: ["IV", "IM", "外用", "眼用"]
 highAlert: true
+doses:
+  - { id: ie, label: "心內膜炎合併治療", route: "IV", dose: "3 mg/kg QD", note: "AHA 用 1 mg/kg q8h，peak 3–5、trough <1", ref: "2023 ESC（心內膜炎講義）" }
+  - { id: daily, label: "每日一次給藥", route: "IV", dose: "5–7 mg/kg q24h", note: "CrCl >60", ref: "Katzung Ch45" }
+  - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "5 mg/kg", ref: "2013 ASHP/IDSA" }
+  - { id: gonorrhea, label: "淋病，cephalosporin 過敏", route: "IM", dose: "240 mg 單次，併 azithromycin 2 g PO", ref: "2021 CDC" }
 source:
   chapter: 45
   chapterTitle: "Aminoglycosides & Spectinomycin"
   pages: "868–873"
 related: ["tobramycin", "amikacin", "vancomycin", "ampicillin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -24,9 +29,14 @@ updated: "2026-12-21"
 - 肺炎不可單用（肺組織穿透差）。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 方式 | 條件 | 劑量 |
 |---|---|---|
-| 每日一次（延長間隔） | **CrCl > 60** | **5–7 mg/kg q24h** |
 | 傳統 | CrCl < 60、腸球菌或人工瓣膜葡萄球菌心內膜炎 | 5–7 mg/kg/day 分 3 次，依濃度調整 |
 
 - IV 輸注 30–60 分鐘；t½ 2–3 小時（腎衰竭 24–48 小時）；血液透析僅移除 40–60%。

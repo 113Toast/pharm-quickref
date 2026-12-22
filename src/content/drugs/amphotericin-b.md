@@ -7,6 +7,7 @@ routes: ["IV", "鞘內", "局部"]
 terms: ["amphotericin"]
 highAlert: true
 doses:
+  - { id: ie, label: "念珠菌心內膜炎（脂質劑型）", route: "IV", dose: "3–5 mg/kg/day", ref: "心內膜炎講義" }
   - { id: conventional, label: "傳統劑型（全身性黴菌感染）", route: "IV（緩慢輸注）", dose: "0.5–1 mg/kg/day", ref: "Katzung Ch48 p.899–900" }
   - { id: liposomal, label: "微脂體劑型（AmBisome）", route: "IV", dose: "3–5 mg/kg/day", ref: "Katzung Ch48 p.899" }
   - { id: lipid-complex, label: "脂質複合劑型（Abelcet）", route: "IV", dose: "5 mg/kg/day", ref: "Katzung Ch48 p.899" }
@@ -19,7 +20,7 @@ updated: "2026-12-22"
 ---
 
 ## 機轉
-- 結合黴菌細胞膜的**麥角固醇（ergosterol）**形成孔洞 → 離子與大分子外漏 → 殺黴菌。也會少量結合人類細胞膜的膽固醇 → 毒性。
+- 結合黴菌細胞膜的**麥角固醇**（ergosterol）形成孔洞 → 離子與大分子外漏 → 殺黴菌。也會少量結合人類細胞膜的膽固醇 → 毒性。
 
 ## 適應症
 - **抗菌譜最廣**：念珠菌、隱球菌、地方性黴菌（組織漿菌、芽生菌、球孢子菌）、麴菌、**白黴菌（mucormycosis）**。

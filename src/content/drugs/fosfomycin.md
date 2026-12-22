@@ -4,12 +4,14 @@ aliases: ["Fosfomycin trometamol", "Monurol"]
 class: "Phosphonic acid (cell wall synthesis inhibitor)"
 classZh: "其他抗菌藥"
 routes: ["PO", "IV"]
+doses:
+  - { id: cystitis, label: "單純性膀胱炎", route: "PO", dose: "3 g 單次", ref: "泌尿道感染講義" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "850–851"
 related: ["trimethoprim-sulfamethoxazole"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,9 +24,9 @@ updated: "2026-12-21"
 - **不建議用於腎盂腎炎**（資料不足）。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 單純性膀胱炎（女性） | PO | 3 g 單次 |
+依適應症：
+
+{{doses}}
 
 - 口服生體可用率約 40%，t½ 約 4 小時，腎排除，尿中濃度高。
 - 美國只核准口服；IV 劑型（其他國家）劑量需查仿單。

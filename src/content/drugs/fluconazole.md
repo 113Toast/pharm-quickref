@@ -5,6 +5,8 @@ class: "Triazole antifungal"
 classZh: "抗黴菌藥"
 routes: ["PO", "IV"]
 doses:
+  - { id: ie-step, label: "念珠菌心內膜炎術後降階", route: "PO", dose: "400–800 mg/day", ref: "心內膜炎講義" }
+  - { id: vvc, label: "陰道念珠菌", route: "PO", dose: "150 mg 單次", note: "孕婦避免口服", ref: "性病講義" }
   - { id: std, label: "一般範圍", route: "PO 或 IV", dose: "100–800 mg/day", ref: "Katzung Ch48 p.903" }
   - { id: rvvc, label: "復發性陰道念珠菌（併 oteseconazole 療程）", route: "PO", dose: "150 mg 第 1、4、7 天", ref: "Katzung Ch48 p.905" }
 source:

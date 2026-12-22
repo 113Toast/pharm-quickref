@@ -5,12 +5,14 @@ class: "Aminoglycoside"
 classZh: "胺基醣苷類"
 routes: ["IV", "IM"]
 highAlert: true
+doses:
+  - { id: daily, label: "每日一次給藥", route: "IV", dose: "15 mg/kg q24h", note: "CrCl >60", ref: "Katzung Ch45" }
 source:
   chapter: 45
   chapterTitle: "Aminoglycosides & Spectinomycin"
   pages: "871, 873"
 related: ["gentamicin", "tobramycin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,9 +24,14 @@ updated: "2026-12-21"
 - **多重抗藥結核**（必須併用其他有效藥）。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 情境 | 途徑 | 劑量 |
 |---|---|---|
-| 每日一次（CrCl > 60） | IV/IM | **15 mg/kg q24h** |
 | 傳統 | IM/IV | 15 mg/kg/day 分 q12h |
 | 結核 | IV/IM | 10–15 mg/kg，QD 或每週 2–3 次 |
 
