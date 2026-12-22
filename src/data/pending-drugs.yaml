@@ -61,11 +61,9 @@ alteplase:
     - { id: stroke, label: "急性缺血性中風", route: "IV", dose: "0.9 mg/kg（最多 90 mg）：10% 推注 1 分鐘，其餘輸注 60 分鐘", ref: "2026 AHA/ASA、腦中風講義" }
 alvimopan:
 amitriptyline:
-amphotericin B: { terms: ["amphotericin"] }
 aprepitant:
 atazanavir:
 atovaquone:
-bedaquiline:
 bictegravir:
 bisacodyl:
 bismuth subsalicylate: { terms: ["bismuth"] }
@@ -93,7 +91,6 @@ colistin:
 conivaptan:
 cycloserine:
 cyclosporine:
-dapsone:
 darunavir:
 delamanid:
 denosumab:
@@ -122,14 +119,12 @@ eravacycline:
 ertugliflozin:
 esomeprazole:
 etelcalcetide:
-ethambutol:
 etrasimod:
 evinacumab:
 evocalcet:
 famciclovir:
 famotidine:
 febuxostat:
-fluconazole:
 fluoxetine:
 fluvastatin:
   doses:
@@ -153,9 +148,6 @@ ibuprofen:
 icosapent ethyl: { terms: ["icosapent"] }
 infliximab:
 insulin:
-isoniazid:
-itraconazole:
-ketoconazole:
 lactulose:
 lamivudine:
 lansoprazole:
@@ -220,21 +212,15 @@ plecanatide:
 polymyxin B: { terms: ["polymyxin"] }
 prednisone:
 pregabalin:
-pretomanid:
 probenecid:
 prochlorperazine:
 promethazine:
 prucalopride:
 psyllium:
-pyrazinamide:
-pyridoxine:
 quinidine:
 rabeprazole:
 ramosetron:
 ranitidine:
-rifabutin:
-rifampin: { terms: ["rifampicin"] }
-rifapentine:
 rifaximin:
 rilpivirine:
 risankizumab:
@@ -277,7 +263,6 @@ vedolizumab:
 velpatasvir:
 vernakalant:
 vonoprazan:
-voriconazole:
 voxilaprevir:
 zoledronic acid:
 zoliflodacin:
