@@ -5,7 +5,8 @@ class: "Anti-IL-5 monoclonal antibody"
 classZh: "氣喘生物製劑"
 routes: ["SC", "IV"]
 doses:
-  - { id: book1, label: "Mepolizumab", route: "SC", dose: "每 4 週", ref: "Katzung Ch20 p.374–375, 378", verify: "劑量需查仿單" }
+  - { id: asthma, label: "嚴重嗜酸性球氣喘（≥12 歲）", route: "SC", dose: "100 mg 每 4 週", ref: "GINA 2026" }
+  - { id: copd, label: "COPD，嗜酸性球型", route: "SC", dose: "100 mg 每 4 週", ref: "FDA 仿單" }
   - { id: book2, label: "Reslizumab", route: "IV", dose: "依體重，每 4 週", ref: "Katzung Ch20 p.374–375, 378" }
 source:
   chapter: 20

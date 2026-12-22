@@ -4,6 +4,8 @@ aliases: ["PDE4 inhibitor", "Daxas", "Daliresp"]
 class: "Selective PDE4 inhibitor"
 classZh: "氣喘／COPD 用藥"
 routes: ["PO"]
+doses:
+  - { id: copd, label: "COPD，預防急性惡化", route: "PO", start: "250 mcg QD × 4 週（減少停藥，非治療劑量）", dose: "500 mcg QD", ref: "FDA 仿單" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
@@ -19,16 +21,19 @@ updated: "2026-12-22"
 - **COPD**：改善肺功能、減少急性惡化頻率。
 
 ## 給藥途徑與劑量
-- PO。劑量：書中未載，需查仿單。
+{{doses}}
+
 
 ## 主要副作用
-- 噁心、頭痛、腹瀉（PDE4 抑制劑類常見）。<span class="verify">體重下降、精神症狀需查仿單</span>
+- 噁心、頭痛、腹瀉（PDE4 抑制劑類常見）。體重下降（7.5%）、失眠、焦慮、憂鬱，罕見自殺意念〔FDA 仿單〕。
 
 ## 禁忌與注意
-- 不是支氣管擴張劑，不能緩解急性症狀。<span class="verify">需查仿單</span>
+- 不是支氣管擴張劑，不能緩解急性症狀。
+- **中重度肝功能不全（Child-Pugh B、C）禁用**；有憂鬱或自殺意念史者小心〔FDA 仿單〕。
 
 ## 重要交互作用
-- 書中未載，需查仿單。
+- 強效 CYP 誘導劑（rifampin、phenobarbital、carbamazepine、phenytoin）：不建議併用〔FDA 仿單〕。
+- CYP3A4 或 1A2 抑制劑（erythromycin、ketoconazole、fluvoxamine、cimetidine）：血中濃度上升〔FDA 仿單〕。
 
 ## 監測
 - 腸胃症狀、體重。<span class="verify">需查證</span>

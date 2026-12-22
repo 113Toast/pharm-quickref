@@ -10,6 +10,10 @@ doses:
   - { id: vte-ckd, label: "VTE 治療，CrCl <30", route: "SC", dose: "1 mg/kg QD", ref: "FDA 仿單" }
   - { id: prophylaxis, label: "VTE 預防", route: "SC", dose: "40 mg QD 或 30 mg q12h", note: "內科與腹部手術 40 mg QD；膝置換 30 mg q12h；髖置換兩者皆可", ref: "FDA 仿單" }
   - { id: prophylaxis-ckd, label: "VTE 預防，CrCl <30", route: "SC", dose: "30 mg QD", ref: "FDA 仿單" }
+  - { id: acs, label: "急性冠心症（NSTE-ACS）", route: "SC", dose: "1 mg/kg q12h", ref: "2025 ACC/AHA ACS" }
+  - { id: acs-ckd, label: "急性冠心症，CrCl <30", route: "SC", dose: "1 mg/kg QD", ref: "2025 ACC/AHA ACS" }
+  - { id: acs-lysis, label: "STEMI 打血栓溶解劑，<75 歲", route: "IV → SC", start: "30 mg IV 推注", dose: "1 mg/kg SC q12h（前 2 劑每劑最多 100 mg）", ref: "2025 ACC/AHA ACS" }
+  - { id: acs-lysis-old, label: "STEMI 打血栓溶解劑，≥75 歲", route: "SC", dose: "0.75 mg/kg q12h（前 2 劑每劑最多 75 mg）", note: "不給 IV 推注", ref: "2025 ACC/AHA ACS" }
 source:
   chapter: 34
   chapterTitle: "Drugs Used in Disorders of Coagulation"

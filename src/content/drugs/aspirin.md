@@ -9,8 +9,8 @@ doses:
   - { id: stroke-acute, label: "急性缺血性中風單用", route: "PO", dose: "160–325 mg/day", ref: "腦中風講義" }
   - { id: stroke-prev, label: "非心因性中風次級預防", route: "PO", dose: "50–325 mg QD", ref: "腦中風講義" }
   - { id: primary, label: "初級預防（符合條件者）", route: "PO", dose: "75–100 mg/day", ref: "Katzung Ch34 p.651–652" }
-  - { id: acs, label: "合併 clopidogrel（NSTEMI 等）", route: "PO", dose: "75–325 mg/day", ref: "Katzung Ch34 p.651–652" }
   - { id: cad, label: "合併 rivaroxaban（CAD／PAD）", route: "PO", dose: "70–100 mg/day", ref: "Katzung Ch34 p.651–652" }
+  - { id: acs, label: "急性冠心症", route: "PO", start: "負荷 162–325 mg 嚼服", dose: "75–100 mg QD（非腸溶）", note: "併 ticagrelor 時每日不超過 100 mg", ref: "2025 ACC/AHA ACS" }
 source:
   chapter: 34
   chapterTitle: "Drugs Used in Disorders of Coagulation"
@@ -46,3 +46,6 @@ updated: "2026-12-22"
 
 ## 藥師重點
 - 初級預防不是人人適用，看到「預防性 aspirin」要確認適應症與出血風險。
+
+## 與課本差異
+- **急性冠心症合併 P2Y12 抑制劑的維持量**：課本寫 75–325 mg/day，2025 ACC/AHA 為 75–100 mg/day〔Katzung Ch34 p.651–652〕。

@@ -4,15 +4,15 @@ titleEn: "Drug therapy of angina pectoris"
 system: "心血管"
 order: 25
 summary: "急性發作用 SL nitroglycerin；穩定型心絞痛維持用 β-blocker（首選）、CCB 或長效 nitrate；變異型用 nitrate + CCB，不用 β-blocker。"
-aliases: ["Angina", "穩定型心絞痛", "變異型心絞痛", "Variant angina", "急性冠心症", "ACS", "Unstable angina"]
-terms: ["心絞痛", "變異型心絞痛", "急性冠心症"]
+aliases: ["Angina", "穩定型心絞痛", "變異型心絞痛", "Variant angina"]
+terms: ["心絞痛", "變異型心絞痛"]
 textbook:
   - chapter: 12
     chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
     pages: "206–215"
 drugs: ["nitroglycerin", "isosorbide-dinitrate", "isosorbide-mononitrate", "amlodipine", "nifedipine", "diltiazem", "verapamil", "ranolazine", "ivabradine", "aspirin", "clopidogrel"]
-related: ["hypertension", "heart-failure"]
-updated: "2026-12-21"
+related: ["acs", "hypertension", "heart-failure"]
+updated: "2026-12-22"
 ---
 
 ## 勞動型（穩定型）心絞痛
@@ -35,11 +35,9 @@ updated: "2026-12-21"
 - **Nitrate 與 CCB 有效，β-blocker 無效**。合併使用約 70% 完全不再發作、20% 明顯減少。各 CCB 效果相當。
 
 ## 不穩定型心絞痛／急性冠心症
-- 主要是血小板豐富的非阻塞性血栓 → **aspirin + clopidogrel**。
-- 加 IV heparin 或 SC LMWH 的證據不一致；做支架時可加 GP IIb/IIIa 抑制劑。
-- 也考慮 nitroglycerin 與 β-blocker；頑固者加 CCB。
-- 開始降血脂與 ACEI。
-- **速放短效 CCB 在不穩定型心絞痛禁用**。非 Q 波心肌梗塞後 diltiazem 可減少梗塞後心絞痛。
+- 處置、抗血小板與抗凝血藥劑量、健保條件見〈急性冠心症〉。
+- **速放短效 CCB 在不穩定型心絞痛禁用**。
+- β-blocker 與 nitrate 仍無法控制時才加 CCB；非 Q 波心肌梗塞後 diltiazem 可減少梗塞後心絞痛。
 
 ## CCB 怎麼挑
 - 房室傳導異常：nifedipine（DHP）比 verapamil、diltiazem 安全。

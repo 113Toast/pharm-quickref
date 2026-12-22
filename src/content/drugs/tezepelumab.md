@@ -4,6 +4,8 @@ aliases: ["Anti-TSLP", "Tezspire", "Biologic"]
 class: "Anti-TSLP monoclonal antibody"
 classZh: "氣喘生物製劑"
 routes: ["SC"]
+doses:
+  - { id: asthma, label: "嚴重氣喘", route: "SC", dose: "210 mg 每 4 週", ref: "GINA 2026" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
@@ -19,7 +21,8 @@ updated: "2026-12-22"
 - 嚴重氣喘，**不限嗜酸性球或過敏表型**（第 2 型標記低者也可）。
 
 ## 給藥途徑與劑量
-- **SC 每 4 週**。<span class="verify">劑量需查仿單</span>
+{{doses}}
+
 
 ## 主要副作用
 - 咽炎、關節痛、背痛。<span class="verify">需查仿單</span>

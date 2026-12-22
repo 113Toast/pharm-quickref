@@ -7,9 +7,9 @@ routes: ["PO"]
 doses:
   - { id: stroke-load, label: "中風 DAPT", route: "PO", start: "負荷 300–600 mg", dose: "75 mg QD", ref: "腦中風講義" }
   - { id: stroke-prev, label: "中風次級預防", route: "PO", dose: "75 mg QD", ref: "腦中風講義" }
-  - { id: nstemi, label: "NSTEMI，合併 aspirin", route: "PO", start: "負荷 300 mg", dose: "75 mg QD", ref: "Katzung Ch34 p.652" }
-  - { id: stemi, label: "STEMI，合併 aspirin", route: "PO", dose: "75 mg QD", ref: "Katzung Ch34 p.652" }
   - { id: mi-pad, label: "近期 MI、PAD", route: "PO", dose: "75 mg QD", ref: "Katzung Ch34 p.652" }
+  - { id: acs, label: "急性冠心症，合併 aspirin", route: "PO", start: "負荷 300 或 600 mg", dose: "75 mg QD", note: "PCI 前後常用 600 mg", ref: "2025 ACC/AHA ACS" }
+  - { id: acs-lysis, label: "STEMI 打血栓溶解劑時", route: "PO", start: "≤75 歲負荷 300 mg；>75 歲不給負荷，直接 75 mg", dose: "75 mg QD", ref: "2025 ACC/AHA ACS" }
 source:
   chapter: 34
   chapterTitle: "Drugs Used in Disorders of Coagulation"
@@ -47,3 +47,6 @@ updated: "2026-12-22"
 ## 藥師重點
 - 同類 prasugrel：60 mg 負荷、10 mg/day；有 TIA 或中風病史者**禁用**（出血風險）。
 - 看到 clopidogrel + omeprazole，評估是否換其他胃藥。<span class="verify">替代 PPI 選擇需查證</span>
+
+## 與課本差異
+- **急性冠心症負荷劑量**：課本寫 NSTEMI 負荷 300 mg、STEMI 直接 75 mg/day；2025 ACC/AHA 為 300 或 600 mg，只有用血栓溶解劑且 >75 歲者不給負荷〔Katzung Ch34 p.652〕。

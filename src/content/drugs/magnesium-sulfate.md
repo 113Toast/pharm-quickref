@@ -9,6 +9,7 @@ highAlert: true
 doses:
   - { id: hypomg, label: "低血鎂合併低血鈣", route: "IV", start: "2 g 輸注 10–20 分鐘", dose: "之後 1 g/h", ref: "水分電解質講義" }
   - { id: tdp, label: "Torsades de pointes", route: "IV", dose: "1–2 g", note: "以硫酸鎂計", ref: "心律不整講義" }
+  - { id: asthma, label: "嚴重氣喘發作，初步治療反應不佳", route: "IV", dose: "2 g 輸注 20 分鐘", note: "兒童 40–50 mg/kg，最多 2 g", ref: "GINA 2026" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"

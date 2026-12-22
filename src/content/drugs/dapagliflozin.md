@@ -6,7 +6,8 @@ classZh: "SGLT2 抑制劑"
 routes: ["PO"]
 doses:
   - { id: hf, label: "心衰竭", route: "PO", dose: "10 mg QD", note: "不需調升；eGFR ≥25 才開始", ref: "2022 AHA/ACC/HFSA" }
-  - { id: t2dm, label: "第二型糖尿病", route: "PO", dose: "10 mg QD", note: "肝衰竭 5 mg QD", ref: "Katzung Ch41 p.802" }
+  - { id: t2dm, label: "第二型糖尿病（控糖）", route: "PO", start: "5 mg QD", dose: "10 mg QD", note: "eGFR <45 不建議用來控糖", ref: "FDA 仿單 2026" }
+  - { id: ckd, label: "慢性腎臟病、有心血管疾病或風險的糖尿病", route: "PO", dose: "10 mg QD", note: "eGFR ≥25 可開始；之後降到 <25 仍可續用", ref: "FDA 仿單 2026" }
 source:
   chapter: 13
   chapterTitle: "Drugs Used in Heart Failure"
@@ -48,3 +49,4 @@ updated: "2026-12-22"
 
 ## 與課本差異
 - 課本心衰竭章未載劑量〔Katzung Ch13 p.228〕；心衰竭劑量依指引補上。
+- **控糖起始劑量**：課本寫 10 mg QD（肝衰竭 5 mg）；仿單為 5 mg 開始，可加到 10 mg〔Katzung Ch41 p.802〕。

@@ -5,7 +5,10 @@ class: "ICS + LABA combination"
 classZh: "氣喘／COPD 用藥"
 routes: ["吸入"]
 doses:
-  - { id: smart, label: "SMART（維持加緩解）", route: "吸入", dose: "budesonide 80 mcg/formoterol 12.5 mcg BID，有症狀時加用", ref: "Katzung Ch20 p.377", verify: "美國產品規格為 80/4.5 mcg，需對照仿單" }
+  - { id: air, label: "氣喘第 1–2 階（只在需要時用）", route: "吸入", dose: "160/4.5 mcg，有症狀時 1 吸", note: "24 小時內超過 12 吸要就醫；≥12 歲", ref: "GINA 2026" }
+  - { id: smart, label: "氣喘第 3 階 MART", route: "吸入", dose: "160/4.5 mcg，1 吸 QD–BID，有症狀再加 1 吸", note: "24 小時內超過 12 吸要就醫", ref: "GINA 2026" }
+  - { id: mart-med, label: "氣喘第 4–5 階 MART", route: "吸入", dose: "160/4.5 mcg，2 吸 BID，有症狀再加 1 吸", note: "24 小時內超過 12 吸要就醫", ref: "GINA 2026" }
+  - { id: mart-child, label: "氣喘 6–11 歲 MART", route: "吸入", dose: "80/4.5 mcg，第 3 階 1 吸 QD、第 4 階 1 吸 BID，有症狀再加 1 吸", note: "24 小時內超過 8 吸要就醫", ref: "GINA 2026" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
@@ -19,14 +22,15 @@ updated: "2026-12-22"
 
 ## 適應症
 - 持續性氣喘的維持與緩解：**SMART**（同一支吸入器每天固定用，有症狀時再加用）。
-- 輕度氣喘也可只在需要時使用低劑量 ICS-formoterol。<span class="verify">指引細節需查最新 GINA</span>
+- 輕度氣喘也可只在需要時使用低劑量 ICS-formoterol（AIR-only，第 1–2 階）〔GINA 2026〕。
 
 ## 給藥途徑與劑量
 依適應症：
 
 {{doses}}
 
-- 每日加用上限：書中未載，需查仿單。
+- 160/4.5 是「吸嘴釋出量」，等於標示量 200/6；80/4.5 等於 100/6。**320/9（標示 400/12）的規格不可用於 AIR 或 MART**〔GINA 2026〕。
+- 一次發作時不要連續超過 6 吸〔GINA 2026〕。
 
 ## 主要副作用
 - **口咽念珠菌感染、聲音沙啞**（用後漱口、使用吸藥輔助器可減少）。
@@ -45,3 +49,6 @@ updated: "2026-12-22"
 
 ## 藥師重點
 - 用藥指導：同一支吸入器既是「每天藥」也是「急救藥」，不需另外帶 SABA。<span class="verify">依處方</span>
+
+## 與課本差異
+- **MART 劑量**：課本寫 80/12.5 mcg BID，與市售規格不符；改依 GINA 2026 的 160/4.5 mcg〔Katzung Ch20 p.377〕。

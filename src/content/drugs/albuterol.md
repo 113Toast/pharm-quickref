@@ -5,7 +5,8 @@ class: "Short-acting β2 agonist (SABA)"
 classZh: "氣喘／COPD 用藥"
 routes: ["吸入", "PO"]
 doses:
-  - { id: acute, label: "氣喘急性發作", route: "MDI", dose: "4 噴每 20 分鐘 × 1 小時，再依反應", ref: "Katzung Ch20 p.373" }
+  - { id: acute, label: "氣喘急性發作，中度", route: "MDI＋吸藥輔助器", dose: "4–6 噴，每 20–30 分鐘 1 次，最多 3 次", note: "每次只按 1 噴；或霧化 2.5 mg", ref: "GINA 2026" }
+  - { id: acute-severe, label: "氣喘急性發作，嚴重", route: "MDI＋吸藥輔助器", dose: "6–10 噴，每 20–30 分鐘重複", note: "或霧化 5 mg", ref: "GINA 2026" }
   - { id: book1, label: "一般緩解", route: "MDI", dose: "100–400 mcg（1–4 噴）", ref: "Katzung Ch20 p.367–369, 376, 378" }
   - { id: book2, label: "霧化", route: "Nebulizer", dose: "2.5–5 mg", ref: "Katzung Ch20 p.367–369, 376, 378" }
   - { id: book3, label: "嚴重發作", route: "Nebulizer", dose: "連續霧化（併氧氣、全身性類固醇）", ref: "Katzung Ch20 p.367–369, 376, 378" }
@@ -43,3 +44,6 @@ updated: "2026-12-22"
 
 ## 藥師重點
 - 現行做法傾向以**低劑量 ICS-formoterol** 作為緩解藥（見 budesonide-formoterol），單用 SABA 不再是首選。
+
+## 與課本差異
+- **急性發作**：課本寫 4 噴每 20 分鐘 × 1 小時；GINA 2026 依嚴重度分 4–6 或 6–10 噴，並強調初步治療後先評估，避免過量〔Katzung Ch20 p.373〕。

@@ -5,10 +5,11 @@ class: "Intermediate-acting glucocorticoid"
 classZh: "類固醇"
 routes: ["PO", "IV（prednisolone）"]
 doses:
-  - { id: asthma, label: "氣喘急性發作", route: "PO", dose: "30–60 mg/day，5–10 天", ref: "Katzung Ch20 p.378" }
   - { id: ibd, label: "IBD 中重度誘導", route: "PO", dose: "40–60 mg/day", ref: "IBD 講義" }
   - { id: severe-autoimmune, label: "侵犯重要器官的嚴重自體免疫疾病（起始）", route: "PO", dose: "1 mg/kg/day 分次，症狀控制後逐步減量", ref: "Katzung Ch39 p.751" }
-  - { id: asthma-burst, label: "氣喘或 COPD 急性發作", route: "PO", dose: "30–60 mg/day × 5–10 天", ref: "Katzung Ch20 p.373" }
+  - { id: asthma, label: "氣喘急性發作（成人）", route: "PO", dose: "40–50 mg QD，5–7 天", note: "prednisolone 同劑量；短於 2 週不需漸減", ref: "GINA 2026" }
+  - { id: asthma-child, label: "氣喘急性發作（6–11 歲）", route: "PO", dose: "1–2 mg/kg/day（最多 40 mg），3–5 天", ref: "GINA 2026" }
+  - { id: copd, label: "COPD 急性惡化", route: "PO", dose: "40 mg QD，5 天", note: "不需漸減", ref: "GOLD 2026" }
 source:
   chapter: 39
   chapterTitle: "Adrenocorticosteroids & Adrenocortical Antagonists"
@@ -57,3 +58,6 @@ updated: "2026-12-22"
 - 盡量用最低有效劑量；能隔日給藥就隔日給（減少副作用與 HPA 抑制）。
 - 長期使用者建議高蛋白、高鉀飲食與足夠維生素 D（與鈣）。
 - 短期（5–10 天）爆發療法通常不需減量。<span class="verify">依指引</span>
+
+## 與課本差異
+- **氣喘、COPD 急性發作**：課本寫 30–60 mg/day × 5–10 天；GINA 2026 為 40–50 mg × 5–7 天，GOLD 為 40 mg × 5 天〔Katzung Ch20 p.373, 378〕。

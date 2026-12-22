@@ -9,6 +9,7 @@ doses:
   - { id: gas, label: "A 群鏈球菌咽炎，PCN 過敏", route: "PO", dose: "12 mg/kg QD × 1 天，再 6 mg/kg QD × 4 天", ref: "上呼吸道感染講義" }
   - { id: book1, label: "社區型肺炎", route: "PO", dose: "第 1 天 500 mg，第 2–5 天 250 mg QD", ref: "Katzung Ch44 p.861" }
   - { id: book2, label: "IV", route: "IV", dose: "書中未載", ref: "Katzung Ch44 p.861", verify: "需查仿單" }
+  - { id: copd, label: "COPD，預防急性惡化", route: "PO", dose: "250 mg QD 或 500 mg 每週 3 次", note: "指引有此選項，劑量取自試驗；監測 QT 與聽力", ref: "RELIANCE 試驗方案" }
 source:
   chapter: 44
   chapterTitle: "Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, Oxazolidinones, & Pleuromutilins"

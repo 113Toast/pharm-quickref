@@ -6,10 +6,7 @@ classZh: "口服降血糖藥"
 routes: ["PO"]
 doses:
   - { id: ckd, label: "eGFR 30–45", route: "PO", dose: "最多 1000 mg/day（如 500 mg BID）", note: "<30 禁用", ref: "CKD 講義、Katzung Ch41" }
-  - { id: book1, label: "起始", route: "PO", dose: "500 mg QD 隨餐，逐步增加", ref: "Katzung Ch41 p.797–798, 805" }
-  - { id: book2, label: "常用", route: "PO", dose: "500 mg QD–BID → 1000 mg BID", ref: "Katzung Ch41 p.797–798, 805" }
-  - { id: book3, label: "最大", route: "PO", dose: "2550 mg/day（850 mg TID）；> 2000 mg 效益有限", ref: "Katzung Ch41 p.797–798, 805" }
-  - { id: book4, label: "老人", route: "PO", dose: "較低劑量（如 500 mg BID）", ref: "Katzung Ch41 p.797–798, 805" }
+  - { id: t2dm, label: "第二型糖尿病", route: "PO", start: "500 mg QD 隨餐，逐步增加", dose: "1000 mg BID；最多 2550 mg/day（超過 2000 mg 效益有限）", note: "老人用較低劑量；eGFR <45 不要新開始", ref: "Katzung Ch41 p.797–798" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -22,7 +19,7 @@ updated: "2026-12-22"
 - 增加肝臟 **AMPK** 活性 → 減少肝臟糖質新生與脂質生成。不刺激胰島素分泌，單用不易低血糖。
 
 ## 適應症
-- **第 2 型糖尿病診斷時即開始**（除非禁忌）；可與其他口服藥、GLP-1 RA、胰島素併用（加胰島素時應繼續使用）。
+- 第 2 型糖尿病。ADA 2027 改為先考慮 SGLT2 抑制劑或 GLP-1 RA，metformin 用於兩者不適合、費用受限或需再加藥時；**台灣健保給付仍要求先用 metformin**（見〈糖尿病〉）。可與其他口服藥、GLP-1 RA、胰島素併用（加胰島素時應繼續使用）。
 - 預防第 2 型糖尿病（DPP 研究）。UKPDS：肥胖病人可降低心血管與小血管疾病。
 
 ## 給藥途徑與劑量
@@ -52,4 +49,7 @@ updated: "2026-12-22"
 - **腎功能至少每年**、HbA1c、B12（特別是周邊神經病變或巨球性貧血時）。
 
 ## 藥師重點
-- 便宜、不增重、不易低血糖，是第 2 型糖尿病的基石。
+- 便宜、不增重、不易低血糖，台灣健保給付的多數新藥都要先用過它。
+
+## 與課本差異
+- **治療地位**：課本寫診斷時即開始 metformin；ADA 2027 把它放到第三線〔Katzung Ch41 p.805〕。

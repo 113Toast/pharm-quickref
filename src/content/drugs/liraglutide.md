@@ -5,8 +5,8 @@ class: "GLP-1 receptor agonist"
 classZh: "GLP-1 受體致效劑"
 routes: ["SC"]
 doses:
-  - { id: book1, label: "一般劑量", route: "SC", dose: "0.6 mg QD × 1 週 → 1.2 mg QD，必要時 1.8 mg", note: "糖尿病", ref: "Katzung Ch41 p.799–800" }
-  - { id: book2, label: "一般劑量", route: "SC", dose: "3 mg QD", note: "體重", ref: "Katzung Ch41 p.799–800" }
+  - { id: t2dm, label: "第二型糖尿病", route: "SC", start: "0.6 mg QD × 1 週", dose: "1.2 mg QD，必要時 1.8 mg", ref: "Katzung Ch41 p.799–800" }
+  - { id: weight, label: "體重控制", route: "SC", dose: "3 mg QD", ref: "Katzung Ch41 p.799–800" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"

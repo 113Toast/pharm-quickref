@@ -8,6 +8,8 @@ highAlert: true
 doses:
   - { id: vte, label: "VTE 治療", route: "IV", start: "推注 80 U/kg", dose: "18 U/kg/h 連續輸注", note: "依 aPTT 或 anti-Xa 調整", ref: "陳佳玲老師 VTE 講義" }
   - { id: prophylaxis, label: "VTE 預防", route: "SC", dose: "5000 U q8–12h", ref: "陳佳玲老師 VTE 講義" }
+  - { id: acs, label: "急性冠心症", route: "IV", start: "推注 60 U/kg（最多 4000 U）", dose: "12 U/kg/h（最多 1000 U/h）", note: "aPTT 目標 60–80 秒", ref: "2025 ACC/AHA ACS" }
+  - { id: pci, label: "PCI 術中", route: "IV", dose: "70–100 U/kg 推注", note: "先前未用抗凝血藥時；ACT 目標 250–300 秒", ref: "2025 ACC/AHA ACS" }
 source:
   chapter: 34
   chapterTitle: "Drugs Used in Disorders of Coagulation"

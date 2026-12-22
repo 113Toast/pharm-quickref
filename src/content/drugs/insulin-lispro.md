@@ -6,6 +6,8 @@ class: "Rapid-acting insulin analog"
 classZh: "胰島素"
 routes: ["SC", "IV"]
 highAlert: true
+doses:
+  - { id: t2dm, label: "第二型糖尿病，加餐前胰島素", route: "SC", start: "4 U 或基礎劑量的 10%，先打最大的一餐", dose: "依餐後血糖逐步增加", ref: "ADA 2026" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -22,6 +24,8 @@ updated: "2026-12-22"
 - 餐前（bolus）胰島素；**胰島素幫浦首選**。
 
 ## 給藥途徑與劑量
+{{doses}}
+
 | 項目 | 數值 |
 |---|---|
 | 起效 | 5–15 分鐘 |

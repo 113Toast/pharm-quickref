@@ -4,15 +4,15 @@ titleEn: "Glucose-lowering drugs"
 system: "內分泌與代謝"
 singleSource: true
 order: 10
-summary: "第 2 型糖尿病從 metformin 開始；有心血管或腎臟疾病優先加 SGLT2 抑制劑或 GLP-1 RA。比較各類藥的降糖幅度、低血糖、體重與腎功能限制；胰島素依起效與作用時間分速效、短效、中效、長效。"
+summary: "各類降血糖藥的比較；用藥順序與健保條件見〈糖尿病〉。比較各類藥的降糖幅度、低血糖、體重與腎功能限制；胰島素依起效與作用時間分速效、短效、中效、長效。"
 aliases: ["Diabetes", "糖尿病", "T2DM", "T1DM", "Insulin", "胰島素", "Hypoglycemia", "低血糖", "DKA", "HHS", "降血糖藥"]
-terms: ["第二型糖尿病", "第一型糖尿病", "第 1 型糖尿病", "第 2 型糖尿病", "糖尿病"]
+terms: []
 textbook:
   - chapter: 41
     chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
     pages: "785–806"
 drugs: ["metformin", "glimepiride", "gliclazide", "glipizide", "glyburide", "repaglinide", "pioglitazone", "acarbose", "sitagliptin", "linagliptin", "alogliptin", "liraglutide", "semaglutide", "dulaglutide", "tirzepatide", "empagliflozin", "dapagliflozin", "canagliflozin", "insulin-lispro", "insulin-regular", "insulin-nph", "insulin-glargine", "insulin-detemir", "insulin-degludec", "glucagon"]
-related: ["ckd"]
+related: ["diabetes", "diabetic-emergencies", "ckd"]
 updated: "2026-12-22"
 ---
 
@@ -32,7 +32,7 @@ updated: "2026-12-22"
 ## 非胰島素藥物比較
 | 類別 | HbA1c 下降 | 低血糖 | 體重 | 重點 |
 |---|---|---|---|---|
-| Metformin | 中等 | 少 | 中性 | 第一線；eGFR < 30 禁用 |
+| Metformin | 中等 | 少 | 中性 | 便宜；eGFR < 30 禁用 |
 | Sulfonylurea | 中等 | **多** | 增加 | 老人與腎功能差選 glipizide，避免 glyburide |
 | Meglitinide | 中等 | 有 | 增加 | 跳餐就跳藥；腎功能差可用 |
 | TZD | 中等 | 少 | 增加 | 水腫、**NYHA III–IV 禁用** |
@@ -44,11 +44,13 @@ updated: "2026-12-22"
 
 〔Ch41 p.796–802〕
 
-## 第 2 型糖尿病用藥順序（書中摘要）
+## 第 2 型糖尿病用藥順序（課本版，與指引不同）
+> ADA 2027 改為先考慮 SGLT2 抑制劑或 GLP-1 RA，metformin 退到第三線；台灣健保仍要求先用 metformin。以〈糖尿病〉頁為準。
+
 1. 診斷時開始 **metformin** 加生活型態調整。
 2. 有動脈粥狀硬化心血管疾病、心衰竭或慢性腎病：加有實證的 **SGLT2 抑制劑或 GLP-1 RA**。
 3. 仍未達標：依低血糖風險、體重、費用選第二或第三種藥；最後加基礎胰島素。
-〔Ch41 p.805–806〕<span class="verify">細節請對照最新 ADA 指引</span>
+〔Ch41 p.805–806〕
 
 ## 腎功能調整
 | 藥物 | 腎功能下降時 |
@@ -62,10 +64,11 @@ updated: "2026-12-22"
 | SGLT2 抑制劑（控糖） | eGFR < 45 不建議；**< 30 禁用** |
 
 ## 急症處理
+診斷標準與完整流程見〈糖尿病急症〉。
 - **低血糖**：清醒 → 口服葡萄糖；意識不清 → **glucagon {{glucagon.hypo}} SC/IM 或鼻噴 {{glucagon.hypo-nasal}}**，或 50% 葡萄糖 20–50 mL IV〔Ch41 p.806〕。
 - **DKA**：生理食鹽水補液 + **regular insulin IV {{insulin-regular.dka}}** + 補鉀，監測血糖、血鉀、酸鹼〔Ch41 p.806〕。
-- **高滲透壓高血糖狀態（HHS）**：血糖 > 600 mg/dL、血漿滲透壓 > 320 mOsm/kg；重點是大量補液與胰島素〔Ch41 p.806〕。
+- **高滲透壓高血糖狀態（HHS）**：血糖 > 600 mg/dL、血漿滲透壓 > 320 mOsm/kg；重點是大量補液，胰島素速率為 DKA 的一半（{{insulin-regular.hhs}}）〔Ch41 p.806〕。
 
 ## 藥師重點
 - 加 GLP-1 RA 或 SGLT2 抑制劑時，若病人用 SU 或胰島素，考慮減量避免低血糖。
-- SGLT2 抑制劑：手術、生病不能進食時是否暫停，需查院內規範。<span class="verify">需查證</span>
+- SGLT2 抑制劑：生病不能進食時先停，手術前至少停 3 天（ertugliflozin 4 天）〔FDA 仿單〕。
