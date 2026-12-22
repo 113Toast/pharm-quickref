@@ -8,7 +8,7 @@ source:
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
   pages: "213–214"
 related: ["ranolazine"]
-topics: ["angina"]
+topics: ["angina", "antiarrhythmic-classes", "heart-failure-drugs"]
 updated: "2026-12-21"
 ---
 

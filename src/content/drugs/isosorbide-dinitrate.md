@@ -9,7 +9,7 @@ source:
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
   pages: "204, 207–208"
 related: ["nitroglycerin", "isosorbide-mononitrate", "hydralazine"]
-topics: ["angina"]
+topics: ["angina", "heart-failure-drugs"]
 updated: "2026-12-21"
 ---
 
