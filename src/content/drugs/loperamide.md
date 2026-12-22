@@ -1,6 +1,6 @@
 ---
 name: Loperamide
-aliases: ["Imodium", "Diphenoxylate", "Lomotil", "Diphenoxylate-atropine", "Eluxadoline", "止瀉藥"]
+aliases: ["Imodium", "Eluxadoline", "止瀉藥"]
 class: "Peripheral opioid agonist (antidiarrheal)"
 classZh: "止瀉劑（鴉片類）"
 groups: ["止瀉藥"]

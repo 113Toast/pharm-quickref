@@ -1,6 +1,6 @@
 ---
 name: Hydroxychloroquine
-aliases: ["Plaquenil", "HCQ", "Chloroquine"]
+aliases: ["Plaquenil", "HCQ"]
 class: "Antimalarial csDMARD"
 classZh: "免疫抑制劑"
 groups: ["類風濕性關節炎用藥（DMARD）", "抗寄生蟲與抗瘧藥", "免疫抑制劑（移植與自體免疫）"]

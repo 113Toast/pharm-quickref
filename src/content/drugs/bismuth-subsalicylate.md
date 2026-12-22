@@ -1,6 +1,6 @@
 ---
-name: Bismuth subsalicylate
-aliases: ["Bismuth", "Bismuth subcitrate", "Pepto-Bismol", "Pylera", "鉍劑"]
+name: Bismuth subsalicylate / subcitrate
+aliases: ["Bismuth", "Bismuth subsalicylate", "Bismuth subcitrate", "Pepto-Bismol", "Pylera", "鉍劑"]
 class: "Bismuth compound"
 classZh: "鉍劑"
 groups: ["胃黏膜保護劑", "止瀉藥"]
@@ -13,8 +13,8 @@ doses:
 source:
   chapter: 62
   chapterTitle: "Drugs Used in the Treatment of Gastrointestinal Diseases"
-  pages: "1159, 1162"
-related: ["omeprazole", "metronidazole", "doxycycline"]
+  pages: "1159–1162"
+related: ["omeprazole", "metronidazole", "tetracycline"]
 updated: "2026-12-22"
 ---
 
@@ -32,14 +32,15 @@ updated: "2026-12-22"
 - 鉍 > 99% 隨糞便排出；水楊酸會吸收並經尿排除。
 
 ## 主要副作用
-- **糞便變黑**（無害，可能被誤認為腸胃道出血）、舌頭變黑（液劑）。
+- **糞便變黑**（無害，可能被誤認為腸胃道出血）、舌頭變黑（液劑）、便秘；水楊酸成分可能造成耳鳴、出血。
 - 長期大量：鉍中毒（腦病變）。<span class="verify">書中本段截斷，需查仿單</span>
 
 ## 禁忌與注意
-- **只短期使用**。
+- **只短期使用**；腎功能不全時鉍會累積。
 - 含水楊酸：對 aspirin 過敏、兒童與青少年病毒感染（Reye 症候群）、併用抗凝血劑需注意。<span class="verify">需查仿單</span>
 
 ## 重要交互作用
+- 降低 tetracycline 吸收（四合一療法照指示分開時間）。
 - 水楊酸與 warfarin、其他水楊酸類。<span class="verify">需查仿單</span>
 
 ## 監測
@@ -47,3 +48,4 @@ updated: "2026-12-22"
 
 ## 藥師重點
 - 先告訴病人大便會變黑，避免恐慌。
+- <span class="verify">台灣品項（subcitrate）需查證</span>

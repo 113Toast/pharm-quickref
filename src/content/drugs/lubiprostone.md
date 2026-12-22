@@ -1,6 +1,6 @@
 ---
 name: Lubiprostone
-aliases: ["Amitiza", "Linaclotide", "Plecanatide", "Linzess", "Chloride channel activator"]
+aliases: ["Amitiza", "Linzess", "Chloride channel activator"]
 class: "Chloride secretion activator"
 classZh: "便秘用藥（氯離子通道活化劑）"
 groups: ["便秘用藥"]

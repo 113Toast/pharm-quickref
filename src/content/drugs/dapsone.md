@@ -1,6 +1,6 @@
 ---
 name: Dapsone
-aliases: ["Sulfone", "Clofazimine", "痲瘋"]
+aliases: ["Sulfone", "痲瘋"]
 class: "Sulfone (folate synthesis inhibitor)"
 classZh: "抗結核藥"
 groups: ["抗結核與抗分枝桿菌藥"]

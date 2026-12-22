@@ -1,6 +1,6 @@
 ---
 name: Famotidine
-aliases: ["H2 blocker", "H2-receptor antagonist", "H2RA", "Cimetidine", "Nizatidine", "Gaster", "Tagamet"]
+aliases: ["H2 blocker", "H2-receptor antagonist", "H2RA", "Nizatidine", "Gaster", "Tagamet"]
 class: "H2-receptor antagonist"
 classZh: "胃酸抑制劑（H2 阻斷劑）"
 groups: ["胃酸抑制劑（PPI、H2 阻斷劑）"]

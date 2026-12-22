@@ -1,6 +1,6 @@
 ---
 name: Cyclosporine
-aliases: ["Ciclosporin", "Neoral", "Sandimmune", "Voclosporin"]
+aliases: ["Ciclosporin", "Neoral", "Sandimmune"]
 class: "Calcineurin inhibitor"
 classZh: "免疫抑制劑"
 groups: ["免疫抑制劑（移植與自體免疫）", "發炎性腸道疾病用藥", "類風濕性關節炎用藥（DMARD）", "乾癬用藥"]

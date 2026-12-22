@@ -1,6 +1,6 @@
 ---
 name: Methylnaltrexone
-aliases: ["Relistor", "Naloxegol", "Naldemedine", "Alvimopan", "PAMORA", "Peripherally acting μ-opioid antagonist"]
+aliases: ["Relistor", "Naloxegol", "Naldemedine", "PAMORA", "Peripherally acting μ-opioid antagonist"]
 class: "Peripherally acting μ-opioid receptor antagonist"
 classZh: "便秘用藥（周邊鴉片拮抗劑）"
 groups: ["便秘用藥"]

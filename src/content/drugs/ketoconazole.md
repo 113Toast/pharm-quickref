@@ -1,6 +1,6 @@
 ---
 name: Ketoconazole
-aliases: ["Imidazole", "Nizoral", "Clotrimazole", "Miconazole", "Topical azole"]
+aliases: ["Imidazole", "Nizoral", "Miconazole", "Topical azole"]
 class: "Imidazole antifungal"
 classZh: "抗黴菌藥（azole）"
 groups: ["抗黴菌藥", "外用抗感染藥"]

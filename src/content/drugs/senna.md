@@ -11,7 +11,7 @@ source:
   chapter: 62
   chapterTitle: "Drugs Used in the Treatment of Gastrointestinal Diseases"
   pages: "1181, 1184"
-related: ["bisacodyl", "peg-3350"]
+related: ["bisacodyl", "polyethylene-glycol"]
 updated: "2026-12-22"
 ---
 ## 機轉

@@ -1,6 +1,6 @@
 ---
 name: Evolocumab
-aliases: ["PCSK9 inhibitor", "PCSK9 mAb", "Repatha", "Alirocumab", "Praluent"]
+aliases: ["PCSK9 inhibitor", "PCSK9 mAb", "Repatha", "Praluent"]
 class: "PCSK9 monoclonal antibody"
 classZh: "降血脂藥（PCSK9 標靶）"
 groups: ["降血脂藥"]

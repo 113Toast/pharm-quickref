@@ -1,6 +1,6 @@
 ---
 name: Metronidazole
-aliases: ["Flagyl", "Nitroimidazole", "Tinidazole"]
+aliases: ["Flagyl", "Nitroimidazole"]
 class: "Nitroimidazole (antibacterial and antiprotozoal)"
 classZh: "其他抗菌藥"
 groups: ["其他抗生素", "抗寄生蟲與抗瘧藥"]
