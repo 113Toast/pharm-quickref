@@ -19,7 +19,7 @@ updated: "2026-12-21"
 - TMP 為弱鹼，在**攝護腺液與陰道液**濃度高。
 
 ## 適應症
-- 首選：**肺囊蟲肺炎（PJP）**治療與預防、弓漿蟲、Nocardia。
+- 首選：**肺囊蟲肺炎**（PJP）治療與預防、弓漿蟲、Nocardia。
 - UTI、攝護腺炎、*Shigella*、*Salmonella*、部分非結核分枝桿菌。
 - MSSA 與 **MRSA**（單純性皮膚軟組織感染、骨關節感染）。
 - *S. maltophilia*；無法耐受 ampicillin 的 Listeria 替代首選。
