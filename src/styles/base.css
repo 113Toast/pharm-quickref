@@ -1,0 +1,21 @@
+/* 基本元素。斷點：600 手機、960 側欄常駐、1200 內文雙欄、1600 三欄（CSS 變數不能用在 @media，請照抄數字） */
+*, ::before, ::after { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: calc(var(--header-h) + var(--s-4)); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--c-bg); color: var(--c-ink); font: var(--t-md)/var(--lh-body) var(--font); overflow-x: clip; }
+[hidden] { display: none !important; }
+
+a { color: var(--c-link); text-underline-offset: 3px; }
+code { overflow-wrap: anywhere; }
+mark { background: var(--c-mark-bg); color: var(--c-mark); border-radius: 3px; padding-inline: 2px; }
+:focus-visible { outline: 3px solid var(--c-focus); outline-offset: 2px; }
+
+h1 { font-size: var(--t-2xl); line-height: var(--lh-tight); margin: var(--s-1) 0 var(--s-2); overflow-wrap: anywhere; text-wrap: balance; }
+h2 { font-size: var(--t-xl); line-height: 1.4; margin: var(--s-6) 0 var(--s-3); padding-top: var(--s-4); border-top: 1px solid var(--c-line); }
+h3 { font-size: var(--t-lg); line-height: 1.4; margin: var(--s-5) 0 var(--s-2); }
+.mute { color: var(--c-mute); }
+.small { font-size: var(--t-sm); }
+.subtitle { margin: 0 0 var(--s-2); font-size: var(--t-lg); color: var(--c-mute); line-height: 1.4; }
+
+table { border-collapse: collapse; width: 100%; font-size: .9375rem; line-height: 1.55; margin: var(--s-3) 0; font-variant-numeric: tabular-nums; }
+th, td { border-bottom: 1px solid var(--c-line); padding: var(--s-2); text-align: start; vertical-align: top; }
+th { background: var(--c-surface); font-weight: 600; }

@@ -1,0 +1,12 @@
+---
+// 頁內導覽：依內文的 h2 產生，劑量段落用劑量色標出。少於 3 段就不顯示。
+interface Props { headings: { depth: number; slug: string; text: string }[] }
+const items = Astro.props.headings.filter((h) => h.depth === 2);
+---
+{items.length >= 3 && (
+  <nav class="toc" aria-label="本頁內容" data-pagefind-ignore>
+    <ul class="chips">
+      {items.map((h) => <li><a href={`#${h.slug}`} class:list={['chip', { dose: h.text.startsWith('給藥途徑與劑量') }]}>{h.text}</a></li>)}
+    </ul>
+  </nav>
+)}
