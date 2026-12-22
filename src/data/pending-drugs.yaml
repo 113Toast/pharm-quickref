@@ -70,17 +70,14 @@ alteplase:
     - { id: stroke, label: "急性缺血性中風", route: "IV", dose: "0.9 mg/kg（最多 90 mg）：10% 推注 1 分鐘，其餘輸注 60 分鐘", ref: "2026 AHA/ASA、腦中風講義" }
 alvimopan:
 amitriptyline:
-aprepitant:
   doses:
     - { id: cinv, label: "CINV", route: "PO", dose: "D1 125 mg、D2–3 80 mg", ref: "噁心嘔吐講義" }
 atazanavir:
 atovaquone:
 bictegravir:
-bisacodyl:
   doses:
     - { id: po, label: "便秘", route: "PO", dose: "5–15 mg", ref: "便秘腹瀉講義" }
     - { id: pr, label: "便秘", route: "栓劑", dose: "10 mg", ref: "便秘腹瀉講義" }
-bismuth subsalicylate: { terms: ["bismuth"] }
 cabotegravir:
 carbamazepine:
 carboplatin:
@@ -121,7 +118,6 @@ cyclosporine:
 darunavir:
 delamanid:
 denosumab:
-dexamethasone:
   doses:
     - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "0.15 mg/kg（成人常用 10 mg）q6h × 4 天", ref: "中樞神經感染講義" }
 dexlansoprazole:
@@ -135,7 +131,6 @@ dipyridamole:
   doses:
     - { id: stroke-prev, label: "中風次級預防，合併 aspirin 25 mg", route: "PO", dose: "ER 200 mg BID", ref: "腦中風講義" }
 disopyramide:
-docusate:
 dolutegravir:
 doravirine:
 doxylamine:
@@ -164,7 +159,6 @@ evocalcet:
 famciclovir:
   doses:
     - { id: hsv-first, label: "生殖器皰疹初次", route: "PO", dose: "250 mg TID", ref: "2021 CDC" }
-famotidine:
   doses:
     - { id: gerd, label: "GERD", route: "PO", dose: "20 mg BID", ref: "GERD 講義" }
     - { id: pud, label: "消化性潰瘍", route: "PO", dose: "20 mg BID 或 40 mg HS", ref: "消化性潰瘍講義" }
@@ -191,7 +185,6 @@ granisetron:
 grazoprevir:
 guselkumab:
 haloperidol:
-hydrocortisone:
   doses:
     - { id: ibd, label: "IBD 重度住院", route: "IV", dose: "100 mg q6–8h（約 300 mg/day）", ref: "IBD 講義" }
     - { id: cap, label: "重症社區型肺炎", route: "IV", dose: "200 mg/day，約 4–8 天後減量", ref: "CAPE COD 試驗", verify: "需查證指引原文" }
@@ -201,7 +194,6 @@ ibuprofen:
 icosapent ethyl: { terms: ["icosapent"] }
 infliximab:
 insulin:
-lactulose:
 lamivudine:
 lansoprazole:
   doses:
@@ -220,7 +212,6 @@ linaclotide:
     - { id: cic, label: "慢性便秘", route: "PO", dose: "145 mcg QD", ref: "便秘腹瀉講義" }
 lithium:
 lomitapide:
-loperamide:
   doses:
     - { id: diarrhea, label: "腹瀉", route: "PO", start: "4 mg", dose: "每次稀便後 2 mg，最多 16 mg/day", ref: "便秘腹瀉講義" }
 lorazepam:
@@ -228,7 +219,6 @@ lovastatin:
   doses:
     - { id: mod, label: "中強度", route: "PO", dose: "40–80 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
     - { id: low, label: "低強度", route: "PO", dose: "20 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
-lubiprostone:
   doses:
     - { id: cic, label: "慢性便秘", route: "PO", dose: "24 mcg BID 隨餐", ref: "便秘腹瀉講義" }
 maraviroc:
@@ -244,13 +234,9 @@ methotrexate:
   terms: ["MTX"]
   doses:
     - { id: cd, label: "CD 維持", route: "SC／IM", dose: "25 mg/週", ref: "IBD 講義" }
-methylnaltrexone:
-methylprednisolone:
   doses:
     - { id: asthma, label: "氣喘急性發作", route: "IV", dose: "0.5–1 mg/kg q6–12h，5–10 天", ref: "Katzung Ch20 p.378" }
     - { id: ibd, label: "UC 重度住院", route: "IV", dose: "60 mg/day", ref: "IBD 講義" }
-metoclopramide:
-metronidazole:
   doses:
     - { id: hp, label: "H. pylori 四合一", route: "PO", dose: "500 mg TID–QID", ref: "2024 ACG" }
     - { id: hp-triple, label: "H. pylori 三合一，PCN 過敏", route: "PO", dose: "500 mg BID", ref: "消化性潰瘍講義" }
@@ -261,7 +247,6 @@ metronidazole:
     - { id: trich-m, label: "男性滴蟲", route: "PO", dose: "2 g 單次", ref: "2021 CDC" }
 midazolam:
 mirikizumab:
-misoprostol:
   doses:
     - { id: pud, label: "NSAID 潰瘍預防", route: "PO", dose: "100–200 mcg QID", ref: "消化性潰瘍講義" }
 morphine:
@@ -285,7 +270,6 @@ nitrofurantoin:
 norfloxacin:
   doses:
     - { id: sbp, label: "SBP 預防", route: "PO", dose: "400 mg/day", ref: "肝硬化講義" }
-octreotide:
   doses:
     - { id: varices, label: "靜脈曲張出血", route: "IV", start: "50 mcg 推注", dose: "50 mcg/h，2–5 天", ref: "肝硬化講義" }
     - { id: hrs, label: "肝腎症候群，併 midodrine", route: "SC", dose: "100–200 mcg TID", ref: "肝硬化講義" }
@@ -294,18 +278,15 @@ olanzapine:
   doses:
     - { id: cinv, label: "CINV", route: "PO", dose: "5–10 mg/day", note: "有嗜睡疑慮可用 5 mg", ref: "2020 ASCO", verify: "需查證" }
 olezarsen:
-omeprazole:
   doses:
     - { id: gerd, label: "GERD", route: "PO", dose: "20 mg QD", ref: "GERD 講義" }
     - { id: pud, label: "消化性潰瘍", route: "PO", dose: "20–40 mg/day", ref: "消化性潰瘍講義" }
     - { id: sup, label: "壓力性潰瘍預防", route: "IV／PO", dose: "20–40 mg PO/NG q12–24h", ref: "消化性潰瘍講義" }
-ondansetron:
 oseltamivir:
 oxymetazoline:
 ozanimod:
 palonosetron:
 pamidronate:
-pantoprazole:
   doses:
     - { id: gerd, label: "GERD", route: "PO", dose: "40 mg QD", ref: "GERD 講義" }
     - { id: pud, label: "消化性潰瘍", route: "PO", dose: "40–80 mg/day", ref: "消化性潰瘍講義" }
@@ -318,17 +299,14 @@ phenytoin:
 pibrentasvir:
 plecanatide:
 polymyxin B: { terms: ["polymyxin"] }
-prednisone:
   doses:
     - { id: asthma, label: "氣喘急性發作", route: "PO", dose: "30–60 mg/day，5–10 天", ref: "Katzung Ch20 p.378" }
     - { id: ibd, label: "IBD 中重度誘導", route: "PO", dose: "40–60 mg/day", ref: "IBD 講義" }
 pregabalin:
 probenecid:
-prochlorperazine:
   doses:
     - { id: nv, label: "噁心嘔吐", route: "PO", dose: "5–10 mg q6–8h", ref: "噁心嘔吐講義" }
 promethazine:
-prucalopride:
 psyllium:
 quinidine:
 rabeprazole:
@@ -356,7 +334,6 @@ sofosbuvir:
 somatostatin:
 spectinomycin:
 streptomycin:
-sucralfate:
   doses:
     - { id: pud, label: "消化性潰瘍", route: "PO", dose: "1 g QID", ref: "消化性潰瘍講義" }
 sulfasalazine:
