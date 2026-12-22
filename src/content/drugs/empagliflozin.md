@@ -9,8 +9,8 @@ source:
   chapterTitle: "Drugs Used in Heart Failure"
   pages: "228, 231"
 related: ["dapagliflozin", "sacubitril-valsartan", "spironolactone"]
-topics: ["heart-failure-drugs"]
-updated: "2026-12-21"
+topics: ["heart-failure-drugs", "diabetes-drugs"]
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -23,13 +23,16 @@ updated: "2026-12-21"
 - 第二型糖尿病（詳見 Ch41）。
 
 ## 給藥途徑與劑量
-- PO。劑量：書中未載，需查仿單。
+- PO 10 mg QD，控糖可加到 25 mg QD（Ch41 p.802）。
 
 ## 主要副作用
-- 書中本章未列，需查 Ch41 或仿單（如生殖泌尿道感染、酮酸中毒、體液不足）。<span class="verify">需查證</span>
+- **生殖器黴菌感染、泌尿道感染**（約 8–9%），罕見 Fournier 壞疽、腎盂腎炎（Ch41 p.802）。
+- 體液不足、低血壓；Cr 上升。
+- **正常血糖型 DKA**（Ch41 p.802）。
 
 ## 禁忌與注意
-- 腎功能下限：書中未載，需查仿單。
+- 控糖用途：eGFR < 45 一般不建議，**< 30 禁用**（Ch41 p.802）；腎臟保護試驗收案到 eGFR 25。<span class="verify">心衰竭或 CKD 適應症的 eGFR 下限需查仿單</span>
+- 第 1 型糖尿病或易酮症者不可使用。
 
 ## 重要交互作用
 - 與利尿劑併用的體液狀態：書中未載，需查證。
