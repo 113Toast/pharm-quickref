@@ -1,6 +1,7 @@
 ---
 name: Magnesium sulfate
 aliases: ["MgSO4", "Magnesium"]
+terms: ["硫酸鎂"]
 class: "Miscellaneous antiarrhythmic (electrolyte)"
 classZh: "抗心律不整藥"
 routes: ["IV"]
@@ -10,7 +11,6 @@ source:
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "254–255"
 related: ["digoxin", "sotalol", "dofetilide"]
-topics: ["antiarrhythmic-classes"]
 updated: "2026-12-21"
 ---
 

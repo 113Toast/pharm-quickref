@@ -5,6 +5,7 @@ system: "消化與肝膽"
 order: 40
 summary: "典型症狀：火燒心、反酸；警示症狀（吞嚥困難或吞嚥痛、體重減輕、出血、貧血）要做內視鏡。生活型態＋抑酸為主；中重度或侵蝕性直接用 PPI 每日一次 4–8 週，早餐前 15–30 分鐘。Vonoprazan（P-CAB）不需酸活化、不受 CYP2C19 影響，重度食道炎（LA C/D）效果較好。長期以最低有效劑量維持。"
 aliases: ["GERD", "胃食道逆流", "逆流性食道炎", "Reflux esophagitis", "火燒心", "Heartburn", "NERD", "Barrett", "巴瑞特食道", "LA 分級", "PPI", "H2RA", "Vonoprazan", "P-CAB", "Alginate", "制酸劑", "Antacid", "Metoclopramide"]
+terms: ["胃食道逆流", "GERD"]
 lecture:
   - lecturer: "呂美瑩 藥師"
     title: "消化性潰瘍與胃食道逆流（消化與肝膽疾病講義）"

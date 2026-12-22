@@ -9,7 +9,6 @@ source:
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "252"
 related: ["sotalol", "ibutilide", "verapamil"]
-topics: ["antiarrhythmic-classes"]
 updated: "2026-12-21"
 ---
 

@@ -5,6 +5,7 @@ system: "感染症"
 order: 60
 summary: "劃刀前 60 分鐘內給完（vancomycin、FQ 120 分鐘內）。Cefazolin 2 g，≥120 kg 用 3 g。手術超過 2 個半衰期或大量失血要追加。多數手術單劑即可；2017 CDC 與 2022 SHEA/IDSA 建議縫合後就停，即使有引流管。大腸直腸：cefoxitin 或 cefazolin＋metronidazole，加口服抗生素與清腸。"
 aliases: ["手術預防", "預防性抗生素", "Surgical prophylaxis", "SSI", "手術部位感染", "Cefazolin", "術中追加", "Redosing", "傷口分類", "Wound class", "Clean-contaminated", "On call"]
+terms: ["手術預防"]
 lecture:
   - lecturer: "吳玉琴 藥師兼組長（成大醫院藥劑部）"
     title: "外科手術感染預防與抗生素使用（感染症藥物治療講義）"

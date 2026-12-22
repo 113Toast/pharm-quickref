@@ -1,6 +1,7 @@
 ---
 name: Trimethoprim/sulfamethoxazole
 aliases: ["TMP-SMX", "TMP-SMZ", "Co-trimoxazole", "Bactrim", "Baktar", "Sulfonamide"]
+terms: ["SMX-TMP", "SMX/TMP", "TMP/SMX"]
 class: "Folate antagonist combination"
 classZh: "磺胺類／葉酸拮抗劑"
 routes: ["PO", "IV"]
@@ -9,7 +10,6 @@ source:
   chapterTitle: "Sulfonamides, Trimethoprim, & Quinolones"
   pages: "877–880"
 related: ["ciprofloxacin", "fosfomycin"]
-topics: ["antibiotic-spectrum"]
 updated: "2026-12-21"
 ---
 
@@ -19,7 +19,7 @@ updated: "2026-12-21"
 - TMP 為弱鹼，在**攝護腺液與陰道液**濃度高。
 
 ## 適應症
-- 首選：**肺囊蟲肺炎（PJP）**治療與預防、弓漿蟲、Nocardia。
+- 首選：**肺囊蟲肺炎**（PJP）治療與預防、弓漿蟲、Nocardia。
 - UTI、攝護腺炎、*Shigella*、*Salmonella*、部分非結核分枝桿菌。
 - MSSA 與 **MRSA**（單純性皮膚軟組織感染、骨關節感染）。
 - *S. maltophilia*；無法耐受 ampicillin 的 Listeria 替代首選。

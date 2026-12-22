@@ -9,7 +9,6 @@ source:
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
   pages: "204, 207–208"
 related: ["nitroglycerin", "isosorbide-dinitrate"]
-topics: ["angina"]
 updated: "2026-12-21"
 ---
 

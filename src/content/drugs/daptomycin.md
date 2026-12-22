@@ -9,7 +9,6 @@ source:
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "849–850"
 related: ["vancomycin", "linezolid", "ceftaroline"]
-topics: ["antibiotic-spectrum", "antibiotic-monitoring"]
 updated: "2026-12-21"
 ---
 

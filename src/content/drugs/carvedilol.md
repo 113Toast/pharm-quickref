@@ -3,13 +3,15 @@ name: Carvedilol
 class: "Nonselective β + α1 blocker"
 classZh: "β 阻斷劑（含 α 阻斷）"
 routes: ["PO"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", start: "6.25 mg BID", dose: "12.5–50 mg/day，分 2 次", ref: "2025 AHA/ACC" }
+  - { id: hf, label: "HFrEF", route: "PO", start: "3.125 mg BID", dose: "25 mg BID（>85 kg 為 50 mg BID）", ref: "2022 AHA/ACC/HFSA" }
 source:
   chapter: 11
   chapterTitle: "Antihypertensive Agents"
   pages: "192"
 related: ["labetalol", "esmolol"]
-topics: ["htn-drug-selection", "heart-failure-drugs"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,11 +23,9 @@ updated: "2026-12-21"
 - **心衰竭**：可降低死亡率，因此特別適合高血壓合併心衰竭。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 起始劑量 | 頻次 |
-|---|---|---|---|
-| 一般高血壓 | PO | 6.25 mg | BID |
+{{doses}}
 
-- 調升方式與心衰竭劑量：書中未載，需查仿單。
+- 心衰竭：病人穩定、無明顯鬱血時由低劑量開始，每 2 週可加倍 <span class="verify">加量間隔需查仿單</span>。
 
 ## 主要副作用
 - 參考 β-blocker 共通副作用（Ch12 p.213）。其他：書中未個別列出，需查仿單。
@@ -40,4 +40,7 @@ updated: "2026-12-21"
 - 血壓、心跳、心衰竭症狀（體重、水腫、呼吸困難）。
 
 ## 藥師重點
-- 心衰竭病人起始要低劑量慢慢加。<span class="verify">調升時程需查證</span>
+- 心衰竭病人起始要低劑量慢慢加；轉換自其他 β-blocker 也要重新評估劑量。
+
+## 與課本差異
+- 課本只載高血壓起始劑量 6.25 mg BID，未載心衰竭劑量〔Katzung Ch11 p.192〕；本頁依指引補上。

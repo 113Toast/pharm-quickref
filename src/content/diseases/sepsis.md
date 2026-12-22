@@ -5,6 +5,7 @@ system: "感染症"
 order: 55
 summary: "Sepsis-3：感染＋SOFA 上升 ≥2。敗血性休克：輸液後仍需升壓劑維持 MAP ≥65，且乳酸 >2。可能休克或高度懷疑敗血症：1 小時內給抗生素；可能敗血症但無休克：3 小時內評估後給。3 小時內平衡晶體液 30 mL/kg。β-lactam 給負荷劑量後延長輸注（2026 SSC 強建議），每天評估降階。"
 aliases: ["Sepsis", "敗血症", "Septic shock", "敗血性休克", "Sepsis-3", "SOFA", "qSOFA", "NEWS", "Sepsis bundle", "Hour-1 bundle", "乳酸", "Lactate", "Procalcitonin", "延長輸注", "Extended infusion", "降階", "De-escalation"]
+terms: ["敗血症", "敗血性休克"]
 lecture:
   - lecturer: "吳玉琴 藥師兼組長（成大醫院藥劑部）"
     title: "敗血症與敗血性休克（感染症藥物治療講義）"

@@ -9,7 +9,6 @@ source:
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "841–843, 845"
 related: ["cephalexin", "oxacillin", "vancomycin"]
-topics: ["antibiotic-spectrum"]
 updated: "2026-12-21"
 ---
 

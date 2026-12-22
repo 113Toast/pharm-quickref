@@ -5,6 +5,7 @@ system: "感染症"
 order: 45
 summary: "淋病：ceftriaxone 500 mg IM 單次（FQ 已不用）；未排除披衣菌就加 doxycycline 100 mg BID × 7 天。早期梅毒：benzathine penicillin G 240 萬單位 IM 單次；晚期或不明：每週 1 次 × 3 週；神經梅毒：水性 penicillin G IV 10–14 天。孕婦梅毒過敏只能減敏後用 penicillin。孕婦避免 tetracycline、FQ、高劑量口服 fluconazole。"
 aliases: ["STD", "STI", "性病", "淋病", "Gonorrhea", "披衣菌", "Chlamydia", "梅毒", "Syphilis", "Benzathine penicillin", "PID", "骨盆腔發炎", "皰疹", "HSV", "陰道炎", "BV", "細菌性陰道炎", "念珠菌", "滴蟲", "Trichomonas", "HPV", "Doxy-PEP", "Jarisch-Herxheimer"]
+terms: ["性傳染病", "淋病", "梅毒", "披衣菌", "骨盆腔發炎"]
 lecture:
   - lecturer: "吳玉琴 藥師兼組長（成大醫院藥劑部）"
     title: "性傳染病（感染症藥物治療講義）"

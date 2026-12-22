@@ -4,13 +4,17 @@ aliases: ["Loop diuretic"]
 class: "Loop diuretic"
 classZh: "環利尿劑"
 routes: ["PO", "IV"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", dose: "20–80 mg/day，分 2 次", ref: "2025 AHA/ACC" }
+  - { id: hf, label: "心衰竭水腫", route: "PO", start: "20–40 mg QD 或 BID", dose: "每日最多 600 mg", ref: "2022 VA 心衰竭速查" }
+  - { id: adhf, label: "急性失代償（住院）", route: "IV", dose: "原本口服日劑量的 1–2.5 倍", ref: "2022 AHA/ACC/HFSA", verify: "需查證" }
+  - { id: equiv, label: "等效口服劑量", route: "PO", dose: "20 mg", ref: "Katzung Ch15 表 15–5" }
 source:
   chapter: 15
   chapterTitle: "Diuretic Agents"
   pages: "269–271, 278"
 related: ["bumetanide", "torsemide", "hydrochlorothiazide", "metolazone"]
-topics: ["diuretic-comparison", "heart-failure-drugs"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -23,12 +27,9 @@ updated: "2026-12-21"
 - 高血鈣、高血鉀（輔助）、急性腎衰竭（可增加尿量但無法縮短病程）、溴／氟／碘中毒。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 | 頻次 |
-|---|---|---|---|
-| 一般 | PO | 20–80 mg/day | 單次或分 2 次 |
-| 急性肺水腫等 | IV | 書中未載，需查仿單 | — |
+{{doses}}
 
-- 等效：furosemide 20 mg ≈ torsemide 10 mg ≈ bumetanide 0.5 mg（口服 BA 差異大，僅供參考）。
+- 口服 BA 差異大，等效換算只能當起點。
 - 作用 2–3 小時；主要經腎排除，半衰期隨腎功能延長。
 
 ## 主要副作用
@@ -53,3 +54,6 @@ updated: "2026-12-21"
 ## 藥師重點
 - 書中提到一研究：開始用環利尿劑時補鉀（不論血鉀值）可能改善存活。<span class="verify">臨床做法需查證</span>
 - 高血鉀治療時，若病人低血容或血容正常，要搭配生理食鹽水。
+
+## 與課本差異
+- 課本一般劑量為 20–80 mg/day，單次或分 2 次；急性肺水腫的 IV 劑量未載〔Katzung Ch15 p.269〕。

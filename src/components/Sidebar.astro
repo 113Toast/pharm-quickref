@@ -3,7 +3,6 @@ import { getCollection } from 'astro:content';
 interface Props { current?: string; section?: string }
 const { current = '', section = '' } = Astro.props;
 const drugs = (await getCollection('drugs')).sort((a, b) => a.data.name.localeCompare(b.data.name));
-const topics = await getCollection('topics');
 import { SYSTEMS } from '../content.config';
 const dis = (await getCollection('diseases')).sort((a, b) => a.data.order - b.data.order);
 const sys = SYSTEMS.map((s) => [s, dis.filter((d) => d.data.system === s)] as const).filter(([, l]) => l.length);
@@ -17,7 +16,6 @@ const nav = [
   ['home', '/index.html', '搜尋'],
   ['drugs', '/drugs.html', `藥物 ${drugs.length}`],
   ['diseases', '/diseases.html', `治療學 ${dis.length}`],
-  ['topics', '/topics.html', `主題 ${topics.length}`],
   ['about', '/about.html', '說明'],
 ];
 ---
@@ -35,10 +33,6 @@ const nav = [
         </details>
       </li>
     ))}
-  </ul>
-  <p class="side-h">主題</p>
-  <ul class="tree">
-    {topics.map((t) => <li><a href={`/topics/${t.id}.html`} class:list={{ on: current === t.id }}>{t.data.title}</a></li>)}
   </ul>
   <p class="side-h">藥物分類</p>
   <ul class="tree">

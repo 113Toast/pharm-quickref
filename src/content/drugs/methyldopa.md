@@ -3,13 +3,14 @@ name: Methyldopa
 class: "Central α2 agonist (prodrug)"
 classZh: "中樞交感抑制劑"
 routes: ["PO"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", dose: "250–1000 mg/day，分 2 次", ref: "2025 AHA/ACC" }
 source:
   chapter: 11
   chapterTitle: "Antihypertensive Agents"
   pages: "183, 188–189"
 related: ["clonidine"]
-topics: ["htn-drug-selection"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,11 +22,10 @@ updated: "2026-12-21"
 - 妊娠高血壓的角色：本次整理的章節未讀到，<span class="verify">需查證</span>。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 起始 | 維持 |
-|---|---|---|---|
-| 高血壓 | PO | 1 g/day | 1–2 g/day |
+{{doses}}
 
-- 半衰期約 2 小時，BA 約 25%；口服後 4–6 小時達最大效果，可持續到 24 小時。給藥頻次：書中未載，需查仿單。
+- 半衰期約 2 小時，BA 約 25%；口服後 4–6 小時達最大效果，可持續到 24 小時。
+- 懷孕高血壓的劑量範圍可能不同，依產科指引 <span class="verify">需查證</span>。
 
 ## 主要副作用
 - 鎮靜（開始時最明顯）、長期精神倦怠與注意力差；少見惡夢、憂鬱、眩暈、錐體外症狀。
@@ -44,3 +44,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 需輸血的病人：提醒血庫可能出現 Coombs 陽性。
+
+## 與課本差異
+- 課本為起始 1 g/day、維持 1–2 g/day〔Katzung Ch11 p.183〕，比指引範圍高。

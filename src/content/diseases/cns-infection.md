@@ -5,6 +5,7 @@ system: "感染症"
 order: 30
 summary: "疑似細菌性腦膜炎：不要為了等影像或腰椎穿刺延遲抗生素。2–50 歲 ceftriaxone／cefotaxime + vancomycin；>50 歲、免疫低下或懷孕再加 ampicillin 涵蓋 Listeria。Dexamethasone 0.15 mg/kg q6h × 4 天，在第一劑抗生素前或同時給。療程依菌：腦膜炎雙球菌 7 天、肺炎鏈球菌 10–14 天、Listeria ≥21 天；腦膿瘍 6–8 週。"
 aliases: ["腦膜炎", "Meningitis", "細菌性腦膜炎", "CNS 感染", "中樞神經感染", "腦膿瘍", "Brain abscess", "VP shunt", "分流感染", "Listeria", "CSF", "腦脊髓液", "Dexamethasone 腦膜炎", "腦炎"]
+terms: ["腦膜炎", "腦膿瘍"]
 lecture:
   - lecturer: "陳佳玲 老師"
     title: "Central Nervous System Infection（期末整理講義）"

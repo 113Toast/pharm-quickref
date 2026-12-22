@@ -5,6 +5,7 @@ system: "消化與肝膽"
 order: 10
 summary: "UC：直腸起始、連續、黏膜層，5-ASA 是輕中度核心（誘導＋維持）。CD：任何部位、跳躍、跨膜，5-ASA 效果差；迴盲部輕中度用 budesonide 9 mg。類固醇只誘導不維持。新指引：中重度 UC 與 CD 都建議早期使用進階治療（生物製劑或小分子），不必先等 thiopurine 失敗；thiopurine 或 MTX 單用不建議用於 UC。"
 aliases: ["IBD", "發炎性腸道疾病", "潰瘍性結腸炎", "UC", "Ulcerative colitis", "克隆氏症", "克隆氏病", "Crohn's disease", "CD", "Mesalamine", "5-ASA", "Sulfasalazine", "Budesonide", "Azathioprine", "Infliximab", "Adalimumab", "Vedolizumab", "Ustekinumab", "Risankizumab", "Tofacitinib", "Upadacitinib", "毒性巨結腸"]
+terms: ["潰瘍性結腸炎", "克隆氏症", "克隆氏病", "發炎性腸道疾病"]
 lecture:
   - lecturer: "呂美瑩 藥師"
     title: "IBD、腹瀉與便秘（消化與肝膽疾病講義）"

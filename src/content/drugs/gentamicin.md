@@ -10,7 +10,6 @@ source:
   chapterTitle: "Aminoglycosides & Spectinomycin"
   pages: "868–873"
 related: ["tobramycin", "amikacin", "vancomycin", "ampicillin"]
-topics: ["antibiotic-monitoring", "antibiotic-spectrum"]
 updated: "2026-12-21"
 ---
 

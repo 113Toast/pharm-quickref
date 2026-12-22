@@ -5,6 +5,7 @@ system: "腎臟與電解質"
 order: 20
 summary: "血鈉反映水平衡，不代表容積。慢性低血鈉矯正 ≤8–12 mEq/L／24 h，避免 ODS；重症狀用 3% NaCl。高血鉀：有 ECG 變化先給 IV calcium，再 insulin＋glucose、β2 促效劑移入細胞，最後用利尿劑、SZC／patiromer 或透析排出。IV 補鉀一般 ≤10 mEq/h，用生理食鹽水稀釋。低血鉀、低血鈣常要先補鎂。磷結合劑隨餐吃。"
 aliases: ["電解質", "Electrolytes", "輸液", "IV fluids", "低血鈉", "Hyponatremia", "高血鈉", "Hypernatremia", "SIADH", "ODS", "3% NaCl", "低血鉀", "Hypokalemia", "KCl", "高血鉀", "Hyperkalemia", "Calcium gluconate", "SZC", "Lokelma", "Patiromer", "Kalimate", "低血鈣", "高血鈣", "Hypercalcemia", "Cinacalcet", "低血磷", "高血磷", "Sevelamer", "Lanthanum", "低血鎂", "Magnesium sulfate"]
+terms: ["低血鉀", "高血鉀", "低血鈉", "高血鈉", "低血鈣", "高血鈣", "低血鎂", "低血磷", "高血磷", "SIADH"]
 lecture:
   - lecturer: "陳靖文 藥師（高雄榮總）"
     title: "體液與電解質（腎臟與水電解質講義）"

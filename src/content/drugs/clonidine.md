@@ -3,13 +3,15 @@ name: Clonidine
 class: "Central α2 agonist"
 classZh: "中樞交感抑制劑"
 routes: ["PO", "經皮貼片"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", dose: "0.1–0.8 mg/day，分 2 次", ref: "2025 AHA/ACC" }
+  - { id: patch, label: "高血壓（貼片）", route: "經皮", dose: "0.1–0.3 mg/day，每 7 天換一次", ref: "2025 AHA/ACC" }
 source:
   chapter: 11
   chapterTitle: "Antihypertensive Agents"
   pages: "183, 189–190"
 related: ["methyldopa"]
-topics: ["htn-drug-selection"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,10 +22,7 @@ updated: "2026-12-21"
 - 高血壓（常作為第四線合併用藥之一）。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 起始 | 維持 | 頻次 |
-|---|---|---|---|---|
-| 高血壓 | PO | 0.2 mg/day | 0.2–1.2 mg/day | BID |
-| 高血壓 | 經皮貼片 | 書中未載劑量，需查仿單 | — | 每 7 天換一次 |
+{{doses}}
 
 - 半衰期 8–12 小時，BA 約 95%；**中度腎功能不全需減量**。
 - 劑量越高效果越強，副作用也越多。
@@ -45,3 +44,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 住院禁食或術前別讓 clonidine 突然中斷；衛教病人不要自行停藥。
+
+## 與課本差異
+- 課本口服為起始 0.2 mg/day、維持 0.2–1.2 mg/day〔Katzung Ch11 p.183〕；指引上限為 0.8 mg/day。

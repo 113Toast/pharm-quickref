@@ -9,7 +9,6 @@ source:
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "842, 846"
 related: ["imipenem-cilastatin", "ertapenem", "cefepime"]
-topics: ["antibiotic-spectrum"]
 updated: "2026-12-21"
 ---
 

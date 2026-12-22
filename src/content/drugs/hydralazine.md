@@ -3,13 +3,16 @@ name: Hydralazine
 class: "Direct arteriolar vasodilator"
 classZh: "直接血管擴張劑"
 routes: ["PO", "IV"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", dose: "100–200 mg/day，分 2–3 次", ref: "2025 AHA/ACC" }
+  - { id: hf, label: "HFrEF（合併 ISDN）", route: "PO", start: "25 mg TID", dose: "75 mg TID", ref: "2022 VA 心衰竭速查" }
+  - { id: emergency, label: "高血壓急症", route: "IV", dose: "10 mg 慢推（首劑最多 20 mg），每 4–6 小時可重複", note: "降壓幅度難預測", ref: "2025 AHA/ACC 表 26" }
 source:
   chapter: 11
   chapterTitle: "Antihypertensive Agents"
   pages: "183, 185–186, 195"
 related: ["minoxidil", "isosorbide-dinitrate", "labetalol"]
-topics: ["hypertensive-emergency", "htn-drug-selection", "heart-failure-drugs"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,10 +24,7 @@ updated: "2026-12-21"
 - 心衰竭：hydralazine 合併 nitrate。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 | 頻次 |
-|---|---|---|---|
-| 高血壓 | PO | 起始 40 mg/day；常用 40–200 mg/day | 每日 2–3 次 |
-| 高血壓急症 | IV | 書中未載，需查仿單 | — |
+{{doses}}
 
 - 首渡效應大，BA 約 25% 且個體差異大；**快乙醯化者**血中濃度較低、效果較差。
 - 半衰期 1.5–3 小時，但血管作用比血中濃度維持更久。
@@ -46,3 +46,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 單用效果與耐受性差，常見「hydralazine + β-blocker + 利尿劑」三角組合。
+
+## 與課本差異
+- 高血壓：課本為起始 40 mg/day、常用 40–200 mg/day〔Katzung Ch11 p.183〕；IV 與心衰竭劑量課本未載。

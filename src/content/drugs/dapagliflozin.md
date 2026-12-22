@@ -4,13 +4,14 @@ aliases: ["SGLT2 inhibitor", "Gliflozin", "SGLT2I"]
 class: "SGLT2 inhibitor"
 classZh: "SGLT2 抑制劑"
 routes: ["PO"]
+doses:
+  - { id: hf, label: "心衰竭", route: "PO", dose: "10 mg QD", note: "不需調升；eGFR ≥25 才開始", ref: "2022 AHA/ACC/HFSA" }
 source:
   chapter: 13
   chapterTitle: "Drugs Used in Heart Failure"
   pages: "228"
 related: ["empagliflozin", "sacubitril-valsartan"]
-topics: ["heart-failure-drugs"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,13 +22,15 @@ updated: "2026-12-21"
 - 第二型糖尿病、延緩慢性腎病（詳見 Ch41）。
 
 ## 給藥途徑與劑量
-- PO。劑量：書中未載，需查仿單。
+{{doses}}
+
+- 手術前停 3 天〔FDA 仿單〕。
 
 ## 主要副作用
-- 書中本章未列，需查 Ch41 或仿單。<span class="verify">需查證</span>
+- 泌尿生殖道感染、正常血糖酮酸中毒〔講義〕；體液不足。
 
 ## 禁忌與注意
-- 書中未載，需查仿單。
+- 心衰竭起始要 eGFR ≥25〔2022 VA 心衰竭速查〕；透析者不用。
 
 ## 重要交互作用
 - 書中未載，需查仿單。
@@ -37,3 +40,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 心衰竭好處屬類別效應。
+
+## 與課本差異
+- 課本未載劑量〔Katzung Ch13 p.228〕；依指引補上。

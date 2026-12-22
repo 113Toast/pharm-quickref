@@ -5,13 +5,14 @@ brands: ["Entresto"]
 class: "Angiotensin receptor–neprilysin inhibitor (ARNI)"
 classZh: "心衰竭用藥（RAAS／ARNI）"
 routes: ["PO"]
+doses:
+  - { id: hf, label: "HFrEF", route: "PO", start: "24/26–49/51 mg BID", dose: "97/103 mg BID", note: "由 ACEI 轉換要間隔 36 小時；由 ARB 轉換不必間隔", ref: "2022 AHA/ACC/HFSA" }
 source:
   chapter: 13
   chapterTitle: "Drugs Used in Heart Failure"
   pages: "227, 229, 233"
 related: ["losartan", "enalapril", "spironolactone", "empagliflozin"]
-topics: ["heart-failure-drugs"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -23,23 +24,27 @@ updated: "2026-12-21"
 - **HFpEF 沒有同樣的效果**。
 
 ## 給藥途徑與劑量
-- PO，作用約 12 小時（BID）。
-- 起始劑量與調升：書中未載，需查仿單。
+{{doses}}
+
+- 原本使用標準劑量 ACEI 或 ARB 者由 49/51 mg BID 開始；CrCl < 30 mL/min 由低劑量開始〔2022 VA 心衰竭速查〕。
 
 ## 主要副作用
 - **低血壓**、**血管性水腫**。
-- 高血鉀、腎功能變化：書中本章未列，需查證。
+- 高血鉀、腎功能變化：課本本章未列，比照 ARB 監測。
 
 ## 禁忌與注意
-- 與 ACEI 併用的間隔要求（血管性水腫風險）：書中未載，需查仿單。<span class="verify">需查證</span>
-- 懷孕：ARB 類禁忌（見 Ch11），需查仿單確認。
+> **不可與 ACEI 併用，兩者至少間隔 36 小時**；有血管性水腫病史者禁用〔2022 AHA/ACC/HFSA〕。
+- 懷孕禁用（同 ARB）。
 
 ## 重要交互作用
-- 書中未個別列出，需查仿單。
+- ACEI：血管性水腫。鉀補充劑、保鉀利尿劑、MRA：高血鉀。<span class="verify">完整清單需查仿單</span>
 
 ## 監測
 - 血壓、血鉀、腎功能。<span class="verify">比照 ARB 一般監測，書中未明列</span>
-- 注意：BNP 是 neprilysin 受質，服藥後判讀 BNP 要小心；NT-proBNP 是書中提到的診斷與預後指標。<span class="verify">判讀細節需查證</span>
+- 注意：BNP 是 neprilysin 受質，服藥後 BNP 會上升，追蹤心衰竭要看 NT-proBNP〔2022 AHA/ACC/HFSA〕。
 
 ## 藥師重點
 - 書中表 13–4：ARNI 在 HFrEF 與 HFpEF 都可降低症狀與 NT-proBNP，但死亡率好處只在 HFrEF。
+
+## 與課本差異
+- 課本未載起始與目標劑量，也未寫與 ACEI 的間隔〔Katzung Ch13 p.229〕；本頁依指引補上。

@@ -1,0 +1,308 @@
+# 還沒有藥物頁的藥。用途：
+#   1. 疾病頁要用到的劑量先放在這裡（用 {{藥名.id}} 引用），建立藥物頁時整段搬過去。
+#   2. npm run check 用這份清單統計「疾病頁提到、但沒有藥物頁」的藥。
+# 建好藥物頁後請把該藥從這裡刪掉。欄位格式與藥物頁 frontmatter 的 doses 相同。
+bisoprolol:
+  doses:
+    - { id: hf, label: HFrEF, route: PO, start: "1.25 mg QD", dose: "10 mg QD", ref: "2022 AHA/ACC/HFSA" }
+metoprolol:
+  terms: ["metoprolol succinate", "metoprolol tartrate"]
+  doses:
+    - { id: hf, label: "HFrEF（succinate）", route: PO, start: "12.5–25 mg QD", dose: "200 mg QD", ref: "2022 AHA/ACC/HFSA" }
+valsartan:
+  doses:
+    - { id: hf, label: HFrEF, route: PO, start: "20–40 mg BID", dose: "160 mg BID", ref: "2022 AHA/ACC/HFSA" }
+vericiguat:
+  doses:
+    - { id: hf, label: HFrEF, route: PO, start: "2.5 mg QD", dose: "每 2 週加倍到 10 mg QD", ref: "2022 VA 心衰竭速查" }
+nicardipine:
+  doses:
+    - { id: emergency, label: 高血壓急症, route: IV, start: "5 mg/h", dose: "每 5 分鐘加 2.5，最高 15 mg/h", ref: "2025 AHA/ACC 表 26" }
+clevidipine:
+  doses:
+    - { id: emergency, label: 高血壓急症, route: IV, start: "1–2 mg/h", dose: "每 90 秒加倍，接近目標時放慢；最高 21 mg/h、最長 72 小時", ref: "2025 AHA/ACC 表 26" }
+fenoldopam:
+  doses:
+    - { id: emergency, label: 高血壓急症, route: IV, start: "0.1–0.3 mcg/kg/min", dose: "每 15 分鐘加 0.05–0.1，最高 1.6 mcg/kg/min", ref: "2025 AHA/ACC 表 26" }
+phentolamine:
+  doses:
+    - { id: emergency, label: "高血壓急症（兒茶酚胺過多）", route: IV, dose: "5 mg 推注，每 10 分鐘可重複，24 小時最多 50 mg", ref: "2025 AHA/ACC 表 26" }
+edoxaban:
+  doses:
+    - { id: vte, label: "DVT／PE 治療", route: PO, dose: "60 mg QD（≤60 kg 為 30 mg）", ref: "陳佳玲老師 VTE 講義" }
+    - { id: af, label: "心房顫動，CrCl 51–95", route: PO, dose: "60 mg QD", ref: "心律不整講義" }
+    - { id: af-ckd, label: "心房顫動，CrCl 15–50", route: PO, dose: "30 mg QD", ref: "心律不整講義" }
+dalteparin:
+  doses:
+    - { id: vte, label: VTE 治療, route: SC, dose: "200 U/kg QD", ref: "陳佳玲老師 VTE 講義" }
+    - { id: prophylaxis, label: VTE 預防, route: SC, dose: "2500–5000 IU QD", ref: "陳佳玲老師 VTE 講義" }
+argatroban:
+  doses:
+    - { id: hit, label: HIT, route: IV, dose: "2 mcg/kg/min（重症 0.2–1）", ref: "陳佳玲老師 VTE 講義" }
+bivalirudin:
+  doses:
+    - { id: hit, label: HIT, route: IV, dose: "0.15 mg/kg/h", ref: "陳佳玲老師 VTE 講義" }
+protamine:
+  terms: ["protamine sulfate"]
+  doses:
+    - { id: ufh, label: 反轉 UFH, route: IV, dose: "1 mg 對 100 U（以近 2–3 小時給的量計），單次 ≤50 mg，10 分鐘以上慢推", ref: "陳佳玲老師 VTE 講義" }
+    - { id: lmwh, label: 反轉 enoxaparin, route: IV, dose: "約 1 mg 對 1 mg，只能部分中和", ref: "Katzung Ch34 p.646" }
+idarucizumab:
+  doses:
+    - { id: reversal, label: 反轉 dabigatran, route: IV, dose: "5 g（2.5 g × 2，間隔 ≤15 分鐘）", ref: "陳佳玲老師 VTE 講義" }
+andexanet alfa: { terms: ["andexanet", "Andexxa"] }
+# ── 以下只有名稱，劑量仍在疾病頁內文 ──
+vitamin K1: { terms: ["phytonadione"] }
+finerenone:
+aliskiren:
+atenolol:
+propranolol:
+nadolol:
+nebivolol:
+indapamide:
+ethacrynic acid:
+acetaminophen:
+abacavir:
+acyclovir:
+adalimumab:
+albuterol:
+alirocumab:
+allopurinol:
+alogliptin:
+alteplase: { terms: ["rt-PA"] }
+alvimopan:
+amitriptyline:
+amphotericin B: { terms: ["amphotericin"] }
+aprepitant:
+atazanavir:
+atorvastatin:
+atovaquone:
+atropine:
+bedaquiline:
+bempedoic acid:
+bictegravir:
+bisacodyl:
+bismuth subsalicylate: { terms: ["bismuth"] }
+budesonide:
+cabotegravir:
+canagliflozin:
+carbamazepine:
+carboplatin:
+cefadroxil:
+cefiderocol:
+cefixime:
+cefotaxime:
+cefotetan:
+cefoxitin:
+cefpodoxime:
+certolizumab:
+chloramphenicol:
+cilostazol:
+cimetidine:
+cinacalcet:
+cisplatin:
+clofazimine:
+cobicistat:
+codeine:
+colchicine:
+colistin:
+conivaptan:
+cycloserine:
+cyclosporine:
+dapsone:
+darunavir:
+delamanid:
+denosumab:
+dexamethasone:
+dexlansoprazole:
+dextromethorphan:
+dimenhydrinate:
+diphenhydramine:
+diphenoxylate:
+dipyridamole:
+disopyramide:
+docusate:
+dolutegravir:
+doravirine:
+doxylamine:
+droperidol:
+efavirenz:
+elbasvir:
+emtricitabine:
+enfuvirtide:
+entecavir:
+epinephrine:
+eptifibatide:
+eravacycline:
+ertugliflozin:
+esomeprazole:
+etelcalcetide:
+ethambutol:
+etrasimod:
+evinacumab:
+evocalcet:
+evolocumab:
+ezetimibe:
+famciclovir:
+famotidine:
+febuxostat:
+fenofibrate:
+fluconazole:
+fluoxetine:
+fluticasone:
+fluvastatin:
+fosaprepitant:
+gabapentin:
+ganciclovir:
+gemfibrozil:
+gepotidacin:
+glecaprevir:
+glipizide:
+glyburide:
+golimumab:
+granisetron:
+grazoprevir:
+guselkumab:
+haloperidol:
+hydrocortisone:
+hydroxychloroquine:
+ibuprofen:
+icosapent ethyl: { terms: ["icosapent"] }
+inclisiran:
+infliximab:
+insulin:
+isoniazid:
+isoproterenol: { terms: ["isoprenaline"] }
+itraconazole:
+ketoconazole:
+lactulose:
+lamivudine:
+lansoprazole:
+lanthanum:
+ledipasvir:
+lenacapavir:
+lenalidomide:
+levetiracetam:
+levothyroxine:
+linaclotide:
+linagliptin:
+liraglutide:
+lithium:
+lomitapide:
+loperamide:
+lorazepam:
+lovastatin:
+lubiprostone:
+maraviroc:
+meclizine:
+meperidine:
+mesalamine:
+metformin:
+methotrexate:
+methylnaltrexone:
+methylprednisolone:
+metoclopramide:
+metronidazole:
+midazolam:
+midodrine:
+mirikizumab:
+misoprostol:
+morphine:
+mupirocin:
+naloxone:
+natalizumab:
+neomycin:
+netupitant:
+nimodipine:
+nirsevimab:
+nitrofurantoin:
+norepinephrine:
+norfloxacin:
+octreotide:
+olanzapine:
+olezarsen:
+omeprazole:
+ondansetron:
+oseltamivir:
+oxymetazoline:
+ozanimod:
+palonosetron:
+pamidronate:
+pantoprazole:
+paroxetine:
+patiromer:
+pentamidine:
+peramivir:
+phenylephrine:
+phenytoin:
+pibrentasvir:
+pioglitazone:
+pitavastatin:
+plecanatide:
+polymyxin B: { terms: ["polymyxin"] }
+pravastatin:
+prednisone:
+pregabalin:
+pretomanid:
+probenecid:
+prochlorperazine:
+promethazine:
+prucalopride:
+psyllium:
+pyrazinamide:
+pyridoxine:
+quinidine:
+rabeprazole:
+ramosetron:
+ranitidine:
+rifabutin:
+rifampin: { terms: ["rifampicin"] }
+rifapentine:
+rifaximin:
+rilpivirine:
+risankizumab:
+ritonavir:
+rituximab:
+rolapitant:
+rosuvastatin:
+saxagliptin:
+scopolamine:
+semaglutide:
+senna:
+sevelamer:
+simvastatin:
+sitagliptin:
+sofosbuvir:
+somatostatin:
+spectinomycin:
+streptomycin:
+sucralfate:
+sulfasalazine:
+tacrolimus:
+tamoxifen:
+tenecteplase:
+tenofovir:
+terlipressin:
+thalidomide:
+theophylline:
+ticagrelor:
+tinidazole:
+tofacitinib:
+tolvaptan:
+topiramate:
+tramadol:
+trastuzumab:
+upadacitinib:
+ustekinumab:
+valacyclovir:
+valganciclovir:
+valproic acid:
+vasopressin:
+vedolizumab:
+velpatasvir:
+vernakalant:
+vonoprazan:
+voriconazole:
+voxilaprevir:
+zoledronic acid:
+zoliflodacin:

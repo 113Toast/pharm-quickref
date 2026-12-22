@@ -9,7 +9,6 @@ source:
   chapterTitle: "Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, Oxazolidinones, & Pleuromutilins"
   pages: "861"
 related: ["clarithromycin", "erythromycin", "doxycycline", "ceftriaxone"]
-topics: ["antibiotic-spectrum"]
 updated: "2026-12-21"
 ---
 

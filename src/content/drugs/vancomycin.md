@@ -10,7 +10,6 @@ source:
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "847–849"
 related: ["teicoplanin", "daptomycin", "linezolid", "piperacillin-tazobactam", "gentamicin"]
-topics: ["antibiotic-monitoring", "antibiotic-spectrum"]
 updated: "2026-12-21"
 ---
 

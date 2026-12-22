@@ -6,13 +6,15 @@ class: "Vitamin K antagonist"
 classZh: "抗凝血劑（口服）"
 routes: ["PO"]
 highAlert: true
+doses:
+  - { id: init, label: "起始", route: "PO", dose: "5–10 mg/day", note: "約需 1 週調整", ref: "Katzung Ch34 p.647" }
+  - { id: maint, label: "維持", route: "PO", dose: "約 5–7 mg/day，依 INR 調整", ref: "Katzung Ch34 p.647" }
 source:
   chapter: 34
   chapterTitle: "Drugs Used in Disorders of Coagulation"
   pages: "646–648"
 related: ["heparin", "apixaban", "rivaroxaban", "chlorthalidone", "spironolactone"]
-topics: ["anticoagulant-reversal"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -23,12 +25,9 @@ updated: "2026-12-21"
 - 血栓性疾病的預防與治療（書中提及 VTE 與部分人工瓣膜的 INR 目標）。<span class="verify">各適應症細節需查證</span>
 
 ## 給藥途徑與劑量
-| 階段 | 劑量 |
-|---|---|
-| 起始 | 5–10 mg |
-| 維持 | 約 5–7 mg/day（調整 PT 約需 1 週） |
+{{doses}}
 
-- **INR 目標**：大多數 2–3；部分人工瓣膜（如傾斜盤式）或高血栓風險 2.5–3.5。
+- **INR 目標**：大多數 2–3；機械二尖瓣等高風險者 2.5–3.5。
 - CYP2C9、VKORC1 多型性影響劑量，但基因演算法在多數大型試驗中不優於臨床演算法。
 
 ## 主要副作用

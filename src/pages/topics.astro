@@ -1,14 +1,4 @@
 ---
-import { getCollection } from 'astro:content';
-import Base from '../layouts/Base.astro';
-const topics = await getCollection('topics');
+import Redirect from '../components/Redirect.astro';
 ---
-<Base title="主題" section="topics">
-  <h1>主題</h1>
-  <p class="mute">疾病處置、用藥比較與臨床情境整理。</p>
-  <ul class="list">
-    {topics.map((t) => (
-      <li><a href={`/topics/${t.id}.html`}><b>{t.data.title}</b><span>{t.data.sources.map((s) => `Ch${s.chapter}`).join('、')}</span></a></li>
-    ))}
-  </ul>
-</Base>
+<Redirect to="diseases.html" />

@@ -5,6 +5,7 @@ system: "心血管"
 order: 50
 summary: "急性缺血性中風 4.5 小時內用 alteplase 或 tenecteplase（2026 AHA/ASA 兩者並列），打藥前血壓要 <185/110，打完 24 小時內不給抗血栓藥。輕微中風或高風險 TIA 用 aspirin + clopidogrel 約 21 天；非心因性長期單一抗血小板，心因性（AF）用 DOAC。所有缺血性中風都用高強度 statin，血壓目標 <130/80。"
 aliases: ["Stroke", "中風", "腦梗塞", "缺血性中風", "AIS", "TIA", "暫時性腦缺血", "ICH", "腦出血", "SAH", "Alteplase", "rt-PA", "Tenecteplase", "TNK", "血栓溶解", "NIHSS", "ABCD2", "DAPT"]
+terms: ["腦中風", "缺血性中風", "中風", "TIA"]
 lecture:
   - lecturer: "李柏志 藥師（高雄長庚）"
     title: "Stroke（嘉南藥理大學 藥物治療學(一)，2026/10/19）"
@@ -18,8 +19,7 @@ guidelines:
     year: 2022
 drugs: ["aspirin", "clopidogrel", "labetalol", "nitroprusside", "warfarin", "apixaban", "rivaroxaban", "dabigatran", "heparin", "enoxaparin"]
 related: ["hypertension", "dyslipidemia", "arrhythmia", "vte"]
-topics: ["anticoagulant-reversal", "hypertensive-emergency"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 分類
@@ -110,7 +110,7 @@ updated: "2026-12-21"
   - 長期 DAPT 不建議（出血增加）。
 - **心因性（AF）：口服抗凝**〔講義〕：
   - warfarin INR 2.5。
-  - apixaban 5 mg BID、dabigatran 150 mg BID、edoxaban 60 mg QD、rivaroxaban 20 mg QD。
+  - apixaban {{apixaban.af}}、dabigatran {{dabigatran.af}}、edoxaban {{edoxaban.af}}、rivaroxaban {{rivaroxaban.af}}。
   - 劑量依腎功能調整，見〈心律不整〉頁。
 - **急性期不常規用 IV heparin**〔講義〕。
 - AF 中風後何時開始 DOAC：近期試驗（ELAN、OPTIMAS）支持早期開始，輕中度中風約 48 小時內，重度約 6–7 天 <span class="verify">需查證 2026 AHA/ASA 建議</span>。
@@ -134,7 +134,7 @@ updated: "2026-12-21"
   - warfarin：vitamin K + 4F-PCC。
   - dabigatran：idarucizumab。
   - 其他 DOAC：講義列 andexanet alfa，但它已於 2025 年 12 月停止在美國銷售，改用 4F-PCC（見〈VTE〉頁）。
-  - 詳見主題頁〈抗凝血劑監測與反轉〉。
+  - 劑量見〈VTE〉頁「出血與解毒」。
 
 ## 監測
 - **Alteplase 後**：神經學檢查與血壓每 15 分鐘 × 1 小時 → 每 30 分鐘 × 6 小時 → 每小時 × 17 小時 → 之後每班〔講義〕。

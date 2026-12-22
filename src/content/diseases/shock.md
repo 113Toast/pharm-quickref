@@ -5,6 +5,7 @@ system: "心血管"
 order: 60
 summary: "四型：分布性（敗血性最常見）、心因性、低血容、阻塞性。目標 MAP ≥65（2026 SSC：≥65 歲可 60–65）。先給晶體液，平衡晶體液優於生理食鹽水，HES 禁用。升壓首選 norepinephrine，不夠加 vasopressin 0.03 U/min，再不夠考慮 hydrocortisone；心功能差加 dobutamine。出血性休克先止血、少量輸液，升壓劑只作暫時。"
 aliases: ["Shock", "敗血性休克", "Septic shock", "心因性休克", "Cardiogenic shock", "低血容休克", "Hypovolemic shock", "阻塞性休克", "升壓劑", "Vasopressor", "強心劑", "Inotrope", "Norepinephrine", "Levophed", "Dobutamine", "Vasopressin", "Milrinone", "輸液", "Crystalloid", "Albumin", "MAP"]
+terms: ["休克", "心因性休克", "低血容休克"]
 lecture:
   - lecturer: "李柏志 藥師（高雄長庚）"
     title: "Shock Syndrome（嘉南藥理大學 藥物治療學(一)，2026/10/12）"

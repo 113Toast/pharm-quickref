@@ -4,13 +4,16 @@ aliases: ["Loop diuretic"]
 class: "Loop diuretic"
 classZh: "環利尿劑"
 routes: ["PO", "IV"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", dose: "0.5–2 mg/day，分 2 次", ref: "2025 AHA/ACC" }
+  - { id: hf, label: "心衰竭水腫", route: "PO", start: "0.5–1 mg QD 或 BID", dose: "每日最多 10 mg", ref: "2022 VA 心衰竭速查" }
+  - { id: equiv, label: "等效口服劑量", route: "PO", dose: "0.5 mg", ref: "Katzung Ch15 表 15–5" }
 source:
   chapter: 15
   chapterTitle: "Diuretic Agents"
   pages: "269–271"
 related: ["furosemide", "torsemide"]
-topics: ["diuretic-comparison"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,11 +23,8 @@ updated: "2026-12-21"
 - 水腫狀態（心衰竭、腎病等）、高血鈣、高血鉀輔助。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 | 頻次 |
-|---|---|---|---|
-| 一般 | PO | 0.5–2 mg/day | 單次或分 2 次 |
+{{doses}}
 
-- 等效：bumetanide 0.5 mg ≈ furosemide 20 mg。
 - 腎、肝各排除約 50%；口服 BA 比 furosemide 穩定。IV 劑量：書中未載，需查仿單。
 
 ## 主要副作用
@@ -49,3 +49,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 換算環利尿劑時用等效表，再依反應調整。
+
+## 與課本差異
+- 課本一般劑量為 0.5–2 mg/day，未另列心衰竭劑量〔Katzung Ch15 p.269〕。

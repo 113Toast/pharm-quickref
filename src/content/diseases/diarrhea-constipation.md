@@ -5,6 +5,7 @@ system: "消化與肝膽"
 order: 20
 summary: "腹瀉：急性 <14 天、持續 >14 天、慢性 >30 天；補液（ORS）是主軸。Loperamide 起始 4 mg、每次稀便 2 mg、最多 16 mg/day，發燒或血便的感染性腹瀉避免。便秘：纖維＋水分＋運動為基礎；2023 AGA-ACG 強建議 PEG、短期 bisacodyl／picosulfate，OTC 無效再用 linaclotide、plecanatide、prucalopride。"
 aliases: ["腹瀉", "Diarrhea", "止瀉", "Loperamide", "Imodium", "Bismuth subsalicylate", "Octreotide", "ORS", "口服補液", "Bristol", "便秘", "Constipation", "瀉劑", "Laxative", "PEG", "Polyethylene glycol", "Bisacodyl", "Senna", "Sennoside", "Magnesium oxide", "氧化鎂", "Lactulose", "Docusate", "Linaclotide", "Lubiprostone", "Prucalopride", "Methylnaltrexone", "OIC", "鴉片便秘"]
+terms: []
 lecture:
   - lecturer: "呂美瑩 藥師"
     title: "IBD、腹瀉與便秘（消化與肝膽疾病講義）"

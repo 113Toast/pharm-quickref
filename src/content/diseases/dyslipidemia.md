@@ -5,6 +5,7 @@ system: "心血管"
 order: 30
 summary: "2026 ACC/AHA 用 PREVENT 估 10 年風險並恢復 LDL-C 目標：初級預防 <100（高風險 <70）；已有 ASCVD <70，極高風險 <55（non-HDL <85）。Statin 是首選，東亞人從較低劑量開始；未達標加 ezetimibe 或 PCSK9 抑制劑，不必先試 ezetimibe。Lp(a) 一生至少驗一次。"
 aliases: ["高血脂", "LDL", "Statin", "PCSK9", "Ezetimibe", "Lp(a)", "ApoB", "PREVENT", "高三酸甘油酯", "Hypertriglyceridemia", "FH", "家族性高膽固醇血症", "Statin intolerance"]
+terms: ["高血脂", "血脂異常"]
 lecture:
   - lecturer: "Sheng-da Wang"
     title: "Dyslipidemia"

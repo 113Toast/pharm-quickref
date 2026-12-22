@@ -9,7 +9,6 @@ source:
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "842–845"
 related: ["cefepime", "ceftazidime", "vancomycin", "ampicillin"]
-topics: ["antibiotic-spectrum"]
 updated: "2026-12-21"
 ---
 

@@ -14,7 +14,7 @@ const groups = SYSTEMS.map((s) => [s, list.filter((d) => d.data.system === s)] a
     <section class="grp">
       <h2 id={`s${i}`}>{s}</h2>
       <ul class="list">
-        {l.map((d) => <li><a href={`/diseases/${d.id}.html`}><b>{d.data.title}</b><span>{d.data.lecture.length ? '' : '僅指引'}</span></a></li>)}
+        {l.map((d) => <li><a href={`/diseases/${d.id}.html`}><b>{d.data.title}</b><span>{d.data.lecture.length ? '' : d.data.guidelines.length ? '僅指引' : '教科書整理'}</span></a></li>)}
       </ul>
     </section>
   ))}

@@ -1,6 +1,7 @@
 ---
 name: Piperacillin/tazobactam
 aliases: ["Pip-tazo", "TZP", "Tazocin", "Zosyn", "Antipseudomonal penicillin"]
+terms: ["pip/tazo", "piperacillin-tazobactam"]
 class: "Ureidopenicillin + β-lactamase inhibitor"
 classZh: "β-lactam：青黴素類"
 routes: ["IV"]
@@ -9,7 +10,6 @@ source:
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "839–840, 846"
 related: ["cefepime", "meropenem", "vancomycin"]
-topics: ["antibiotic-spectrum", "antibiotic-monitoring"]
 updated: "2026-12-21"
 ---
 

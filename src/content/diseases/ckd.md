@@ -5,6 +5,7 @@ system: "腎臟與電解質"
 order: 30
 summary: "KDIGO 分期＝GFR（G1–G5）＋白蛋白尿（A1–A3）。護腎基石：最大耐受劑量 ACEI/ARB＋SGLT2i（eGFR ≥20 即可開始，用到透析）；第 2 型糖尿病有殘餘蛋白尿加 finerenone；血糖未達標加 GLP-1 RA。仿單多以 Cockcroft-Gault（CrCl）調劑量，兩者不一致時依較差者。負荷劑量通常不減；β-lactam 減劑量，aminoglycoside 延長間隔。"
 aliases: ["CKD", "慢性腎臟病", "腎功能不全", "KDIGO", "eGFR", "CrCl", "Cockcroft-Gault", "CKD-EPI", "白蛋白尿", "UACR", "腎功能劑量調整", "Renal dosing", "透析", "Dialysis", "Hemodialysis", "SGLT2 抑制劑", "Finerenone", "腎性貧血", "ESA", "CKD-MBD", "次發性副甲狀腺亢進", "痛風", "Allopurinol", "Febuxostat", "Sick day rule"]
+terms: ["慢性腎臟病", "慢性腎病", "CKD"]
 lecture:
   - lecturer: "陳靖文 藥師（高雄榮總）"
     title: "CKD 與腎功能劑量調整（腎臟與水電解質講義）"

@@ -4,7 +4,16 @@ titleEn: "Heart failure"
 system: "心血管"
 order: 20
 summary: "HFrEF 四本柱：ARNI（或 ACEI/ARB）＋ 實證 β-blocker ＋ MRA ＋ SGLT2i，2–4 週內從低劑量全部開始，再逐步加量（rapid sequencing）。HFpEF 用 SGLT2i 與 MRA（2026 起 ESC 列為基礎治療；ACC 偏好 finerenone），肥胖者可加 GLP-1 類。利尿劑只改善鬱血症狀。避免 NSAID、non-DHP CCB、TZD。"
-aliases: ["HF", "HFrEF", "HFpEF", "HFmrEF", "CHF", "鬱血性心衰竭", "四本柱", "GDMT", "ADHF", "急性心衰竭", "Rapid sequencing", "I-NEED-HELP", "NT-proBNP"]
+aliases: ["HF", "HFrEF", "HFpEF", "HFmrEF", "CHF", "鬱血性心衰竭", "四本柱", "GDMT", "ADHF", "急性心衰竭", "Rapid sequencing", "I-NEED-HELP", "NT-proBNP", "強心劑", "Inotropes", "NYHA", "利尿劑", "Diuretics", "利尿劑比較", "環利尿劑換算", "Loop diuretic conversion", "水腫", "Edema"]
+terms: ["心衰竭", "heart failure", "HFrEF", "HFpEF", "HF"]
+singleSource: true
+textbook:
+  - chapter: 13
+    chapterTitle: "Drugs Used in Heart Failure"
+    pages: "226–231"
+  - chapter: 15
+    chapterTitle: "Diuretic Agents"
+    pages: "266–281"
 lecture:
   - lecturer: "Sheng-da Wang"
     title: "Heart Failure"
@@ -19,10 +28,9 @@ guidelines:
     note: "取消 HFmrEF、改以 LVEF 50% 二分；依新聞與摘要整理，細節需對照原文"
   - name: "ACC HFpEF 專家共識決策路徑（ECDP）"
     year: 2026
-drugs: ["captopril", "enalapril", "lisinopril", "losartan", "carvedilol", "spironolactone", "eplerenone", "furosemide", "bumetanide", "torsemide", "hydrochlorothiazide", "metolazone", "hydralazine", "isosorbide-dinitrate", "ivabradine", "nitroglycerin", "nitroprusside"]
+drugs: ["captopril", "enalapril", "lisinopril", "losartan", "carvedilol", "spironolactone", "eplerenone", "furosemide", "bumetanide", "torsemide", "hydrochlorothiazide", "metolazone", "hydralazine", "isosorbide-dinitrate", "ivabradine", "nitroglycerin", "nitroprusside", "sacubitril-valsartan", "dapagliflozin", "empagliflozin", "digoxin", "dobutamine", "dopamine", "milrinone", "chlorthalidone", "amiloride", "acetazolamide", "mannitol"]
 related: ["hypertension", "arrhythmia", "shock"]
-topics: ["diuretic-comparison"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 分期（A–D）
@@ -51,21 +59,22 @@ updated: "2026-12-21"
 ## HFrEF：四本柱
 | 類別 | 藥物 | 起始劑量 | 目標劑量 | 重點 |
 |---|---|---|---|---|
-| ARNI | sacubitril/valsartan | 24/26–49/51 mg BID | 97/103 mg BID | 首選；與 ACEI 要間隔 36 小時；血管性水腫史禁用 |
-| ACEI | enalapril | 2.5 mg BID | 10–20 mg BID | 不能用 ARNI 時 |
-| ACEI | lisinopril | 2.5–5 mg QD | 20–40 mg QD | — |
-| ARB | valsartan | 20–40 mg BID | 160 mg BID | ACEI 咳嗽者 |
-| ARB | losartan | 25–50 mg QD | 50–150 mg QD | — |
-| β-blocker | bisoprolol | 1.25 mg QD | 10 mg QD | 只有這三個有死亡率實證 |
-| β-blocker | carvedilol | 3.125 mg BID | 25 mg BID（>85 kg 50 mg BID） | — |
-| β-blocker | metoprolol succinate | 12.5–25 mg QD | 200 mg QD | 一般 tartrate 錠沒有實證 |
-| MRA | spironolactone | 12.5–25 mg QD | 25–50 mg QD | eGFR >30、K <5.0 才開始 |
-| MRA | eplerenone | 25 mg QD | 50 mg QD | 無男性女乳症 |
-| SGLT2i | dapagliflozin | 10 mg QD | 10 mg QD | 不需調整劑量 |
-| SGLT2i | empagliflozin | 10 mg QD | 10 mg QD | — |
+| ARNI | sacubitril/valsartan | {{sacubitril-valsartan.hf.start}} | {{sacubitril-valsartan.hf.dose}} | 首選；與 ACEI 要間隔 36 小時；血管性水腫史禁用 |
+| ACEI | captopril | {{captopril.hf.start}} | {{captopril.hf.dose}} | 不能用 ARNI 時 |
+| ACEI | enalapril | {{enalapril.hf.start}} | {{enalapril.hf.dose}} | 不能用 ARNI 時 |
+| ACEI | lisinopril | {{lisinopril.hf.start}} | {{lisinopril.hf.dose}} | — |
+| ARB | valsartan | {{valsartan.hf.start}} | {{valsartan.hf.dose}} | ACEI 咳嗽者 |
+| ARB | losartan | {{losartan.hf.start}} | {{losartan.hf.dose}} | — |
+| β-blocker | bisoprolol | {{bisoprolol.hf.start}} | {{bisoprolol.hf.dose}} | 只有這三個有死亡率實證 |
+| β-blocker | carvedilol | {{carvedilol.hf.start}} | {{carvedilol.hf.dose}} | — |
+| β-blocker | metoprolol succinate | {{metoprolol.hf.start}} | {{metoprolol.hf.dose}} | 一般 tartrate 錠沒有實證 |
+| MRA | spironolactone | {{spironolactone.hf.start}} | {{spironolactone.hf.dose}} | eGFR >30、K <5.0 才開始 |
+| MRA | eplerenone | {{eplerenone.hf.start}} | {{eplerenone.hf.dose}} | 無男性女乳症 |
+| SGLT2i | dapagliflozin | {{dapagliflozin.hf.dose}} | {{dapagliflozin.hf.dose}} | eGFR ≥25 才開始 |
+| SGLT2i | empagliflozin | {{empagliflozin.hf.dose}} | {{empagliflozin.hf.dose}} | eGFR ≥20 才開始 |
 
 - 藥物選擇與重點〔講義〕。
-- 起始與目標劑量〔2022 AHA/ACC/HFSA〕 <span class="verify">講義未列劑量表，依指引補上；台灣健保給付條件需查證</span>。
+- 起始與目標劑量〔2022 AHA/ACC/HFSA〕，取自各藥物頁 <span class="verify">台灣健保給付條件需查證</span>。
 - **ARNI**：NYHA II–III 首選；已在 ACEI/ARB 且耐受者，建議換成 ARNI〔講義〕。
 - **β-blocker**：症狀與 LVEF 改善後仍要長期使用〔講義〕。
 - **MRA**：定期追蹤腎功能與鉀；**K >5.5 停用**〔講義〕。
@@ -88,27 +97,56 @@ updated: "2026-12-21"
   - 體液減少後較好上 β-blocker。
 
 ## 其他 HFrEF 藥物
-- **利尿劑**：
-  - 有體液滯留就用 loop；反應不佳再加 thiazide（如 metolazone），注意低鈉與低鉀〔講義〕。
-  - 利尿劑只改善症狀，沒有死亡率好處〔講義〕。
+- **利尿劑**：見下一節「利尿劑怎麼用」。
 - **Hydralazine + ISDN**〔講義〕：
   - 非裔、已在最佳治療上時加用（講義寫 NYHA II–III，美國指引寫 III–IV）。
   - 無法使用 RAASi（不耐受或腎功能差）時替代。
-- **Ivabradine**：竇性心律、心跳 ≥70、β-blocker 已最大劑量時加用〔講義〕。
+  - 劑量：hydralazine {{hydralazine.hf}}；ISDN {{isosorbide-dinitrate.hf}}。
+- **Ivabradine**：竇性心律、心跳 ≥70、β-blocker 已最大劑量時加用〔講義〕。{{ivabradine.hf}}。
 - **Digoxin**〔講義〕：
-  - GDMT 下仍有症狀時考慮；0.125–0.25 mg/day。
+  - GDMT 下仍有症狀時考慮；{{digoxin.hf}}，血中濃度目標與中毒處理見藥物頁。
   - 2026 ESC 升為 IIa〔2026 ESC〕。
-- **Vericiguat**：LVEF <45%、近期因 HF 住院或門診靜脈利尿劑、NT-proBNP ≥1000（或 BNP ≥300）〔講義〕。
+- **Vericiguat**：LVEF <45%、近期因 HF 住院或門診靜脈利尿劑、NT-proBNP ≥1000（或 BNP ≥300）〔講義〕。{{vericiguat.hf}}。
 - **鉀離子結合劑**（patiromer、SZC）：可幫助維持 RAASi，但不確定改善預後〔講義〕。
 - **缺鐵**：HFrEF 合併缺鐵（ferritin <100，或 100–299 且 TSAT <20%）用靜脈鐵劑改善症狀與住院〔2022 AHA/ACC/HFSA〕 <span class="verify">講義未提，需查證</span>。
 - 沒有 AF、VTE 等血栓適應症時，不建議為了 HF 使用抗凝血劑〔講義〕。
+
+## 利尿劑怎麼用
+- 有體液滯留就用 loop；反應不佳再加 thiazide 類（如 metolazone），注意低鈉與低鉀〔講義〕。
+- 利尿劑只改善症狀，沒有死亡率好處〔講義〕。過度利尿會讓心輸出量下降，右心衰竭尤其明顯〔Katzung Ch15〕。
+
+| 藥物 | 心衰竭起始 | 每日上限 | 等效口服劑量 | 作用時間 | 排除 |
+|---|---|---|---|---|---|
+| Furosemide | {{furosemide.hf.start}} | {{furosemide.hf.dose}} | {{furosemide.equiv}} | 2–3 小時 | 腎 |
+| Torsemide | {{torsemide.hf.start}} | {{torsemide.hf.dose}} | {{torsemide.equiv}} | 4–6 小時 | 肝 |
+| Bumetanide | {{bumetanide.hf.start}} | {{bumetanide.hf.dose}} | {{bumetanide.equiv}} | 書中未載 | 腎 50%、肝 50% |
+| Metolazone（加用） | {{metolazone.hf.start}} | {{metolazone.hf.dose}} | — | — | — |
+
+- 起始與上限〔2022 VA 心衰竭速查〕，等效劑量、作用時間與排除〔Katzung Ch15〕。
+- Furosemide 口服 BA 變異大，換算只能當起點〔Katzung Ch15〕。
+- Ethacrynic acid 不是磺胺類，過敏反應少見〔Katzung Ch15〕。
+
+### 各類利尿劑比較
+| 類別 | 作用部位 | 血鉀 | 血鈣／尿鈣 | 代表副作用 |
+|---|---|---|---|---|
+| 碳酸酐酶抑制劑（acetazolamide） | 近端小管 | ↓ | 尿鈣↑ | 高氯性代謝性酸中毒、腎結石、低血磷 |
+| 環利尿劑 | 亨利氏環 TAL（NKCC2） | ↓ | 尿鈣↑ | 低鉀鹼中毒、低鎂、耳毒性、脫水 |
+| Thiazide（hydrochlorothiazide、chlorthalidone） | 遠曲小管（NCC） | ↓ | 鈣再吸收↑ | 低血鈉、高血糖、高尿酸、皮膚癌風險 |
+| 保鉀（MRA、amiloride） | 集尿管 | ↑ | — | 高血鉀、代謝性酸中毒、女乳（spironolactone） |
+| 滲透性（mannitol） | 近端小管、下降支 | 可能↑ | — | 體液擴張、肺水腫、高血鈉、AKI |
+
+〔Katzung Ch15〕
+- NSAID 會減弱 thiazide、環利尿劑與保鉀利尿劑的作用〔Katzung Ch15〕。
+- 過度利尿後的代謝性鹼中毒：可輔以 acetazolamide 或保鉀利尿劑；腎病病人避免 acetazolamide〔Katzung Ch15〕。
+- 保鉀利尿劑 + ACEI／ARB + 鉀補充 → 高血鉀三重奏〔Katzung Ch15〕。
+- 引起低血鈉的風險：thiazide 明顯高於環利尿劑〔Katzung Ch15〕。
 
 ## 會惡化心衰竭的藥（要停或避免）
 - **NSAID**〔講義〕
 - **Non-DHP CCB**（verapamil、diltiazem）：LVEF <50% 避免〔講義〕。DHP CCB 也不是 HF 的治療藥〔講義〕。
 - **TZD**（pioglitazone）：體液滯留〔講義〕。
 - **DPP-4 抑制劑中的 saxagliptin、alogliptin**：增加 HF 住院〔講義〕。
-- **Class IC 抗心律不整藥**（flecainide）與 **dronedarone**：增加死亡率〔講義〕。
+- **Class IC 抗心律不整藥**（flecainide）與 **dronedarone**：增加死亡率〔講義〕。disopyramide 也避免〔Katzung Ch13〕。
 - 其他常見：cilostazol（HF 禁用）、高劑量 itraconazole、anthracycline、trastuzumab 等 <span class="verify">需查證，講義未列</span>。
 
 ## HFpEF
@@ -129,13 +167,14 @@ updated: "2026-12-21"
 - **GDMT 原則上不停**：輕微腎功能下降或無症狀血壓下降都不是停藥理由〔講義〕。
 - 沒在用 GDMT 的病人，穩定後就開始；必須暫停的話要盡早恢復〔講義〕。
 - **IV loop**：有明顯體液滯留就用；反應不佳時加量或加第二種利尿劑〔講義〕。
-  - 起始劑量：IV 劑量 ≥ 原本口服日劑量（furosemide 1–2.5 倍）〔2022 AHA/ACC/HFSA〕 <span class="verify">需查證</span>。
+  - 起始劑量：furosemide IV 給{{furosemide.adhf}}〔2022 AHA/ACC/HFSA〕 <span class="verify">需查證</span>。
   - 2026 ESC 建議早期用尿鈉評估利尿反應〔2026 ESC〕。
 - 沒有低血壓時可加 IV nitroglycerin 或 nitroprusside 緩解呼吸困難〔講義〕。
 - **SGLT2i 可在住院穩定後開始**〔2026 ESC〕。
 - 出院時調整利尿劑處方〔講義〕。
 - **VTE 預防**：LMWH、UFH、fondaparinux 或 DOAC〔講義〕。
-- 低灌流或休克：強心劑與升壓劑見〈休克〉頁。
+- 低灌流或休克：dobutamine、dopamine、milrinone 等強心劑與升壓劑見〈休克〉頁。Milrinone 只用於急性期，慢性使用增加死亡率〔Katzung Ch13〕。
+- 稀釋性低血鈉：conivaptan、tolvaptan 可能有幫助，但不降死亡率〔Katzung Ch13〕。
 
 ## D 期：I-NEED-HELP
 - **I**：需要 IV 強心劑。
@@ -151,7 +190,16 @@ updated: "2026-12-21"
 符合時轉介心臟移植或 MCS 評估。長期 IV 強心劑可能有害，只作橋接或安寧〔講義〕。
 
 ## 藥師監測清單
+- 有用 digoxin 的病人：利尿劑造成的低血鉀、低血鎂要矯正〔Katzung Ch13〕。
 - 每次調藥看 **K、eGFR、血壓、心跳**〔講義〕。
 - 開始或加量 ACEI/ARB/ARNI/MRA 後 1–2 週抽血；eGFR 下降 <30% 可接受〔2022 AHA/ACC/HFSA〕 <span class="verify">需查證</span>。
 - 衛教：限鈉；規律運動與心臟復健；接種流感、肺炎鏈球菌、COVID-19 疫苗〔講義〕。
 - 每天量體重，短期內明顯增加要回診 <span class="verify">講義未提，回診門檻需查證</span>。
+
+## 與課本差異
+- **B 期**：課本的分期表在 B 期就列利尿劑；指引只在有鬱血時才用〔Katzung Ch13〕。
+- **ACEI 與 ARNI**：課本對無水腫的左心功能不全寫「ACEI 先用」；現行指引 HFrEF 首選 ARNI〔Katzung Ch13〕。
+- **加藥順序**：課本把 SGLT2 抑制劑、MRA 放在 C 期後續加上；TSOC 2023 建議 2–4 週內四本柱全部開始〔Katzung Ch13〕。
+- **β-blocker**：課本多列 nebivolol（歐洲使用），講義與美國指引只列 bisoprolol、carvedilol、metoprolol succinate〔Katzung Ch13〕。
+- **HFpEF 的 MRA**：課本寫「可能有用」；2026 ESC 已列為基礎治療〔Katzung Ch13〕。
+- **ADHF 加 acetazolamide**：課本提到有研究顯示額外好處，講義未列〔Katzung Ch13〕。

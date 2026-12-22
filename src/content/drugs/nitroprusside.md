@@ -5,13 +5,14 @@ class: "NO donor vasodilator"
 classZh: "直接血管擴張劑"
 routes: ["IV 連續輸注"]
 highAlert: true
+doses:
+  - { id: emergency, label: "高血壓急症", route: "IV 輸注幫浦", start: "0.3–0.5 mcg/kg/min", dose: "每 5 分鐘加 0.5，最高 10 mcg/kg/min", note: "避光；高劑量盡量短時間使用", ref: "2025 AHA/ACC 表 26" }
 source:
   chapter: 11
   chapterTitle: "Antihypertensive Agents"
   pages: "186–187, 195"
 related: ["nitroglycerin", "labetalol", "esmolol"]
-topics: ["hypertensive-emergency"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,9 +23,7 @@ updated: "2026-12-21"
 - 高血壓急症、嚴重心衰竭。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 高血壓急症 | IV 輸注幫浦 | 起始 0.5 mcg/kg/min，可調升至 10 mcg/kg/min |
+{{doses}}
 
 - 作用極快，停藥後 1–10 分鐘消失。
 - 高速輸注超過 1 小時可能中毒。
@@ -49,3 +48,6 @@ updated: "2026-12-21"
 ## 藥師重點
 - Cyanide 解毒：**sodium thiosulfate**（提供硫）或 **hydroxocobalamin**（形成 cyanocobalamin），兩者也曾被建議作預防。
 - 確認避光、輸注幫浦、配製時間。
+
+## 與課本差異
+- 課本起始劑量為 0.5 mcg/kg/min〔Katzung Ch11 p.187〕；最高劑量與指引一致。

@@ -4,13 +4,14 @@ aliases: ["NTG", "Glyceryl trinitrate", "GTN"]
 class: "Organic nitrate"
 classZh: "硝酸鹽類"
 routes: ["SL", "IV", "經皮貼片", "軟膏", "頰黏膜", "PO"]
+doses:
+  - { id: emergency, label: "高血壓急症、急性肺水腫", route: "IV", start: "5 mcg/min", dose: "每 3–5 分鐘加 5，最高 200 mcg/min", ref: "2025 AHA/ACC 表 26" }
 source:
   chapter: 12
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
   pages: "203–208, 216"
 related: ["isosorbide-mononitrate", "isosorbide-dinitrate", "nitroprusside"]
-topics: ["angina", "hypertensive-emergency"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -24,6 +25,8 @@ updated: "2026-12-21"
 - 高血壓急症的靜脈用藥之一（Ch11 p.195）。
 
 ## 給藥途徑與劑量
+{{doses}}
+
 | 劑型 | 劑量 | 作用時間 |
 |---|---|---|
 | SL 舌下 | 0.15–1.2 mg | 10–30 分鐘 |
@@ -31,7 +34,6 @@ updated: "2026-12-21"
 | 2% 軟膏 | 1–1.5 吋，每 4 小時 | 3–6 小時 |
 | 頰黏膜緩釋 | 1–2 mg，每 4 小時 | 3–6 小時 |
 | 經皮貼片 | 10–25 mg／24 小時（每天一片） | 8–10 小時 |
-| IV | 書中未載輸注速率，需查仿單 | 停藥很快消退 |
 
 - 口服首渡效應大（BA < 10–20%），所以急性用 SL。SL 1–3 分鐘起效。
 - 原藥半衰期 2–8 分鐘；1,2-dinitro 代謝物提供口服時大部分療效。

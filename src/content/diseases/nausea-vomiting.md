@@ -5,6 +5,7 @@ system: "消化與肝膽"
 order: 70
 summary: "依受體選藥：CTZ（D2、5-HT3、NK1）、前庭（H1、M1）、皮質（GABA）。CINV 高致吐：NK1＋5-HT3＋dexamethasone＋olanzapine；中致吐：5-HT3＋dexamethasone（± NK1）；低致吐：單一藥。延遲性（24–120 小時）靠 NK1、palonosetron。PONV 重在多機轉預防，救援選不同類。懷孕：pyridoxine → doxylamine＋pyridoxine。"
 aliases: ["噁心", "嘔吐", "N/V", "Nausea", "Vomiting", "止吐", "Antiemetic", "CINV", "化療嘔吐", "PONV", "術後噁心嘔吐", "Ondansetron", "Granisetron", "Palonosetron", "Aprepitant", "Fosaprepitant", "NK1", "5-HT3", "Olanzapine", "Dexamethasone", "Metoclopramide", "Prochlorperazine", "Scopolamine", "動暈症", "妊娠嘔吐"]
+terms: ["CINV", "PONV"]
 lecture:
   - lecturer: "陳靖文 藥師（高雄榮總）"
     title: "噁心嘔吐（腎臟與水電解質講義）"

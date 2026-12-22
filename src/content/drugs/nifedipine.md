@@ -4,13 +4,16 @@ aliases: ["CCB", "Dihydropyridine", "DHP"]
 class: "Dihydropyridine calcium channel blocker"
 classZh: "鈣離子通道阻斷劑（DHP）"
 routes: ["PO", "IV"]
+doses:
+  - { id: htn, label: "高血壓（長效劑型）", route: "PO", dose: "30–90 mg QD", ref: "2017 ACC/AHA", verify: "2025 版範圍需對照原表" }
+  - { id: angina, label: "心絞痛", route: "PO", dose: "20–40 mg q8h", ref: "Katzung Ch12 p.209", verify: "書中未區分速放或緩釋，需查仿單" }
+  - { id: iv, label: "靜脈", route: "IV", dose: "3–10 mcg/kg", ref: "Katzung Ch12 p.209" }
 source:
   chapter: 12
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
   pages: "209–212"
 related: ["amlodipine", "verapamil", "diltiazem"]
-topics: ["angina", "htn-drug-selection"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,13 +23,9 @@ updated: "2026-12-21"
 - 心絞痛（含變異型）、高血壓、雷諾氏症。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 心絞痛／高血壓 | PO | 20–40 mg，每 8 小時 |
-| 高血壓（Ch11 表 11–2） | PO | 起始 30 mg/day，維持 30–60 mg/day |
-| — | IV | 3–10 mcg/kg |
+{{doses}}
 
-- 每日劑量的劑型（速放或緩釋）書中表格未區分，<span class="verify">需查仿單</span>。半衰期約 4 小時。
+- 半衰期約 4 小時；長期治療要用長效劑型。
 
 ## 主要副作用
 - 過度抑制鈣離子流入：心搏過緩、房室傳導阻滯、心跳停止、心衰竭（臨床上少見）。
@@ -45,3 +44,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 看到「nifedipine 速放膠囊」用於血壓，提醒醫師風險。
+
+## 與課本差異
+- 高血壓：課本維持劑量為 30–60 mg/day〔Katzung Ch11 p.183〕；指引長效劑型可到 90 mg/day。

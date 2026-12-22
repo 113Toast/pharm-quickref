@@ -11,9 +11,9 @@ const { d } = Astro.props;
 const { Content } = await render(d);
 const f = d.data;
 const all = await getCollection('drugs');
-const topics = await getCollection('topics');
+const dis = (await getCollection('diseases')).sort((a, b) => a.data.order - b.data.order);
 const rel = f.related.map((id) => all.find((x) => x.id === id)).filter(Boolean);
-const top = f.topics.map((id) => topics.find((x) => x.id === id)).filter(Boolean);
+const inDis = dis.filter((x) => x.data.drugs.includes(d.id));
 ---
 <Base title={f.name} description={`${f.name}：${f.classZh}`} current={d.id} section="drugs">
   <article data-pagefind-body data-pagefind-meta={`rel:drugs/${d.id}.html`}>
@@ -45,10 +45,10 @@ const top = f.topics.map((id) => topics.find((x) => x.id === id)).filter(Boolean
         <ul class="chips">{rel.map((r) => <li><a class="chip" href={`/drugs/${r!.id}.html`}>{r!.data.name}</a></li>)}</ul>
       </>
     )}
-    {top.length > 0 && (
+    {inDis.length > 0 && (
       <>
-        <h2>相關主題</h2>
-        <ul class="chips">{top.map((t) => <li><a class="chip" href={`/topics/${t!.id}.html`}>{t!.data.title}</a></li>)}</ul>
+        <h2>用於這些治療學頁面</h2>
+        <ul class="chips">{inDis.map((t) => <li><a class="chip" href={`/diseases/${t.id}.html`}>{t.data.title}</a></li>)}</ul>
       </>
     )}
     <p class="mute" style="font-size:14px;margin-top:24px">最後整理：{f.updated}</p>

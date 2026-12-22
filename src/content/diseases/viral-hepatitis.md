@@ -5,6 +5,7 @@ system: "消化與肝膽"
 order: 60
 summary: "B 肝：entecavir、TDF、TAF 為首選；肝硬化不可停藥。HBeAg 陽性轉陰且 DNA 測不到後鞏固 ≥1 年；HBeAg 陰性治療 ≥2 年且 DNA 連 3 次測不到（台灣健保規則）。2025 AASLD/IDSA：最好治到 HBsAg 消失；孕婦 DNA >200,000 IU/mL 第 28 週起 TDF／TAF。C 肝：DAA 治癒率 >95%，無肝硬化初治 GLE/PIB 8 週或 SOF/VEL 12 週；停藥後 12 週測不到（SVR12）即治癒。"
 aliases: ["病毒性肝炎", "Viral hepatitis", "B 肝", "HBV", "Hepatitis B", "C 肝", "HCV", "Hepatitis C", "A 肝", "D 肝", "E 肝", "Entecavir", "Baraclude", "Tenofovir", "TDF", "TAF", "Viread", "Vemlidy", "Peginterferon", "DAA", "Glecaprevir", "Pibrentasvir", "Maviret", "Sofosbuvir", "Velpatasvir", "Epclusa", "SVR12", "HBsAg", "HBeAg", "B 肝再活化"]
+terms: ["病毒性肝炎", "B 型肝炎", "C 型肝炎", "B 肝", "C 肝"]
 lecture:
   - lecturer: "呂美瑩 藥師"
     title: "肝硬化、門脈高壓與病毒性肝炎（消化與肝膽疾病講義）"

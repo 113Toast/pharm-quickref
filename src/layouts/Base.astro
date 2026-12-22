@@ -10,7 +10,7 @@ const full = title === '藥師速查' ? title : `${title}｜藥師速查`;
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{full}</title>
-  <meta name="claude:search" content="藥學系實習用的藥理學速查網站，手機優先。可用單一搜尋框查藥名、分類與主題，每個藥物頁列出機轉、適應症、給藥途徑、劑量、副作用、禁忌、交互作用與監測，並標註教科書出處頁碼。類似藥物手冊或 drug monograph 速查。" />
+  <meta name="claude:search" content="藥學系實習用的藥理學速查網站，手機優先。可用單一搜尋框查藥名、分類與疾病，每個藥物頁列出機轉、適應症、給藥途徑、劑量、副作用、禁忌、交互作用與監測，並標註教科書出處頁碼。類似藥物手冊或 drug monograph 速查。" />
   <meta name="description" content={description} />
   <meta name="theme-color" content="#0b3d66" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -50,6 +50,8 @@ const full = title === '藥師速查' ? title : `${title}｜藥師速查`;
     .ref{display:inline-block;font-size:12px;line-height:1.5;padding:0 6px;margin:0 2px;border-radius:6px;vertical-align:1px;white-space:nowrap;font-weight:500}
     .ref.lec{background:light-dark(#e8eef6,#1c2a3a);color:light-dark(#38536e,#a9c2dc)}
     .ref.gl{background:light-dark(#e3f4ea,#15302a);color:light-dark(#1d6b45,#8fd8b2)}
+    .ref.bk{background:light-dark(#f3ecdf,#332a18);color:light-dark(#6d5320,#e2c98f)}
+    .al{text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
     .legend{font-size:14px;color:var(--mute);margin:6px 0 0}
     .list{list-style:none;padding:0;margin:0}
     .list li a{display:flex;justify-content:space-between;gap:12px;padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);min-height:44px;align-items:center}
@@ -86,9 +88,6 @@ const full = title === '藥師速查' ? title : `${title}｜藥師速查`;
       .facts{grid-template-columns:5.5em minmax(0,1fr) 5.5em minmax(0,1fr)}
     }
     @media(min-width:1600px){.prose{grid-template-columns:repeat(3,minmax(0,1fr))}}
-    .tcards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
-    .tcards a{display:block;height:100%;padding:14px 16px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);background:var(--soft)}
-    .tcards b{display:block;color:var(--link);margin-bottom:4px}.tcards span{font-size:14px;color:var(--mute)}
     @media(min-width:1200px){
       .groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:0 32px;align-items:start}
       #res .list,#full .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
@@ -114,7 +113,7 @@ const full = title === '藥師速查' ? title : `${title}｜藥師速查`;
       </button>
       <a class="brand" href="/index.html"><img src="/favicon.svg" width="26" height="26" alt="" /><span>藥師速查</span></a>
       <form id="f" action="/index.html" method="get" role="search">
-        <input id="q" type="search" name="q" autocomplete="off" placeholder="搜尋藥名、商品名、分類、主題" aria-label="搜尋藥名、商品名、分類或主題" autofocus={home} />
+        <input id="q" type="search" name="q" autocomplete="off" placeholder="搜尋藥名、商品名、分類、疾病" aria-label="搜尋藥名、商品名、分類或疾病" autofocus={home} />
       </form>
     </div>
   </header>

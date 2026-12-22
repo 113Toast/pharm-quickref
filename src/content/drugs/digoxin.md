@@ -5,13 +5,14 @@ class: "Cardiac glycoside (Na+/K+-ATPase inhibitor)"
 classZh: "心衰竭用藥（強心劑）"
 routes: ["PO", "IV"]
 highAlert: true
+doses:
+  - { id: hf, label: "HFrEF（GDMT 下仍有症狀）", route: "PO", dose: "0.125–0.25 mg/day", note: "濃度目標 0.5–0.9 ng/mL（服藥後 6–12 小時抽血）；腎功能差或年長者用低劑量", ref: "2022 AHA/ACC/HFSA" }
 source:
   chapter: 13
   chapterTitle: "Drugs Used in Heart Failure"
   pages: "224–226, 230, 232"
 related: ["digoxin-immune-fab", "amiodarone", "furosemide", "spironolactone"]
-topics: ["heart-failure-drugs", "antiarrhythmic-classes"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -25,6 +26,8 @@ updated: "2026-12-21"
 - 可減少住院，但**未證實降低死亡率**。
 
 ## 給藥途徑與劑量
+{{doses}}
+
 | 情境 | 途徑 | 劑量 | 備註 |
 |---|---|---|---|
 | 慢速給足（症狀輕微時建議） | PO | 0.125–0.25 mg/day | 與快速法一樣有效且較安全 |

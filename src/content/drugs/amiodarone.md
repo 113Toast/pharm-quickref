@@ -10,7 +10,6 @@ source:
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "250–251"
 related: ["dronedarone", "sotalol", "digoxin", "warfarin", "lidocaine"]
-topics: ["antiarrhythmic-classes"]
 updated: "2026-12-21"
 ---
 

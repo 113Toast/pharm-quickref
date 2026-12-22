@@ -10,7 +10,6 @@ source:
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "251"
 related: ["amiodarone"]
-topics: ["antiarrhythmic-classes"]
 updated: "2026-12-21"
 ---
 

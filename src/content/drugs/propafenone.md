@@ -8,7 +8,6 @@ source:
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "249–250, 256"
 related: ["flecainide"]
-topics: ["antiarrhythmic-classes"]
 updated: "2026-12-21"
 ---
 

@@ -1,33 +1,19 @@
 ---
-import { getCollection, render } from 'astro:content';
-import Base from '../../layouts/Base.astro';
-import SourceLine from '../../components/SourceLine.astro';
-
-export async function getStaticPaths() {
-  const topics = await getCollection('topics');
-  return topics.map((t) => ({ params: { slug: t.id }, props: { t } }));
+// 舊「主題」網址 → 併入後的治療學頁（或章節）
+import Redirect from '../../components/Redirect.astro';
+export function getStaticPaths() {
+  const moved = {
+    'htn-drug-selection': 'hypertension.html#藥物治療流程',
+    'hypertensive-emergency': 'hypertension.html#高血壓急症',
+    'heart-failure-drugs': 'heart-failure.html',
+    'diuretic-comparison': 'heart-failure.html#利尿劑怎麼用',
+    'anticoagulant-reversal': 'vte.html#出血與解毒',
+    angina: 'angina.html',
+    'antiarrhythmic-classes': 'antiarrhythmic-classes.html',
+    'antibiotic-spectrum': 'antibiotic-spectrum.html',
+    'antibiotic-monitoring': 'antibiotic-monitoring.html',
+  };
+  return Object.entries(moved).map(([slug, to]) => ({ params: { slug }, props: { to } }));
 }
-const { t } = Astro.props;
-const { Content } = await render(t);
-const f = t.data;
-const all = await getCollection('drugs');
-const ds = f.drugs.map((id) => all.find((x) => x.id === id)).filter(Boolean);
 ---
-<Base title={f.title} description={f.summary} current={t.id} section="topics">
-  <article data-pagefind-body data-pagefind-meta={`rel:topics/${t.id}.html`}>
-    <p class="mute" style="margin:0"><a href="/topics.html">主題</a></p>
-    <h1 data-pagefind-meta="title">{f.title}</h1>
-    {f.titleEn && <p class="mute" style="margin-top:-6px">{f.titleEn}</p>}
-    <div class="card"><b>重點：</b>{f.summary}</div>
-    <div class="prose"><Content /></div>
-    {ds.length > 0 && (
-      <>
-        <h2>本主題的藥物</h2>
-        <ul class="chips">{ds.map((d) => <li><a class="chip" href={`/drugs/${d!.id}.html`}>{d!.data.name}</a></li>)}</ul>
-      </>
-    )}
-    <h2>出處</h2>
-    <ul>{f.sources.map((s) => <li><SourceLine s={s} /></li>)}</ul>
-    <p class="mute" style="font-size:14px">最後整理：{f.updated}</p>
-  </article>
-</Base>
+<Redirect to={`../diseases/${Astro.props.to}`} />

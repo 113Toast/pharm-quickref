@@ -9,7 +9,6 @@ source:
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "842, 844–845"
 related: ["vancomycin", "daptomycin", "ceftriaxone"]
-topics: ["antibiotic-spectrum"]
 updated: "2026-12-21"
 ---
 

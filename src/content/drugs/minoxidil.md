@@ -4,13 +4,14 @@ brands: ["Rogaine（外用生髮，美國）"]
 class: "K⁺ channel opener vasodilator"
 classZh: "直接血管擴張劑"
 routes: ["PO", "外用"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", dose: "5–40 mg/day，分 1–2 次", ref: "2025 AHA/ACC" }
 source:
   chapter: 11
   chapterTitle: "Antihypertensive Agents"
   pages: "183, 186"
 related: ["hydralazine"]
-topics: ["htn-drug-selection"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,11 +23,9 @@ updated: "2026-12-21"
 - 外用：雄性禿生髮。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 起始 | 維持 |
-|---|---|---|---|
-| 高血壓 | PO | 5–10 mg/day | 40 mg/day |
+{{doses}}
 
-- 半衰期約 4 小時，BA 約 90%。給藥頻次：書中未載，需查仿單。
+- 半衰期約 4 小時，BA 約 90%。
 
 ## 主要副作用
 - 反射性交感興奮與鈉水滯留比 hydralazine 更明顯：心搏過速、心悸、心絞痛、水腫。
@@ -43,3 +42,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 看到口服 minoxidil 的處方，確認是否同時有 β-blocker 與利尿劑。
+
+## 與課本差異
+- 課本為起始 5–10 mg/day、維持 40 mg/day，未寫頻次〔Katzung Ch11 p.183〕。
