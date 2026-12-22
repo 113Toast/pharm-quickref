@@ -52,10 +52,6 @@ aliskiren:
 indapamide:
 ethacrynic acid:
 abacavir:
-acyclovir:
-  doses:
-    - { id: hsv-first, label: "生殖器皰疹初次", route: "PO", dose: "400 mg TID", ref: "2021 CDC" }
-    - { id: hsv-supp, label: "生殖器皰疹抑制", route: "PO", dose: "400 mg BID", ref: "2021 CDC" }
 adalimumab:
 alirocumab:
 alteplase:
@@ -66,7 +62,6 @@ alvimopan:
 amitriptyline:
 atazanavir:
 atovaquone:
-bictegravir:
 cabotegravir:
 carboplatin:
 cefadroxil:
@@ -94,7 +89,6 @@ cimetidine:
 cinacalcet:
 cisplatin:
 clofazimine:
-cobicistat:
 codeine:
 colistin:
 conivaptan:
@@ -102,7 +96,6 @@ cycloserine:
 cyclosporine:
   doses:
     - { id: uc, label: "UC，IV 類固醇無效", route: "IV", dose: "2–4 mg/kg/day", ref: "IBD 講義" }
-darunavir:
 delamanid:
 denosumab:
 dexlansoprazole:
@@ -116,18 +109,11 @@ dipyridamole:
   doses:
     - { id: stroke-prev, label: "中風次級預防，合併 aspirin 25 mg", route: "PO", dose: "ER 200 mg BID", ref: "腦中風講義" }
 disopyramide:
-dolutegravir:
 doravirine:
 doxylamine:
 droperidol:
-efavirenz:
 elbasvir:
-emtricitabine:
 enfuvirtide:
-entecavir:
-  doses:
-    - { id: hbv, label: "慢性 B 肝", route: "PO", dose: "0.5 mg QD，空腹", ref: "病毒性肝炎講義", verify: "需查證仿單" }
-    - { id: hbv-lam, label: "曾對 lamivudine 抗藥", route: "PO", dose: "1 mg QD，空腹", ref: "病毒性肝炎講義", verify: "需查證仿單" }
 eptifibatide:
 eravacycline:
 ertugliflozin:
@@ -141,9 +127,6 @@ etelcalcetide:
 etrasimod:
 evinacumab:
 evocalcet:
-famciclovir:
-  doses:
-    - { id: hsv-first, label: "生殖器皰疹初次", route: "PO", dose: "250 mg TID", ref: "2021 CDC" }
 fluoxetine:
 fluvastatin:
   doses:
@@ -152,11 +135,7 @@ fluvastatin:
 fosaprepitant:
   doses:
     - { id: cinv, label: "CINV", route: "IV", dose: "150 mg，D1 單次", ref: "噁心嘔吐講義" }
-ganciclovir:
 gepotidacin:
-glecaprevir:
-  doses:
-    - { id: hcv, label: "C 肝，glecaprevir/pibrentasvir", route: "PO", dose: "300/120 mg QD 隨餐", ref: "2026 AASLD/IDSA" }
 golimumab:
 granisetron:
 grazoprevir:
@@ -166,7 +145,6 @@ hydroxychloroquine:
 icosapent ethyl: { terms: ["icosapent"] }
 infliximab:
 insulin:
-lamivudine:
 lansoprazole:
   doses:
     - { id: gerd, label: "GERD", route: "PO", dose: "15–30 mg QD", ref: "GERD 講義" }
@@ -174,7 +152,6 @@ lansoprazole:
 lanthanum:
   doses:
     - { id: phos, label: "高血磷", route: "PO", dose: "1500–3000 mg/day，隨餐分次", ref: "水分電解質講義" }
-ledipasvir:
 lenacapavir:
 lenalidomide:
 levothyroxine:
@@ -228,7 +205,6 @@ olanzapine:
   doses:
     - { id: cinv, label: "CINV", route: "PO", dose: "5–10 mg/day", note: "有嗜睡疑慮可用 5 mg", ref: "2020 ASCO", verify: "需查證" }
 olezarsen:
-oseltamivir:
 oxymetazoline:
 ozanimod:
 palonosetron:
@@ -237,7 +213,6 @@ paroxetine:
 patiromer:
 pentamidine:
 peramivir:
-pibrentasvir:
 plecanatide:
 polymyxin B: { terms: ["polymyxin"] }
 promethazine:
@@ -254,7 +229,6 @@ rifaximin:
     - { id: he, label: "肝腦病變", route: "PO", dose: "550 mg BID", ref: "肝硬化講義" }
 rilpivirine:
 risankizumab:
-ritonavir:
 rituximab:
 rolapitant:
 saxagliptin:
@@ -262,9 +236,6 @@ senna:
 sevelamer:
   doses:
     - { id: phos, label: "高血磷", route: "PO", dose: "0.8–1.6 g TID 隨餐", ref: "水分電解質講義" }
-sofosbuvir:
-  doses:
-    - { id: hcv, label: "C 肝，sofosbuvir/velpatasvir", route: "PO", dose: "400/100 mg QD", ref: "2026 AASLD/IDSA" }
 somatostatin:
 spectinomycin:
 streptomycin:
@@ -277,10 +248,6 @@ tamoxifen:
 tenecteplase:
   doses:
     - { id: stroke, label: "急性缺血性中風", route: "IV", dose: "0.25 mg/kg（最多 25 mg）單次推注", ref: "2026 AHA/ASA" }
-tenofovir:
-  doses:
-    - { id: tdf, label: "慢性 B 肝（TDF）", route: "PO", dose: "300 mg QD", ref: "病毒性肝炎講義" }
-    - { id: taf, label: "慢性 B 肝（TAF）", route: "PO", dose: "25 mg QD 隨餐", ref: "病毒性肝炎講義" }
 terlipressin:
 thalidomide:
 ticagrelor:
@@ -293,17 +260,10 @@ tramadol:
 trastuzumab:
 upadacitinib:
 ustekinumab:
-valacyclovir:
-  doses:
-    - { id: hsv-first, label: "生殖器皰疹初次", route: "PO", dose: "1 g BID", ref: "2021 CDC" }
-    - { id: hsv-rec, label: "生殖器皰疹復發", route: "PO", dose: "500 mg BID × 3 天或 1 g QD × 5 天", ref: "2021 CDC" }
-    - { id: hsv-supp, label: "生殖器皰疹抑制", route: "PO", dose: "500 mg QD", note: "或 1 g QD", ref: "2021 CDC" }
-valganciclovir:
 vasopressin:
   doses:
     - { id: shock, label: "敗血性休克", route: "IV", dose: "0.03 U/min 固定劑量", note: "休克講義為 0.03–0.04", ref: "敗血症講義" }
 vedolizumab:
-velpatasvir:
 vernakalant:
 vonoprazan:
   doses:
