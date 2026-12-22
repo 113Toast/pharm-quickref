@@ -6,7 +6,7 @@ classZh: "雙磷酸鹽"
 routes: ["IV"]
 doses:
   - { id: hyperca, label: "惡性高血鈣", route: "IV", dose: "4 mg 單次", ref: "水分電解質講義" }
-  - { id: op, label: "骨質疏鬆（Katzung）", route: "IV", dose: "5 mg 每年一次", ref: "Katzung Ch42 p.827" }
+  - { id: op, label: "骨質疏鬆", route: "IV", dose: "5 mg 每年 1 次", note: "輸注至少 15 分鐘", ref: "Katzung Ch42 p.827" }
   - { id: hyperca-katzung, label: "惡性高血鈣（Katzung）", route: "IV", dose: "4 mg，輸注 ≥15 分鐘", ref: "Katzung Ch42 p.822" }
 source:
   chapter: 42

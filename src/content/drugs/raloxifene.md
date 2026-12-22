@@ -4,7 +4,7 @@ class: "Selective estrogen receptor modulator (SERM)"
 classZh: "選擇性雌激素受體調節劑"
 routes: ["PO"]
 doses:
-  - { id: op, label: "停經後骨質疏鬆", route: "PO", dose: "60 mg QD", ref: "FDA 仿單", verify: "Katzung 未列劑量" }
+  - { id: op, label: "骨質疏鬆", route: "PO", dose: "60 mg QD", ref: "FDA 仿單", verify: "需對照仿單" }
 source:
   chapter: 42
   chapterTitle: "Agents That Affect Bone Mineral Homeostasis"

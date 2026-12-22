@@ -4,7 +4,7 @@ class: "Recombinant PTH 1-34 (anabolic)"
 classZh: "促骨生成劑"
 routes: ["SC"]
 doses:
-  - { id: op, label: "骨質疏鬆", route: "SC", dose: "20 mcg QD", ref: "FDA 仿單", verify: "Katzung 未列劑量" }
+  - { id: op, label: "骨質疏鬆", route: "SC", dose: "20 mcg QD，最多 2 年", ref: "Katzung Ch42 p.827" }
 source:
   chapter: 42
   chapterTitle: "Agents That Affect Bone Mineral Homeostasis"

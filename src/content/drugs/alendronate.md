@@ -5,7 +5,7 @@ class: "Bisphosphonate (amino)"
 classZh: "雙磷酸鹽"
 routes: ["PO"]
 doses:
-  - { id: op, label: "骨質疏鬆（Katzung）", route: "PO", dose: "70 mg 每週一次，或 10 mg QD", ref: "Katzung Ch42 p.827" }
+  - { id: op, label: "骨質疏鬆", route: "PO", dose: "70 mg 每週 1 次（或 10 mg QD）", ref: "Katzung Ch42 p.827" }
 source:
   chapter: 42
   chapterTitle: "Agents That Affect Bone Mineral Homeostasis"
