@@ -43,16 +43,12 @@ cefpodoxime:
     - { id: aom, label: "急性中耳炎（兒童）", route: "PO", dose: "10 mg/kg/day 分 BID", ref: "上呼吸道感染講義" }
 chloramphenicol:
 cimetidine:
-cinacalcet:
 cisplatin:
 clofazimine:
 colistin:
 conivaptan:
 cycloserine:
 delamanid:
-denosumab:
-  doses:
-    - { id: op, label: "骨質疏鬆", route: "SC", dose: "60 mg 每 6 個月", note: "不可延遲或自行停", ref: "FDA 仿單 2026" }
 dexlansoprazole:
 dextromethorphan:
 dimenhydrinate:
@@ -77,7 +73,6 @@ esomeprazole:
     - { id: gerd, label: "GERD", route: "PO", dose: "20–40 mg QD", ref: "GERD 講義" }
     - { id: pud, label: "消化性潰瘍", route: "PO", dose: "20–40 mg/day", ref: "消化性潰瘍講義" }
     - { id: sup, label: "壓力性潰瘍預防", route: "IV／PO", dose: "40 mg IV q12–24h", ref: "消化性潰瘍講義" }
-etelcalcetide:
 etrasimod:
 evinacumab:
 evocalcet:
@@ -102,11 +97,6 @@ lanthanum:
     - { id: phos, label: "高血磷", route: "PO", dose: "1500–3000 mg/day，隨餐分次", ref: "水分電解質講義" }
 lenacapavir:
 lenalidomide:
-levothyroxine:
-  doses:
-    - { id: hypo, label: "甲狀腺低下，<60 歲且無心臟病", route: "PO", dose: "1.5–1.8 mcg/kg/day", ref: "2021 AAFP" }
-    - { id: hypo-old, label: "甲狀腺低下，≥60 歲或有缺血性心臟病", route: "PO", start: "12.5–50 mcg/day", dose: "每 6–8 週加 12.5–25 mcg", ref: "2021 AAFP" }
-    - { id: myxedema, label: "黏液水腫昏迷", route: "IV", start: "200–400 mcg（老人、心臟病用低量）", dose: "50–100 mcg/day", ref: "UCSF Hospital Handbook" }
 linaclotide:
   doses:
     - { id: cic, label: "慢性便秘", route: "PO", dose: "145 mcg QD", ref: "便秘腹瀉講義" }
@@ -130,7 +120,6 @@ olezarsen:
 oxymetazoline:
 ozanimod:
 palonosetron:
-pamidronate:
 patiromer:
 pentamidine:
 peramivir:
@@ -192,11 +181,6 @@ peg-3350:
   terms: ["PEG 3350"]
   doses:
     - { id: constipation, label: "便秘", route: "PO", dose: "17 g/day", ref: "便秘腹瀉講義" }
-zoledronic-acid:
-  terms: ["zoledronic acid"]
-  doses:
-    - { id: hyperca, label: "惡性高血鈣", route: "IV", dose: "4 mg 單次", ref: "水分電解質講義" }
-    - { id: op, label: "骨質疏鬆", route: "IV", dose: "5 mg 每年 1 次", note: "輸注至少 15 分鐘", ref: "Katzung Ch42 p.827" }
 prasugrel:
   terms: ["Efient"]
   doses:
@@ -207,50 +191,6 @@ depemokimab:
 propofol:
   doses:
     - { id: refractory, label: "頑固型癲癇重積（已插管）", route: "IV", start: "1–2 mg/kg", dose: "30–200 mcg/kg/min", ref: "AES 2016、ESETT（2025 急診綜論）" }
-methimazole:
-  terms: ["MMI"]
-  doses:
-    - { id: graves, label: "Graves 病", route: "PO", start: "FT4 為上限 1–1.5 倍 5–10 mg/day；1.5–2 倍 10–20；2–3 倍 30–40", dose: "穩定後減到 5–10 mg/day", ref: "2016 ATA" }
-propylthiouracil:
-  terms: ["PTU"]
-  doses:
-    - { id: graves, label: "甲狀腺機能亢進（懷孕第一期）", route: "PO", start: "50–150 mg TID", dose: "穩定後 50 mg BID–TID", ref: "2016 ATA" }
-    - { id: storm, label: "甲狀腺風暴", route: "PO", start: "500–1000 mg", dose: "250 mg q4h", ref: "2016 ATA", verify: "取自摘要，需對照原表" }
-ferrous-sulfate:
-  terms: ["ferrous sulfate", "ferrous fumarate", "ferrous gluconate"]
-  doses:
-    - { id: ida, label: "缺鐵性貧血（成人）", route: "PO", dose: "元素鐵 60–110 mg，QD；不耐受改隔日", ref: "2025 Lancet Haematol 共識" }
-ferric-carboxymaltose:
-  terms: ["ferric carboxymaltose", "FCM"]
-  doses:
-    - { id: ida, label: "缺鐵性貧血，≥50 kg", route: "IV", dose: "750 mg × 2 劑（間隔 ≥7 天），或 15 mg/kg 單次（最多 1000 mg）", note: "<50 kg：15 mg/kg × 2 劑", ref: "FDA 仿單 2026", verify: "台灣仿單可能不同" }
-iron-sucrose:
-  terms: ["iron sucrose"]
-  doses:
-    - { id: hd, label: "血液透析", route: "IV", dose: "每次透析 100 mg，總量 1000 mg", ref: "FDA 仿單" }
-    - { id: ndd, label: "CKD 未透析", route: "IV", dose: "200 mg × 5 次，14 天內", ref: "FDA 仿單" }
-epoetin:
-  terms: ["epoetin alfa", "epoetin beta", "EPO"]
-  doses:
-    - { id: ckd, label: "CKD 貧血", route: "SC／IV", start: "50–100 U/kg 每週 3 次", dose: "依 Hb 調整，每 4 週最多加量 1 次", ref: "FDA 仿單" }
-darbepoetin:
-  terms: ["darbepoetin alfa"]
-  doses:
-    - { id: ckd-hd, label: "CKD 貧血，透析", route: "IV／SC", start: "0.45 mcg/kg 每週，或 0.75 mcg/kg 每 2 週", dose: "依 Hb 調整", ref: "FDA 仿單" }
-    - { id: ckd, label: "CKD 貧血，未透析", route: "SC", start: "0.45 mcg/kg 每 4 週", dose: "依 Hb 調整", ref: "FDA 仿單" }
-hydroxocobalamin:
-  doses:
-    - { id: b12, label: "B12 缺乏，無神經症狀", route: "IM", start: "1000 mcg 每週 3 次 × 2 週", dose: "1000 mcg 每 2–3 個月", ref: "GPnotebook" }
-    - { id: b12-neuro, label: "B12 缺乏，有神經症狀", route: "IM", start: "1000 mcg 隔日 1 次到不再進步", dose: "1000 mcg 每 2 個月", ref: "GPnotebook" }
-cyanocobalamin:
-  terms: ["vitamin B12"]
-  doses:
-    - { id: po, label: "吸收不良仍選口服時", route: "PO", dose: "至少 1 mg QD", ref: "2024 NICE" }
-folic-acid:
-  terms: ["folic acid", "葉酸"]
-  doses:
-    - { id: def, label: "葉酸缺乏", route: "PO", dose: "5 mg QD", ref: "GPnotebook", verify: "療程需查證" }
-    - { id: asm, label: "服用抗癲癇藥、可能懷孕者", route: "PO", dose: "至少 0.4 mg QD", ref: "2024 AAN" }
 oxycodone:
   doses:
     - { id: naive, label: "中重度疼痛，未用過鴉片類", route: "PO", dose: "5–10 mg", ref: "MD Anderson 癌痛流程" }
@@ -377,24 +317,15 @@ amantadine:
 trihexyphenidyl:
   doses:
     - { id: pd, label: "以顫抖為主的年輕病人", route: "PO", start: "1 mg BID", dose: "1 mg BID–2 mg TID", note: "課本 6–20 mg/day", ref: "VA PADRECC 口袋卡" }
-alendronate:
-  doses:
-    - { id: op, label: "骨質疏鬆", route: "PO", dose: "70 mg 每週 1 次（或 10 mg QD）", ref: "Katzung Ch42 p.827" }
 risedronate:
   doses:
     - { id: op, label: "骨質疏鬆", route: "PO", dose: "35 mg 每週 1 次（或 5 mg QD）", note: "台灣另有每月 150 mg", ref: "Katzung Ch42 p.827" }
 ibandronate:
   doses:
     - { id: op, label: "骨質疏鬆", route: "PO／IV", dose: "150 mg PO 每月，或 3 mg IV 每 3 個月", ref: "Katzung Ch42 p.827" }
-teriparatide:
-  doses:
-    - { id: op, label: "骨質疏鬆", route: "SC", dose: "20 mcg QD，最多 2 年", ref: "Katzung Ch42 p.827" }
 romosozumab:
   doses:
     - { id: op, label: "骨質疏鬆", route: "SC", dose: "210 mg 每月，共 12 次", note: "一次打 2 支", ref: "FDA 仿單" }
-raloxifene:
-  doses:
-    - { id: op, label: "骨質疏鬆", route: "PO", dose: "60 mg QD", ref: "FDA 仿單", verify: "需對照仿單" }
 leflunomide:
   doses:
     - { id: ra, label: "類風濕性關節炎", route: "PO", dose: "20 mg QD，不耐受減為 10 mg QD", note: "低風險者可先 100 mg QD × 3 天；併 MTX 不給負荷", ref: "FDA 仿單" }
