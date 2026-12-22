@@ -5,12 +5,14 @@ class: "β1-selective adrenoceptor agonist"
 classZh: "心衰竭用藥（強心劑）"
 routes: ["IV"]
 highAlert: true
+doses:
+  - { id: shock, label: "休克、心輸出量不足", route: "IV", start: "0.5–1 mcg/kg/min", dose: "通常 2–20 mcg/kg/min", ref: "FDA 仿單" }
 source:
   chapter: 13
   chapterTitle: "Drugs Used in Heart Failure"
   pages: "226, 231, 233"
 related: ["dopamine", "milrinone"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,8 +23,10 @@ updated: "2026-12-21"
 - 部分慢性心衰竭病人間歇輸注可能有幫助。
 
 ## 給藥途徑與劑量
+{{doses}}
+
 - 只能 IV，作用時間僅數分鐘，起效快。
-- 輸注速率：書中未載，需查仿單（詳細藥理見 Ch09）。
+- 起始量：休克講義寫 2.5–5 mcg/kg/min〔講義〕，仿單較低。
 
 ## 主要副作用
 - **心搏過速、心律不整**、心肌耗氧量增加 → 冠心病病人可能誘發心絞痛。

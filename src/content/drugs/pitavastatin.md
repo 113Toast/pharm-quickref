@@ -4,6 +4,8 @@ aliases: ["Statin", "Livalo"]
 class: "HMG-CoA reductase inhibitor (statin)"
 classZh: "降血脂藥"
 routes: ["PO"]
+doses:
+  - { id: mod, label: "中強度", route: "PO", dose: "1–4 mg QD，任何時間", ref: "2018 ACC/AHA（2026 版需對照）" }
 source:
   chapter: 35
   chapterTitle: "Agents Used in Dyslipidemia"
@@ -19,9 +21,7 @@ updated: "2026-12-22"
 - 降低 LDL。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO | 1–4 mg | QD，任何時間皆可 |
+{{doses}}
 
 - t½ 約 12 小時；吸收不受食物影響。
 

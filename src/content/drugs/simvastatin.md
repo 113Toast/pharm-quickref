@@ -4,6 +4,10 @@ aliases: ["Statin", "Zocor", "Ezetimibe/simvastatin"]
 class: "HMG-CoA reductase inhibitor (statin)"
 classZh: "降血脂藥"
 routes: ["PO"]
+doses:
+  - { id: range, label: "劑量範圍", route: "PO", dose: "5–40 mg QD，晚上", note: "80 mg 僅限已長期服用且沒有肌病變者，不新開", ref: "FDA 仿單" }
+  - { id: mod, label: "中強度", route: "PO", dose: "20–40 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
+  - { id: low, label: "低強度", route: "PO", dose: "10 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
 source:
   chapter: 35
   chapterTitle: "Agents Used in Dyslipidemia"
@@ -19,9 +23,7 @@ updated: "2026-12-22"
 - 降低 LDL 與心血管事件。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO | 5–80 mg | QD，**晚上服用** |
+{{doses}}
 
 - 效價約 lovastatin 的 2 倍；t½ 1–3 小時；食物增加吸收。
 - **80 mg/day 肌病變風險高**，FDA 要求調整劑量標示（含 ezetimibe/simvastatin）。
@@ -48,3 +50,6 @@ updated: "2026-12-22"
 
 ## 藥師重點
 - 開立 CYP3A4 抑制劑時，先檢查是否有 simvastatin。
+
+## 與課本差異
+- 課本劑量範圍寫到 80 mg〔Katzung Ch35 p.665–667〕；FDA 已限制 80 mg 的使用。

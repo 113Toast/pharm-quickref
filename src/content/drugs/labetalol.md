@@ -6,6 +6,7 @@ routes: ["PO", "IV"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", dose: "200–1200 mg/day，分 2 次", ref: "2025 AHA/ACC" }
   - { id: emergency, label: "高血壓急症", route: "IV", dose: "0.3–1 mg/kg（單次最多 20 mg）慢推，每 10 分鐘可重複；或輸注 0.4–1 mg/kg/h，最高 3 mg/kg/h", note: "24 小時累積最多 300 mg", ref: "2025 AHA/ACC 表 26" }
+  - { id: stroke, label: "急性缺血性中風降壓", route: "IV", dose: "10–20 mg 推 1–2 分鐘，可重複", ref: "腦中風講義" }
 source:
   chapter: 11
   chapterTitle: "Antihypertensive Agents"

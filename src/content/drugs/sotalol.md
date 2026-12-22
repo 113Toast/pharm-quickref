@@ -4,12 +4,15 @@ class: "Class 2 + Class 3 antiarrhythmic"
 classZh: "抗心律不整藥"
 routes: ["PO"]
 highAlert: true
+doses:
+  - { id: af, label: "AF 維持竇性節律", route: "PO", start: "80 mg BID", dose: "每 3 天加 80 mg/day，多數 120 mg BID，最多 320 mg/day", note: "CrCl 40–59：改 QD；CrCl <40：禁用；QTc 需 <500 ms 才可加量", ref: "FDA 仿單" }
+  - { id: vt, label: "心室性心律不整", route: "PO", start: "80 mg BID", dose: "160–320 mg/day，分 2 次", note: "CrCl 30–59：q24h；10–29：q36–48h；<10：個別調整", ref: "FDA 仿單" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "251–252"
 related: ["dofetilide", "amiodarone"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,8 +25,9 @@ updated: "2026-12-21"
 - 兒童的心室上與心室性心律不整。
 
 ## 給藥途徑與劑量
+{{doses}}
+
 - PO，生體可用率近 100%；不經肝代謝、不與蛋白結合；以原型**由腎排除**，t½ 約 12 小時。
-- 劑量與腎功能調整：書中未載，需查仿單。<span class="verify">需依 CrCl 調整，需查證</span>
 
 ## 主要副作用
 - **Torsades de pointes**（劑量相關，最高建議劑量時接近 6%）。
@@ -42,3 +46,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 腎排除為主：腎功能變差時要主動檢查劑量。
+
+## 與課本差異
+- 課本未載劑量〔Katzung Ch14 p.251〕；依仿單補上。

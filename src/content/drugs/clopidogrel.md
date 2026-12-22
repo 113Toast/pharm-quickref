@@ -4,12 +4,18 @@ aliases: ["P2Y12 inhibitor", "Thienopyridine"]
 class: "P2Y12 receptor antagonist (thienopyridine)"
 classZh: "抗血小板藥"
 routes: ["PO"]
+doses:
+  - { id: stroke-load, label: "中風 DAPT", route: "PO", start: "負荷 300–600 mg", dose: "75 mg QD", ref: "腦中風講義" }
+  - { id: stroke-prev, label: "中風次級預防", route: "PO", dose: "75 mg QD", ref: "腦中風講義" }
+  - { id: nstemi, label: "NSTEMI，合併 aspirin", route: "PO", start: "負荷 300 mg", dose: "75 mg QD", ref: "Katzung Ch34 p.652" }
+  - { id: stemi, label: "STEMI，合併 aspirin", route: "PO", dose: "75 mg QD", ref: "Katzung Ch34 p.652" }
+  - { id: mi-pad, label: "近期 MI、PAD", route: "PO", dose: "75 mg QD", ref: "Katzung Ch34 p.652" }
 source:
   chapter: 34
   chapterTitle: "Drugs Used in Disorders of Coagulation"
   pages: "652"
 related: ["aspirin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,11 +28,7 @@ updated: "2026-12-21"
 - 冠狀動脈支架後預防支架血栓（P2Y12 抑制劑為標準治療）。
 
 ## 給藥途徑與劑量
-| 情境 | 劑量 |
-|---|---|
-| NSTEMI | 起始 300 mg 負荷劑量，之後 75 mg QD + aspirin 75–325 mg/day |
-| STEMI | 75 mg QD + aspirin |
-| 近期 MI、中風、PAD | 75 mg/day |
+{{doses}}
 
 - 300 mg 負荷後 5 小時內抑制約 80% 血小板活性。
 

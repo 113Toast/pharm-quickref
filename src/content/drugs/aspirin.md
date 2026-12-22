@@ -4,12 +4,19 @@ aliases: ["Acetylsalicylic acid", "ASA"]
 class: "Irreversible COX inhibitor (antiplatelet)"
 classZh: "抗血小板藥"
 routes: ["PO"]
+doses:
+  - { id: stroke-load, label: "中風 DAPT", route: "PO", start: "負荷 160–325 mg", dose: "50–100 mg QD", ref: "腦中風講義" }
+  - { id: stroke-acute, label: "急性缺血性中風單用", route: "PO", dose: "160–325 mg/day", ref: "腦中風講義" }
+  - { id: stroke-prev, label: "非心因性中風次級預防", route: "PO", dose: "50–325 mg QD", ref: "腦中風講義" }
+  - { id: primary, label: "初級預防（符合條件者）", route: "PO", dose: "75–100 mg/day", ref: "Katzung Ch34 p.651–652" }
+  - { id: acs, label: "合併 clopidogrel（NSTEMI 等）", route: "PO", dose: "75–325 mg/day", ref: "Katzung Ch34 p.651–652" }
+  - { id: cad, label: "合併 rivaroxaban（CAD／PAD）", route: "PO", dose: "70–100 mg/day", ref: "Katzung Ch34 p.651–652" }
 source:
   chapter: 34
   chapterTitle: "Drugs Used in Disorders of Coagulation"
   pages: "651–652"
 related: ["clopidogrel", "rivaroxaban", "warfarin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,11 +29,7 @@ updated: "2026-12-21"
 - 急性冠心症、支架：與 clopidogrel 等合併（見 Ch12、Ch34）。
 
 ## 給藥途徑與劑量
-| 情境 | 劑量 |
-|---|---|
-| 初級預防（符合條件者） | 75–100 mg/day |
-| 合併 clopidogrel（NSTEMI 等） | 75–325 mg/day |
-| 合併 rivaroxaban（CAD／PAD） | 70–100 mg/day |
+{{doses}}
 
 ## 主要副作用
 - 出血；止痛劑量的其他副作用見 Ch36。<span class="verify">消化道潰瘍風險本章未詳述，需查證</span>

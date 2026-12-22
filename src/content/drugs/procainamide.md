@@ -5,12 +5,15 @@ class: "Class 1A antiarrhythmic"
 classZh: "抗心律不整藥"
 routes: ["IV", "IM"]
 highAlert: true
+doses:
+  - { id: af, label: "AF 轉律", route: "IV", start: "1 g 輸注 30 分鐘", dose: "2 mg/min × 1 小時", ref: "2023 ACC/AHA AF" }
+  - { id: vt, label: "心室性心律不整", route: "IV", start: "負荷最多 12 mg/kg，速率 ≤0.3 mg/kg/min", dose: "維持 2–5 mg/min", ref: "Katzung Ch14 p.245–247" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "245–247"
 related: ["lidocaine", "amiodarone"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,10 +25,7 @@ updated: "2026-12-21"
 - 對多數心房與心室性心律不整有效；在加護病房治療急性心肌梗塞相關的持續性心室性心律不整，是 lidocaine 或 amiodarone 之後的第二、三線。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 負荷 | IV | 最多 12 mg/kg，速率 ≤ 0.3 mg/kg/min |
-| 維持 | IV | 2–5 mg/min |
+{{doses}}
 
 - 美國目前只有 IV 劑型。t½ 3–4 小時；肝代謝成 NAPA 與腎排除各約一半；NAPA 由腎排除。
 - **腎衰竭與心衰竭要減量**。

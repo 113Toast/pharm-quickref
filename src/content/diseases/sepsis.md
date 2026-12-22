@@ -2,6 +2,7 @@
 title: "敗血症與敗血性休克"
 titleEn: "Sepsis and septic shock"
 system: "感染症"
+singleSource: true
 order: 55
 summary: "Sepsis-3：感染＋SOFA 上升 ≥2。敗血性休克：輸液後仍需升壓劑維持 MAP ≥65，且乳酸 >2。可能休克或高度懷疑敗血症：1 小時內給抗生素；可能敗血症但無休克：3 小時內評估後給。3 小時內平衡晶體液 30 mL/kg。β-lactam 給負荷劑量後延長輸注（2026 SSC 強建議），每天評估降階。"
 aliases: ["Sepsis", "敗血症", "Septic shock", "敗血性休克", "Sepsis-3", "SOFA", "qSOFA", "NEWS", "Sepsis bundle", "Hour-1 bundle", "乳酸", "Lactate", "Procalcitonin", "延長輸注", "Extended infusion", "降階", "De-escalation"]
@@ -17,7 +18,7 @@ guidelines:
     note: "依摘要整理"
 drugs: []
 related: ["shock", "pneumonia", "uti", "ssti", "cns-infection"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 定義
@@ -78,7 +79,7 @@ updated: "2026-12-21"
 
 ## 升壓劑與強心劑
 - 輸液後 MAP 仍 <65 → **norepinephrine** 第一線〔講義〕〔2026 SSC〕。
-- 不夠 → 加 **vasopressin 0.03 U/min** → 再不夠加 epinephrine〔講義〕。
+- 不夠 → 加 **vasopressin**（{{vasopressin.shock}}） → 再不夠加 epinephrine〔講義〕。
 - 心指數 <2.5 L/min/m² 或持續灌流不良 → 加 **dobutamine**（β2 擴血管，常需併用 NE）〔講義〕。
 - Dopamine 不常規使用，也不用於「腎臟保護」〔講義〕。
 - 升壓劑需求持續：考慮 stress-dose hydrocortisone〔講義〕〔2026 SSC〕。

@@ -5,9 +5,11 @@ class: "α and β adrenoceptor agonist (catecholamine)"
 classZh: "擬交感藥（升壓劑）"
 routes: ["IM", "IV", "SC", "局部"]
 doses:
+  - { id: arrest, label: "心搏停止", route: "IV", dose: "1 mg q3–5 min", ref: "2025 AHA ACLS" }
+  - { id: brady, label: "有症狀心搏過緩", route: "IV", dose: "2–10 mcg/min", ref: "2025 AHA ACLS" }
+  - { id: shock, label: "休克", route: "IV", dose: "0.01–0.05 mcg/kg/min 以 β 為主", ref: "休克講義" }
   - { id: "anaphylaxis", label: "過敏性休克", route: "IM（優先）", dose: "0.3–0.5 mg（1:1000 溶液 0.3–0.5 mL）", ref: "Katzung Ch9 p.153–154, 157" }
   - { id: "d2", label: "心血管功能差", route: "IV", dose: "部分病人需要；劑量需查指引", ref: "Katzung Ch9 p.153–154, 157" }
-  - { id: "d3", label: "心跳停止", route: "IV/IO", dose: "書中未載，需查 ACLS", ref: "Katzung Ch9 p.153–154, 157", verify: "需查仿單" }
 highAlert: true
 source:
   chapter: 9

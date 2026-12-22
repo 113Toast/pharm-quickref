@@ -5,6 +5,8 @@ class: "α1/α2 and β1 agonist (catecholamine)"
 classZh: "擬交感藥（升壓劑）"
 routes: ["IV"]
 highAlert: true
+doses:
+  - { id: shock, label: "休克", route: "IV", start: "0.05–0.1 mcg/kg/min", dose: "0.05–0.4 mcg/kg/min", ref: "休克講義" }
 source:
   chapter: 9
   chapterTitle: "Adrenoceptor Agonists & Sympathomimetic Drugs"
@@ -21,7 +23,9 @@ updated: "2026-12-22"
 - **休克升壓劑首選**（敗血性等）：平均動脈壓明顯上升，心跳與心輸出量變化小。
 
 ## 給藥途徑與劑量
-- 連續 IV 輸注。劑量：書中未載，需查院內規範。<span class="verify">需查證</span>
+{{doses}}
+
+- 連續 IV 輸注；泡製與濃度依院內規範。
 
 ## 主要副作用
 - 心律不整、周邊或內臟缺血、外滲組織壞死。<span class="verify">書中本章未列</span>

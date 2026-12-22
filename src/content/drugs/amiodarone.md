@@ -5,12 +5,20 @@ class: "Class 3 antiarrhythmic (multichannel blocker)"
 classZh: "抗心律不整藥"
 routes: ["PO", "IV"]
 highAlert: true
+doses:
+  - { id: af-load, label: "AF 口服負荷", route: "PO", dose: "分次給，2–4 週內累積 6–10 g", note: "可併計靜脈劑量", ref: "2023 ACC/AHA AF" }
+  - { id: af, label: "AF 維持", route: "PO", dose: "100–200 mg QD", ref: "2023 ACC/AHA AF" }
+  - { id: af-rate, label: "AF 急性速率控制", route: "IV", start: "150–300 mg 輸注 1 小時", dose: "10–50 mg/h，輸注 24 小時", ref: "2023 ACC/AHA AF" }
+  - { id: af-cv, label: "AF 藥物轉律", route: "IV", start: "5–7 mg/kg 或 300 mg", dose: "24 小時輸注 1200–3000 mg", ref: "2023 ACC/AHA AF" }
+  - { id: vt, label: "危及生命的心室性心律不整", route: "PO", start: "800–1600 mg/day × 1–3 週", dose: "600–800 mg/day × 1 個月，之後約 400 mg/day", ref: "FDA 仿單" }
+  - { id: vt-iv, label: "反覆 VF／不穩定 VT", route: "IV", start: "150 mg 輸注 10 分鐘", dose: "1 mg/min × 6 小時，再 0.5 mg/min", ref: "FDA 仿單" }
+  - { id: arrest, label: "VF／無脈 VT，電擊無效", route: "IV", start: "300 mg 推注", dose: "第二劑 150 mg", ref: "2025 AHA ACLS" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "250–251"
 related: ["dronedarone", "sotalol", "digoxin", "warfarin", "lidocaine"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -25,12 +33,7 @@ updated: "2026-12-21"
 - 有 ICD 的病人可作輔助，減少電擊次數（會提高節律與去顫閾值，需重新測試裝置）。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 口服負荷 | PO | 0.8–1.2 g/day，累積總量約 10 g |
-| 維持 | PO | 200–400 mg/day |
-| AF 維持竇性節律 | PO | 100–200 mg/day |
-| 快速起效 | IV | 靜脈負荷劑量（數值書中未載，需查仿單） |
+{{doses}}
 
 - 生體可用率 35–65%，CYP3A4 代謝，活性代謝物 desethylamiodarone。
 - t½ 複雜：快相 3–10 天、慢相數週；停藥後作用持續 1–3 個月，組織中可測到達 1 年。
@@ -63,3 +66,7 @@ updated: "2026-12-21"
 ## 藥師重點
 - 半衰期極長，交互作用與副作用在停藥後仍會持續數週到數月。
 - 書中提到藥物併用策略：amiodarone 加鈉通道阻斷劑（如 flecainide）效果最好，但研究有限。
+
+## 與課本差異
+- 口服負荷：課本為 0.8–1.2 g/day、累積約 10 g，維持 200–400 mg/day〔Katzung Ch14 p.250–251〕；AF 依指引用較低的維持量。
+- AF 急性速率控制：心律不整講義為 150 mg 推 10 分鐘（或 300 mg 推 30 分鐘），再 900–1200 mg/24 h〔講義〕；現依指引。

@@ -40,7 +40,8 @@ export default function rehypeAutolink() {
     const [, dir, id] = m;
     const site = loadSite();
     const matcher = dir === 'diseases' ? site.drugMatcher : site.diseaseMatcher;
-    const linkText = (value) => value.split(/(〈[^〉]+〉)/).flatMap((part) => {
+    const linkText = (value) => value.split(/(〈[^〉]+〉|〔[^〕]+〕)/).flatMap((part) => {
+      if (part.startsWith('〔')) return [txt(part)]; // 來源標記不加連結
       const ref = part.match(/^〈(.+)〉$/);
       if (ref && site.titles.has(ref[1])) return [link(site.titles.get(ref[1]), part)];
       return matcher.split(part).map((p) => (p.target && !p.target.startsWith('pending:') ? link(p.target, p.text) : txt(p.text)));

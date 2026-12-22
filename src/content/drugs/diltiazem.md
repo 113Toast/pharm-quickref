@@ -7,7 +7,8 @@ routes: ["PO", "IV"]
 doses:
   - { id: htn, label: "高血壓（ER）", route: "PO", dose: "120–360 mg QD", ref: "2017 ACC/AHA", verify: "2025 版範圍需對照原表" }
   - { id: angina, label: "心絞痛", route: "PO", dose: "30–80 mg q6h", ref: "Katzung Ch12 p.209" }
-  - { id: iv, label: "靜脈", route: "IV", dose: "75–150 mcg/kg", ref: "Katzung Ch12 p.209" }
+  - { id: iv, label: "AF 急性速率控制", route: "IV", start: "0.25 mg/kg 推 2 分鐘，可再給 0.35 mg/kg", dose: "5–15 mg/h 輸注", note: "HFrEF 避免", ref: "2023 ACC/AHA AF" }
+  - { id: af, label: "AF 長期速率控制（ER）", route: "PO", dose: "120–360 mg QD", ref: "2023 ACC/AHA AF" }
 source:
   chapter: 12
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
@@ -50,3 +51,4 @@ updated: "2026-12-22"
 
 ## 與課本差異
 - 高血壓：課本為起始 120–140 mg/day、維持 240–360 mg/day〔Katzung Ch11 p.183〕，與指引上限相同、下限較高。
+- 靜脈：課本為 75–150 mcg/kg〔Katzung Ch12 p.209〕；現依 AF 指引。

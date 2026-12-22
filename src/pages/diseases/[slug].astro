@@ -2,7 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import SourceLine from '../../components/SourceLine.astro';
-import { linkHtml } from '../../../scripts/lib/terms.mjs';
+import { expandDoses, linkHtml } from '../../../scripts/lib/terms.mjs';
 
 export async function getStaticPaths() {
   const list = await getCollection('diseases');
@@ -16,7 +16,7 @@ const allDis = await getCollection('diseases');
 const ds = f.drugs.map((id) => allDrugs.find((x) => x.id === id)).filter(Boolean);
 const rel = f.related.map((id) => allDis.find((x) => x.id === id)).filter(Boolean);
 ---
-<Base title={f.title} description={f.summary} current={t.id} section="diseases">
+<Base title={f.title} description={expandDoses(f.summary)} current={t.id} section="diseases">
   <article data-pagefind-body data-pagefind-meta={`rel:diseases/${t.id}.html`}>
     <p class="mute" style="margin:0"><a href="/diseases.html">治療學</a> › {f.system}</p>
     <h1 data-pagefind-meta="title">{f.title}</h1>

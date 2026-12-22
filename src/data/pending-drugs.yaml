@@ -10,9 +10,11 @@ vericiguat:
     - { id: hf, label: HFrEF, route: PO, start: "2.5 mg QD", dose: "每 2 週加倍到 10 mg QD", ref: "2022 VA 心衰竭速查" }
 nicardipine:
   doses:
+    - { id: stroke, label: "急性缺血性中風降壓", route: "IV", start: "5 mg/h", dose: "每 5–15 分鐘加 2.5，最高 15 mg/h", ref: "腦中風講義" }
     - { id: emergency, label: 高血壓急症, route: IV, start: "5 mg/h", dose: "每 5 分鐘加 2.5，最高 15 mg/h", ref: "2025 AHA/ACC 表 26" }
 clevidipine:
   doses:
+    - { id: stroke, label: "急性缺血性中風降壓", route: "IV", start: "1–2 mg/h", dose: "每 2–5 分鐘加倍，最高 21 mg/h", ref: "腦中風講義" }
     - { id: emergency, label: 高血壓急症, route: IV, start: "1–2 mg/h", dose: "每 90 秒加倍，接近目標時放慢；最高 21 mg/h、最長 72 小時", ref: "2025 AHA/ACC 表 26" }
 fenoldopam:
   doses:
@@ -53,7 +55,10 @@ acyclovir:
 adalimumab:
 alirocumab:
 allopurinol:
-alteplase: { terms: ["rt-PA"] }
+alteplase:
+  terms: ["rt-PA"]
+  doses:
+    - { id: stroke, label: "急性缺血性中風", route: "IV", dose: "0.9 mg/kg（最多 90 mg）：10% 推注 1 分鐘，其餘輸注 60 分鐘", ref: "2026 AHA/ASA、腦中風講義" }
 alvimopan:
 amitriptyline:
 amphotericin B: { terms: ["amphotericin"] }
@@ -99,6 +104,8 @@ dimenhydrinate:
 diphenhydramine:
 diphenoxylate:
 dipyridamole:
+  doses:
+    - { id: stroke-prev, label: "中風次級預防，合併 aspirin 25 mg", route: "PO", dose: "ER 200 mg BID", ref: "腦中風講義" }
 disopyramide:
 docusate:
 dolutegravir:
@@ -125,6 +132,9 @@ febuxostat:
 fluconazole:
 fluoxetine:
 fluvastatin:
+  doses:
+    - { id: mod, label: "中強度", route: "PO", dose: "XL 80 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
+    - { id: low, label: "低強度", route: "PO", dose: "20–40 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
 fosaprepitant:
 gabapentin:
 ganciclovir:
@@ -136,6 +146,8 @@ grazoprevir:
 guselkumab:
 haloperidol:
 hydrocortisone:
+  doses:
+    - { id: shock, label: "敗血性休克", route: "IV", dose: "200 mg/day（50 mg q6h 或連續輸注）", ref: "2021 SSC", verify: "2026 版劑量需對照原文" }
 hydroxychloroquine:
 ibuprofen:
 icosapent ethyl: { terms: ["icosapent"] }
@@ -159,6 +171,9 @@ lomitapide:
 loperamide:
 lorazepam:
 lovastatin:
+  doses:
+    - { id: mod, label: "中強度", route: "PO", dose: "40–80 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
+    - { id: low, label: "低強度", route: "PO", dose: "20 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
 lubiprostone:
 maraviroc:
 meclizine:
@@ -179,6 +194,8 @@ natalizumab:
 neomycin:
 netupitant:
 nimodipine:
+  doses:
+    - { id: sah, label: "SAH 預防血管痙攣", route: "PO", dose: "60 mg q4h × 21 天", ref: "需查證", verify: "講義未提" }
 nirsevimab:
 nitrofurantoin:
 norfloxacin:
@@ -236,6 +253,8 @@ sulfasalazine:
 tacrolimus:
 tamoxifen:
 tenecteplase:
+  doses:
+    - { id: stroke, label: "急性缺血性中風", route: "IV", dose: "0.25 mg/kg（最多 25 mg）單次推注", ref: "2026 AHA/ASA" }
 tenofovir:
 terlipressin:
 thalidomide:
@@ -252,6 +271,8 @@ valacyclovir:
 valganciclovir:
 valproic acid:
 vasopressin:
+  doses:
+    - { id: shock, label: "敗血性休克", route: "IV", dose: "0.03 U/min 固定劑量", note: "休克講義為 0.03–0.04", ref: "敗血症講義" }
 vedolizumab:
 velpatasvir:
 vernakalant:

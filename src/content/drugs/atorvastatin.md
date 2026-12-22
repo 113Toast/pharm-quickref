@@ -4,6 +4,10 @@ aliases: ["Statin", "HMG-CoA reductase inhibitor", "Lipitor"]
 class: "HMG-CoA reductase inhibitor (statin)"
 classZh: "降血脂藥"
 routes: ["PO"]
+doses:
+  - { id: range, label: "劑量範圍", route: "PO", dose: "10–80 mg QD，任何時間", ref: "Katzung Ch35 p.665–667" }
+  - { id: high, label: "高強度", route: "PO", dose: "40–80 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
+  - { id: mod, label: "中強度", route: "PO", dose: "10–20 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
 source:
   chapter: 35
   chapterTitle: "Agents Used in Dyslipidemia"
@@ -21,9 +25,7 @@ updated: "2026-12-22"
 - **急性冠心症後立即開始高劑量 statin**是標準做法。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO | 10–80 mg | QD，**任何時間皆可**（t½ 長） |
+{{doses}}
 
 - t½ 約 14 小時；主要膽汁排除。北亞裔起始劑量宜較低。
 

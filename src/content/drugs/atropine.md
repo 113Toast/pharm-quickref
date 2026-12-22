@@ -5,10 +5,10 @@ class: "Muscarinic antagonist (tertiary amine)"
 classZh: "抗膽鹼藥"
 routes: ["IV", "IM", "PO", "眼用"]
 doses:
+  - { id: brady, label: "有症狀心搏過緩", route: "IV", dose: "1 mg q3–5 min，最多 3 mg", ref: "2025 AHA ACLS" }
   - { id: "d1", label: "有機磷中毒", route: "IV", dose: "1–2 mg 每 5–15 分鐘，直到口乾、瞳孔不再縮小；嚴重時可達 1 g/day、持續數週", ref: "Katzung Ch8 p.130–138" }
   - { id: "d2", label: "蘑菇中毒", route: "注射", dose: "1–2 mg", ref: "Katzung Ch8 p.130–138" }
   - { id: "d3", label: "腸胃或泌尿", route: "PO", dose: "0.4 mg TID–QID（表 8–3）", ref: "Katzung Ch8 p.130–138" }
-  - { id: "d4", label: "心搏過緩", route: "IV", dose: "書中未載，需查 ACLS", ref: "Katzung Ch8 p.130–138", verify: "需查仿單" }
 highAlert: false
 source:
   chapter: 8

@@ -2,6 +2,7 @@
 title: "降血脂藥總覽"
 titleEn: "Agents used in dyslipidemia"
 system: "心血管"
+singleSource: true
 order: 31
 summary: "Statin 是降 LDL 主力；選藥時看效價、代謝路徑（CYP3A4 vs 非 3A4）與交互作用。Ezetimibe、PCSK9 抗體、inclisiran、bempedoic acid 用於加強降 LDL；fibrate 與 niacin 主要處理高 TG；膽酸結合樹脂要注意與其他藥隔開。"
 aliases: ["Dyslipidemia", "Hyperlipidemia", "高血脂", "Statin", "降膽固醇", "LDL", "Triglyceride", "Lipid-lowering"]
@@ -34,7 +35,7 @@ updated: "2026-12-22"
 |---|---|---|---|
 | Atorvastatin | CYP3A4 | 任何時間 | t½ 長 |
 | Rosuvastatin | 主要 CYP2C9 | 任何時間 | t½ 最長；北亞裔起始劑量宜低 |
-| Simvastatin | CYP3A4 | 晚上 | **80 mg 肌病變風險高**；交互作用最多之一 |
+| Simvastatin | CYP3A4 | 晚上 | **最高劑量肌病變風險高，不新開**；交互作用最多之一 |
 | Pravastatin | 不經 CYP3A4 | 晚上 | 吸收不受食物影響 |
 | Pitavastatin | 見藥物頁 | 見藥物頁 | |
 

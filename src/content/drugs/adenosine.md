@@ -4,12 +4,14 @@ aliases: ["PSVT"]
 class: "Miscellaneous antiarrhythmic (nucleoside)"
 classZh: "抗心律不整藥"
 routes: ["IV"]
+doses:
+  - { id: psvt, label: "PSVT 轉律", route: "IV", start: "6 mg 快速推注", dose: "無效再給 12 mg", note: "推完立刻沖生理食鹽水", ref: "2025 AHA ACLS" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "253–254"
 related: ["verapamil", "diltiazem"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,11 +23,7 @@ updated: "2026-12-21"
 - 少見的 adenosine 敏感型 VT。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 |
-|---|---|
-| IV bolus | 6 mg，無效再給 12 mg |
-
-- 快速推注與沖管方式：書中未載，需查仿單。
+{{doses}}
 
 ## 主要副作用
 - **臉潮紅**（約 20%）、**呼吸短促或胸口灼熱感**（> 10%，可能與支氣管痙攣有關）。

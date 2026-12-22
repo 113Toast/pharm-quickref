@@ -4,12 +4,16 @@ aliases: ["Class Ic antiarrhythmic", "CAST"]
 class: "Class 1C antiarrhythmic"
 classZh: "抗心律不整藥"
 routes: ["PO"]
+doses:
+  - { id: af, label: "AF、PSVT 維持", route: "PO", start: "50 mg q12h", dose: "每 4 天加 50 mg BID，最多 300 mg/day", note: "CrCl ≤35：起始 100 mg QD 或 50 mg BID", ref: "FDA 仿單" }
+  - { id: vt, label: "持續性 VT", route: "PO", start: "100 mg q12h", dose: "每 4 天加 50 mg BID，最多 400 mg/day", note: "住院起始", ref: "FDA 仿單" }
+  - { id: pitp, label: "AF 單次轉律", route: "PO", dose: "300 mg 單次；<70 kg 用 200 mg", note: "第一次要在監測下試用", ref: "2023 ACC/AHA AF" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "249, 256"
 related: ["propafenone"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,9 +25,7 @@ updated: "2026-12-21"
 - 抑制 PVC 很有效，但見下方禁忌。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO | 100–200 mg | BID |
+{{doses}}
 
 - 吸收良好，t½ 約 20 小時；肝代謝與腎排除。
 
@@ -42,3 +44,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 書中提到 amiodarone + flecainide 是研究中效果最好的併用組合。
+
+## 與課本差異
+- 課本只寫 100–200 mg BID〔Katzung Ch14 p.249〕；仿單 AF 從 50 mg q12h 起、上限 300 mg/day。

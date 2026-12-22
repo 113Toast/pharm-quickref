@@ -5,12 +5,14 @@ brands: ["Multaq"]
 class: "Class 3 antiarrhythmic (amiodarone analog)"
 classZh: "抗心律不整藥"
 routes: ["PO"]
+doses:
+  - { id: af, label: "AF 維持竇性節律", route: "PO", dose: "400 mg BID 隨餐", note: "固定劑量", ref: "Katzung Ch14 p.251" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "251"
 related: ["amiodarone"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,9 +23,7 @@ updated: "2026-12-21"
 - 心房撲動與顫動（維持竇性節律）。恢復竇性節律的比例低（< 15%），可使心室速率降 10–15 bpm。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO | 400 mg | BID（固定劑量） |
+{{doses}}
 
 - **隨餐吸收增加 2–3 倍**，需告知病人用藥方式。t½ 24 小時，主要非腎排除。
 

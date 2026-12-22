@@ -51,3 +51,7 @@ test('藥物分類名稱不連到單一藥物', () => {
 test('摘要文字會跳脫 HTML', () => {
   assert.equal(linkHtml('<b> K<5 & losartan', 'disease'), '&lt;b&gt; K&lt;5 &amp; <a class="al" href="/drugs/losartan.html">losartan</a>');
 });
+
+test('來源標記〔…〕裡的病名不加連結', () => {
+  assert.deepEqual(links(run('drugs/amiodarone', el('p', text('AF 維持〔2023 ACC/AHA AF〕')))), ['/diseases/arrhythmia.html']);
+});

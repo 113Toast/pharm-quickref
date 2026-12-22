@@ -2,8 +2,9 @@
 title: "休克"
 titleEn: "Shock syndromes"
 system: "心血管"
+singleSource: true
 order: 60
-summary: "四型：分布性（敗血性最常見）、心因性、低血容、阻塞性。目標 MAP ≥65（2026 SSC：≥65 歲可 60–65）。先給晶體液，平衡晶體液優於生理食鹽水，HES 禁用。升壓首選 norepinephrine，不夠加 vasopressin 0.03 U/min，再不夠考慮 hydrocortisone；心功能差加 dobutamine。出血性休克先止血、少量輸液，升壓劑只作暫時。"
+summary: "四型：分布性（敗血性最常見）、心因性、低血容、阻塞性。目標 MAP ≥65（2026 SSC：≥65 歲可 60–65）。先給晶體液，平衡晶體液優於生理食鹽水，HES 禁用。升壓首選 norepinephrine，不夠加 vasopressin {{vasopressin.shock}}，再不夠考慮 hydrocortisone；心功能差加 dobutamine。出血性休克先止血、少量輸液，升壓劑只作暫時。"
 aliases: ["Shock", "敗血性休克", "Septic shock", "心因性休克", "Cardiogenic shock", "低血容休克", "Hypovolemic shock", "阻塞性休克", "升壓劑", "Vasopressor", "強心劑", "Inotrope", "Norepinephrine", "Levophed", "Dobutamine", "Vasopressin", "Milrinone", "輸液", "Crystalloid", "Albumin", "MAP"]
 terms: ["休克", "心因性休克", "低血容休克"]
 lecture:
@@ -16,7 +17,7 @@ guidelines:
     note: "依摘要整理"
 drugs: ["furosemide"]
 related: ["sepsis", "heart-failure", "vte"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 定義與分型
@@ -99,17 +100,16 @@ updated: "2026-12-21"
 ## 升壓劑與強心劑
 | 藥物 | 受體 | 常用劑量 | 重點 |
 |---|---|---|---|
-| **Norepinephrine** | α1 強、β1 中 | 0.05–0.1 起始，0.05–0.4 mcg/kg/min | 多數休克首選；心律不整少 |
-| Epinephrine | α + β | 低劑量 0.01–0.05 以 β 為主 | 第二線；心搏過速、乳酸上升 |
-| Vasopressin | V1、V2 | 敗血性固定 0.03–0.04 U/min | 加在 NE 上以減少 NE 用量；不作第一線 |
-| Dopamine | D、β1、α1 | 5–10 β；>10 α | 不再是第一線；心律不整多 |
-| Dobutamine | β1 為主 | 2.5–5 起始，最多 20 mcg/kg/min | 強心兼血管擴張；增加心肌耗氧 |
+| **Norepinephrine** | α1 強、β1 中 | {{norepinephrine.shock}} | 多數休克首選；心律不整少 |
+| Epinephrine | α + β | {{epinephrine.shock}} | 第二線；心搏過速、乳酸上升 |
+| Vasopressin | V1、V2 | {{vasopressin.shock}} | 加在 NE 上以減少 NE 用量；不作第一線 |
+| Dopamine | D、β1、α1 | {{dopamine.shock}} | 不再是第一線；心律不整多 |
+| Dobutamine | β1 為主 | {{dobutamine.shock}} | 強心兼血管擴張；增加心肌耗氧 |
 | Phenylephrine | 純 α1 | — | 不能耐受心搏過速時；心功能差者不可作第一線 |
-| Milrinone | PDE3 抑制 | 0.125–0.75 mcg/kg/min | 強心兼擴血管；腎功能差要減量 |
+| Milrinone | PDE3 抑制 | {{milrinone.shock}} | 強心兼擴血管；腎功能差要減量 |
 | Angiotensin II | AT1 | — | 頑固性血管擴張休克 |
 
-- 受體、劑量與用途〔講義〕。
-- Milrinone 腎功能減量 <span class="verify">需查證仿單</span>。
+- 受體與用途〔講義〕；劑量出處見各藥物頁，dobutamine、milrinone 依 FDA 仿單。
 - Angiotensin II 台灣是否上市 <span class="verify">需查證</span>。
 - **升壓劑盡量走中央靜脈**；初期輸液可用大口徑周邊管路〔講義〕。
 - 2026 SSC 對 norepinephrine 優先於 vasopressin 或 angiotensin II 降為條件式建議，但仍強烈建議優先於 dopamine、epinephrine〔2026 SSC〕。
@@ -117,9 +117,9 @@ updated: "2026-12-21"
 ## 院內泡製與換算（高雄長庚）
 | 藥物 | 泡法 | 濃度 | 常用範圍 |
 |---|---|---|---|
-| Norepinephrine 4 mg/4 mL | 4 支 in 500 mL D5W | 32 mcg/mL | 0.05–0.4 mcg/kg/min |
-| Dobutamine 250 mg/20 mL | 2 支 in 250 mL D5W 或 NS | 2000 mcg/mL | 2.5–20 mcg/kg/min |
-| Milrinone 10 mg/10 mL | 4 支 in 250 mL D5W 或 NS | 160 mcg/mL | 0.125–0.75 mcg/kg/min |
+| Norepinephrine 4 mg/4 mL | 4 支 in 500 mL D5W | 32 mcg/mL | {{norepinephrine.shock.dose}} |
+| Dobutamine 250 mg/20 mL | 2 支 in 250 mL D5W 或 NS | 2000 mcg/mL | {{dobutamine.shock.dose}} |
+| Milrinone 10 mg/10 mL | 4 支 in 250 mL D5W 或 NS | 160 mcg/mL | {{milrinone.shock.dose}} |
 
 〔講義〕
 - 換算：mcg/kg/min = mL/h × 濃度（mcg/mL）÷ 體重 ÷ 60。
@@ -127,13 +127,13 @@ updated: "2026-12-21"
 - 各院泡法不同，以院內規範為準。
 
 ## 敗血性休克的用藥順序
-1. 輸液後 MAP 仍 <65 → **norepinephrine** 0.05–0.1 起始，快速調到目標〔講義〕。
+1. 輸液後 MAP 仍 <65 → **norepinephrine** {{norepinephrine.shock.start}} 起始，快速調到目標〔講義〕。
 2. MAP 目標：起始約 65；**≥65 歲可用 60–65**〔2026 SSC〕。
-3. NE 中高劑量仍不夠 → 加 **vasopressin** 0.03–0.04 U/min〔講義〕。
+3. NE 中高劑量仍不夠 → 加 **vasopressin** {{vasopressin.shock}}〔講義〕。
 4. 再不夠 → 加 epinephrine〔講義〕〔2026 SSC〕。
 5. 心功能不全且灌流仍差 → 試 **dobutamine**；只為了讓 CO 正常而加沒有好處〔講義〕。
 6. 輸液與中高劑量升壓劑仍不穩 → **類固醇**〔講義〕：
-   - hydrocortisone 200 mg/day（50 mg q6h 或連續輸注）；2026 SSC 為低確定性建議〔2026 SSC〕 <span class="verify">劑量講義未列，需查證</span>。
+   - hydrocortisone {{hydrocortisone.shock}}；2026 SSC 為低確定性建議〔2026 SSC〕 <span class="verify">劑量沿用 2021 SSC，2026 版需對照原文</span>。
    - 通常約 7 天，副作用是高血鈉、高血糖、可能肌無力。
 7. 抗生素：**1 小時內**給〔講義〕〔2026 SSC〕，細節見〈敗血症〉頁。
 

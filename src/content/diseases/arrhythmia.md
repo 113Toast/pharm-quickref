@@ -2,6 +2,7 @@
 title: "心律不整"
 titleEn: "Arrhythmia & atrial fibrillation"
 system: "心血管"
+singleSource: true
 order: 40
 summary: "AF 先算 CHA₂DS₂-VASc（ESC 2024 改用不計性別的 CHA₂DS₂-VA）決定抗凝，DOAC 為一線並依 CrCl 調劑量。選抗心律不整藥先問兩件事：作用在結（速率）還是心肌（節律）？心室結構與 LVEF 如何？結構越差只剩 amiodarone、dofetilide。ECG 警戒：QRS 增 >25%、QTc >500 或 QT 增 >60 ms 要調整。"
 aliases: ["AF", "Af", "心房顫動", "AFL", "心房撲動", "PSVT", "VT", "TdP", "Torsades", "QT 延長", "CHA2DS2-VASc", "CHA2DS2-VA", "Pill-in-the-pocket", "AAD", "抗心律不整", "Vaughan Williams", "Amiodarone 監測"]
@@ -105,11 +106,11 @@ updated: "2026-12-22"
 
 〔講義〕
 - **Apixaban 減為 {{apixaban.af-low}}**：≥80 歲、≤60 kg、SCr ≥1.5 三項符合兩項〔講義〕。
-- 台灣有 dabigatran 110 mg BID，依台灣仿單與健保〔講義〕。
+- 台灣的 dabigatran 另有較低劑量的用法，依台灣仿單與健保，見藥物頁〔講義〕。
 - 腎功能用 **Cockcroft-Gault CrCl**，不是 eGFR〔講義〕。
 - 交互作用〔講義〕：
   - 強效 CYP3A4 + P-gp 抑制劑或誘導劑（如 rifampin）避免。
-  - dabigatran 在 CrCl 30–50 併用 dronedarone 或 ketoconazole 時降為 75 mg BID。
+  - dabigatran 在 CrCl 30–50 併用 dronedarone 或 ketoconazole 時要減量，見藥物頁。
 - 監測：開始前與每年至少一次腎肝功能、CBC；腎功能差者更頻繁〔講義〕。
 
 ## 手術前停藥時間
@@ -144,9 +145,12 @@ updated: "2026-12-22"
   - 再其次：amiodarone。
   - 可加 IV 鎂。
 - **失代償 HF**：IV amiodarone 或 digoxin；**verapamil、diltiazem 有害**〔講義〕。
-- 常用靜脈劑量〔講義〕：
-  - verapamil 2.5–5 mg IV 推 2 分鐘。
-  - amiodarone 150 mg 推 10 分鐘（或 300 mg 推 30 分鐘），再 900–1200 mg/24 h。
+- 靜脈劑量〔2023 ACC/AHA AF〕：
+  - verapamil：{{verapamil.iv}}。
+  - diltiazem：{{diltiazem.iv}}。
+  - esmolol：{{esmolol.af}}。
+  - digoxin：{{digoxin.af-iv}}。
+  - amiodarone：{{amiodarone.af-rate}}。
 
 ## 長期速率控制
 | LVEF | 第一線 | 其次 | 有害 |
@@ -172,7 +176,7 @@ updated: "2026-12-22"
 - 突破性發作不等於治療失敗：先查誘因、TSH、劑量〔講義〕。
 - 禁忌與限制〔講義〕：
   - dronedarone：症狀性 HF 或 LVEF <40% 不建議。
-  - sotalol：晚期 HF 或 LVEF <35% 不建議；CrCl <50、低血鉀不建議。
+  - sotalol：晚期 HF 或 LVEF <35% 不建議；CrCl <50、低血鉀不建議（美國仿單：AF 用途 CrCl <40 禁用）。
 
 ## 急性藥物轉律
 | 藥物 | 無 SHD，AF ≤7 天 | 無 SHD，AF >7 天 | SHD NYHA I–II，≤7 天 | HF NYHA III–IV |
@@ -191,25 +195,25 @@ updated: "2026-12-22"
   - 近期發作（<7 天），已適當抗凝。
   - 無竇房結或房室結功能不良、BrS、缺血或血行不穩。
   - **第一次要在監測下試用**。
-- 劑量〔講義〕：
-  - flecainide 300 mg（<70 kg 200 mg）。
-  - propafenone 600 mg（<70 kg 450 mg）。
+- 劑量〔2023 ACC/AHA AF〕〔講義〕：
+  - flecainide {{flecainide.pitp}}。
+  - propafenone {{propafenone.pitp}}。
 - 服藥前 0.5–1 小時先吃 β-blocker 或 CCB；服藥後休息 ≥3 小時〔講義〕。
 - 約 70–80% 在 8 小時內轉律〔講義〕。
 - amiodarone 太慢、sotalol 無效且不安全，都不適合〔講義〕。
 
 ## 常用口服劑量
-| 藥物 | 負荷 | 維持 |
+| 藥物 | 起始或負荷 | 維持 |
 |---|---|---|
-| Flecainide | PITP 300 mg | 100 mg q12h 或 ER 200 mg/day（max 300） |
-| Propafenone | PITP 600 mg | IR 150–300 mg q8h |
-| Amiodarone | 600 mg/day × 2–4 週（累積約 10 g） | 200 mg/day |
-| Dronedarone | — | 400 mg q12h **隨餐** |
-| Sotalol | — | 80–160 mg q12h（依 CrCl） |
-| Dofetilide | — | 125–500 µg q12h（依 QTc 與 CrCl） |
-| Mexiletine | 400 mg | 200–300 mg q8h |
+| Flecainide | {{flecainide.af.start}} | {{flecainide.af.dose}} |
+| Propafenone | {{propafenone.af.start}} | {{propafenone.af.dose}} |
+| Amiodarone（AF） | {{amiodarone.af-load}} | {{amiodarone.af}} |
+| Dronedarone | — | {{dronedarone.af}} |
+| Sotalol（AF） | {{sotalol.af.start}} | {{sotalol.af.dose}} |
+| Dofetilide | — | {{dofetilide.af}} |
+| Mexiletine | {{mexiletine.vt.start}} | {{mexiletine.vt.dose}} |
 
-〔講義〕（整理自 EHRA）實際劑量依台灣仿單。
+- 出處與腎功能調整見各藥物頁；實際劑量依台灣仿單。
 
 ## 心房撲動、PSVT、VT
 - **AFL**〔講義〕：
@@ -219,21 +223,21 @@ updated: "2026-12-22"
   - 不穩定時同步電擊。
   - 穩定時依序：迷走刺激 → IV adenosine → diltiazem、verapamil 或 β-blocker。
   - **預激症候群避免房室結阻斷藥與 digoxin**。
-- **Adenosine**：6 mg 快速 IV push 後立刻沖生理食鹽水，無效再給 12 mg〔2025 AHA ACLS〕。
+- **Adenosine**：{{adenosine.psvt}}；推完立刻沖生理食鹽水〔2025 AHA ACLS〕。
 - **穩定的單形性 VT**〔講義〕：
   - 有結構性心臟病或不明：**procainamide 優先**。
   - amiodarone 用於嚴重 HF、急性 MI、電風暴；lidocaine 為後備。
   - 特發性 RVOT VT 用 adenosine；fascicular VT 用 IV verapamil。
-- **TdP**：停所有延長 QT 的藥，IV 硫酸鎂 1–2 g，補鉀與鎂；isoprenaline 或臨時節律器避免停頓〔講義〕。
+- **TdP**：停所有延長 QT 的藥，IV magnesium sulfate {{magnesium-sulfate.tdp}}，補鉀與鎂；isoprenaline 或臨時節律器避免停頓〔講義〕。
 
 ## 急救劑量（ACLS）
 | 情境 | 藥物 |
 |---|---|
-| VF／無脈 VT | epinephrine 1 mg IV q3–5 min；電擊無效時 amiodarone 300 mg IV push，再 150 mg；或 lidocaine 1–1.5 mg/kg，再 0.5–0.75 mg/kg |
-| 無脈電氣活動、心搏停止 | 儘早 epinephrine 1 mg q3–5 min |
-| 有症狀心搏過緩 | atropine 1 mg IV q3–5 min（最多 3 mg）；無效改 dopamine 或 epinephrine 滴注、經皮節律 |
+| VF／無脈 VT | epinephrine {{epinephrine.arrest}}；電擊無效時 amiodarone {{amiodarone.arrest}}；或 lidocaine {{lidocaine.arrest}} |
+| 無脈電氣活動、心搏停止 | 儘早 epinephrine {{epinephrine.arrest}} |
+| 有症狀心搏過緩 | atropine {{atropine.brady}}；無效改 dopamine {{dopamine.brady}} 或 epinephrine {{epinephrine.brady}} 滴注、經皮節律 |
 
-〔2025 AHA ACLS〕 <span class="verify">講義未涵蓋，劑量依 2020／2025 AHA ACLS，需查證院內流程</span>
+〔2025 AHA ACLS〕 <span class="verify">講義未涵蓋，需查證院內流程</span>
 
 ## 起始地點與 ECG 停藥門檻
 - **住院起始**〔講義〕：
