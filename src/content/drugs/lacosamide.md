@@ -6,6 +6,7 @@ classZh: "抗癲癇藥"
 routes: ["PO", "IV"]
 doses:
   - { id: adult, label: "局部發作（≥ 17 歲）", route: "PO／IV", start: "50 mg BID", dose: "每週加 100 mg/day，200–400 mg/day", ref: "Katzung Ch24 p.436–437" }
+  - { id: status, label: "癲癇重積（仿單外）", route: "IV", dose: "200–400 mg 單次", ref: "AES 2016、ESETT（2025 急診綜論）" }
 source:
   chapter: 24
   chapterTitle: "Antiseizure Medications"

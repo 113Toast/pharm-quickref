@@ -7,6 +7,7 @@ routes: ["PO", "IV"]
 highAlert: true
 doses:
   - { id: adult, label: "癲癇", route: "PO", start: "15 mg/kg/day，慢慢加量", dose: "25–30 mg/kg/day，部分需 60 mg/kg/day 以上", ref: "Katzung Ch24 p.446" }
+  - { id: status, label: "癲癇重積第二線", route: "IV", dose: "40 mg/kg 單次，最多 3000 mg", ref: "AES 2016、ESETT（2025 急診綜論）" }
 source:
   chapter: 24
   chapterTitle: "Antiseizure Medications"

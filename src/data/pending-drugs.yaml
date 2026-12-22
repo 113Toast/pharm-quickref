@@ -31,6 +31,8 @@ abacavir:
 alirocumab:
 alvimopan:
 amitriptyline:
+  doses:
+    - { id: neuropathic, label: "神經病變痛", route: "PO", start: "10–25 mg HS", dose: "最多 150 mg HS", ref: "MSD Manual" }
 atazanavir:
 atovaquone:
 cabotegravir:
@@ -48,6 +50,8 @@ cinacalcet:
 cisplatin:
 clofazimine:
 codeine:
+  doses:
+    - { id: naive, label: "中度疼痛", route: "PO", dose: "25–50 mg", ref: "MD Anderson 癌痛流程" }
 colistin:
 conivaptan:
 cycloserine:
@@ -105,21 +109,34 @@ lanthanum:
 lenacapavir:
 lenalidomide:
 levothyroxine:
+  doses:
+    - { id: hypo, label: "甲狀腺低下，<60 歲且無心臟病", route: "PO", dose: "1.5–1.8 mcg/kg/day", ref: "2021 AAFP" }
+    - { id: hypo-old, label: "甲狀腺低下，≥60 歲或有缺血性心臟病", route: "PO", start: "12.5–50 mcg/day", dose: "每 6–8 週加 12.5–25 mcg", ref: "2021 AAFP" }
+    - { id: myxedema, label: "黏液水腫昏迷", route: "IV", start: "200–400 mcg（老人、心臟病用低量）", dose: "50–100 mcg/day", ref: "UCSF Hospital Handbook" }
 linaclotide:
   doses:
     - { id: cic, label: "慢性便秘", route: "PO", dose: "145 mcg QD", ref: "便秘腹瀉講義" }
 lomitapide:
 lorazepam:
+  doses:
+    - { id: status, label: "癲癇重積第一線", route: "IV", dose: "0.1 mg/kg，每次最多 4 mg，5–10 分鐘後可再 1 次", ref: "AES 2016、ESETT（2025 急診綜論）" }
 maraviroc:
 meclizine:
 meperidine:
 midazolam:
+  doses:
+    - { id: status, label: "癲癇重積第一線，沒有 IV", route: "IM", dose: ">40 kg 給 10 mg；13–40 kg 給 5 mg，單次", ref: "AES 2016、ESETT（2025 急診綜論）" }
+    - { id: refractory, label: "頑固型癲癇重積", route: "IV", start: "0.2 mg/kg", dose: "0.05–2 mg/kg/h", ref: "AES 2016、ESETT（2025 急診綜論）" }
 mirikizumab:
 morphine:
   doses:
     - { id: acs, label: "急性冠心症持續胸痛", route: IV, dose: "2–4 mg，必要時每 5–15 分鐘重複", ref: "2025 ACC/AHA ACS" }
+    - { id: naive-po, label: "中重度疼痛，未用過鴉片類", route: "PO", dose: "5–15 mg", ref: "MD Anderson 癌痛流程" }
+    - { id: naive-iv, label: "中重度疼痛，未用過鴉片類", route: "IV／SC", dose: "2–3 mg", ref: "MD Anderson 癌痛流程" }
 mupirocin:
 naloxone:
+  doses:
+    - { id: opioid, label: "鴉片類過量，呼吸 ≤8 次/分且叫不醒", route: "IV", dose: "0.02 mg 慢推，每 2 分鐘重複到呼吸改善", note: "0.4 mg 加 NS 稀釋成 10 mL（0.04 mg/mL），每次 0.5 mL", ref: "MD Anderson 癌痛流程" }
 netupitant:
   doses:
     - { id: cinv, label: "CINV，netupitant/palonosetron", route: "PO", dose: "300/0.5 mg，D1", ref: "噁心嘔吐講義" }
@@ -159,6 +176,8 @@ rituximab:
 rolapitant:
 saxagliptin:
 senna:
+  doses:
+    - { id: opioid, label: "預防鴉片類便秘", route: "PO", start: "8.6 mg 錠，每天 2 錠", dose: "每天最多 9 錠", ref: "MD Anderson 癌痛流程" }
 sevelamer:
   doses:
     - { id: phos, label: "高血磷", route: "PO", dose: "0.8–1.6 g TID 隨餐", ref: "水分電解質講義" }
@@ -181,6 +200,8 @@ tinidazole:
     - { id: trich, label: "滴蟲（替代）", route: "PO", dose: "2 g 單次", ref: "2021 CDC" }
 tolvaptan:
 tramadol:
+  doses:
+    - { id: naive, label: "中度疼痛", route: "PO", dose: "30–60 mg", note: "CrCl <30：q12h，最多 200 mg/day", ref: "MD Anderson 癌痛流程", verify: "台灣常用規格 50 mg" }
 trastuzumab:
 vernakalant:
 vonoprazan:
@@ -208,6 +229,67 @@ prasugrel:
 fentanyl:
   doses:
     - { id: acs, label: "急性冠心症持續胸痛", route: IV, dose: "25–50 mcg，必要時重複，最多 100 mcg", ref: "2025 ACC/AHA ACS" }
+    - { id: patch, label: "癌痛穩定後換貼片（口服 morphine 每日總量 → 貼片）", route: "經皮", dose: "30–90 mg → 25 mcg/h；91–150 mg → 50 mcg/h；151–210 mg → 75 mcg/h；211–270 mg → 100 mcg/h，每 72 小時換", note: "不可用這個表把貼片換回其他鴉片類", ref: "MD Anderson 癌痛流程" }
 depemokimab:
   doses:
     - { id: asthma, label: "嚴重嗜酸性球氣喘（≥12 歲）", route: SC, dose: "100 mg 每 26 週", ref: "GINA 2026" }
+diazepam:
+  doses:
+    - { id: status, label: "癲癇重積第一線替代", route: "IV", dose: "0.15–0.2 mg/kg，每次最多 10 mg，可再 1 次", ref: "AES 2016、ESETT（2025 急診綜論）" }
+    - { id: status-pr, label: "癲癇重積，沒有 IV 或 IM 可用", route: "PR", dose: "0.2–0.5 mg/kg，最多 20 mg，單次", ref: "AES 2016、ESETT（2025 急診綜論）" }
+propofol:
+  doses:
+    - { id: refractory, label: "頑固型癲癇重積（已插管）", route: "IV", start: "1–2 mg/kg", dose: "30–200 mcg/kg/min", ref: "AES 2016、ESETT（2025 急診綜論）" }
+methimazole:
+  terms: ["MMI"]
+  doses:
+    - { id: graves, label: "Graves 病", route: "PO", start: "FT4 為上限 1–1.5 倍 5–10 mg/day；1.5–2 倍 10–20；2–3 倍 30–40", dose: "穩定後減到 5–10 mg/day", ref: "2016 ATA" }
+propylthiouracil:
+  terms: ["PTU"]
+  doses:
+    - { id: graves, label: "甲狀腺機能亢進（懷孕第一期）", route: "PO", start: "50–150 mg TID", dose: "穩定後 50 mg BID–TID", ref: "2016 ATA" }
+    - { id: storm, label: "甲狀腺風暴", route: "PO", start: "500–1000 mg", dose: "250 mg q4h", ref: "2016 ATA", verify: "取自摘要，需對照原表" }
+ferrous-sulfate:
+  terms: ["ferrous sulfate", "ferrous fumarate", "ferrous gluconate"]
+  doses:
+    - { id: ida, label: "缺鐵性貧血（成人）", route: "PO", dose: "元素鐵 60–110 mg，QD；不耐受改隔日", ref: "2025 Lancet Haematol 共識" }
+ferric-carboxymaltose:
+  terms: ["ferric carboxymaltose", "FCM"]
+  doses:
+    - { id: ida, label: "缺鐵性貧血，≥50 kg", route: "IV", dose: "750 mg × 2 劑（間隔 ≥7 天），或 15 mg/kg 單次（最多 1000 mg）", note: "<50 kg：15 mg/kg × 2 劑", ref: "FDA 仿單 2026", verify: "台灣仿單可能不同" }
+iron-sucrose:
+  terms: ["iron sucrose"]
+  doses:
+    - { id: hd, label: "血液透析", route: "IV", dose: "每次透析 100 mg，總量 1000 mg", ref: "FDA 仿單" }
+    - { id: ndd, label: "CKD 未透析", route: "IV", dose: "200 mg × 5 次，14 天內", ref: "FDA 仿單" }
+epoetin:
+  terms: ["epoetin alfa", "epoetin beta", "EPO"]
+  doses:
+    - { id: ckd, label: "CKD 貧血", route: "SC／IV", start: "50–100 U/kg 每週 3 次", dose: "依 Hb 調整，每 4 週最多加量 1 次", ref: "FDA 仿單" }
+darbepoetin:
+  terms: ["darbepoetin alfa"]
+  doses:
+    - { id: ckd-hd, label: "CKD 貧血，透析", route: "IV／SC", start: "0.45 mcg/kg 每週，或 0.75 mcg/kg 每 2 週", dose: "依 Hb 調整", ref: "FDA 仿單" }
+    - { id: ckd, label: "CKD 貧血，未透析", route: "SC", start: "0.45 mcg/kg 每 4 週", dose: "依 Hb 調整", ref: "FDA 仿單" }
+hydroxocobalamin:
+  doses:
+    - { id: b12, label: "B12 缺乏，無神經症狀", route: "IM", start: "1000 mcg 每週 3 次 × 2 週", dose: "1000 mcg 每 2–3 個月", ref: "GPnotebook" }
+    - { id: b12-neuro, label: "B12 缺乏，有神經症狀", route: "IM", start: "1000 mcg 隔日 1 次到不再進步", dose: "1000 mcg 每 2 個月", ref: "GPnotebook" }
+cyanocobalamin:
+  terms: ["vitamin B12"]
+  doses:
+    - { id: po, label: "吸收不良仍選口服時", route: "PO", dose: "至少 1 mg QD", ref: "2024 NICE" }
+folic-acid:
+  terms: ["folic acid", "葉酸"]
+  doses:
+    - { id: def, label: "葉酸缺乏", route: "PO", dose: "5 mg QD", ref: "GPnotebook", verify: "療程需查證" }
+    - { id: asm, label: "服用抗癲癇藥、可能懷孕者", route: "PO", dose: "至少 0.4 mg QD", ref: "2024 AAN" }
+oxycodone:
+  doses:
+    - { id: naive, label: "中重度疼痛，未用過鴉片類", route: "PO", dose: "5–10 mg", ref: "MD Anderson 癌痛流程" }
+duloxetine:
+  doses:
+    - { id: neuropathic, label: "神經病變痛", route: "PO", start: "20–30 mg QD", dose: "60 mg QD", ref: "MD Anderson 癌痛流程、MSD Manual" }
+nortriptyline:
+  doses:
+    - { id: neuropathic, label: "神經病變痛", route: "PO", start: "10–25 mg HS", dose: "最多 150 mg HS", ref: "MD Anderson 癌痛流程" }

@@ -7,6 +7,7 @@ routes: ["PO", "IV"]
 highAlert: true
 doses:
   - { id: adult, label: "癲癇", route: "PO", dose: "60–200 mg/day 分 2–3 次（中位有效 100–150 mg/day）", ref: "Katzung Ch24 p.444" }
+  - { id: status, label: "癲癇重積，前三種都沒有時", route: "IV", dose: "15–20 mg/kg，最多 2 g", note: "呼吸抑制，備妥氣道", ref: "AES 2016、ESETT（2025 急診綜論）" }
 source:
   chapter: 24
   chapterTitle: "Antiseizure Medications"

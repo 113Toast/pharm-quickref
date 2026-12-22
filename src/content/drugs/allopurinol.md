@@ -6,8 +6,8 @@ classZh: "痛風藥"
 routes: ["PO"]
 doses:
   - { id: ckd, label: "CKD 合併痛風", route: "PO", start: "50–100 mg/day", dose: "慢慢加量", ref: "CKD 講義" }
-  - { id: gout, label: "慢性痛風", route: "PO", start: "100 mg/day", dose: "每 2–5 週加 100 mg，直到尿酸 < 6 mg/dL 或 800 mg/day", ref: "Katzung Ch36 p.695" }
   - { id: ckd-katzung, label: "慢性腎病（Katzung）", route: "PO", start: "≤ 50 mg/day", dose: "每次加 50 mg/day", ref: "Katzung Ch36 p.695" }
+  - { id: gout, label: "慢性痛風", route: "PO", start: "≤100 mg/day", dose: "每 2–5 週加 100 mg，直到尿酸 <6 mg/dL 或 800 mg/day", ref: "2020 ACR、Katzung Ch36 p.695" }
 source:
   chapter: 36
   chapterTitle: "Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
