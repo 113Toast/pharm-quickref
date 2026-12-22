@@ -5,25 +5,9 @@
 valsartan:
   doses:
     - { id: hf, label: HFrEF, route: PO, start: "20–40 mg BID", dose: "160 mg BID", ref: "2022 AHA/ACC/HFSA" }
-vericiguat:
-  doses:
-    - { id: hf, label: HFrEF, route: PO, start: "2.5 mg QD", dose: "每 2 週加倍到 10 mg QD", ref: "2022 VA 心衰竭速查" }
 fenoldopam:
   doses:
     - { id: emergency, label: 高血壓急症, route: IV, start: "0.1–0.3 mcg/kg/min", dose: "每 15 分鐘加 0.05–0.1，最高 1.6 mcg/kg/min", ref: "2025 AHA/ACC 表 26" }
-dalteparin:
-  doses:
-    - { id: vte, label: VTE 治療, route: SC, dose: "200 U/kg QD", ref: "陳佳玲老師 VTE 講義" }
-    - { id: prophylaxis, label: VTE 預防, route: SC, dose: "2500–5000 IU QD", ref: "陳佳玲老師 VTE 講義" }
-bivalirudin:
-  doses:
-    - { id: hit, label: HIT, route: IV, dose: "0.15 mg/kg/h", ref: "陳佳玲老師 VTE 講義" }
-    - { id: pci, label: "PCI", route: IV, start: "0.75 mg/kg 推注", dose: "1.75 mg/kg/h；STEMI 做完 PCI 後續用 2–4 小時（CrCl <30 用 1 mg/kg/h）", ref: "2025 ACC/AHA ACS" }
-protamine:
-  terms: ["protamine sulfate"]
-  doses:
-    - { id: ufh, label: 反轉 UFH, route: IV, dose: "1 mg 對 100 U（以近 2–3 小時給的量計），單次 ≤50 mg，10 分鐘以上慢推", ref: "陳佳玲老師 VTE 講義" }
-    - { id: lmwh, label: 反轉 enoxaparin, route: IV, dose: "約 1 mg 對 1 mg，只能部分中和", ref: "Katzung Ch34 p.646" }
 vitamin K1: { terms: ["phytonadione"] }
 indapamide:
 ethacrynic acid:
@@ -34,13 +18,7 @@ atazanavir:
 atovaquone:
 cabotegravir:
 carboplatin:
-cefadroxil:
-  doses:
-    - { id: gas, label: "A 群鏈球菌咽炎，PCN 過敏", route: "PO", dose: "30 mg/kg QD（最多 1 g）", ref: "上呼吸道感染講義" }
 cefiderocol:
-cefpodoxime:
-  doses:
-    - { id: aom, label: "急性中耳炎（兒童）", route: "PO", dose: "10 mg/kg/day 分 BID", ref: "上呼吸道感染講義" }
 chloramphenicol:
 cimetidine:
 cisplatin:
@@ -53,12 +31,6 @@ dexlansoprazole:
 dextromethorphan:
 dimenhydrinate:
 diphenhydramine:
-diphenoxylate:
-  doses:
-    - { id: diarrhea, label: "腹瀉", route: "PO", dose: "5 mg QID，最多 20 mg/day", ref: "便秘腹瀉講義" }
-dipyridamole:
-  doses:
-    - { id: stroke-prev, label: "中風次級預防，合併 aspirin 25 mg", route: "PO", dose: "ER 200 mg BID", ref: "腦中風講義" }
 doravirine:
 doxylamine:
 droperidol:
@@ -67,18 +39,9 @@ enfuvirtide:
 eptifibatide:
 eravacycline:
 ertugliflozin:
-esomeprazole:
-  doses:
-    - { id: liver, label: "嚴重肝病", route: "PO", dose: "最多 20 mg/day", ref: "消化性潰瘍講義" }
-    - { id: gerd, label: "GERD", route: "PO", dose: "20–40 mg QD", ref: "GERD 講義" }
-    - { id: pud, label: "消化性潰瘍", route: "PO", dose: "20–40 mg/day", ref: "消化性潰瘍講義" }
-    - { id: sup, label: "壓力性潰瘍預防", route: "IV／PO", dose: "40 mg IV q12–24h", ref: "消化性潰瘍講義" }
 etrasimod:
 evinacumab:
 evocalcet:
-fosaprepitant:
-  doses:
-    - { id: cinv, label: "CINV", route: "IV", dose: "150 mg，D1 單次", ref: "噁心嘔吐講義" }
 gepotidacin:
 granisetron:
 grazoprevir:
@@ -86,38 +49,15 @@ guselkumab:
   doses:
     - { id: psoriasis, label: "乾癬", route: "SC", start: "100 mg 第 0、4 週", dose: "100 mg 每 8 週", ref: "McMaster Textbook 表 4.5-2" }
 icosapent ethyl: { terms: ["icosapent"] }
-insulin:
-  doses:
-    - { id: t1-total, label: "第一型糖尿病每日總量", route: SC, dose: "0.4–1 U/kg/day，其中 30–50% 為基礎胰島素", ref: "ADA 2026" }
-    - { id: dka-sc, label: "DKA 緩解後轉皮下，每日總量", route: SC, dose: "0.5–0.6 U/kg/day；腎衰竭、衰弱等低血糖風險高者約 0.3 U/kg/day", ref: "2024 ADA/EASD 高血糖急症共識" }
-lansoprazole:
-  doses:
-    - { id: gerd, label: "GERD", route: "PO", dose: "15–30 mg QD", ref: "GERD 講義" }
-    - { id: pud, label: "消化性潰瘍", route: "PO", dose: "15–30 mg/day", ref: "消化性潰瘍講義" }
-lanthanum:
-  doses:
-    - { id: phos, label: "高血磷", route: "PO", dose: "1500–3000 mg/day，隨餐分次", ref: "水分電解質講義" }
 lenacapavir:
 lenalidomide:
-linaclotide:
-  doses:
-    - { id: cic, label: "慢性便秘", route: "PO", dose: "145 mcg QD", ref: "便秘腹瀉講義" }
 lomitapide:
 maraviroc:
 meclizine:
 meperidine:
 mirikizumab:
 mupirocin:
-netupitant:
-  doses:
-    - { id: cinv, label: "CINV，netupitant/palonosetron", route: "PO", dose: "300/0.5 mg，D1", ref: "噁心嘔吐講義" }
-nimodipine:
-  doses:
-    - { id: sah, label: "SAH 預防血管痙攣", route: "PO", dose: "60 mg q4h × 21 天", ref: "需查證", verify: "講義未提" }
 nirsevimab:
-norfloxacin:
-  doses:
-    - { id: sbp, label: "SBP 預防", route: "PO", dose: "400 mg/day", ref: "肝硬化講義" }
 olezarsen:
 oxymetazoline:
 ozanimod:
@@ -128,15 +68,8 @@ peramivir:
 plecanatide:
 promethazine:
 psyllium:
-rabeprazole:
-  doses:
-    - { id: gerd, label: "GERD", route: "PO", dose: "20 mg QD", ref: "GERD 講義" }
-    - { id: pud, label: "消化性潰瘍", route: "PO", dose: "20–40 mg/day", ref: "消化性潰瘍講義" }
 ramosetron:
 ranitidine:
-rifaximin:
-  doses:
-    - { id: he, label: "肝腦病變", route: "PO", dose: "550 mg BID", ref: "肝硬化講義" }
 rilpivirine:
 rituximab:
   doses:
@@ -144,12 +77,6 @@ rituximab:
     - { id: sle, label: "狼瘡，難治", route: "IV", dose: "1 g，第 1、15 天", ref: "2025 ACR SLE 表 5" }
 rolapitant:
 saxagliptin:
-senna:
-  doses:
-    - { id: opioid, label: "預防鴉片類便秘", route: "PO", start: "8.6 mg 錠，每天 2 錠", dose: "每天最多 9 錠", ref: "MD Anderson 癌痛流程" }
-sevelamer:
-  doses:
-    - { id: phos, label: "高血磷", route: "PO", dose: "0.8–1.6 g TID 隨餐", ref: "水分電解質講義" }
 somatostatin:
 spectinomycin:
 streptomycin:
@@ -158,48 +85,16 @@ tacrolimus:
     - { id: sle, label: "狼瘡與狼瘡腎炎", route: "PO", dose: "0.05–0.1 mg/kg/day 分 2 次", ref: "2025 ACR SLE 表 5" }
     - { id: kidney, label: "腎移植維持（速放型）", route: "PO", dose: "0.05 mg/kg BID，依谷濃度調整", ref: "UNC 移植流程 2017" }
 tamoxifen:
-tenecteplase:
-  doses:
-    - { id: stroke, label: "急性缺血性中風", route: "IV", dose: "0.25 mg/kg（最多 25 mg）單次推注", ref: "2026 AHA/ASA" }
-    - { id: stemi, label: "STEMI", route: "IV", dose: "單次推注：<60 kg 30 mg；60–69 kg 35 mg；70–79 kg 40 mg；80–89 kg 45 mg；≥90 kg 50 mg", ref: "2025 ACC/AHA ACS", verify: "取自指引摘要；≥75 歲是否減半需查證" }
 terlipressin:
 thalidomide:
-ticagrelor:
-  doses:
-    - { id: acs, label: "急性冠心症", route: "PO", start: "負荷 180 mg", dose: "90 mg BID", note: "併用的 aspirin 每日不超過 100 mg", ref: "2025 ACC/AHA ACS" }
-tinidazole:
-  doses:
-    - { id: trich, label: "滴蟲（替代）", route: "PO", dose: "2 g 單次", ref: "2021 CDC" }
 tolvaptan:
 trastuzumab:
 vernakalant:
-vonoprazan:
-  doses:
-    - { id: hp, label: "H. pylori，併 amoxicillin", route: "PO", dose: "20 mg BID", ref: "2024 ACG" }
-    - { id: gerd, label: "重度食道炎", route: "PO", dose: "20 mg QD", ref: "GERD 講義" }
 voxilaprevir:
 zoliflodacin:
-albumin:
-  doses:
-    - { id: lvp, label: "大量放腹水 >5 L", route: "IV", dose: "每抽 1 L 補 6–8 g", ref: "2021 AASLD" }
-    - { id: sbp, label: "SBP", route: "IV", dose: "第 1 天 1.5 g/kg、第 3 天 1 g/kg", ref: "2021 AASLD" }
-peg-3350:
-  terms: ["PEG 3350"]
-  doses:
-    - { id: constipation, label: "便秘", route: "PO", dose: "17 g/day", ref: "便秘腹瀉講義" }
-prasugrel:
-  terms: ["Efient"]
-  doses:
-    - { id: acs, label: "急性冠心症做 PCI", route: "PO", start: "負荷 60 mg", dose: "10 mg QD；<60 kg 或 ≥75 歲 5 mg QD", note: "曾中風或 TIA 禁用", ref: "2025 ACC/AHA ACS", verify: "台灣品項的劑量較低，需查仿單" }
 depemokimab:
   doses:
     - { id: asthma, label: "嚴重嗜酸性球氣喘（≥12 歲）", route: SC, dose: "100 mg 每 26 週", ref: "GINA 2026" }
-propofol:
-  doses:
-    - { id: refractory, label: "頑固型癲癇重積（已插管）", route: "IV", start: "1–2 mg/kg", dose: "30–200 mcg/kg/min", ref: "AES 2016、ESETT（2025 急診綜論）" }
-oxycodone:
-  doses:
-    - { id: naive, label: "中重度疼痛，未用過鴉片類", route: "PO", dose: "5–10 mg", ref: "MD Anderson 癌痛流程" }
 mycophenolate-mofetil:
   terms: ["Mycophenolate", "CellCept", "MMF"]
   doses:
