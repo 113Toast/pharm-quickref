@@ -11,8 +11,8 @@ const link = (href, text) => el('a', { href, className: ['al'] }, [txt(text)]);
 function doseTable(doses) {
   const any = (k) => doses.some((d) => d[k]);
   const cols = [['情境', (d) => d.label], any('route') && ['途徑', (d) => d.route], any('start') && ['起始', (d) => d.start],
-    [any('start') ? '維持或目標' : '劑量', (d) => d.dose], any('note') && ['備註', (d) => d.note]].filter(Boolean);
-  const row = (d) => el('tr', {}, [...cols.map(([, f]) => el('td', {}, [txt(f(d) || '—')])),
+    [doses.every((d) => d.start) ? '維持或目標' : '劑量', (d) => d.dose], any('note') && ['備註', (d) => d.note]].filter(Boolean);
+  const row = (d) => el('tr', {}, [...cols.map(([, f]) => el('td', f(d) ? {} : { className: ['none'] }, [txt(f(d) || '—')])),
     el('td', {}, [txt(`〔${d.ref}〕`), ...(d.verify ? [el('span', { className: ['verify'] }, [txt(d.verify)])] : [])])]);
   return el('table', {}, [
     el('thead', {}, [el('tr', {}, [...cols.map(([h]) => el('th', {}, [txt(h)])), el('th', {}, [txt('來源')])])]),
