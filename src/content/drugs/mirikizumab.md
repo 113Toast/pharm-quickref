@@ -2,6 +2,7 @@
 name: Mirikizumab
 class: "Anti-IL-23 (p19) monoclonal antibody"
 classZh: "IBD 用藥（抗 IL-23）"
+groups: ["發炎性腸道疾病用藥"]
 routes: ["IV", "SC"]
 source:
   chapter: 62

@@ -3,6 +3,7 @@ name: Digoxin
 aliases: ["Digitalis", "Cardiac glycoside", "強心配醣體"]
 class: "Cardiac glycoside (Na+/K+-ATPase inhibitor)"
 classZh: "心衰竭用藥（強心劑）"
+groups: ["強心劑與心衰竭用藥", "抗心律不整藥"]
 routes: ["PO", "IV"]
 highAlert: true
 doses:

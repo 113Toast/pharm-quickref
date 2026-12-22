@@ -2,6 +2,7 @@
 name: Treprostinil
 class: "Prostacyclin analog"
 classZh: "肺動脈高壓（前列環素類）"
+groups: ["肺動脈高壓用藥"]
 routes: ["SC", "IV", "Inhalation", "PO"]
 source:
   chapter: 18

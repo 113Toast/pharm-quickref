@@ -4,6 +4,7 @@ aliases: ["Basal insulin", "Levemir"]
 brands: ["Levemir"]
 class: "Long-acting insulin analog"
 classZh: "胰島素"
+groups: ["胰島素與升糖素"]
 routes: ["SC"]
 highAlert: true
 source:

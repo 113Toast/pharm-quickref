@@ -2,6 +2,7 @@
 name: Oxytocin
 class: "Posterior pituitary hormone"
 classZh: "子宮收縮劑"
+groups: ["引產、產後出血與流產用藥"]
 routes: ["IV", "IM"]
 highAlert: true
 source:

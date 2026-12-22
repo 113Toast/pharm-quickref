@@ -1,7 +1,8 @@
 ---
 name: Venlafaxine
 class: "Serotonin–norepinephrine reuptake inhibitor (SNRI)"
-classZh: "抗憂鬱藥（SNRI）"
+classZh: "SNRI"
+groups: ["抗憂鬱藥", "抗焦慮藥與 benzodiazepine", "神經痛用藥"]
 routes: ["PO"]
 doses:
   - { id: mdd, label: "重鬱症", route: "PO", start: "XR 37.5 mg QD", dose: "75–225 mg QD，最多 225 mg/day", ref: "BC 憂鬱症指引 2026 草案" }

@@ -2,7 +2,8 @@
 name: Caspofungin
 aliases: ["Echinocandin", "Micafungin", "Anidulafungin", "Cancidas", "Mycamine", "Eraxis"]
 class: "Echinocandin"
-classZh: "抗黴菌藥"
+classZh: "抗黴菌藥（echinocandin）"
+groups: ["抗黴菌藥"]
 routes: ["IV"]
 doses:
   - { id: caspofungin, label: "Caspofungin", route: "IV", start: "負荷 70 mg", dose: "50 mg QD", ref: "Katzung Ch48 p.905" }

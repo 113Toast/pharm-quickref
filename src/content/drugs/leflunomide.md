@@ -2,6 +2,7 @@
 name: Leflunomide
 class: "Pyrimidine synthesis inhibitor (csDMARD)"
 classZh: "類風濕性關節炎用藥（DMARD）"
+groups: ["類風濕性關節炎用藥（DMARD）"]
 routes: ["PO"]
 doses:
   - { id: ra, label: "類風濕性關節炎", route: "PO", dose: "20 mg QD，不耐受減為 10 mg QD", note: "低風險者可先 100 mg QD × 3 天；併 MTX 不給負荷", ref: "FDA 仿單" }

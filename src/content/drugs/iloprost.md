@@ -2,6 +2,7 @@
 name: Iloprost
 class: "Prostacyclin analog"
 classZh: "肺動脈高壓（前列環素類）"
+groups: ["肺動脈高壓用藥"]
 routes: ["Inhalation"]
 source:
   chapter: 18

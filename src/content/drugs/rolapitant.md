@@ -2,6 +2,7 @@
 name: Rolapitant
 class: "Neurokinin-1 receptor antagonist"
 classZh: "止吐劑（NK1 拮抗劑）"
+groups: ["止吐與促蠕動藥"]
 routes: ["PO"]
 source:
   chapter: 62

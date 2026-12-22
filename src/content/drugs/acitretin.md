@@ -2,6 +2,7 @@
 name: Acitretin
 class: "Systemic retinoid"
 classZh: "乾癬用藥（口服 A 酸）"
+groups: ["乾癬用藥"]
 routes: ["PO"]
 doses:
   - { id: psoriasis, label: "乾癬", route: "PO", dose: "25–50 mg/day，隨餐", ref: "AAFP 乾癬綜論 2023" }

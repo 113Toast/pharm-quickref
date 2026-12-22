@@ -2,6 +2,7 @@
 name: Pentamidine
 class: "Aromatic diamidine"
 classZh: "抗原蟲（PCP）"
+groups: ["抗寄生蟲與抗瘧藥"]
 routes: ["IV", "IM", "Inhalation"]
 source:
   chapter: 52

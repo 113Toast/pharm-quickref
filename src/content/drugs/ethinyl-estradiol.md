@@ -3,6 +3,7 @@ name: Ethinyl estradiol (combined oral contraceptives)
 terms: ["combined oral contraceptive", "COC", "EE"]
 class: "Synthetic estrogen (in combined hormonal contraceptives)"
 classZh: "雌激素（複方避孕藥）"
+groups: ["避孕藥"]
 routes: ["PO", "Transdermal", "Vaginal"]
 source:
   chapter: 40

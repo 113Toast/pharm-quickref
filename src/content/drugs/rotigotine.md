@@ -2,6 +2,7 @@
 name: Rotigotine
 class: "Non-ergot dopamine agonist"
 classZh: "巴金森病用藥（多巴胺致效劑）"
+groups: ["巴金森病用藥"]
 routes: ["Transdermal"]
 doses:
   - { id: pd, label: "巴金森病", route: "經皮", start: "2 mg/24 h", dose: "每週加 2 mg/24 h，到 6 mg/24 h", ref: "Katzung Ch28 p.524" }

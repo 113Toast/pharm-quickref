@@ -3,6 +3,7 @@ name: Diphenoxylate/atropine
 terms: ["Lomotil"]
 class: "Opioid antidiarrheal"
 classZh: "止瀉劑（鴉片類）"
+groups: ["止瀉藥"]
 routes: ["PO"]
 doses:
   - { id: diarrhea, label: "腹瀉", route: "PO", dose: "5 mg QID，最多 20 mg/day", ref: "便秘腹瀉講義" }

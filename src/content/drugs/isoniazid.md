@@ -3,6 +3,7 @@ name: Isoniazid
 aliases: ["INH", "Isonicotinic acid hydrazide", "抗結核藥"]
 class: "Antimycobacterial (mycolic acid synthesis inhibitor)"
 classZh: "抗結核藥"
+groups: ["抗結核與抗分枝桿菌藥"]
 routes: ["PO", "IV", "IM"]
 doses:
   - { id: tb, label: "活動性結核（併其他藥）", route: "PO", dose: "5 mg/kg/day（成人 300 mg QD）；嚴重感染或吸收不良可到 10 mg/kg/day", ref: "Katzung Ch47 p.888" }

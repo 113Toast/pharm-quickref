@@ -1,7 +1,7 @@
 ---
 title: "中毒與解毒劑"
 titleEn: "Poisoning and antidotes"
-system: "其他"
+system: "中毒與解毒"
 order: 3
 summary: "先穩定呼吸、循環、血糖，再辨認中毒症候群，並盡早聯絡毒藥物諮詢中心。活性碳最好在 1 小時內給，對鐵、鋰、鉀、酒精、腐蝕物無效。普拿疼中毒 8 小時內給 acetylcysteine。β-blocker 或鈣離子阻斷劑中毒用高劑量胰島素；三環抗憂鬱藥 QRS 變寬用碳酸氫鈉。"
 aliases: ["Poisoning", "中毒", "解毒劑", "Antidote", "Overdose", "過量", "Toxidrome", "NAC", "普拿疼中毒", "Acetaminophen poisoning", "活性碳", "Activated charcoal", "有機磷中毒", "Flumazenil", "Fomepizole", "Methylene blue", "Intralipid"]

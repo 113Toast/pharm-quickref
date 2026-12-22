@@ -2,7 +2,8 @@
 name: Bisacodyl
 aliases: ["Dulcolax", "Senna", "Sennoside", "Cascara", "Stimulant laxative", "刺激性瀉劑"]
 class: "Stimulant laxative"
-classZh: "瀉劑與止瀉藥"
+classZh: "瀉劑（刺激性）"
+groups: ["便秘用藥"]
 routes: ["PO", "肛門塞劑"]
 doses:
   - { id: po, label: "便秘", route: "PO", dose: "5–15 mg", ref: "便秘腹瀉講義" }

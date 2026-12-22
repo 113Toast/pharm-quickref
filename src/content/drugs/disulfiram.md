@@ -2,6 +2,7 @@
 name: Disulfiram
 class: "Aldehyde dehydrogenase inhibitor"
 classZh: "成癮治療（酒精厭惡劑）"
+groups: ["戒菸、戒酒與成癮治療"]
 routes: ["PO"]
 source:
   chapter: 23

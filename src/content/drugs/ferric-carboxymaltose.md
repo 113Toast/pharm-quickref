@@ -3,6 +3,7 @@ name: Ferric carboxymaltose
 terms: ["FCM"]
 class: "Parenteral iron"
 classZh: "靜脈鐵劑"
+groups: ["貧血用藥（鐵劑、B12、葉酸、ESA）"]
 routes: ["IV"]
 doses:
   - { id: ida, label: "缺鐵性貧血，≥50 kg", route: "IV", dose: "750 mg × 2 劑（間隔 ≥7 天），或 15 mg/kg 單次（最多 1000 mg）", note: "<50 kg：15 mg/kg × 2 劑", ref: "FDA 仿單 2026", verify: "台灣仿單可能不同" }

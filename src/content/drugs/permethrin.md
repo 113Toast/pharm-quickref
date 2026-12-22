@@ -2,6 +2,7 @@
 name: Permethrin
 class: "Pyrethroid (topical)"
 classZh: "外用殺蟲劑"
+groups: ["外用抗感染藥", "抗寄生蟲與抗瘧藥"]
 routes: ["Topical"]
 source:
   chapter: 61

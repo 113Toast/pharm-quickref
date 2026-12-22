@@ -3,6 +3,7 @@ name: Anti-thymocyte globulin
 terms: ["ATG", "thymoglobulin"]
 class: "Polyclonal anti-T-cell antibody"
 classZh: "免疫抑制劑（多株抗體）"
+groups: ["免疫抑制劑（移植與自體免疫）"]
 routes: ["IV"]
 highAlert: true
 doses:

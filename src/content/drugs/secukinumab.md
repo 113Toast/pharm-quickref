@@ -2,6 +2,7 @@
 name: Secukinumab
 class: "Anti-IL-17A monoclonal antibody"
 classZh: "生物製劑（乾癬）"
+groups: ["乾癬用藥"]
 routes: ["SC"]
 doses:
   - { id: psoriasis, label: "乾癬", route: "SC", start: "300 mg 第 0–4 週每週 1 次", dose: "300 mg 每 4 週", ref: "McMaster Textbook 表 4.5-2" }

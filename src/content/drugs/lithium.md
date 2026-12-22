@@ -2,7 +2,8 @@
 name: Lithium
 aliases: ["Lithium carbonate", "Lithobid"]
 class: "Mood stabilizer"
-classZh: "精神科用藥"
+classZh: "情緒穩定劑"
+groups: ["情緒穩定劑"]
 routes: ["PO"]
 highAlert: true
 doses:

@@ -3,6 +3,7 @@ name: Amiodarone
 aliases: ["Class III antiarrhythmic", "第三類抗心律不整藥"]
 class: "Class 3 antiarrhythmic (multichannel blocker)"
 classZh: "抗心律不整藥"
+groups: ["抗心律不整藥"]
 routes: ["PO", "IV"]
 highAlert: true
 doses:

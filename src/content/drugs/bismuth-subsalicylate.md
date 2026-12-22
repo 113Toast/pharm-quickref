@@ -2,7 +2,8 @@
 name: Bismuth subsalicylate
 aliases: ["Bismuth", "Bismuth subcitrate", "Pepto-Bismol", "Pylera", "鉍劑"]
 class: "Bismuth compound"
-classZh: "制酸劑與胃黏膜保護"
+classZh: "鉍劑"
+groups: ["胃黏膜保護劑", "止瀉藥"]
 routes: ["PO"]
 terms: ["bismuth"]
 doses:

@@ -1,7 +1,7 @@
 ---
 title: "痛風"
 titleEn: "Gout"
-system: "其他"
+system: "免疫與風濕"
 order: 1
 summary: "急性發作：colchicine、NSAID 或類固醇三選一，越早越好。有痛風石、關節破壞或每年發作 ≥2 次就要長期降尿酸，首選 allopurinol 低劑量起始，漢人先驗 HLA-B*5801，目標尿酸 <6 mg/dL。開始降尿酸時用抗發炎藥預防發作至少 3–6 個月。"
 aliases: ["Gout", "痛風", "高尿酸", "Hyperuricemia", "尿酸", "Uric acid", "ULT", "降尿酸", "痛風石", "Tophi", "HLA-B*5801", "Benzbromarone"]

@@ -1,7 +1,7 @@
 ---
 title: "癌症治療與化療照護"
 titleEn: "Cancer therapy and supportive care"
-system: "血液與腫瘤"
+system: "腫瘤"
 order: 2
 summary: "藥師重點在處方查核與副作用處理。發燒性嗜中性球低下 1 小時內給抗綠膿桿菌抗生素；風險超過 20% 的化療要預防性給 G-CSF。免疫治療副作用第 3 級以上停藥並給高劑量類固醇。Vincristine 絕不可脊髓腔注射。外滲先停藥、回抽、再用解毒劑。"
 aliases: ["Cancer", "癌症", "化療", "Chemotherapy", "標靶治療", "免疫治療", "Immunotherapy", "Checkpoint inhibitor", "irAE", "Febrile neutropenia", "發燒性嗜中性球低下", "FN", "G-CSF", "腫瘤溶解症候群", "TLS", "Rasburicase", "外滲", "Extravasation", "Dexrazoxane", "R-CHOP", "FOLFOX", "FOLFIRI", "ABVD", "AC-T", "Osimertinib", "Pembrolizumab"]

@@ -2,6 +2,7 @@
 name: Spectinomycin
 class: "Aminocyclitol"
 classZh: "抗生素"
+groups: ["其他抗生素"]
 routes: ["IM"]
 source:
   chapter: 45

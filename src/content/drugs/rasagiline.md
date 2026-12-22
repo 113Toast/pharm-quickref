@@ -2,6 +2,7 @@
 name: Rasagiline
 class: "Monoamine oxidase B inhibitor"
 classZh: "巴金森病用藥（MAO-B 抑制劑）"
+groups: ["巴金森病用藥"]
 routes: ["PO"]
 doses:
   - { id: pd, label: "巴金森病", route: "PO", dose: "單用 1 mg QD；併 levodopa 0.5–1 mg QD", ref: "Katzung Ch28 p.525" }

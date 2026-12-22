@@ -2,6 +2,7 @@
 name: Exemestane
 class: "Steroidal aromatase inhibitor (inactivator)"
 classZh: "芳香環酶抑制劑"
+groups: ["荷爾蒙治療"]
 routes: ["PO"]
 source:
   chapter: 40

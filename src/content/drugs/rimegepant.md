@@ -2,6 +2,7 @@
 name: Rimegepant
 class: "CGRP receptor antagonist (gepant)"
 classZh: "偏頭痛用藥（gepant）"
+groups: ["偏頭痛急性治療", "偏頭痛預防"]
 routes: ["PO"]
 doses:
   - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "75 mg，24 小時內最多 1 次", note: "預防：75 mg 隔日 1 次", ref: "急性偏頭痛新藥綜論 PMC9888545" }

@@ -3,6 +3,7 @@ name: Teicoplanin
 aliases: ["Glycopeptide", "Targocid"]
 class: "Glycopeptide"
 classZh: "醣肽類／脂肽類（抗 MRSA）"
+groups: ["抗 MRSA 藥（vancomycin 等）"]
 routes: ["IV", "IM"]
 source:
   chapter: 43

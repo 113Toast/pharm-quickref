@@ -3,6 +3,7 @@ name: Levodopa (carbidopa/levodopa)
 terms: ["carbidopa/levodopa", "Sinemet", "Madopar"]
 class: "Dopamine precursor + peripheral decarboxylase inhibitor"
 classZh: "巴金森病用藥"
+groups: ["巴金森病用藥"]
 routes: ["PO", "Enteral"]
 doses:
   - { id: pd, label: "巴金森病（carbidopa/levodopa）", route: "PO", start: "25/100 mg，每天 3 次", dose: "慢慢加量，多數最後需 25/250 mg，每天 3–4 次", note: "飯前 30–60 分鐘；VA 口袋卡由半錠開始", ref: "Katzung Ch28 p.520" }

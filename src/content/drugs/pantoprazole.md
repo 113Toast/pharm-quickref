@@ -2,7 +2,8 @@
 name: Pantoprazole
 aliases: ["PPI", "Proton pump inhibitor", "Pantoloc", "Protonix"]
 class: "Proton pump inhibitor"
-classZh: "制酸劑與胃黏膜保護"
+classZh: "胃酸抑制劑（PPI）"
+groups: ["胃酸抑制劑（PPI、H2 阻斷劑）"]
 routes: ["PO", "IV"]
 doses:
   - { id: gerd, label: "GERD", route: "PO", dose: "40 mg QD", ref: "GERD 講義" }

@@ -2,6 +2,7 @@
 name: Abacavir
 class: "Nucleoside reverse transcriptase inhibitor (NRTI)"
 classZh: "抗 HIV（NRTI）"
+groups: ["抗 HIV 藥"]
 routes: ["PO"]
 source:
   chapter: 49

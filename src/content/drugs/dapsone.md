@@ -3,6 +3,7 @@ name: Dapsone
 aliases: ["Sulfone", "Clofazimine", "痲瘋"]
 class: "Sulfone (folate synthesis inhibitor)"
 classZh: "抗結核藥"
+groups: ["抗結核與抗分枝桿菌藥"]
 routes: ["PO"]
 doses:
   - { id: leprosy, label: "痲瘋（成人）", route: "PO", dose: "100 mg QD（併 rifampin ± clofazimine）", ref: "Katzung Ch47 p.895" }

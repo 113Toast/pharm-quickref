@@ -1,7 +1,8 @@
 ---
 name: Escitalopram
 class: "Selective serotonin reuptake inhibitor (SSRI)"
-classZh: "抗憂鬱藥（SSRI）"
+classZh: "SSRI"
+groups: ["抗憂鬱藥", "抗焦慮藥與 benzodiazepine"]
 routes: ["PO"]
 doses:
   - { id: mdd, label: "重鬱症", route: "PO", start: "5–10 mg QD", dose: "10–20 mg QD，最多 20 mg/day", ref: "BC 憂鬱症指引 2026 草案" }

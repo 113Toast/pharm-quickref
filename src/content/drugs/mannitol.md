@@ -3,6 +3,7 @@ name: Mannitol
 aliases: ["Osmotic diuretic"]
 class: "Osmotic diuretic"
 classZh: "滲透性利尿劑"
+groups: ["利尿劑", "青光眼用藥"]
 routes: ["IV"]
 doses:
   - { id: book1, label: "降顱內壓／眼壓", route: "IV", dose: "1–2 g/kg", ref: "Katzung Ch15 p.275–276" }

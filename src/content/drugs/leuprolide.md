@@ -2,6 +2,7 @@
 name: Leuprolide
 class: "GnRH agonist"
 classZh: "GnRH 致效劑"
+groups: ["荷爾蒙治療", "不孕與子宮內膜異位用藥"]
 routes: ["IM", "SC"]
 source:
   chapter: 37

@@ -3,7 +3,8 @@ name: Amiloride
 aliases: ["ENaC blocker", "Potassium-sparing"]
 brands: ["Midamor（美國）", "Moduretic（+HCTZ，美國）"]
 class: "Epithelial Na⁺ channel blocker"
-classZh: "保鉀利尿劑"
+classZh: "保鉀利尿劑（ENaC 阻斷）"
+groups: ["利尿劑"]
 routes: ["PO"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", dose: "5–10 mg/day，分 1–2 次", ref: "2025 AHA/ACC" }

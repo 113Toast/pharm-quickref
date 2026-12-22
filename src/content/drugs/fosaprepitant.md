@@ -2,6 +2,7 @@
 name: Fosaprepitant
 class: "Neurokinin-1 receptor antagonist"
 classZh: "止吐劑（NK1 拮抗劑）"
+groups: ["止吐與促蠕動藥"]
 routes: ["IV"]
 doses:
   - { id: cinv, label: "CINV", route: "IV", dose: "150 mg，D1 單次", ref: "噁心嘔吐講義" }

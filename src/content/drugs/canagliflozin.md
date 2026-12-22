@@ -3,6 +3,7 @@ name: Canagliflozin
 aliases: ["SGLT2 inhibitor", "Gliflozin", "Invokana", "Ertugliflozin"]
 class: "SGLT2 inhibitor"
 classZh: "SGLT2 抑制劑"
+groups: ["口服降血糖藥"]
 routes: ["PO"]
 doses:
   - { id: book1, label: "Canagliflozin", route: "PO", dose: "100 mg QD，腎功能正常可到 300 mg", ref: "Katzung Ch41 p.801–802" }

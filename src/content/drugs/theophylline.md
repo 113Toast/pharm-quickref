@@ -3,6 +3,7 @@ name: Theophylline
 aliases: ["Aminophylline", "Methylxanthine", "Xanthine"]
 class: "Methylxanthine"
 classZh: "氣喘／COPD 用藥"
+groups: ["支氣管擴張劑"]
 routes: ["PO", "IV"]
 source:
   chapter: 20

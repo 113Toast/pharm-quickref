@@ -3,6 +3,7 @@ name: Amoxicillin
 aliases: ["Aminopenicillin"]
 class: "Aminopenicillin"
 classZh: "β-lactam：青黴素類"
+groups: ["青黴素類"]
 routes: ["PO"]
 doses:
   - { id: hp, label: "H. pylori，併 vonoprazan", route: "PO", dose: "1 g TID", ref: "2024 ACG" }

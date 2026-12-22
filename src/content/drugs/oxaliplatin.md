@@ -2,6 +2,7 @@
 name: Oxaliplatin
 class: "Platinum compound"
 classZh: "化療（鉑類）"
+groups: ["化療藥"]
 routes: ["IV"]
 highAlert: true
 source:

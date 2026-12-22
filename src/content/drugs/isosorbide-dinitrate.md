@@ -3,6 +3,7 @@ name: Isosorbide dinitrate
 aliases: ["ISDN"]
 class: "Organic nitrate"
 classZh: "硝酸鹽類"
+groups: ["硝酸鹽與抗心絞痛藥", "強心劑與心衰竭用藥"]
 routes: ["SL", "PO", "咀嚼錠"]
 doses:
   - { id: hf, label: "HFrEF（合併 hydralazine）", route: "PO", start: "20 mg TID", dose: "40 mg TID", ref: "2022 VA 心衰竭速查" }

@@ -3,6 +3,7 @@ name: Losartan
 aliases: ["ARB", "Angiotensin receptor blocker"]
 class: "Angiotensin II receptor blocker"
 classZh: "血管張力素受體阻斷劑（ARB）"
+groups: ["RAAS 抑制劑（ACEI、ARB、ARNI）"]
 routes: ["PO"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", dose: "50–100 mg/day，分 1–2 次", ref: "2025 AHA/ACC" }

@@ -2,6 +2,7 @@
 name: Cabergoline
 class: "Dopamine D2 agonist (ergot)"
 classZh: "多巴胺致效劑"
+groups: ["垂體荷爾蒙與雄性素"]
 routes: ["PO"]
 source:
   chapter: 37

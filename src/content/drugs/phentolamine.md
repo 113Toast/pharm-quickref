@@ -3,6 +3,7 @@ name: Phentolamine
 aliases: ["Regitine", "Reversible α-blocker"]
 class: "Competitive nonselective α antagonist"
 classZh: "α 阻斷劑"
+groups: ["其他降血壓藥"]
 routes: ["IV"]
 doses:
   - { id: "emergency", label: "高血壓急症（兒茶酚胺過多）", route: "IV", dose: "5 mg 推注，每 10 分鐘可重複，24 小時最多 50 mg", ref: "2025 AHA/ACC 表 26" }

@@ -2,7 +2,8 @@
 name: Sucralfate
 aliases: ["Ulsanic", "Carafate", "胃黏膜保護劑"]
 class: "Mucosal protective agent"
-classZh: "制酸劑與胃黏膜保護"
+classZh: "胃黏膜保護劑"
+groups: ["胃黏膜保護劑"]
 routes: ["PO", "鼻胃管"]
 doses:
   - { id: pud, label: "消化性潰瘍", route: "PO", dose: "1 g QID", ref: "消化性潰瘍講義" }

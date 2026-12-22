@@ -3,6 +3,7 @@ name: Rifampin
 aliases: ["Rifampicin", "RIF", "Rifamycin", "Rifabutin", "Rifapentine", "RPT"]
 class: "Rifamycin (RNA polymerase inhibitor)"
 classZh: "抗結核藥"
+groups: ["抗結核與抗分枝桿菌藥"]
 routes: ["PO", "IV"]
 terms: ["rifampicin"]
 doses:

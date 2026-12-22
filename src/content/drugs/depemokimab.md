@@ -2,6 +2,7 @@
 name: Depemokimab
 class: "Anti-IL-5 monoclonal antibody (long-acting)"
 classZh: "生物製劑（氣喘）"
+groups: ["氣喘生物製劑"]
 routes: ["SC"]
 doses:
   - { id: asthma, label: "嚴重嗜酸性球氣喘（≥12 歲）", route: SC, dose: "100 mg 每 26 週", ref: "GINA 2026" }

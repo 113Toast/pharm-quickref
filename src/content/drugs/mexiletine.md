@@ -2,6 +2,7 @@
 name: Mexiletine
 class: "Class 1B antiarrhythmic (oral)"
 classZh: "抗心律不整藥"
+groups: ["抗心律不整藥"]
 routes: ["PO"]
 doses:
   - { id: vt, label: "心室性心律不整", route: "PO", start: "需要時負荷 400 mg", dose: "200–300 mg q8h", ref: "心律不整講義" }

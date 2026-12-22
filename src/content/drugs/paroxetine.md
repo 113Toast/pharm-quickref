@@ -2,7 +2,8 @@
 name: Paroxetine
 aliases: ["Paxil", "Seroxat"]
 class: "Selective serotonin reuptake inhibitor (SSRI)"
-classZh: "抗憂鬱藥"
+classZh: "SSRI"
+groups: ["抗憂鬱藥", "抗焦慮藥與 benzodiazepine"]
 routes: ["PO"]
 doses:
   - { id: mdd, label: "重鬱症", route: "PO", start: "20 mg QD", dose: "20–40 mg QD，最多 50 mg/day", ref: "BC 憂鬱症指引 2026 草案" }

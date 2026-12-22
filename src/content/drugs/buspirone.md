@@ -2,6 +2,7 @@
 name: Buspirone
 class: "5-HT1A partial agonist (azapirone)"
 classZh: "抗焦慮藥"
+groups: ["抗焦慮藥與 benzodiazepine"]
 routes: ["PO"]
 doses:
   - { id: anxiety, label: "廣泛性焦慮", route: "PO", start: "5–10 mg，每天 2–3 次", dose: "15–60 mg/day 分 2–3 次", ref: "焦慮症用藥綜論 PMC7786299" }

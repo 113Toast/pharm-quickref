@@ -2,6 +2,7 @@
 name: Desmopressin
 class: "Vasopressin V2 agonist"
 classZh: "升壓素類似物"
+groups: ["垂體荷爾蒙與雄性素"]
 routes: ["PO", "Intranasal", "IV", "SC"]
 source:
   chapter: 37

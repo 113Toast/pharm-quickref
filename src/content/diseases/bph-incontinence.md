@@ -1,7 +1,7 @@
 ---
 title: "攝護腺肥大與尿失禁"
 titleEn: "BPH, overactive bladder and urinary incontinence"
-system: "腎臟與電解質"
+system: "泌尿與生殖"
 order: 6
 summary: "攝護腺肥大首選選擇性 α1-blocker，幾天到數週見效；攝護腺 >30 mL 或 PSA >1.5 加 5α-還原酶抑制劑，要 6–12 個月，且 PSA 會減半。膀胱過動先做行為治療，再用 β3 致效劑或抗膽鹼藥；老人注意抗膽鹼藥的失智風險。白內障手術前要告知用過 α1-blocker。"
 aliases: ["BPH", "攝護腺肥大", "前列腺肥大", "LUTS", "OAB", "膀胱過動症", "Overactive bladder", "尿失禁", "Urinary incontinence", "尿滯留", "IPSS", "5-ARI", "Finasteride", "Dutasteride", "Mirabegron", "Betmiga", "IFIS"]

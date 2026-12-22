@@ -2,6 +2,7 @@
 name: Somatropin
 class: "Recombinant growth hormone"
 classZh: "生長激素"
+groups: ["垂體荷爾蒙與雄性素"]
 routes: ["SC"]
 source:
   chapter: 37

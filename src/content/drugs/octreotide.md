@@ -2,7 +2,8 @@
 name: Octreotide
 aliases: ["Sandostatin", "Somatostatin", "Somatostatin analog", "體抑素"]
 class: "Somatostatin analog"
-classZh: "瀉劑與止瀉藥"
+classZh: "體抑素類似物"
+groups: ["垂體荷爾蒙與雄性素", "止瀉藥", "肝膽與胰臟用藥", "解毒劑"]
 routes: ["IV", "SC", "IM（長效）"]
 doses:
   - { id: varices, label: "靜脈曲張出血", route: "IV", start: "50 mcg 推注", dose: "50 mcg/h，2–5 天", ref: "肝硬化講義" }

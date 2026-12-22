@@ -3,6 +3,7 @@ name: Ethosuximide
 aliases: ["Zarontin"]
 class: "Succinimide antiseizure medication"
 classZh: "抗癲癇藥"
+groups: ["抗癲癇藥"]
 routes: ["PO"]
 doses:
   - { id: peds, label: "兒童", route: "PO", start: "10–15 mg/kg/day", dose: "15–40 mg/kg/day，分 2–3 次", ref: "Katzung Ch24 p.449" }

@@ -3,7 +3,8 @@ name: Sacubitril/valsartan
 aliases: ["ARNI", "Entresto", "LCZ696", "Neprilysin inhibitor"]
 brands: ["Entresto"]
 class: "Angiotensin receptor–neprilysin inhibitor (ARNI)"
-classZh: "心衰竭用藥（RAAS／ARNI）"
+classZh: "ARNI"
+groups: ["RAAS 抑制劑（ACEI、ARB、ARNI）", "強心劑與心衰竭用藥"]
 routes: ["PO"]
 doses:
   - { id: hf, label: "HFrEF", route: "PO", start: "24/26–49/51 mg BID", dose: "97/103 mg BID", note: "由 ACEI 轉換要間隔 36 小時；由 ARB 轉換不必間隔", ref: "2022 AHA/ACC/HFSA" }

@@ -3,6 +3,7 @@ name: Milrinone
 aliases: ["PDE3 inhibitor", "Bipyridine"]
 class: "Phosphodiesterase-3 inhibitor (bipyridine)"
 classZh: "心衰竭用藥（強心劑）"
+groups: ["強心劑與心衰竭用藥"]
 routes: ["IV"]
 highAlert: true
 doses:

@@ -2,6 +2,7 @@
 name: Thalidomide
 class: "Immunomodulatory imide drug (IMiD)"
 classZh: "免疫調節藥"
+groups: ["標靶與免疫治療"]
 routes: ["PO"]
 source:
   chapter: 54

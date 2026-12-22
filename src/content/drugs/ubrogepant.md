@@ -2,6 +2,7 @@
 name: Ubrogepant
 class: "CGRP receptor antagonist (gepant)"
 classZh: "偏頭痛用藥（gepant）"
+groups: ["偏頭痛急性治療"]
 routes: ["PO"]
 doses:
   - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "50–100 mg，24 小時內最多 2 次", note: "第 2 次至少隔 2 小時", ref: "急性偏頭痛新藥綜論 PMC9888545", verify: "間隔依一般仿單，需查證" }

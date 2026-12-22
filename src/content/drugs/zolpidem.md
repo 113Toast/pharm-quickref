@@ -2,6 +2,7 @@
 name: Zolpidem
 class: "Nonbenzodiazepine hypnotic (Z-drug)"
 classZh: "安眠藥（Z 藥）"
+groups: ["安眠藥"]
 routes: ["PO"]
 doses:
   - { id: insomnia, label: "失眠（一般錠）", route: "PO", dose: "5–10 mg HS，最多 10 mg/day；女性與老人 5 mg", ref: "MIMS Hong Kong 失眠用藥", verify: "性別與老人劑量依一般仿單，需查證" }

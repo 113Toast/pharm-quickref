@@ -2,6 +2,7 @@
 name: Carboprost tromethamine
 class: "15-methyl PGF2α"
 classZh: "子宮收縮劑"
+groups: ["引產、產後出血與流產用藥"]
 routes: ["IM"]
 source:
   chapter: 18

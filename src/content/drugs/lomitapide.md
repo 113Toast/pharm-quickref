@@ -1,7 +1,8 @@
 ---
 name: Lomitapide
 class: "Microsomal triglyceride transfer protein (MTP) inhibitor"
-classZh: "降血脂藥"
+classZh: "降血脂藥（MTP 抑制劑）"
+groups: ["降血脂藥"]
 routes: ["PO"]
 source:
   chapter: 35

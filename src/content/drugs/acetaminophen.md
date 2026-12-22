@@ -3,6 +3,7 @@ name: Acetaminophen
 aliases: ["Paracetamol", "Panadol", "Tylenol"]
 class: "Nonopioid analgesic and antipyretic"
 classZh: "止痛與解熱藥"
+groups: ["NSAID 與 acetaminophen", "偏頭痛急性治療"]
 routes: ["PO", "IV"]
 doses:
   - { id: cirrhosis, label: "肝硬化止痛", route: "PO", dose: "≤2 g/day", ref: "需查證", verify: "需查證" }

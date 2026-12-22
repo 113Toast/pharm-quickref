@@ -2,7 +2,8 @@
 name: Valacyclovir
 aliases: ["Valtrex"]
 class: "Acyclovir prodrug (L-valyl ester)"
-classZh: "抗病毒藥"
+classZh: "抗疱疹病毒"
+groups: ["抗疱疹與 CMV 藥"]
 routes: ["PO"]
 doses:
   - { id: hsv-first, label: "生殖器皰疹初次", route: "PO", dose: "1 g BID", ref: "2021 CDC" }

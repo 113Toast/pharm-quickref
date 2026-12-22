@@ -2,6 +2,7 @@
 name: Risankizumab
 class: "Anti-IL-23 (p19) monoclonal antibody"
 classZh: "生物製劑（乾癬）"
+groups: ["乾癬用藥", "發炎性腸道疾病用藥"]
 routes: ["SC"]
 doses:
   - { id: psoriasis, label: "乾癬", route: "SC", start: "150 mg 第 0、4 週", dose: "150 mg 每 12 週", ref: "McMaster Textbook 表 4.5-2" }

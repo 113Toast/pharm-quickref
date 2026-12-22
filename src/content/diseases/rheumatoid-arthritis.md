@@ -1,7 +1,7 @@
 ---
 title: "類風濕性關節炎"
 titleEn: "Rheumatoid arthritis"
-system: "其他"
+system: "免疫與風濕"
 order: 2
 summary: "一診斷就開始 DMARD，首選 methotrexate 每週一次加葉酸，搭配短期類固醇並儘快停。3 個月要改善一半、6 個月達到緩解或低疾病活動度，否則加生物製劑；JAK 抑制劑先評估心血管、血栓與癌症風險。用生物製劑前篩結核與 B 肝。"
 aliases: ["RA", "Rheumatoid arthritis", "類風濕性關節炎", "類風濕關節炎", "DMARD", "MTX", "生物製劑", "TNF inhibitor", "JAK inhibitor", "DAS28", "Leflunomide", "Upadacitinib", "Baricitinib"]

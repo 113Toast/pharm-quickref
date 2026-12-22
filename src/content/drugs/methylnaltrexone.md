@@ -2,7 +2,8 @@
 name: Methylnaltrexone
 aliases: ["Relistor", "Naloxegol", "Naldemedine", "Alvimopan", "PAMORA", "Peripherally acting μ-opioid antagonist"]
 class: "Peripherally acting μ-opioid receptor antagonist"
-classZh: "瀉劑與止瀉藥"
+classZh: "便秘用藥（周邊鴉片拮抗劑）"
+groups: ["便秘用藥"]
 routes: ["PO", "SC"]
 doses:
   - { id: oic-po, label: "鴉片類引起便秘（口服）", route: "PO", dose: "450 mg 每 1–2 天", ref: "Katzung Ch62 p.1166" }

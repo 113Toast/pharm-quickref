@@ -1,7 +1,7 @@
 ---
 title: "乾癬"
 titleEn: "Psoriasis"
-system: "其他"
+system: "皮膚與眼科"
 order: 6
 summary: "輕度只用外用藥：類固醇加維生素 D 衍生物。中重度加照光或全身性藥物；傳統藥以 methotrexate 為主，效果不好或嚴重者用生物製劑，IL-17 與 IL-23 抑制劑清除率高。有發炎性腸道疾病避免 IL-17 抑制劑。不要用全身性類固醇，停藥會誘發膿疱型。"
 aliases: ["Psoriasis", "乾癬", "牛皮癬", "乾癬性關節炎", "Psoriatic arthritis", "PASI", "Calcipotriol", "Calcipotriene", "Acitretin", "Apremilast", "Otezla", "Secukinumab", "Cosentyx", "Ixekizumab", "Guselkumab", "Tremfya", "Risankizumab", "IL-17", "IL-23", "Deucravacitinib"]

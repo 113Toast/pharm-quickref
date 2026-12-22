@@ -3,6 +3,7 @@ name: Cefixime
 aliases: ["Suprax", "Cefspan"]
 class: "Oral third-generation cephalosporin"
 classZh: "β-lactam：頭孢菌素"
+groups: ["頭孢菌素"]
 routes: ["PO"]
 doses:
   - { id: uti, label: "泌尿道感染", route: "PO", dose: "200 mg BID 或 400 mg QD", ref: "Katzung Ch43 p.844" }

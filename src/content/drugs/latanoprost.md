@@ -2,6 +2,7 @@
 name: Latanoprost
 class: "Prostaglandin F2α analog (ophthalmic)"
 classZh: "青光眼眼藥水（前列腺素類）"
+groups: ["青光眼用藥"]
 routes: ["Ophthalmic"]
 source:
   chapter: 18

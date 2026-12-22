@@ -1,7 +1,8 @@
 ---
 name: Streptomycin
 class: "Aminoglycoside"
-classZh: "抗生素（aminoglycoside）"
+classZh: "胺基醣苷類"
+groups: ["抗結核與抗分枝桿菌藥", "胺基醣苷類"]
 routes: ["IM", "IV"]
 source:
   chapter: 45

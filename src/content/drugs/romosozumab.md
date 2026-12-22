@@ -2,6 +2,7 @@
 name: Romosozumab
 class: "Anti-sclerostin monoclonal antibody"
 classZh: "促骨生成劑"
+groups: ["骨質疏鬆用藥"]
 routes: ["SC"]
 doses:
   - { id: op, label: "骨質疏鬆", route: "SC", dose: "210 mg 每月，共 12 次", note: "一次打 2 支", ref: "FDA 仿單" }

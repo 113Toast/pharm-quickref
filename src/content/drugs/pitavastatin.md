@@ -2,7 +2,8 @@
 name: Pitavastatin
 aliases: ["Statin", "Livalo"]
 class: "HMG-CoA reductase inhibitor (statin)"
-classZh: "降血脂藥"
+classZh: "Statin"
+groups: ["降血脂藥"]
 routes: ["PO"]
 doses:
   - { id: mod, label: "中強度", route: "PO", dose: "1–4 mg QD，任何時間", ref: "2018 ACC/AHA（2026 版需對照）" }

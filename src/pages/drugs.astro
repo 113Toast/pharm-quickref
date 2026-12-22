@@ -1,29 +1,44 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-const drugs = (await getCollection('drugs')).sort((a, b) => a.data.name.localeCompare(b.data.name));
-const groups = new Map<string, typeof drugs>();
-for (const d of drugs) {
-  const k = d.data.classZh;
-  if (!groups.has(k)) groups.set(k, []);
-  groups.get(k)!.push(d);
-}
-const keys = [...groups.keys()].sort((a, b) => a.localeCompare(b, 'zh-Hant'));
+import { buildTree, groupAnchor, systemAnchor } from '../data/taxonomy.mjs';
+const drugs = await getCollection('drugs');
+const tree = buildTree(drugs);
 ---
 <Base title="藥物列表" section="drugs">
   <h1>藥物列表</h1>
-  <p class="mute">共 {drugs.length} 個藥，依分類排列。</p>
-  <ul class="chips">{keys.map((k, i) => <li><a class="chip" href={`#c${i}`}>{k}</a></li>)}</ul>
-  <div class="groups">
-  {keys.map((k, i) => (
-    <section class="grp">
-      <h2 id={`c${i}`}>{k}</h2>
-      <ul class="list">
-        {groups.get(k)!.map((d) => (
-          <li><a href={`/drugs/${d.id}.html`}><b>{d.data.name}</b><span>{d.data.routes.join(' · ')}　Ch{d.data.source.chapter}</span></a></li>
+  <p class="mute">共 {drugs.length} 個藥。先選科別，再選藥類；有多種用途的藥會同時列在幾個藥類。</p>
+  <div class="acc">
+    {tree.map((t) => (
+      <details class="sys" id={systemAnchor(t.system)}>
+        <summary><b>{t.system}</b><span class="n">{t.total} 藥</span></summary>
+        {t.groups.map((g) => (
+          <details class="grp" id={groupAnchor(g.name)}>
+            <summary><span>{g.name}</span><span class="n">{g.drugs.length}</span></summary>
+            {g.parts.map((p) => (
+              <>
+                {p.label && <h3>{p.label}</h3>}
+                <ul class="list">
+                  {p.drugs.map((d) => (
+                    <li><a href={`/drugs/${d.id}.html`}><b>{d.data.name}</b><span>{d.data.classZh}</span></a></li>
+                  ))}
+                </ul>
+              </>
+            ))}
+          </details>
         ))}
-      </ul>
-    </section>
-  ))}
+      </details>
+    ))}
   </div>
+  <script>
+    // 從藥物頁的分類連結進來時，展開對應的科別與藥類
+    const openHash = () => {
+      const el = document.getElementById(location.hash.slice(1));
+      if (!el?.closest('.acc')) return;
+      for (let d: Element | null | undefined = el; d; d = d.parentElement?.closest('details')) (d as HTMLDetailsElement).open = true;
+      el.scrollIntoView();
+    };
+    openHash();
+    addEventListener('hashchange', openHash);
+  </script>
 </Base>

@@ -2,7 +2,8 @@
 name: Oseltamivir
 aliases: ["Tamiflu", "Zanamivir", "Relenza"]
 class: "Neuraminidase inhibitor"
-classZh: "抗病毒藥"
+classZh: "抗流感"
+groups: ["流感與 RSV 用藥"]
 routes: ["PO", "吸入"]
 doses:
   - { id: treatment, label: "流感治療（48 小時內開始）", route: "PO", dose: "75 mg BID × 5 天", ref: "Katzung Ch49 p.940" }

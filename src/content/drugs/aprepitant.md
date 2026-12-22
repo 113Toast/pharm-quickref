@@ -2,7 +2,8 @@
 name: Aprepitant
 aliases: ["NK1 antagonist", "Emend", "Fosaprepitant", "Netupitant", "Rolapitant", "Akynzeo"]
 class: "Neurokinin-1 receptor antagonist"
-classZh: "腸胃蠕動與止吐藥"
+classZh: "止吐劑（NK1 拮抗劑）"
+groups: ["止吐與促蠕動藥"]
 routes: ["PO", "IV（fosaprepitant）"]
 doses:
   - { id: cinv, label: "高致吐化療", route: "PO", dose: "化療前 1 小時 125 mg，之後 80 mg QD × 2 天", ref: "Katzung Ch62 p.1171" }

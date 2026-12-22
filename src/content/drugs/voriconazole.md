@@ -2,7 +2,8 @@
 name: Voriconazole
 aliases: ["Azole", "Triazole", "Vfend"]
 class: "Triazole antifungal"
-classZh: "抗黴菌藥"
+classZh: "抗黴菌藥（azole）"
+groups: ["抗黴菌藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: std, label: "建議劑量", route: "PO 或 IV", dose: "400 mg/day", ref: "Katzung Ch48 p.903" }

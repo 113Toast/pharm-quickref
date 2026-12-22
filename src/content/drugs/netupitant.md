@@ -2,6 +2,7 @@
 name: Netupitant/palonosetron
 class: "Neurokinin-1 receptor antagonist"
 classZh: "止吐劑（NK1 拮抗劑）"
+groups: ["止吐與促蠕動藥"]
 routes: ["PO"]
 doses:
   - { id: cinv, label: "CINV，netupitant/palonosetron", route: "PO", dose: "300/0.5 mg，D1", ref: "噁心嘔吐講義" }

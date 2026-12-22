@@ -2,7 +2,8 @@
 name: Lactulose
 aliases: ["Duphalac", "Sorbitol", "Magnesium hydroxide", "Milk of magnesia", "MgO", "氧化鎂", "Osmotic laxative"]
 class: "Osmotic laxative (nonabsorbable sugar)"
-classZh: "瀉劑與止瀉藥"
+classZh: "瀉劑（滲透性）"
+groups: ["便秘用藥", "肝膽與胰臟用藥"]
 routes: ["PO", "灌腸"]
 source:
   chapter: 62

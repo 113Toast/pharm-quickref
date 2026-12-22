@@ -3,6 +3,7 @@ name: Chlorthalidone
 aliases: ["Thiazide-like"]
 class: "Thiazide-like diuretic"
 classZh: "Thiazide 類利尿劑"
+groups: ["利尿劑"]
 routes: ["PO"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", dose: "12.5–25 mg QD", ref: "2025 AHA/ACC" }

@@ -1,7 +1,7 @@
 ---
 title: "焦慮症與恐慌症"
 titleEn: "Anxiety and panic disorders"
-system: "神經與精神"
+system: "精神與睡眠"
 order: 8
 summary: "第一線是認知行為治療或 SSRI／SNRI，兩者可併用。從憂鬱症一半的劑量開始，4–8 週才看得出效果，有效後至少再吃 6–12 個月。Benzodiazepine 只做短期橋接，不當第一線也不長期用。"
 aliases: ["Anxiety", "焦慮症", "廣泛性焦慮症", "GAD", "恐慌症", "Panic disorder", "社交焦慮症", "Social anxiety", "GAD-7", "Benzodiazepine", "BZD 戒斷", "Buspirone", "Hydroxyzine", "抗焦慮藥"]

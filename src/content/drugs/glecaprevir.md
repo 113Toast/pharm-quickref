@@ -2,7 +2,8 @@
 name: Glecaprevir/pibrentasvir
 aliases: ["Glecaprevir", "Pibrentasvir", "Mavyret", "Maviret"]
 class: "HCV NS3/4A protease inhibitor + NS5A inhibitor"
-classZh: "抗病毒藥"
+classZh: "抗 C 肝（蛋白酶抑制劑）"
+groups: ["抗 B 肝與 C 肝藥"]
 routes: ["PO"]
 doses:
   - { id: hcv, label: "C 肝，glecaprevir/pibrentasvir", route: "PO", dose: "300/120 mg QD 隨餐", ref: "2026 AASLD/IDSA" }

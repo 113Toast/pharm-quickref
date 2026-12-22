@@ -1,7 +1,7 @@
 ---
 title: "憂鬱症"
 titleEn: "Major depressive disorder"
-system: "神經與精神"
+system: "精神與睡眠"
 order: 3
 summary: "首選 SSRI、SNRI、mirtazapine、bupropion 或 vortioxetine，依共病、副作用與交互作用選。用藥前先問躁期病史與自殺意念。2–4 週改善不到 20% 就加量或換藥；緩解後至少再吃 6–12 個月，停藥要慢慢減。"
 aliases: ["Depression", "MDD", "憂鬱症", "重鬱症", "抗憂鬱藥", "SSRI", "SNRI", "PHQ-9", "TRD", "難治型憂鬱症", "停藥症候群", "血清素症候群", "Serotonin syndrome"]

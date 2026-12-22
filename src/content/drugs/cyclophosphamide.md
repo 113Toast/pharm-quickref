@@ -2,6 +2,7 @@
 name: Cyclophosphamide
 class: "Alkylating agent (nitrogen mustard)"
 classZh: "烷化劑（化療／免疫抑制）"
+groups: ["化療藥", "免疫抑制劑（移植與自體免疫）"]
 routes: ["PO", "IV"]
 highAlert: true
 doses:

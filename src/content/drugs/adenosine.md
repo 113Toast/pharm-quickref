@@ -3,6 +3,7 @@ name: Adenosine
 aliases: ["PSVT"]
 class: "Miscellaneous antiarrhythmic (nucleoside)"
 classZh: "抗心律不整藥"
+groups: ["抗心律不整藥"]
 routes: ["IV"]
 doses:
   - { id: psvt, label: "PSVT 轉律", route: "IV", start: "6 mg 快速推注", dose: "無效再給 12 mg", note: "推完立刻沖生理食鹽水", ref: "2025 AHA ACLS" }

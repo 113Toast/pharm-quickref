@@ -2,7 +2,8 @@
 name: Sofosbuvir
 aliases: ["Sovaldi", "Sofosbuvir/velpatasvir", "Epclusa", "Ledipasvir/sofosbuvir", "Harvoni", "Velpatasvir", "Ledipasvir"]
 class: "HCV NS5B polymerase inhibitor (nucleotide)"
-classZh: "抗病毒藥"
+classZh: "抗 C 肝（NS5B 抑制劑）"
+groups: ["抗 B 肝與 C 肝藥"]
 routes: ["PO"]
 doses:
   - { id: hcv, label: "C 肝，sofosbuvir/velpatasvir", route: "PO", dose: "400/100 mg QD", ref: "2026 AASLD/IDSA" }

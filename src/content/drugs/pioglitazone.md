@@ -2,7 +2,8 @@
 name: Pioglitazone
 aliases: ["Thiazolidinedione", "TZD", "Glitazone", "Actos"]
 class: "Thiazolidinedione (PPAR-γ agonist)"
-classZh: "口服降血糖藥"
+classZh: "降血糖藥（TZD）"
+groups: ["口服降血糖藥"]
 routes: ["PO"]
 doses:
   - { id: t2dm, label: "第二型糖尿病", route: "PO", start: "15–30 mg QD", dose: "最多 45 mg QD", ref: "Katzung Ch41 p.798–799" }

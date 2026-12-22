@@ -3,6 +3,7 @@ name: Tirzepatide
 aliases: ["GIP/GLP-1 receptor agonist", "Dual agonist", "Mounjaro", "Zepbound"]
 class: "Dual GIP/GLP-1 receptor agonist"
 classZh: "GLP-1 受體致效劑"
+groups: ["GLP-1 受體致效劑"]
 routes: ["SC"]
 doses:
   - { id: t2dm, label: "第二型糖尿病", route: "SC", start: "2.5 mg 每週 × 4 週", dose: "5 mg 每週；每 4 週可加 2.5 mg，最多 15 mg", ref: "Katzung Ch41 p.801" }

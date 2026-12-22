@@ -2,6 +2,7 @@
 name: Hyaluronidase
 class: "Enzyme (spreading agent)"
 classZh: "酵素（外滲處理）"
+groups: ["化療輔助與保護藥"]
 routes: ["SC", "Intradermal"]
 doses:
   - { id: extravasation, label: "Vinca 類外滲", route: "SC，外滲處周圍", dose: "150 U，分 5 針", note: "2–4 小時內；每針換針頭", ref: "2026 ONS/ASCO 外滲" }

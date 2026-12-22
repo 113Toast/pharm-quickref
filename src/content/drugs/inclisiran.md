@@ -2,7 +2,8 @@
 name: Inclisiran
 aliases: ["PCSK9 siRNA", "Leqvio"]
 class: "PCSK9 small interfering RNA"
-classZh: "降血脂藥"
+classZh: "降血脂藥（PCSK9 標靶）"
+groups: ["降血脂藥"]
 routes: ["SC"]
 source:
   chapter: 35

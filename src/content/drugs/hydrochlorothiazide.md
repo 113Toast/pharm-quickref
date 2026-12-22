@@ -3,6 +3,7 @@ name: Hydrochlorothiazide
 aliases: ["HCTZ", "Thiazide"]
 class: "Thiazide diuretic"
 classZh: "Thiazide 類利尿劑"
+groups: ["利尿劑"]
 routes: ["PO"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", dose: "25–50 mg QD", ref: "2017 ACC/AHA", verify: "2025 版範圍需對照原表" }

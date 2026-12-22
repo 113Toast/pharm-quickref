@@ -2,7 +2,8 @@
 name: Ritonavir
 aliases: ["Norvir", "Cobicistat", "Tybost"]
 class: "HIV protease inhibitor / pharmacokinetic booster"
-classZh: "抗病毒藥"
+classZh: "抗 HIV（蛋白酶抑制劑）"
+groups: ["抗 HIV 藥"]
 routes: ["PO"]
 doses:
   - { id: booster, label: "增強劑（boost 其他 PI）", route: "PO", dose: "100–200 mg（BID）", ref: "Katzung Ch49 p.925–926" }

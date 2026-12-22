@@ -3,6 +3,7 @@ name: Pralidoxime
 aliases: ["2-PAM", "PAM", "Oxime", "Cholinesterase regenerator", "解磷定"]
 class: "Cholinesterase reactivator (oxime)"
 classZh: "解毒劑"
+groups: ["解毒劑"]
 routes: ["IV"]
 doses:
   - { id: "std", label: "一般", route: "IV 輸注", dose: "1–2 g，15–30 分鐘輸注", ref: "Katzung Ch8 p.136–137" }

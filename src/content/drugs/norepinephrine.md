@@ -3,6 +3,7 @@ name: Norepinephrine
 aliases: ["Noradrenaline", "Levarterenol", "Levophed", "正腎上腺素", "Vasopressor"]
 class: "α1/α2 and β1 agonist (catecholamine)"
 classZh: "擬交感藥（升壓劑）"
+groups: ["升壓劑"]
 routes: ["IV"]
 highAlert: true
 doses:

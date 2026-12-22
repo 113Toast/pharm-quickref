@@ -4,6 +4,7 @@ aliases: ["Basal insulin", "Lantus", "Toujeo", "Basaglar", "Semglee", "長效胰
 brands: ["Lantus", "Toujeo", "Basaglar", "Semglee", "Rezvoglar"]
 class: "Long-acting insulin analog"
 classZh: "胰島素"
+groups: ["胰島素與升糖素"]
 routes: ["SC"]
 highAlert: true
 doses:

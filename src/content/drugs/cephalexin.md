@@ -3,6 +3,7 @@ name: Cephalexin
 aliases: ["Cefalexin", "1st generation cephalosporin"]
 class: "First-generation cephalosporin (oral)"
 classZh: "β-lactam：頭孢菌素"
+groups: ["頭孢菌素"]
 routes: ["PO"]
 doses:
   - { id: gas, label: "A 群鏈球菌咽炎，PCN 過敏", route: "PO", dose: "20 mg/kg BID（每劑最多 500 mg）", ref: "上呼吸道感染講義" }

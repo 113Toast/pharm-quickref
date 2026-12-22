@@ -2,6 +2,7 @@
 name: Lasmiditan
 class: "5-HT1F agonist (ditan)"
 classZh: "偏頭痛急性治療"
+groups: ["偏頭痛急性治療"]
 routes: ["PO"]
 doses:
   - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "50、100 或 200 mg，24 小時內最多 1 次", note: "服後 8 小時不可開車", ref: "急性偏頭痛新藥綜論 PMC9888545" }

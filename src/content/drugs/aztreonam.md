@@ -3,6 +3,7 @@ name: Aztreonam
 aliases: ["Monobactam"]
 class: "Monobactam"
 classZh: "β-lactam：Carbapenem／Monobactam"
+groups: ["Carbapenem 與 monobactam"]
 routes: ["IV"]
 doses:
   - { id: book1, label: "一般劑量", route: "IV", dose: "1–2 g q8h", ref: "Katzung Ch43 p.845" }

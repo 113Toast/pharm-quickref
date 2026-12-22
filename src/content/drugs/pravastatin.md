@@ -2,7 +2,8 @@
 name: Pravastatin
 aliases: ["Statin", "Mevalotin"]
 class: "HMG-CoA reductase inhibitor (statin)"
-classZh: "降血脂藥"
+classZh: "Statin"
+groups: ["降血脂藥"]
 routes: ["PO"]
 doses:
   - { id: range, label: "劑量範圍", route: "PO", dose: "最多 80 mg QD", ref: "Katzung Ch35 p.665–667" }

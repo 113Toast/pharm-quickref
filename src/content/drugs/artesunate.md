@@ -2,6 +2,7 @@
 name: Artesunate
 class: "Antimalarial"
 classZh: "抗瘧藥"
+groups: ["抗寄生蟲與抗瘧藥"]
 routes: ["IV"]
 source:
   chapter: 52

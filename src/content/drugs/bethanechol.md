@@ -3,6 +3,7 @@ name: Bethanechol
 aliases: ["Choline ester", "Muscarinic agonist", "Urecholine"]
 class: "Direct-acting muscarinic agonist"
 classZh: "擬膽鹼藥"
+groups: ["膀胱過動與尿滯留用藥"]
 routes: ["PO", "SC"]
 doses:
   - { id: "d1", label: "腸胃用途", route: "PO", dose: "10–25 mg TID–QID", ref: "Katzung Ch7 p.113–114, 123, 125" }

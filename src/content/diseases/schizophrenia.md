@@ -1,7 +1,7 @@
 ---
 title: "思覺失調症"
 titleEn: "Schizophrenia"
-system: "神經與精神"
+system: "精神與睡眠"
 order: 4
 summary: "第一次發作從低劑量開始，沒有偏好時首選 aripiprazole；足量至少 4 週無效就換作用不同的藥。兩種都失敗就用 clozapine，並同時給 metformin。順從性差考慮長效針。用藥前與 3 個月、之後每年查體重、血糖、血脂。"
 aliases: ["Schizophrenia", "思覺失調症", "精神分裂症", "Psychosis", "抗精神病藥", "Antipsychotics", "LAI", "長效針", "Clozapine", "EPS", "錐體外症狀", "Akathisia", "靜坐不能", "NMS", "抗精神病藥惡性症候群", "Tardive dyskinesia", "遲發性運動障礙"]

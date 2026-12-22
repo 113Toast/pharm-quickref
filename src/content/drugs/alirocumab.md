@@ -1,7 +1,8 @@
 ---
 name: Alirocumab
 class: "PCSK9 inhibitor (monoclonal antibody)"
-classZh: "降血脂藥"
+classZh: "降血脂藥（PCSK9 標靶）"
+groups: ["降血脂藥"]
 routes: ["SC"]
 source:
   chapter: 35

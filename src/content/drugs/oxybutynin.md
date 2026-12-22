@@ -3,6 +3,7 @@ name: Oxybutynin
 aliases: ["Overactive bladder", "膀胱過動", "Tolterodine", "Solifenacin", "Darifenacin", "Trospium", "Fesoterodine", "Ditropan", "Vesicare", "Detrusitol"]
 class: "Antimuscarinic for overactive bladder"
 classZh: "抗膽鹼藥"
+groups: ["膀胱過動與尿滯留用藥"]
 routes: ["PO", "經皮", "膀胱灌注"]
 doses:
   - { id: "d1", label: "Oxybutynin", route: "PO", dose: "5 mg TID（另有緩釋與貼片）", ref: "Katzung Ch8 p.135–136" }

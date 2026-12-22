@@ -3,6 +3,7 @@ name: Dexmedetomidine
 aliases: ["Precedex", "α2 agonist", "Tizanidine"]
 class: "Central α2 agonist"
 classZh: "中樞交感抑制劑"
+groups: ["全身麻醉與鎮靜藥"]
 routes: ["IV"]
 source:
   chapter: 9

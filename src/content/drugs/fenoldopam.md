@@ -2,6 +2,7 @@
 name: Fenoldopam
 class: "Dopamine D1 agonist"
 classZh: "靜脈降血壓藥"
+groups: ["其他降血壓藥"]
 routes: ["IV"]
 doses:
   - { id: emergency, label: 高血壓急症, route: IV, start: "0.1–0.3 mcg/kg/min", dose: "每 15 分鐘加 0.05–0.1，最高 1.6 mcg/kg/min", ref: "2025 AHA/ACC 表 26" }

@@ -2,6 +2,7 @@
 name: Carvedilol
 class: "Nonselective β + α1 blocker"
 classZh: "β 阻斷劑（含 α 阻斷）"
+groups: ["β 阻斷劑", "強心劑與心衰竭用藥", "肝膽與胰臟用藥"]
 routes: ["PO"]
 doses:
   - { id: varices, label: "食道靜脈曲張預防", route: "PO", dose: "6.25–12.5 mg QD", ref: "肝硬化講義" }

@@ -2,6 +2,7 @@
 name: Voxilaprevir (with sofosbuvir/velpatasvir)
 class: "HCV NS3/4A protease inhibitor"
 classZh: "抗 C 肝（蛋白酶抑制劑）"
+groups: ["抗 B 肝與 C 肝藥"]
 routes: ["PO"]
 source:
   chapter: 49

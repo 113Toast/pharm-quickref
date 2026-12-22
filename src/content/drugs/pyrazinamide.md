@@ -3,6 +3,7 @@ name: Pyrazinamide
 aliases: ["PZA", "抗結核藥"]
 class: "Antimycobacterial (nicotinamide analog)"
 classZh: "抗結核藥"
+groups: ["抗結核與抗分枝桿菌藥"]
 routes: ["PO"]
 doses:
   - { id: tb, label: "結核加強期", route: "PO", dose: "25 mg/kg QD", ref: "Katzung Ch47 p.887, 891" }

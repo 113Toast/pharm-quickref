@@ -1,7 +1,8 @@
 ---
 name: Dalteparin
 class: "Low-molecular-weight heparin"
-classZh: "抗凝血劑（LMWH）"
+classZh: "抗凝血劑（肝素類）"
+groups: ["抗凝血劑"]
 routes: ["SC"]
 highAlert: true
 doses:

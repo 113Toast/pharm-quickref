@@ -2,6 +2,7 @@
 name: Calcitriol
 class: "Active vitamin D (1,25-dihydroxyvitamin D3)"
 classZh: "活性維生素 D"
+groups: ["維生素 D 與副甲狀腺用藥", "維生素與保健品", "電解質補充劑"]
 routes: ["PO", "IV"]
 source:
   chapter: 42

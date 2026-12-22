@@ -3,6 +3,7 @@ name: Linagliptin
 aliases: ["DPP-4 inhibitor", "Trajenta"]
 class: "DPP-4 inhibitor"
 classZh: "DPP-4 抑制劑"
+groups: ["口服降血糖藥"]
 routes: ["PO"]
 doses:
   - { id: t2dm, label: "第二型糖尿病", route: "PO", dose: "5 mg QD", note: "腎衰竭不需調整", ref: "Katzung Ch41 p.801" }

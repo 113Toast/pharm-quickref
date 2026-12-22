@@ -4,6 +4,7 @@ aliases: ["Carbapenem", "Imipenem/relebactam", "Tienam"]
 terms: ["imipenem"]
 class: "Carbapenem + dehydropeptidase inhibitor"
 classZh: "β-lactam：Carbapenem／Monobactam"
+groups: ["Carbapenem 與 monobactam"]
 routes: ["IV"]
 doses:
   - { id: book1, label: "一般劑量", route: "IV", dose: "0.25–0.5 g q6–8h", note: "CrCl≈50 用 75%；CrCl≈10 用 50%", ref: "Katzung Ch43 p.842, 846" }

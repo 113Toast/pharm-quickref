@@ -3,6 +3,7 @@ name: Cholecalciferol (vitamin D3)
 terms: ["vitamin D3"]
 class: "Nutritional vitamin D"
 classZh: "維生素 D3"
+groups: ["維生素 D 與副甲狀腺用藥", "骨質疏鬆用藥", "維生素與保健品", "電解質補充劑"]
 routes: ["PO"]
 source:
   chapter: 42

@@ -2,6 +2,7 @@
 name: Succinylcholine
 class: "Depolarizing neuromuscular blocker"
 classZh: "去極化神經肌肉阻斷劑"
+groups: ["神經肌肉阻斷劑與反轉劑"]
 routes: ["IV", "IM"]
 highAlert: true
 source:

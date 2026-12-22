@@ -3,6 +3,7 @@ name: Senna (sennosides)
 terms: ["sennosides", "sennoside A+B"]
 class: "Stimulant laxative (anthraquinone)"
 classZh: "瀉劑（刺激性）"
+groups: ["便秘用藥"]
 routes: ["PO"]
 doses:
   - { id: opioid, label: "預防鴉片類便秘", route: "PO", start: "8.6 mg 錠，每天 2 錠", dose: "每天最多 9 錠", ref: "MD Anderson 癌痛流程" }

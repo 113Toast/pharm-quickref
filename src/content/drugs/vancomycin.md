@@ -3,6 +3,7 @@ name: Vancomycin
 aliases: ["Glycopeptide", "MRSA", "萬古黴素"]
 class: "Glycopeptide"
 classZh: "醣肽類／脂肽類（抗 MRSA）"
+groups: ["抗 MRSA 藥（vancomycin 等）"]
 routes: ["IV", "PO"]
 highAlert: true
 doses:

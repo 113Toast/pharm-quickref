@@ -2,6 +2,7 @@
 name: Methyldopa
 class: "Central α2 agonist (prodrug)"
 classZh: "中樞交感抑制劑"
+groups: ["其他降血壓藥"]
 routes: ["PO"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", dose: "250–1000 mg/day，分 2 次", ref: "2025 AHA/ACC" }

@@ -2,7 +2,8 @@
 name: Simvastatin
 aliases: ["Statin", "Zocor", "Ezetimibe/simvastatin"]
 class: "HMG-CoA reductase inhibitor (statin)"
-classZh: "降血脂藥"
+classZh: "Statin"
+groups: ["降血脂藥"]
 routes: ["PO"]
 doses:
   - { id: range, label: "劑量範圍", route: "PO", dose: "5–40 mg QD，晚上", note: "80 mg 僅限已長期服用且沒有肌病變者，不新開", ref: "FDA 仿單" }

@@ -2,6 +2,7 @@
 name: Fremanezumab
 class: "Anti-CGRP monoclonal antibody"
 classZh: "偏頭痛預防（抗 CGRP 抗體）"
+groups: ["偏頭痛預防"]
 routes: ["SC"]
 doses:
   - { id: migraine, label: "偏頭痛預防", route: "SC", dose: "225 mg 每月，或 675 mg 每 3 個月", ref: "J Headache Pain 2021 綜論" }

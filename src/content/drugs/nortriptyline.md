@@ -1,7 +1,8 @@
 ---
 name: Nortriptyline
 class: "Tricyclic antidepressant (secondary amine)"
-classZh: "三環抗憂鬱藥"
+classZh: "三環抗憂鬱藥（TCA）"
+groups: ["抗憂鬱藥", "神經痛用藥"]
 routes: ["PO"]
 doses:
   - { id: neuropathic, label: "神經病變痛", route: "PO", start: "10–25 mg HS", dose: "最多 150 mg HS", ref: "MD Anderson 癌痛流程" }

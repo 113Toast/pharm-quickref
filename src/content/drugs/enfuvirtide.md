@@ -2,6 +2,7 @@
 name: Enfuvirtide
 class: "HIV fusion inhibitor"
 classZh: "抗 HIV（融合抑制劑）"
+groups: ["抗 HIV 藥"]
 routes: ["SC"]
 source:
   chapter: 49

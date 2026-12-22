@@ -1,7 +1,8 @@
 ---
 name: Saxagliptin
 class: "DPP-4 inhibitor"
-classZh: "降血糖藥（DPP-4 抑制劑）"
+classZh: "DPP-4 抑制劑"
+groups: ["口服降血糖藥"]
 routes: ["PO"]
 source:
   chapter: 41

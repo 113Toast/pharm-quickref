@@ -3,6 +3,7 @@ name: Prednisone
 aliases: ["Prednisolone", "Glucocorticoid", "類固醇", "Corticosteroid", "Steroid"]
 class: "Intermediate-acting glucocorticoid"
 classZh: "類固醇"
+groups: ["全身性類固醇", "免疫抑制劑（移植與自體免疫）", "痛風藥"]
 routes: ["PO", "IV（prednisolone）"]
 doses:
   - { id: ibd, label: "IBD 中重度誘導", route: "PO", dose: "40–60 mg/day", ref: "IBD 講義" }

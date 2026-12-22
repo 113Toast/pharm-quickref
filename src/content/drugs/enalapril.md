@@ -3,6 +3,7 @@ name: Enalapril
 aliases: ["Enalaprilat", "ACEI"]
 class: "ACE inhibitor"
 classZh: "ACE 抑制劑（ACEI）"
+groups: ["RAAS 抑制劑（ACEI、ARB、ARNI）"]
 routes: ["PO", "IV（enalaprilat）"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", dose: "5–40 mg/day，分 1–2 次", ref: "2017 ACC/AHA", verify: "2025 版範圍需對照原表" }

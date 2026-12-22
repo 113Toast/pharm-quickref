@@ -1,7 +1,7 @@
 ---
 title: "氣喘"
 titleEn: "Asthma"
-system: "呼吸"
+system: "呼吸與過敏"
 order: 5
 summary: "所有 ≥6 歲的人都要用含 ICS 的治療，不可只用 SABA。首選 Track 1：budesonide-formoterol 當緩解藥（第 1–2 階需要時才吸，第 3–5 階改 MART）。急性發作：SABA＋吸藥輔助器、1 小時內給口服類固醇、SpO₂ <92% 才給氧（目標 92–95%），重症加 ipratropium 與 magnesium。GINA 2026 調低急性 SABA 用量。"
 aliases: ["Asthma", "氣喘", "GINA", "AIR", "MART", "SMART", "ICS-formoterol", "Track 1", "氣喘急性發作", "Severe asthma", "嚴重氣喘", "FeNO"]

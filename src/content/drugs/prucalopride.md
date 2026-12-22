@@ -2,7 +2,8 @@
 name: Prucalopride
 aliases: ["Resolor", "Motegrity", "5-HT4 agonist"]
 class: "5-HT4 receptor agonist"
-classZh: "瀉劑與止瀉藥"
+classZh: "便秘用藥（5-HT4 致效劑）"
+groups: ["便秘用藥"]
 routes: ["PO"]
 doses:
   - { id: cic, label: "慢性便秘", route: "PO", dose: "2 mg QD；CrCl < 30 改 1 mg QD", ref: "Katzung Ch62 p.1166" }

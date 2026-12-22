@@ -1,7 +1,8 @@
 ---
 name: Indapamide
 class: "Thiazide-like diuretic"
-classZh: "利尿劑（類 thiazide）"
+classZh: "Thiazide 類利尿劑"
+groups: ["利尿劑"]
 routes: ["PO"]
 source:
   chapter: 15

@@ -1,7 +1,8 @@
 ---
 name: Norfloxacin
 class: "Fluoroquinolone (first generation)"
-classZh: "抗生素（quinolone）"
+classZh: "喹諾酮類"
+groups: ["喹諾酮類"]
 routes: ["PO"]
 doses:
   - { id: sbp, label: "SBP 預防", route: "PO", dose: "400 mg/day", ref: "肝硬化講義" }

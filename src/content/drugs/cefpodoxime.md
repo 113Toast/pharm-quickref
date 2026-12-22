@@ -1,7 +1,8 @@
 ---
 name: Cefpodoxime proxetil
 class: "Cephalosporin (third generation)"
-classZh: "抗生素（頭孢菌素）"
+classZh: "β-lactam：頭孢菌素"
+groups: ["頭孢菌素"]
 routes: ["PO"]
 doses:
   - { id: aom, label: "急性中耳炎（兒童）", route: "PO", dose: "10 mg/kg/day 分 BID", ref: "上呼吸道感染講義" }

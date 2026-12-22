@@ -1,7 +1,7 @@
 ---
 title: "疼痛"
 titleEn: "Pain management"
-system: "神經與精神"
+system: "疼痛與麻醉"
 order: 2
 summary: "先分傷害性疼痛或神經病變痛。輕中度用 acetaminophen 或 NSAID；中重度加短效鴉片類，從低量開始，同時給瀉劑。突發痛每次給 24 小時總量的 10–20%。CrCl <30 避免 morphine、codeine。神經病變痛首選 TCA、SNRI、gabapentin 或 pregabalin。呼吸 ≤8 次/分且叫不醒給 naloxone。"
 aliases: ["Pain", "疼痛", "止痛", "癌痛", "Cancer pain", "Opioid", "鴉片類", "嗎啡", "Morphine", "Fentanyl patch", "吩坦尼貼片", "Opioid conversion", "鴉片換算", "神經病變痛", "Neuropathic pain", "PHN", "帶狀皰疹後神經痛", "DPN", "NSAID", "Naloxone", "三叉神經痛"]

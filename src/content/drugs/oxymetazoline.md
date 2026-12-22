@@ -2,6 +2,7 @@
 name: Oxymetazoline
 class: "α-adrenoceptor agonist (imidazoline)"
 classZh: "鼻用去充血劑"
+groups: ["咳嗽、化痰與鼻塞用藥"]
 routes: ["Intranasal", "Topical"]
 source:
   chapter: 9

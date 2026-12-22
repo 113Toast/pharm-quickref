@@ -3,6 +3,7 @@ name: Tezepelumab
 aliases: ["Anti-TSLP", "Tezspire", "Biologic"]
 class: "Anti-TSLP monoclonal antibody"
 classZh: "氣喘生物製劑"
+groups: ["氣喘生物製劑"]
 routes: ["SC"]
 doses:
   - { id: asthma, label: "嚴重氣喘", route: "SC", dose: "210 mg 每 4 週", ref: "GINA 2026" }

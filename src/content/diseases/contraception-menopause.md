@@ -1,7 +1,7 @@
 ---
 title: "避孕與更年期"
 titleEn: "Contraception and menopause"
-system: "內分泌與代謝"
+system: "泌尿與生殖"
 order: 6
 summary: "開複方避孕藥前必量血壓，並排除有預兆偏頭痛、血栓史、35 歲以上抽菸。漏 1 顆補吃即可；漏 2 顆以上要另外避孕 7 天。緊急避孕 5 天內都可用，越早越好。更年期熱潮紅首選荷爾蒙治療，60 歲前或停經 10 年內開始；有子宮者一定要加黃體素。"
 aliases: ["Contraception", "避孕", "口服避孕藥", "避孕藥", "COC", "事前避孕藥", "事後避孕藥", "緊急避孕", "Emergency contraception", "Levonorgestrel", "Ulipristal", "Ella", "DMPA", "子宮內避孕器", "Menopause", "更年期", "停經", "熱潮紅", "荷爾蒙治療", "HRT", "MHT", "Fezolinetant", "Estradiol"]

@@ -3,6 +3,7 @@ name: Methylprednisolone
 aliases: ["Solu-Medrol", "Medrol", "Glucocorticoid", "類固醇"]
 class: "Intermediate-acting glucocorticoid"
 classZh: "類固醇"
+groups: ["全身性類固醇", "過敏性休克與血管性水腫用藥", "免疫抑制劑（移植與自體免疫）"]
 routes: ["PO", "IV", "IM"]
 doses:
   - { id: asthma, label: "氣喘急性發作", route: "IV", dose: "0.5–1 mg/kg q6–12h，5–10 天", ref: "Katzung Ch20 p.378" }

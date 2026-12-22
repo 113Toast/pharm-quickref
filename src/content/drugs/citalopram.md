@@ -1,7 +1,8 @@
 ---
 name: Citalopram
 class: "Selective serotonin reuptake inhibitor (SSRI)"
-classZh: "抗憂鬱藥（SSRI）"
+classZh: "SSRI"
+groups: ["抗憂鬱藥"]
 routes: ["PO"]
 doses:
   - { id: mdd, label: "重鬱症", route: "PO", start: "10–20 mg QD", dose: "20–40 mg QD，最多 40 mg/day", ref: "BC 憂鬱症指引 2026 草案", verify: "老人與 CYP2C19 弱代謝者上限較低，需查仿單" }

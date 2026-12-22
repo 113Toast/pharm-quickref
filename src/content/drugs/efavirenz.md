@@ -2,7 +2,8 @@
 name: Efavirenz
 aliases: ["Stocrin", "Sustiva", "EFV"]
 class: "Nonnucleoside reverse transcriptase inhibitor (NNRTI)"
-classZh: "抗病毒藥"
+classZh: "抗 HIV（NNRTI）"
+groups: ["抗 HIV 藥"]
 routes: ["PO"]
 source:
   chapter: 49

@@ -3,6 +3,7 @@ name: Benralizumab
 aliases: ["Anti-IL-5Rα", "Fasenra", "Biologic"]
 class: "Anti-IL-5 receptor monoclonal antibody"
 classZh: "氣喘生物製劑"
+groups: ["氣喘生物製劑"]
 routes: ["SC"]
 doses:
   - { id: asthma, label: "嚴重嗜酸性球氣喘", route: "SC", start: "30 mg 每 4 週 × 3 劑", dose: "30 mg 每 8 週", ref: "GINA 2026" }

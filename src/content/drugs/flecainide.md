@@ -3,6 +3,7 @@ name: Flecainide
 aliases: ["Class Ic antiarrhythmic", "CAST"]
 class: "Class 1C antiarrhythmic"
 classZh: "抗心律不整藥"
+groups: ["抗心律不整藥"]
 routes: ["PO"]
 doses:
   - { id: af, label: "AF、PSVT 維持", route: "PO", start: "50 mg q12h", dose: "每 4 天加 50 mg BID，最多 300 mg/day", note: "CrCl ≤35：起始 100 mg QD 或 50 mg BID", ref: "FDA 仿單" }

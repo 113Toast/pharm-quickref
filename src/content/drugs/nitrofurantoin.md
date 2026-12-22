@@ -3,6 +3,7 @@ name: Nitrofurantoin
 aliases: ["Macrobid", "Macrodantin"]
 class: "Urinary antiseptic"
 classZh: "其他抗菌藥"
+groups: ["其他抗生素"]
 routes: ["PO"]
 doses:
   - { id: cystitis, label: "單純性膀胱炎", route: "PO", dose: "100 mg BID", ref: "泌尿道感染講義" }

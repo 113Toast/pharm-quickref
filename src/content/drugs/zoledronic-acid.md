@@ -3,6 +3,7 @@ name: Zoledronic acid
 terms: ["zoledronate", "zoledronic acid"]
 class: "Bisphosphonate (amino, IV)"
 classZh: "雙磷酸鹽"
+groups: ["骨質疏鬆用藥"]
 routes: ["IV"]
 doses:
   - { id: hyperca, label: "惡性高血鈣", route: "IV", dose: "4 mg 單次", ref: "水分電解質講義" }

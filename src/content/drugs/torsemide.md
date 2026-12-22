@@ -3,6 +3,7 @@ name: Torsemide
 aliases: ["Loop diuretic"]
 class: "Loop diuretic"
 classZh: "環利尿劑"
+groups: ["利尿劑"]
 routes: ["PO"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", dose: "5–10 mg QD", ref: "2025 AHA/ACC" }

@@ -2,6 +2,7 @@
 name: Safinamide
 class: "Monoamine oxidase B inhibitor"
 classZh: "巴金森病用藥（MAO-B 抑制劑）"
+groups: ["巴金森病用藥"]
 routes: ["PO"]
 doses:
   - { id: pd, label: "藥效波動，加在 levodopa 上", route: "PO", start: "50 mg QD", dose: "2 週後 100 mg QD", ref: "Katzung Ch28 p.525" }

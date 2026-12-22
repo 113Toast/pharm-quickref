@@ -2,6 +2,7 @@
 name: Cycloserine
 class: "D-alanine analog"
 classZh: "抗結核（二線）"
+groups: ["抗結核與抗分枝桿菌藥"]
 routes: ["PO"]
 source:
   chapter: 47

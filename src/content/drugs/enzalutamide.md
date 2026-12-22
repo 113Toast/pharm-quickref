@@ -2,6 +2,7 @@
 name: Enzalutamide
 class: "Androgen receptor inhibitor (2nd generation)"
 classZh: "抗雄性素"
+groups: ["荷爾蒙治療"]
 routes: ["PO"]
 source:
   chapter: 40

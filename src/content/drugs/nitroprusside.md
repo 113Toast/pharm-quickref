@@ -3,6 +3,7 @@ name: Sodium nitroprusside
 aliases: ["Nitroprusside", "SNP"]
 class: "NO donor vasodilator"
 classZh: "直接血管擴張劑"
+groups: ["其他降血壓藥"]
 routes: ["IV 連續輸注"]
 highAlert: true
 doses:

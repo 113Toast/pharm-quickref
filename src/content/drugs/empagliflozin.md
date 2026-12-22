@@ -3,6 +3,7 @@ name: Empagliflozin
 aliases: ["SGLT2 inhibitor", "Gliflozin", "SGLT2I"]
 class: "SGLT2 inhibitor"
 classZh: "SGLT2 抑制劑"
+groups: ["口服降血糖藥", "強心劑與心衰竭用藥"]
 routes: ["PO"]
 doses:
   - { id: hf, label: "心衰竭", route: "PO", dose: "10 mg QD", note: "不需調升；eGFR ≥20 才開始", ref: "2022 AHA/ACC/HFSA" }

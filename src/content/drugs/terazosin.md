@@ -2,6 +2,7 @@
 name: Terazosin
 class: "α1-adrenoceptor antagonist"
 classZh: "α1 阻斷劑"
+groups: ["其他降血壓藥", "攝護腺肥大用藥"]
 routes: ["PO"]
 source:
   chapter: 10

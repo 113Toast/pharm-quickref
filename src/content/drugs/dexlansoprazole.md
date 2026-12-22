@@ -1,7 +1,8 @@
 ---
 name: Dexlansoprazole
 class: "Proton pump inhibitor"
-classZh: "制酸劑（PPI）"
+classZh: "胃酸抑制劑（PPI）"
+groups: ["胃酸抑制劑（PPI、H2 阻斷劑）"]
 routes: ["PO"]
 source:
   chapter: 62

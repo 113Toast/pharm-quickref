@@ -2,6 +2,7 @@
 name: Sevelamer
 class: "Phosphate binder"
 classZh: "降磷劑"
+groups: ["降鉀劑與降磷劑"]
 routes: ["PO"]
 doses:
   - { id: phos, label: "高血磷", route: "PO", dose: "0.8–1.6 g TID 隨餐", ref: "水分電解質講義" }

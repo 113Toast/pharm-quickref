@@ -2,6 +2,7 @@
 name: Melatonin
 class: "Hormone / dietary supplement"
 classZh: "褪黑激素"
+groups: ["安眠藥"]
 routes: ["PO"]
 source:
   chapter: 65

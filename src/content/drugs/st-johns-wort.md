@@ -3,6 +3,7 @@ name: St. John's wort
 terms: ["Hypericum", "聖約翰草"]
 class: "Herbal supplement (Hypericum perforatum)"
 classZh: "保健品（聖約翰草）"
+groups: ["維生素與保健品"]
 routes: ["PO"]
 source:
   chapter: 65

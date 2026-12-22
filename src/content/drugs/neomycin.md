@@ -3,6 +3,7 @@ name: Neomycin
 aliases: ["Neomycin sulfate"]
 class: "Aminoglycoside (oral/topical)"
 classZh: "胺基醣苷類"
+groups: ["胺基醣苷類"]
 routes: ["PO", "外用"]
 doses:
   - { id: he, label: "肝腦病變", route: "PO", dose: "500–1000 mg QID", ref: "肝硬化講義" }

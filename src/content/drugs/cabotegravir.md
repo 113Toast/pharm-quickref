@@ -2,6 +2,7 @@
 name: Cabotegravir
 class: "Integrase strand transfer inhibitor (long-acting)"
 classZh: "抗 HIV（長效 INSTI）"
+groups: ["抗 HIV 藥"]
 routes: ["PO", "IM"]
 source:
   chapter: 49

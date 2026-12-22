@@ -3,6 +3,7 @@ name: Oxacillin
 aliases: ["Nafcillin", "Dicloxacillin", "Cloxacillin", "Antistaphylococcal penicillin", "MSSA"]
 class: "Penicillinase-resistant penicillin"
 classZh: "β-lactam：青黴素類"
+groups: ["青黴素類"]
 routes: ["IV", "IM"]
 doses:
   - { id: ie, label: "MSSA 心內膜炎", route: "IV", dose: "12 g/day 分 4–6 次", ref: "心內膜炎講義" }

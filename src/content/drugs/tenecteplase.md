@@ -2,6 +2,7 @@
 name: Tenecteplase
 class: "Fibrinolytic (modified tPA)"
 classZh: "血栓溶解劑"
+groups: ["血栓溶解劑"]
 routes: ["IV"]
 highAlert: true
 doses:

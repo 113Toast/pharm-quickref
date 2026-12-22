@@ -1,7 +1,8 @@
 ---
 name: Clonazepam
 class: "Benzodiazepine (long-acting)"
-classZh: "抗焦慮／抗癲癇（benzodiazepine）"
+classZh: "Benzodiazepine"
+groups: ["抗焦慮藥與 benzodiazepine", "抗癲癇藥"]
 routes: ["PO"]
 doses:
   - { id: anxiety, label: "恐慌，短期", route: "PO", dose: "1–2 mg/day", ref: "焦慮症用藥綜論 PMC7786299" }

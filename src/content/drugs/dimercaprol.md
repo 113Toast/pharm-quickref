@@ -2,6 +2,7 @@
 name: Dimercaprol (BAL)
 class: "Chelating agent"
 classZh: "重金屬螯合劑"
+groups: ["重金屬螯合劑"]
 routes: ["IM"]
 source:
   chapter: 57

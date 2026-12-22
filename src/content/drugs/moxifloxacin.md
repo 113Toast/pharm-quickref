@@ -2,7 +2,8 @@
 name: Moxifloxacin
 aliases: ["Fluoroquinolone", "Respiratory fluoroquinolone", "Avelox"]
 class: "Fluoroquinolone (respiratory)"
-classZh: "氟喹諾酮類"
+classZh: "喹諾酮類"
+groups: ["喹諾酮類", "抗結核與抗分枝桿菌藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: sinusitis, label: "鼻竇炎（替代）", route: "PO", dose: "400 mg QD", ref: "上呼吸道感染講義" }

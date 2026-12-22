@@ -2,7 +2,8 @@
 name: Evolocumab
 aliases: ["PCSK9 inhibitor", "PCSK9 mAb", "Repatha", "Alirocumab", "Praluent"]
 class: "PCSK9 monoclonal antibody"
-classZh: "降血脂藥"
+classZh: "降血脂藥（PCSK9 標靶）"
+groups: ["降血脂藥"]
 routes: ["SC"]
 doses:
   - { id: book1, label: "Evolocumab", route: "SC", dose: "140 mg 每 14 天，或 420 mg 每月", ref: "Katzung Ch35 p.671" }

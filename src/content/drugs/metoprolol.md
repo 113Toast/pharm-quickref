@@ -3,6 +3,7 @@ name: Metoprolol
 aliases: ["β1-selective blocker", "Betaloc", "Lopressor", "Toprol-XL", "Metoprolol succinate", "Metoprolol tartrate"]
 class: "β1-selective antagonist"
 classZh: "β 阻斷劑"
+groups: ["β 阻斷劑", "硝酸鹽與抗心絞痛藥", "強心劑與心衰竭用藥", "抗心律不整藥", "偏頭痛預防"]
 routes: ["PO", "IV"]
 terms: ["metoprolol succinate", "metoprolol tartrate"]
 doses:

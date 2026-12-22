@@ -3,6 +3,7 @@ name: Prazosin
 aliases: ["α1-blocker", "Terazosin", "Minipress", "Hytrin"]
 class: "Selective α1 antagonist"
 classZh: "α1 阻斷劑"
+groups: ["其他降血壓藥"]
 routes: ["PO"]
 source:
   chapter: 10

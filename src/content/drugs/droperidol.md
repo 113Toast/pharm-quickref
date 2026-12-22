@@ -2,6 +2,7 @@
 name: Droperidol
 class: "Butyrophenone (D2 antagonist)"
 classZh: "止吐劑／鎮靜（butyrophenone）"
+groups: ["止吐與促蠕動藥"]
 routes: ["IV", "IM"]
 source:
   chapter: 29

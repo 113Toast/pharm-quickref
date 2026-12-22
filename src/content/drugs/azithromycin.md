@@ -3,6 +3,7 @@ name: Azithromycin
 aliases: ["Macrolide", "Azalide", "Zithromax"]
 class: "Macrolide (azalide)"
 classZh: "巨環內酯類"
+groups: ["巨環內酯類與 clindamycin", "抗結核與抗分枝桿菌藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: chlamydia, label: "披衣菌（孕婦首選；其他人替代）", route: "PO", dose: "1 g 單次", ref: "2021 CDC" }

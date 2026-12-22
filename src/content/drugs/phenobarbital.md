@@ -3,6 +3,7 @@ name: Phenobarbital
 aliases: ["Luminal", "Primidone"]
 class: "Barbiturate antiseizure medication"
 classZh: "抗癲癇藥"
+groups: ["抗癲癇藥"]
 routes: ["PO", "IV"]
 highAlert: true
 doses:

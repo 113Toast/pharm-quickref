@@ -3,6 +3,7 @@ name: Daptomycin
 aliases: ["Lipopeptide", "Cubicin"]
 class: "Cyclic lipopeptide"
 classZh: "醣肽類／脂肽類（抗 MRSA）"
+groups: ["抗 MRSA 藥（vancomycin 等）"]
 routes: ["IV"]
 doses:
   - { id: ie, label: "MRSA 心內膜炎", route: "IV", dose: "10 mg/kg QD", ref: "心內膜炎講義" }

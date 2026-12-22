@@ -2,7 +2,8 @@
 name: Lorazepam
 aliases: ["Ativan"]
 class: "Benzodiazepine"
-classZh: "鎮靜安眠藥"
+classZh: "Benzodiazepine"
+groups: ["抗焦慮藥與 benzodiazepine", "抗癲癇藥", "安眠藥", "戒菸、戒酒與成癮治療", "全身麻醉與鎮靜藥"]
 routes: ["PO", "IV", "IM", "舌下"]
 highAlert: true
 doses:

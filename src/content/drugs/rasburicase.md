@@ -2,6 +2,7 @@
 name: Rasburicase
 class: "Recombinant urate oxidase"
 classZh: "降尿酸（腫瘤溶解）"
+groups: ["化療輔助與保護藥"]
 routes: ["IV"]
 doses:
   - { id: tls-prophylaxis, label: "腫瘤溶解症候群預防，高風險", route: "IV", dose: "3 mg 單次，必要時每日重複", note: "G6PD 缺乏禁用", ref: "NHS Scotland TLS 流程" }

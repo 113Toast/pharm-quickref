@@ -3,6 +3,7 @@ name: Tamsulosin
 aliases: ["α1A-blocker", "Harnalidge", "Flomax", "Silodosin", "Alfuzosin", "攝護腺肥大"]
 class: "α1A-selective antagonist"
 classZh: "α1 阻斷劑"
+groups: ["攝護腺肥大用藥"]
 routes: ["PO"]
 doses:
   - { id: bph, label: "Tamsulosin，攝護腺肥大", route: "PO", dose: "0.4 mg QD，固定餐後", ref: "Texas HHS BPH 用藥回顧 2023", verify: "台灣品項多為 0.2 mg 或 0.4 mg，需查仿單" }

@@ -2,6 +2,7 @@
 name: Elbasvir (with grazoprevir)
 class: "HCV NS5A inhibitor"
 classZh: "抗 C 肝（NS5A 抑制劑）"
+groups: ["抗 B 肝與 C 肝藥"]
 routes: ["PO"]
 source:
   chapter: 49

@@ -3,6 +3,7 @@ name: Tacrolimus
 aliases: ["Prograf"]
 class: "Calcineurin inhibitor"
 classZh: "免疫抑制劑（calcineurin 抑制劑）"
+groups: ["免疫抑制劑（移植與自體免疫）"]
 routes: ["PO", "IV", "Topical"]
 highAlert: true
 doses:

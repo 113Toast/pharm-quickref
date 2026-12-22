@@ -3,6 +3,7 @@ name: Omalizumab
 aliases: ["Anti-IgE", "Xolair", "Biologic"]
 class: "Anti-IgE monoclonal antibody"
 classZh: "氣喘生物製劑"
+groups: ["氣喘生物製劑"]
 routes: ["SC"]
 doses:
   - { id: asthma, label: "嚴重過敏性氣喘", route: "SC", dose: "75–375 mg 每 2 或 4 週", note: "依 IgE 與體重查表", ref: "FDA 仿單" }

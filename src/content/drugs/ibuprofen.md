@@ -3,6 +3,7 @@ name: Ibuprofen
 aliases: ["Advil", "Motrin", "Brufen", "Indomethacin", "Indocin"]
 class: "Nonselective COX inhibitor (propionic acid NSAID)"
 classZh: "NSAID"
+groups: ["NSAID 與 acetaminophen", "偏頭痛急性治療", "痛風藥"]
 routes: ["PO", "IV", "外用"]
 doses:
   - { id: anti-inflammatory, label: "抗發炎", route: "PO", dose: "600 mg QID（2400 mg/day 約等於 aspirin 4 g）", ref: "Katzung Ch36 p.677、680" }

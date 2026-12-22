@@ -2,6 +2,7 @@
 name: Labetalol
 class: "α1 + β blocker"
 classZh: "β 阻斷劑（含 α 阻斷）"
+groups: ["β 阻斷劑"]
 routes: ["PO", "IV"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", dose: "200–1200 mg/day，分 2 次", ref: "2025 AHA/ACC" }

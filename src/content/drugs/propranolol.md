@@ -3,6 +3,7 @@ name: Propranolol
 aliases: ["Nonselective β-blocker", "Inderal", "β-blocker"]
 class: "Nonselective β antagonist"
 classZh: "β 阻斷劑"
+groups: ["β 阻斷劑", "硝酸鹽與抗心絞痛藥", "抗心律不整藥", "甲狀腺用藥", "肝膽與胰臟用藥", "偏頭痛預防"]
 routes: ["PO", "IV"]
 doses:
   - { id: varices, label: "食道靜脈曲張預防", route: "PO", dose: "20–160 mg BID；有腹水最多 80 mg BID", note: "調到心跳 55–60、收縮壓 ≥90", ref: "2020 門脈高壓綜論" }

@@ -2,6 +2,7 @@
 name: Naltrexone
 class: "Opioid receptor antagonist"
 classZh: "成癮治療（鴉片拮抗劑）"
+groups: ["戒菸、戒酒與成癮治療"]
 routes: ["PO", "IM"]
 source:
   chapter: 23

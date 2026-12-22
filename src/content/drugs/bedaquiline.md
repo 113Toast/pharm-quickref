@@ -3,6 +3,7 @@ name: Bedaquiline
 aliases: ["Sirturo", "Pretomanid", "BPaL", "MDR-TB"]
 class: "Diarylquinoline (mycobacterial ATP synthase inhibitor)"
 classZh: "抗結核藥"
+groups: ["抗結核與抗分枝桿菌藥"]
 routes: ["PO"]
 doses:
   - { id: mdr, label: "多重抗藥結核", route: "PO", start: "400 mg QD × 2 週", dose: "之後 200 mg 每週 3 次 × 22 週，隨餐", ref: "Katzung Ch47 p.892" }

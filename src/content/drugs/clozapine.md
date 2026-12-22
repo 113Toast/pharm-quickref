@@ -2,7 +2,8 @@
 name: Clozapine
 aliases: ["Clozaril"]
 class: "Second-generation antipsychotic (dibenzodiazepine)"
-classZh: "第二代抗精神病藥"
+classZh: "抗精神病藥（第二代）"
+groups: ["抗精神病藥"]
 routes: ["PO"]
 doses:
   - { id: trs, label: "難治型思覺失調症", route: "PO", start: "12.5 mg QD–BID", dose: "每天加 25–50 mg，2 週末到 150–225 mg BID；最多 450 mg BID", ref: "FDA 仿單 2025" }

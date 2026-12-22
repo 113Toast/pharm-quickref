@@ -2,6 +2,7 @@
 name: Eszopiclone
 class: "Nonbenzodiazepine hypnotic (Z-drug)"
 classZh: "安眠藥（Z 藥）"
+groups: ["安眠藥"]
 routes: ["PO"]
 doses:
   - { id: insomnia, label: "失眠", route: "PO", start: "1 mg HS", dose: "1–3 mg HS；≥65 歲最多 2 mg", ref: "健保給付規定第 1 節 115.7.1" }

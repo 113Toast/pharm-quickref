@@ -1,7 +1,8 @@
 ---
 name: Ertugliflozin
 class: "SGLT2 inhibitor"
-classZh: "降血糖藥（SGLT2 抑制劑）"
+classZh: "SGLT2 抑制劑"
+groups: ["口服降血糖藥"]
 routes: ["PO"]
 source:
   chapter: 41

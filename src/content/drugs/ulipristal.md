@@ -2,6 +2,7 @@
 name: Ulipristal acetate
 class: "Selective progesterone receptor modulator"
 classZh: "緊急避孕藥"
+groups: ["避孕藥"]
 routes: ["PO"]
 doses:
   - { id: ec, label: "緊急避孕", route: "PO", dose: "30 mg 單次", ref: "2024 CDC SPR" }

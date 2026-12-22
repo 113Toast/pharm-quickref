@@ -3,6 +3,7 @@ name: Cefazolin
 aliases: ["1st generation cephalosporin", "第一代頭孢"]
 class: "First-generation cephalosporin"
 classZh: "β-lactam：頭孢菌素"
+groups: ["頭孢菌素"]
 routes: ["IV", "IM"]
 doses:
   - { id: ie, label: "MSSA 心內膜炎", route: "IV", dose: "6 g/day 分 3 次", ref: "心內膜炎講義" }

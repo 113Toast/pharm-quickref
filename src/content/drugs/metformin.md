@@ -2,7 +2,8 @@
 name: Metformin
 aliases: ["Biguanide", "Glucophage", "雙胍類"]
 class: "Biguanide"
-classZh: "口服降血糖藥"
+classZh: "降血糖藥（biguanide）"
+groups: ["口服降血糖藥"]
 routes: ["PO"]
 doses:
   - { id: ckd, label: "eGFR 30–45", route: "PO", dose: "最多 1000 mg/day（如 500 mg BID）", note: "<30 禁用", ref: "CKD 講義、Katzung Ch41" }

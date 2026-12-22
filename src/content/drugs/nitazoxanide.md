@@ -2,6 +2,7 @@
 name: Nitazoxanide
 class: "Nitrothiazolide"
 classZh: "抗原蟲"
+groups: ["抗寄生蟲與抗瘧藥"]
 routes: ["PO"]
 source:
   chapter: 52

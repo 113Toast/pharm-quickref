@@ -2,6 +2,7 @@
 name: Estradiol
 class: "Estrogen"
 classZh: "雌激素"
+groups: ["女性荷爾蒙與更年期用藥"]
 routes: ["PO", "Transdermal", "Vaginal"]
 doses:
   - { id: menopause-po, label: "更年期，口服", route: "PO", start: "低劑量開始", dose: "0.5–2 mg/day", ref: "巴西更年期心血管指引 2024" }

@@ -3,6 +3,7 @@ name: Penicillin G
 aliases: ["Benzylpenicillin", "Benzathine penicillin G", "Procaine penicillin G", "Penicillin V", "盤尼西林"]
 class: "Natural penicillin (β-lactam)"
 classZh: "β-lactam：青黴素類"
+groups: ["青黴素類"]
 routes: ["IV", "IM", "PO"]
 doses:
   - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "400 萬單位 q4h", ref: "2004 IDSA" }

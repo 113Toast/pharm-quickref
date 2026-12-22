@@ -1,7 +1,8 @@
 ---
 name: Evinacumab
 class: "ANGPTL3 inhibitor (monoclonal antibody)"
-classZh: "降血脂藥"
+classZh: "降血脂藥（ANGPTL3 抗體）"
+groups: ["降血脂藥"]
 routes: ["IV"]
 source:
   chapter: 35

@@ -2,6 +2,7 @@
 name: Medroxyprogesterone acetate
 class: "Progestin"
 classZh: "黃體素"
+groups: ["女性荷爾蒙與更年期用藥", "避孕藥"]
 routes: ["PO", "IM", "SC"]
 source:
   chapter: 40

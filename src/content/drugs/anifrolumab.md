@@ -2,6 +2,7 @@
 name: Anifrolumab
 class: "Anti-type I interferon receptor monoclonal antibody"
 classZh: "生物製劑（抗干擾素受體）"
+groups: ["免疫生物製劑（抗 TNF、IL-6 等）", "免疫抑制劑（移植與自體免疫）"]
 routes: ["IV"]
 doses:
   - { id: sle, label: "紅斑性狼瘡（非腎炎）", route: "IV", dose: "300 mg 每 4 週", ref: "2025 ACR SLE 表 5" }

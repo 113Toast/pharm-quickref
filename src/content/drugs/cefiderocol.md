@@ -1,7 +1,8 @@
 ---
 name: Cefiderocol
 class: "Siderophore cephalosporin"
-classZh: "抗生素（頭孢菌素）"
+classZh: "β-lactam：頭孢菌素"
+groups: ["頭孢菌素"]
 routes: ["IV"]
 source:
   chapter: 43

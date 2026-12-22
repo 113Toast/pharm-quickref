@@ -3,6 +3,7 @@ name: Dexamethasone
 aliases: ["Decadron", "Betamethasone", "Long-acting glucocorticoid", "類固醇"]
 class: "Long-acting glucocorticoid"
 classZh: "類固醇"
+groups: ["全身性類固醇", "止吐與促蠕動藥"]
 routes: ["PO", "IV", "IM", "外用"]
 doses:
   - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "0.15 mg/kg（成人常用 10 mg）q6h × 4 天", ref: "中樞神經感染講義" }

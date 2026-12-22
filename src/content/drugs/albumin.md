@@ -3,6 +3,7 @@ name: Albumin (human)
 terms: ["human albumin"]
 class: "Plasma volume expander (colloid)"
 classZh: "血漿製劑（膠體）"
+groups: ["輸液與酸鹼製劑", "肝膽與胰臟用藥"]
 routes: ["IV"]
 doses:
   - { id: lvp, label: "大量放腹水 >5 L", route: "IV", dose: "每抽 1 L 補 6–8 g", ref: "2021 AASLD" }

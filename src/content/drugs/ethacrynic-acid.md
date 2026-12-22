@@ -1,7 +1,8 @@
 ---
 name: Ethacrynic acid
 class: "Loop diuretic (non-sulfonamide)"
-classZh: "利尿劑（亨利氏環）"
+classZh: "環利尿劑"
+groups: ["利尿劑"]
 routes: ["PO", "IV"]
 source:
   chapter: 15

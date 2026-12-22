@@ -1,7 +1,8 @@
 ---
 name: Amisulpride
 class: "Second-generation (atypical) antipsychotic"
-classZh: "第二代抗精神病藥"
+classZh: "抗精神病藥（第二代）"
+groups: ["抗精神病藥"]
 routes: ["PO"]
 doses:
   - { id: scz, label: "思覺失調症", route: "PO", start: "100 mg/day", dose: "第 2 階 200 mg/day → 第 3 階 400 mg/day，仿單上限 1200 mg/day", note: "分 2 次", ref: "2025 INTEGRATE" }

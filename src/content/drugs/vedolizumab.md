@@ -3,6 +3,7 @@ name: Vedolizumab
 aliases: ["Entyvio", "Natalizumab"]
 class: "Anti-α4β7 integrin monoclonal antibody"
 classZh: "生物製劑"
+groups: ["發炎性腸道疾病用藥"]
 routes: ["IV"]
 doses:
   - { id: induction, label: "誘導", route: "IV", dose: "300 mg 第 0、2、6 週", ref: "Katzung Ch62 p.1178" }

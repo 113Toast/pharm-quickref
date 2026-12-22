@@ -3,6 +3,7 @@ name: Nitroglycerin
 aliases: ["NTG", "Glyceryl trinitrate", "GTN"]
 class: "Organic nitrate"
 classZh: "硝酸鹽類"
+groups: ["硝酸鹽與抗心絞痛藥", "其他降血壓藥"]
 routes: ["SL", "IV", "經皮貼片", "軟膏", "頰黏膜", "PO"]
 doses:
   - { id: emergency, label: "高血壓急症、急性肺水腫", route: "IV", start: "5 mcg/min", dose: "每 3–5 分鐘加 5，最高 200 mcg/min", ref: "2025 AHA/ACC 表 26" }

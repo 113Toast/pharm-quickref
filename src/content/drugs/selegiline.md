@@ -2,6 +2,7 @@
 name: Selegiline
 class: "Monoamine oxidase B inhibitor"
 classZh: "巴金森病用藥（MAO-B 抑制劑）"
+groups: ["巴金森病用藥"]
 routes: ["PO"]
 doses:
   - { id: pd, label: "巴金森病", route: "PO", start: "5 mg QD", dose: "5 mg BID（早餐、午餐）", ref: "VA PADRECC 口袋卡" }

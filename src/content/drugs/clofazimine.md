@@ -2,6 +2,7 @@
 name: Clofazimine
 class: "Riminophenazine"
 classZh: "抗分枝桿菌"
+groups: ["抗結核與抗分枝桿菌藥"]
 routes: ["PO"]
 source:
   chapter: 47

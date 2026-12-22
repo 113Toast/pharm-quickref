@@ -4,6 +4,7 @@ aliases: ["Co-amoxiclav", "Augmentin", "β-lactamase inhibitor combination"]
 terms: ["amox/clav", "amoxicillin-clavulanic acid"]
 class: "Aminopenicillin + β-lactamase inhibitor"
 classZh: "β-lactam：青黴素類"
+groups: ["青黴素類"]
 routes: ["PO"]
 doses:
   - { id: uti, label: "單純性膀胱炎（替代）", route: "PO", dose: "500 mg q8h", ref: "泌尿道感染講義" }

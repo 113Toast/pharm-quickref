@@ -2,6 +2,7 @@
 name: Degarelix
 class: "GnRH antagonist"
 classZh: "GnRH 拮抗劑"
+groups: ["荷爾蒙治療"]
 routes: ["SC"]
 source:
   chapter: 37

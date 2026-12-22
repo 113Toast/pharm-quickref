@@ -2,7 +2,8 @@
 name: Quetiapine
 aliases: ["Seroquel"]
 class: "Second-generation antipsychotic"
-classZh: "精神科用藥"
+classZh: "抗精神病藥（第二代）"
+groups: ["抗精神病藥", "情緒穩定劑"]
 routes: ["PO"]
 doses:
   - { id: scz, label: "思覺失調症", route: "PO", start: "50 mg/day", dose: "第 2 階 400 mg/day → 第 3 階 600 mg/day，仿單上限 750 mg/day", note: "第 1–4 天 50、100、200、300 mg", ref: "2025 INTEGRATE" }

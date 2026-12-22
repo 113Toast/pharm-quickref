@@ -3,6 +3,7 @@ name: Fosfomycin
 aliases: ["Fosfomycin trometamol", "Monurol"]
 class: "Phosphonic acid (cell wall synthesis inhibitor)"
 classZh: "其他抗菌藥"
+groups: ["其他抗生素"]
 routes: ["PO", "IV"]
 doses:
   - { id: cystitis, label: "單純性膀胱炎", route: "PO", dose: "3 g 單次", ref: "泌尿道感染講義" }

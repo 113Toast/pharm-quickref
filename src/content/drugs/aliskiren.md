@@ -3,6 +3,7 @@ name: Aliskiren
 aliases: ["Tekturna", "Rasilez"]
 class: "Direct renin inhibitor"
 classZh: "RAAS 抑制劑"
+groups: ["RAAS 抑制劑（ACEI、ARB、ARNI）"]
 routes: ["PO"]
 source:
   chapter: 11

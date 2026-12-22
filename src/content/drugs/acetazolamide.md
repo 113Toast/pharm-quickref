@@ -3,6 +3,7 @@ name: Acetazolamide
 aliases: ["Carbonic anhydrase inhibitor", "CAI"]
 class: "Carbonic anhydrase inhibitor"
 classZh: "碳酸酐酶抑制劑"
+groups: ["利尿劑", "青光眼用藥"]
 routes: ["PO"]
 source:
   chapter: 15

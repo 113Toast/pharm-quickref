@@ -4,6 +4,7 @@ aliases: ["Pip-tazo", "TZP", "Tazocin", "Zosyn", "Antipseudomonal penicillin"]
 terms: ["pip/tazo", "piperacillin-tazobactam"]
 class: "Ureidopenicillin + β-lactamase inhibitor"
 classZh: "β-lactam：青黴素類"
+groups: ["青黴素類"]
 routes: ["IV"]
 doses:
   - { id: book1, label: "一般劑量", route: "IV", dose: "3.375–4.5 g q4–6h", note: "CrCl≈50 用 50–75%；CrCl≈10 用 25–33%", ref: "Katzung Ch43 p.839–840, 846" }

@@ -2,7 +2,8 @@
 name: Repaglinide
 aliases: ["Meglitinide", "Glinide", "NovoNorm", "Nateglinide", "Mitiglinide"]
 class: "Meglitinide"
-classZh: "口服降血糖藥"
+classZh: "降血糖藥（glinide）"
+groups: ["口服降血糖藥"]
 routes: ["PO"]
 doses:
   - { id: book1, label: "Repaglinide", route: "PO", dose: "每餐前 0.25–4 mg（最多 16 mg/day）", ref: "Katzung Ch41 p.797" }

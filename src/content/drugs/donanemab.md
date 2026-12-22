@@ -2,6 +2,7 @@
 name: Donanemab
 class: "Anti-amyloid-β monoclonal antibody"
 classZh: "失智症用藥（抗類澱粉抗體）"
+groups: ["失智症用藥"]
 routes: ["IV"]
 doses:
   - { id: ad, label: "早期阿茲海默症", route: "IV", dose: "每 4 週：350 → 700 → 1050 → 1400 mg，之後維持 1400 mg", note: "類澱粉清除後可停", ref: "原廠仿單資訊" }

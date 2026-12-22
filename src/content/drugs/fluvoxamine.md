@@ -1,7 +1,8 @@
 ---
 name: Fluvoxamine
 class: "Selective serotonin reuptake inhibitor (SSRI)"
-classZh: "抗憂鬱藥（SSRI）"
+classZh: "SSRI"
+groups: ["抗憂鬱藥"]
 routes: ["PO"]
 doses:
   - { id: mdd, label: "重鬱症", route: "PO", start: "50 mg HS", dose: "100–200 mg/day，最多 300 mg/day", note: "超過 150 mg/day 分 2 次", ref: "BC 憂鬱症指引 2026 草案" }

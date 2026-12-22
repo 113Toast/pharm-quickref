@@ -3,6 +3,7 @@ name: Dopamine
 aliases: ["Inotrope", "Vasopressor"]
 class: "Dopamine receptor agonist (β/α at higher doses)"
 classZh: "心衰竭用藥（強心劑）"
+groups: ["升壓劑", "強心劑與心衰竭用藥"]
 routes: ["IV"]
 highAlert: true
 doses:

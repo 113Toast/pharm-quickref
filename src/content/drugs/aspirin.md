@@ -3,6 +3,7 @@ name: Aspirin
 aliases: ["Acetylsalicylic acid", "ASA"]
 class: "Irreversible COX inhibitor (antiplatelet)"
 classZh: "抗血小板藥"
+groups: ["抗血小板藥", "NSAID 與 acetaminophen"]
 routes: ["PO"]
 doses:
   - { id: stroke-load, label: "中風 DAPT", route: "PO", start: "負荷 160–325 mg", dose: "50–100 mg QD", ref: "腦中風講義" }

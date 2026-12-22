@@ -2,6 +2,7 @@
 name: Sodium zirconium cyclosilicate
 class: "Potassium binder (inorganic crystal)"
 classZh: "降鉀劑"
+groups: ["降鉀劑與降磷劑"]
 routes: ["PO"]
 source:
   chapter: 15

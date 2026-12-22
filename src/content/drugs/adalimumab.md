@@ -3,6 +3,7 @@ name: Adalimumab
 aliases: ["Humira"]
 class: "Anti-TNF monoclonal antibody (human IgG1)"
 classZh: "生物製劑"
+groups: ["免疫生物製劑（抗 TNF、IL-6 等）", "發炎性腸道疾病用藥", "類風濕性關節炎用藥（DMARD）", "乾癬用藥"]
 routes: ["SC"]
 doses:
   - { id: induction, label: "IBD 誘導", route: "SC", dose: "160 mg（分次），第 2 週 80 mg", ref: "Katzung Ch62 p.1176" }

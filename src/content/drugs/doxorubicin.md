@@ -2,6 +2,7 @@
 name: Doxorubicin
 class: "Anthracycline"
 classZh: "化療（anthracycline）"
+groups: ["化療藥"]
 routes: ["IV"]
 highAlert: true
 source:

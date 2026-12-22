@@ -3,6 +3,7 @@ name: Procainamide
 aliases: ["Class Ia antiarrhythmic", "NAPA"]
 class: "Class 1A antiarrhythmic"
 classZh: "抗心律不整藥"
+groups: ["抗心律不整藥"]
 routes: ["IV", "IM"]
 highAlert: true
 doses:

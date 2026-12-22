@@ -3,6 +3,7 @@ name: Montelukast
 aliases: ["LTRA", "Leukotriene receptor antagonist", "Singulair", "Zafirlukast", "Zileuton"]
 class: "Leukotriene pathway inhibitor"
 classZh: "氣喘／COPD 用藥"
+groups: ["吸入類固醇與抗發炎藥"]
 routes: ["PO"]
 doses:
   - { id: book1, label: "Montelukast", route: "PO", dose: "成人 10 mg QD；兒童 4–5 mg QD", ref: "Katzung Ch20 p.373–374" }

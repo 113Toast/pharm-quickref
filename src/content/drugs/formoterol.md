@@ -3,6 +3,7 @@ name: Formoterol
 aliases: ["LABA", "Oxis", "Foradil", "Arformoterol", "Indacaterol", "Olodaterol", "Vilanterol"]
 class: "Long-acting β2 agonist (LABA)"
 classZh: "氣喘／COPD 用藥"
+groups: ["支氣管擴張劑"]
 routes: ["吸入"]
 doses:
   - { id: book1, label: "維持", route: "吸入", dose: "每 12 小時", ref: "Katzung Ch20 p.368, 377", verify: "單次劑量需查仿單" }

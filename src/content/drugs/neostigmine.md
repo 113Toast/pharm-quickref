@@ -3,6 +3,7 @@ name: Neostigmine
 aliases: ["Cholinesterase inhibitor", "Carbamate", "Anticholinesterase", "Edrophonium"]
 class: "Cholinesterase inhibitor (carbamate, quaternary)"
 classZh: "膽鹼酯酶抑制劑"
+groups: ["重症肌無力用藥（膽鹼酯酶抑制劑）", "神經肌肉阻斷劑與反轉劑"]
 routes: ["IV", "SC", "PO"]
 doses:
   - { id: "d1", label: "腸麻痺、膀胱無力", route: "SC", dose: "0.5–1 mg", ref: "Katzung Ch7 p.120–121, 123–124" }

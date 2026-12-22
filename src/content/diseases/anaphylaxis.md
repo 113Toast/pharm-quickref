@@ -1,7 +1,7 @@
 ---
 title: "過敏性休克"
 titleEn: "Anaphylaxis"
-system: "其他"
+system: "呼吸與過敏"
 order: 4
 summary: "第一步是大腿外側肌肉注射 epinephrine，不要等抗組織胺或類固醇。5 分鐘沒改善就再打一次；兩次無效改低劑量靜脈輸注並大量輸液。吃 β-blocker 而反應差者考慮 glucagon。緩解後依嚴重度觀察 2、6 或 12 小時，帶自動注射筆回家。"
 aliases: ["Anaphylaxis", "過敏性休克", "全身型過敏反應", "嚴重過敏反應", "EpiPen", "自動注射筆", "Tryptase", "雙相反應", "顯影劑過敏", "蕁麻疹"]

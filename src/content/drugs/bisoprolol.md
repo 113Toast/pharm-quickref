@@ -3,6 +3,7 @@ name: Bisoprolol
 aliases: ["β1-selective blocker", "Concor"]
 class: "β1-selective antagonist"
 classZh: "β 阻斷劑"
+groups: ["β 阻斷劑", "硝酸鹽與抗心絞痛藥", "強心劑與心衰竭用藥"]
 routes: ["PO"]
 doses:
   - { id: "hf", label: "HFrEF", route: "PO", start: "1.25 mg QD", dose: "10 mg QD", ref: "2022 AHA/ACC/HFSA" }

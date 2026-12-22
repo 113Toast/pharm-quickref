@@ -1,7 +1,8 @@
 ---
 name: Colistin (polymyxin E)
 class: "Polymyxin"
-classZh: "抗生素（polymyxin）"
+classZh: "Polymyxin 類"
+groups: ["其他抗生素"]
 routes: ["IV", "Inhalation"]
 source:
   chapter: 43

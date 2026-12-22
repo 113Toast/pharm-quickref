@@ -2,6 +2,7 @@
 name: Nivolumab
 class: "Anti-PD-1 monoclonal antibody (immune checkpoint inhibitor)"
 classZh: "免疫檢查點抑制劑"
+groups: ["標靶與免疫治療"]
 routes: ["IV"]
 highAlert: true
 source:

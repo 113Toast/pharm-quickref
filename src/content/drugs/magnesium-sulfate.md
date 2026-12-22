@@ -4,6 +4,7 @@ aliases: ["MgSO4", "Magnesium"]
 terms: ["硫酸鎂"]
 class: "Miscellaneous antiarrhythmic (electrolyte)"
 classZh: "抗心律不整藥"
+groups: ["電解質補充劑", "抗心律不整藥"]
 routes: ["IV"]
 highAlert: true
 doses:

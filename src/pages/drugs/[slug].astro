@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import SourceLine from '../../components/SourceLine.astro';
+import { groupAnchor, groupSystem, systemAnchor } from '../../data/taxonomy.mjs';
 
 export async function getStaticPaths() {
   const drugs = await getCollection('drugs');
@@ -10,6 +11,7 @@ export async function getStaticPaths() {
 const { d } = Astro.props;
 const { Content } = await render(d);
 const f = d.data;
+const system = groupSystem(f.groups[0])!;
 const all = await getCollection('drugs');
 const dis = (await getCollection('diseases')).sort((a, b) => a.data.order - b.data.order);
 const rel = f.related.map((id) => all.find((x) => x.id === id)).filter(Boolean);
@@ -17,7 +19,7 @@ const inDis = dis.filter((x) => x.data.drugs.includes(d.id));
 ---
 <Base title={f.name} description={`${f.name}：${f.classZh}`} current={d.id} section="drugs">
   <article data-pagefind-body data-pagefind-meta={`rel:drugs/${d.id}.html`}>
-    <p class="mute" style="margin:0"><a href="/drugs.html">藥物</a> › {f.classZh}</p>
+    <p class="mute" style="margin:0"><a href="/drugs.html">藥物</a> › <a href={`/drugs.html#${systemAnchor(system)}`}>{system}</a> › <a href={`/drugs.html#${groupAnchor(f.groups[0])}`}>{f.groups[0]}</a></p>
     <h1 data-pagefind-meta="title">{f.name}</h1>
     {f.zh && <p style="margin:-6px 0 6px;font-size:18px">{f.zh}</p>}
     <ul class="chips">
@@ -26,7 +28,8 @@ const inDis = dis.filter((x) => x.data.drugs.includes(d.id));
     </ul>
     <div class="card">
       <dl class="facts">
-        <dt>分類</dt><dd>{f.classZh}（{f.class}）</dd>
+        <dt>機轉分類</dt><dd>{f.classZh}（{f.class}）</dd>
+        {f.groups.length > 1 && <><dt>也列在</dt><dd>{f.groups.slice(1).map((g, i) => <>{i > 0 && '、'}<a href={`/drugs.html#${groupAnchor(g)}`}>{g}</a></>)}</dd></>}
         {f.aliases.length > 0 && <><dt>別名</dt><dd>{f.aliases.join('、')}</dd></>}
         <dt>商品名</dt><dd>
           {f.brands.length ? f.brands.slice(0, 3).join('、') : '書中未載'}{f.brands.length <= 3 && <>；<span class="verify">台灣商品名需查證</span></>}

@@ -3,6 +3,7 @@ name: Isosorbide mononitrate
 aliases: ["ISMN", "Isosorbide-5-mononitrate"]
 class: "Organic nitrate"
 classZh: "硝酸鹽類"
+groups: ["硝酸鹽與抗心絞痛藥"]
 routes: ["PO"]
 doses:
   - { id: book1, label: "一般劑量", route: "PO", dose: "20 mg，每 12 小時", note: "作用時間 6–10 小時", ref: "Katzung Ch12 p.204, 207–208" }

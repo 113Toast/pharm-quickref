@@ -2,6 +2,7 @@
 name: Bortezomib
 class: "Proteasome inhibitor"
 classZh: "標靶治療（蛋白酶體抑制劑）"
+groups: ["標靶與免疫治療"]
 routes: ["SC", "IV"]
 highAlert: true
 source:

@@ -2,7 +2,8 @@
 name: Ondansetron
 aliases: ["5-HT3 antagonist", "Setron", "Zofran", "Granisetron", "Palonosetron", "Dolasetron", "Kytril", "Aloxi"]
 class: "5-HT3 receptor antagonist"
-classZh: "腸胃蠕動與止吐藥"
+classZh: "止吐劑（5-HT3 拮抗劑）"
+groups: ["止吐與促蠕動藥"]
 routes: ["PO", "IV", "經皮（granisetron）"]
 doses:
   - { id: cinv-iv, label: "化療前（IV，化療前 30 分鐘）", route: "IV", dose: "8 mg 單次", ref: "Katzung Ch62 p.1170" }

@@ -2,6 +2,7 @@
 name: Erenumab
 class: "Anti-CGRP monoclonal antibody"
 classZh: "偏頭痛預防（抗 CGRP 抗體）"
+groups: ["偏頭痛預防"]
 routes: ["SC"]
 doses:
   - { id: migraine, label: "偏頭痛預防", route: "SC", dose: "70–140 mg 每 4 週", ref: "J Headache Pain 2021 綜論" }

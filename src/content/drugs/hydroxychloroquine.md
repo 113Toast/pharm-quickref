@@ -3,6 +3,7 @@ name: Hydroxychloroquine
 aliases: ["Plaquenil", "HCQ", "Chloroquine"]
 class: "Antimalarial csDMARD"
 classZh: "免疫抑制劑"
+groups: ["類風濕性關節炎用藥（DMARD）", "抗寄生蟲與抗瘧藥", "免疫抑制劑（移植與自體免疫）"]
 routes: ["PO"]
 doses:
   - { id: max, label: "劑量上限（視網膜病變風險）", route: "PO", dose: "≤ 6 mg/kg/day（chloroquine ≤ 2.5 mg/kg/day）", ref: "Katzung Ch36 p.684" }

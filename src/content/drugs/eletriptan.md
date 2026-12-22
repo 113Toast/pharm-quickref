@@ -2,6 +2,7 @@
 name: Eletriptan
 class: "5-HT1B/1D agonist (triptan)"
 classZh: "偏頭痛急性治療（triptan）"
+groups: ["偏頭痛急性治療"]
 routes: ["PO"]
 doses:
   - { id: migraine, label: "偏頭痛發作", route: "PO", dose: "20–40 mg，最多 80 mg/day", ref: "Katzung Ch16 表 16-6" }

@@ -2,6 +2,7 @@
 name: Doxepin
 class: "Tricyclic antidepressant (low-dose H1 antagonist)"
 classZh: "安眠藥（低劑量 TCA）"
+groups: ["安眠藥", "抗憂鬱藥"]
 routes: ["PO"]
 doses:
   - { id: insomnia, label: "失眠（低劑量）", route: "PO", dose: "3–6 mg，睡前 30 分鐘內", note: "≥65 歲從 3 mg 開始；不要隨餐", ref: "MIMS Hong Kong 失眠用藥", verify: "老人劑量需查仿單" }

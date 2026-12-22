@@ -3,6 +3,7 @@ name: Sitagliptin
 aliases: ["DPP-4 inhibitor", "Gliptin", "Januvia", "Janumet"]
 class: "DPP-4 inhibitor"
 classZh: "DPP-4 抑制劑"
+groups: ["口服降血糖藥"]
 routes: ["PO"]
 doses:
   - { id: std, label: "eGFR >50", route: "PO", dose: "100 mg QD", ref: "Katzung Ch41" }

@@ -2,7 +2,8 @@
 name: Fluconazole
 aliases: ["Azole", "Triazole", "Diflucan"]
 class: "Triazole antifungal"
-classZh: "抗黴菌藥"
+classZh: "抗黴菌藥（azole）"
+groups: ["抗黴菌藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: ie-step, label: "念珠菌心內膜炎術後降階", route: "PO", dose: "400–800 mg/day", ref: "心內膜炎講義" }

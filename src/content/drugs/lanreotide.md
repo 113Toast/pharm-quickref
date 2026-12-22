@@ -2,6 +2,7 @@
 name: Lanreotide
 class: "Long-acting somatostatin analog"
 classZh: "體抑素類似物"
+groups: ["垂體荷爾蒙與雄性素"]
 routes: ["SC"]
 source:
   chapter: 37

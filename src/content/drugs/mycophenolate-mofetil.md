@@ -3,6 +3,7 @@ name: Mycophenolate mofetil
 aliases: ["CellCept"]
 class: "Antimetabolite (IMPDH inhibitor)"
 classZh: "免疫抑制劑（抗代謝）"
+groups: ["免疫抑制劑（移植與自體免疫）"]
 routes: ["PO", "IV"]
 doses:
   - { id: sle, label: "狼瘡與狼瘡腎炎", route: "PO", dose: "2–3 g/day 分次，最多 3 g/day", ref: "2025 ACR SLE 表 5" }

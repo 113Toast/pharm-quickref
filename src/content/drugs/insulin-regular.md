@@ -4,6 +4,7 @@ aliases: ["Human regular insulin", "RI", "Humulin R", "Novolin R", "U500", "短�
 brands: ["Humulin R", "Novolin R"]
 class: "Short-acting insulin"
 classZh: "胰島素"
+groups: ["胰島素與升糖素"]
 routes: ["SC", "IV"]
 highAlert: true
 doses:

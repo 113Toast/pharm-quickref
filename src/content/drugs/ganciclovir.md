@@ -2,7 +2,8 @@
 name: Ganciclovir
 aliases: ["Cytovene"]
 class: "Acyclic guanosine analog (anti-CMV)"
-classZh: "抗病毒藥"
+classZh: "抗 CMV"
+groups: ["抗疱疹與 CMV 藥"]
 routes: ["IV", "眼內注射", "眼用凝膠"]
 highAlert: true
 doses:

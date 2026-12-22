@@ -3,6 +3,7 @@ name: Gabapentin
 aliases: ["Neurontin", "Gabapentin enacarbil"]
 class: "Gabapentinoid (α2δ ligand)"
 classZh: "抗癲癇藥"
+groups: ["抗癲癇藥", "神經痛用藥"]
 routes: ["PO"]
 doses:
   - { id: epilepsy, label: "局部發作", route: "PO", start: "900 mg/day 分 3 次（急需時可到 3600）", dose: "依反應調整，部分需更高", ref: "Katzung Ch24 p.439" }

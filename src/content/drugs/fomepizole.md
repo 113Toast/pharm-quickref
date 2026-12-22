@@ -2,6 +2,7 @@
 name: Fomepizole
 class: "Alcohol dehydrogenase inhibitor"
 classZh: "解毒劑（甲醇、乙二醇）"
+groups: ["解毒劑"]
 routes: ["IV"]
 doses:
   - { id: alcohol, label: "甲醇、乙二醇中毒", route: "IV", start: "15 mg/kg", dose: "10 mg/kg q12h × 4 次，再 15 mg/kg q12h", note: "每次輸注 30 分鐘；透析時改 q4h", ref: "紐西蘭 Medsafe 仿單" }

@@ -2,6 +2,7 @@
 name: Olezarsen
 class: "Antisense oligonucleotide (APOC3)"
 classZh: "降三酸甘油酯（反義寡核苷酸）"
+groups: ["降血脂藥"]
 routes: ["SC"]
 source:
   chapter: 35

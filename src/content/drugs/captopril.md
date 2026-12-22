@@ -3,6 +3,7 @@ name: Captopril
 aliases: ["ACEI", "ACE inhibitor"]
 class: "ACE inhibitor"
 classZh: "ACE 抑制劑（ACEI）"
+groups: ["RAAS 抑制劑（ACEI、ARB、ARNI）"]
 routes: ["PO"]
 doses:
   - { id: htn, label: "高血壓", route: "PO", start: "25 mg BID–TID", dose: "12.5–150 mg/day，分 2–3 次", note: "飯前 1 小時服用（食物降低吸收 30–40%）", ref: "2017 ACC/AHA", verify: "2025 版範圍需對照原表" }

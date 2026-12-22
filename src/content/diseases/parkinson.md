@@ -1,7 +1,7 @@
 ---
 title: "巴金森病"
 titleEn: "Parkinson disease"
-system: "神經與精神"
+system: "神經"
 order: 6
 summary: "Levodopa 是首選起始藥，用一般劑型、最低有效劑量。70 歲以上、有認知障礙、幻覺或衝動控制問題者避免多巴胺致效劑。藥效波動時加 MAO-B 或 COMT 抑制劑。住院時準時給藥、不可突然停，避免 metoclopramide 與 haloperidol。"
 aliases: ["Parkinson", "巴金森病", "帕金森氏症", "PD", "Levodopa", "Madopar", "Sinemet", "Stalevo", "Dopamine agonist", "MAO-B", "COMT", "Wearing-off", "異動症", "Dyskinesia", "On-off"]

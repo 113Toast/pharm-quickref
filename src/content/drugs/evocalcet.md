@@ -2,6 +2,7 @@
 name: Evocalcet
 class: "Calcimimetic"
 classZh: "擬鈣劑"
+groups: ["維生素 D 與副甲狀腺用藥"]
 routes: ["PO"]
 source:
   chapter: 42

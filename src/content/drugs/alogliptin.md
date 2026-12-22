@@ -3,6 +3,7 @@ name: Alogliptin
 aliases: ["DPP-4 inhibitor", "Nesina", "Saxagliptin", "Vildagliptin"]
 class: "DPP-4 inhibitor"
 classZh: "DPP-4 抑制劑"
+groups: ["口服降血糖藥"]
 routes: ["PO"]
 doses:
   - { id: std, label: "腎功能正常", route: "PO", dose: "25 mg QD", ref: "Katzung Ch41" }

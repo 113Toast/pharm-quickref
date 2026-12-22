@@ -3,6 +3,7 @@ name: Physostigmine
 aliases: ["Eserine", "Cholinesterase inhibitor", "Antidote"]
 class: "Cholinesterase inhibitor (tertiary amine)"
 classZh: "膽鹼酯酶抑制劑"
+groups: ["解毒劑"]
 routes: ["IV"]
 doses:
   - { id: "d1", label: "成人", route: "IV（緩慢）", dose: "1–4 mg", ref: "Katzung Ch7 p.120, 125" }

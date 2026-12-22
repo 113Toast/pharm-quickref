@@ -2,6 +2,7 @@
 name: Donepezil
 class: "Cholinesterase inhibitor"
 classZh: "失智症用藥（膽鹼酯酶抑制劑）"
+groups: ["失智症用藥"]
 routes: ["PO"]
 doses:
   - { id: ad, label: "阿茲海默症", route: "PO", start: "5 mg QD", dose: "4–6 週後加到 10 mg HS", ref: "MIMS 2026" }

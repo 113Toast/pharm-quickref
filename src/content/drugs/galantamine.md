@@ -2,6 +2,7 @@
 name: Galantamine
 class: "Cholinesterase inhibitor"
 classZh: "失智症用藥（膽鹼酯酶抑制劑）"
+groups: ["失智症用藥"]
 routes: ["PO"]
 doses:
   - { id: ad, label: "阿茲海默症（ER）", route: "PO", start: "8 mg QD", dose: "4 週後 16 mg QD", ref: "MIMS 2026", verify: "上限 16 或 24 mg/day，各國仿單不同" }

@@ -2,6 +2,7 @@
 name: Abiraterone acetate
 class: "CYP17 inhibitor"
 classZh: "抗雄性素"
+groups: ["荷爾蒙治療"]
 routes: ["PO"]
 source:
   chapter: 40

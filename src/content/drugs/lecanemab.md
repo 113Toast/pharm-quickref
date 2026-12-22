@@ -2,6 +2,7 @@
 name: Lecanemab
 class: "Anti-amyloid-β monoclonal antibody"
 classZh: "失智症用藥（抗類澱粉抗體）"
+groups: ["失智症用藥"]
 routes: ["IV"]
 doses:
   - { id: iv, label: "早期阿茲海默症", route: "IV", dose: "10 mg/kg 每 2 週；18 個月後可改每 4 週", ref: "FDA 仿單 2025" }

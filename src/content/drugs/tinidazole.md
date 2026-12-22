@@ -2,6 +2,7 @@
 name: Tinidazole
 class: "Nitroimidazole"
 classZh: "抗原蟲／抗厭氧菌"
+groups: ["抗寄生蟲與抗瘧藥"]
 routes: ["PO"]
 doses:
   - { id: trich, label: "滴蟲（替代）", route: "PO", dose: "2 g 單次", ref: "2021 CDC" }

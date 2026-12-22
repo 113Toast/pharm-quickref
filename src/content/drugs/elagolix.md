@@ -2,6 +2,7 @@
 name: Elagolix
 class: "Oral GnRH antagonist"
 classZh: "GnRH 拮抗劑（口服）"
+groups: ["不孕與子宮內膜異位用藥"]
 routes: ["PO"]
 source:
   chapter: 37

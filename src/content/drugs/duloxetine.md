@@ -1,7 +1,8 @@
 ---
 name: Duloxetine
 class: "Serotonin–norepinephrine reuptake inhibitor (SNRI)"
-classZh: "抗憂鬱藥（SNRI）"
+classZh: "SNRI"
+groups: ["抗憂鬱藥", "抗焦慮藥與 benzodiazepine", "神經痛用藥"]
 routes: ["PO"]
 doses:
   - { id: neuropathic, label: "神經病變痛", route: "PO", start: "20–30 mg QD", dose: "60 mg QD", ref: "MD Anderson 癌痛流程、MSD Manual" }

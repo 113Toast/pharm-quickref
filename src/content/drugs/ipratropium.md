@@ -3,6 +3,7 @@ name: Ipratropium
 aliases: ["SAMA", "Atrovent", "Combivent", "Berodual"]
 class: "Short-acting muscarinic antagonist (SAMA)"
 classZh: "氣喘／COPD 用藥"
+groups: ["支氣管擴張劑"]
 routes: ["吸入"]
 doses:
   - { id: asthma, label: "氣喘中重度發作，與 SABA 併用", route: "MDI", dose: "4 噴，每次與 SABA 一起給，最多 3 次", note: "只在前 1–2 小時有益", ref: "GINA 2026" }

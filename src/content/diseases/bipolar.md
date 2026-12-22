@@ -1,7 +1,7 @@
 ---
 title: "雙極性疾患"
 titleEn: "Bipolar disorder"
-system: "神經與精神"
+system: "精神與睡眠"
 order: 7
 summary: "躁期首選 lithium、valproate 或第二代抗精神病藥，嚴重時合併；抗憂鬱藥要停。鬱期首選 quetiapine、lurasidone、cariprazine、lithium 或 lamotrigine，第一型不可單用抗憂鬱藥。維持期 lithium 證據最強。可能懷孕者避免 valproate。Lithium 要追濃度、腎功能、甲狀腺與鈣。"
 aliases: ["Bipolar disorder", "雙極性疾患", "躁鬱症", "躁期", "Mania", "輕躁期", "Hypomania", "情緒穩定劑", "Mood stabilizer", "鋰鹽中毒", "Lithium toxicity", "雙極性憂鬱"]

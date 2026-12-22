@@ -3,6 +3,7 @@ name: Glucagon
 aliases: ["升糖素", "Baqsimi", "Hypoglycemia rescue"]
 class: "Pancreatic hormone"
 classZh: "胰島素"
+groups: ["胰島素與升糖素", "過敏性休克與血管性水腫用藥", "解毒劑"]
 routes: ["SC", "IM", "IV", "鼻噴"]
 doses:
   - { id: hypo, label: "嚴重低血糖", route: "SC／IM", dose: "1 mg", ref: "Katzung Ch41 p.806" }

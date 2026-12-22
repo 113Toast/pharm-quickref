@@ -2,6 +2,7 @@
 name: Tizanidine
 class: "Centrally acting / spasmolytic muscle relaxant"
 classZh: "肌肉鬆弛劑（中樞性或解痙）"
+groups: ["解痙與肌肉鬆弛劑"]
 routes: ["PO"]
 source:
   chapter: 27

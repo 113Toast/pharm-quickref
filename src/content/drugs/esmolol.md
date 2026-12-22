@@ -2,6 +2,7 @@
 name: Esmolol
 class: "β1-selective blocker (ultra-short acting)"
 classZh: "β 阻斷劑"
+groups: ["β 阻斷劑", "抗心律不整藥"]
 routes: ["IV"]
 highAlert: true
 doses:

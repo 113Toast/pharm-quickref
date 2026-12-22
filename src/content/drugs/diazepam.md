@@ -2,7 +2,8 @@
 name: Diazepam
 aliases: ["Valium"]
 class: "Benzodiazepine (long-acting)"
-classZh: "鎮靜安眠藥"
+classZh: "Benzodiazepine"
+groups: ["抗焦慮藥與 benzodiazepine", "抗癲癇藥", "解痙與肌肉鬆弛劑", "戒菸、戒酒與成癮治療"]
 routes: ["PO", "IV", "直腸", "鼻噴"]
 highAlert: true
 doses:

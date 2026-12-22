@@ -3,6 +3,7 @@ name: Glycopyrrolate
 aliases: ["Glycopyrronium", "Robinul", "Antimuscarinic"]
 class: "Muscarinic antagonist (quaternary)"
 classZh: "抗膽鹼藥"
+groups: ["神經肌肉阻斷劑與反轉劑"]
 routes: ["IV", "IM", "PO", "吸入"]
 source:
   chapter: 8

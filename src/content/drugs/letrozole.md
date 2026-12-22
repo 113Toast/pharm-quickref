@@ -2,6 +2,7 @@
 name: Letrozole
 class: "Nonsteroidal aromatase inhibitor"
 classZh: "芳香環酶抑制劑"
+groups: ["荷爾蒙治療", "不孕與子宮內膜異位用藥"]
 routes: ["PO"]
 source:
   chapter: 40

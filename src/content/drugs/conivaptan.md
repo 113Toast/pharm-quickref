@@ -2,6 +2,7 @@
 name: Conivaptan
 class: "Vasopressin receptor antagonist (vaptan)"
 classZh: "利尿劑（升壓素拮抗劑）"
+groups: ["低血鈉用藥（vaptan）", "利尿劑"]
 routes: ["IV"]
 source:
   chapter: 15

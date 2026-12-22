@@ -3,6 +3,7 @@ name: Salmeterol
 aliases: ["LABA", "Serevent", "Seretide", "Advair", "Fluticasone-salmeterol"]
 class: "Long-acting β2 agonist (LABA)"
 classZh: "氣喘／COPD 用藥"
+groups: ["支氣管擴張劑"]
 routes: ["吸入"]
 source:
   chapter: 20

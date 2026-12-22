@@ -3,6 +3,7 @@ name: Disopyramide
 aliases: ["Norpace", "Rythmodan"]
 class: "Class IA antiarrhythmic"
 classZh: "抗心律不整藥"
+groups: ["抗心律不整藥"]
 routes: ["PO"]
 highAlert: true
 source:

@@ -2,6 +2,7 @@
 name: Pancrelipase
 class: "Pancreatic enzyme replacement"
 classZh: "胰臟酵素補充"
+groups: ["肝膽與胰臟用藥"]
 routes: ["PO"]
 source:
   chapter: 62

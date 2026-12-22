@@ -3,6 +3,7 @@ name: Pregabalin
 aliases: ["Lyrica"]
 class: "Gabapentinoid (α2δ ligand)"
 classZh: "抗癲癇藥"
+groups: ["抗癲癇藥", "抗焦慮藥與 benzodiazepine", "神經痛用藥"]
 routes: ["PO"]
 doses:
   - { id: epilepsy, label: "局部發作", route: "PO", start: "150 mg/day（或 50–75 mg/day 減少起始副作用）", dose: "150–600 mg/day 分 2–3 次", ref: "Katzung Ch24 p.439" }

@@ -2,6 +2,7 @@
 name: Pamidronate
 class: "Bisphosphonate (amino, IV)"
 classZh: "雙磷酸鹽"
+groups: ["骨質疏鬆用藥"]
 routes: ["IV"]
 doses:
   - { id: hyperca, label: "惡性高血鈣（Katzung）", route: "IV", dose: "60–90 mg，輸注 2–4 小時", ref: "Katzung Ch42 p.822" }

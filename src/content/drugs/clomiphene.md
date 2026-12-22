@@ -2,6 +2,7 @@
 name: Clomiphene citrate
 class: "Selective estrogen receptor modulator"
 classZh: "排卵誘導劑"
+groups: ["不孕與子宮內膜異位用藥"]
 routes: ["PO"]
 source:
   chapter: 40

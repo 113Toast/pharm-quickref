@@ -4,6 +4,7 @@ aliases: ["6-MP", "Purinethol"]
 terms: ["6-MP"]
 class: "Purine antimetabolite (thiopurine)"
 classZh: "免疫抑制劑"
+groups: ["免疫抑制劑（移植與自體免疫）", "發炎性腸道疾病用藥", "化療藥"]
 routes: ["PO"]
 doses:
   - { id: ibd, label: "IBD 維持", route: "PO", dose: "1–1.5 mg/kg/day", ref: "IBD 講義" }

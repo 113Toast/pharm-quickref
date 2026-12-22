@@ -2,6 +2,7 @@
 name: Lenacapavir
 class: "HIV capsid inhibitor"
 classZh: "抗 HIV（衣殼抑制劑）"
+groups: ["抗 HIV 藥"]
 routes: ["PO", "SC"]
 source:
   chapter: 49

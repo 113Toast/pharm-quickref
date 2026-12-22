@@ -2,6 +2,7 @@
 name: Cinacalcet
 class: "Calcimimetic (CaSR activator)"
 classZh: "擬鈣劑"
+groups: ["維生素 D 與副甲狀腺用藥"]
 routes: ["PO"]
 doses:
   - { id: shpt, label: "次發性副甲狀腺亢進（透析）", route: "PO", start: "30 mg QD", dose: "每 2–4 週調整，最大 180 mg/day", ref: "FDA 仿單", verify: "Katzung 未列劑量" }

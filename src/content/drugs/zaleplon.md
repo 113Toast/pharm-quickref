@@ -2,6 +2,7 @@
 name: Zaleplon
 class: "Nonbenzodiazepine hypnotic (Z-drug)"
 classZh: "安眠藥（Z 藥）"
+groups: ["安眠藥"]
 routes: ["PO"]
 doses:
   - { id: insomnia, label: "失眠", route: "PO", dose: "5–10 mg HS，最多 20 mg/day", note: "≥65 歲從 5 mg 開始", ref: "MIMS Hong Kong 失眠用藥" }

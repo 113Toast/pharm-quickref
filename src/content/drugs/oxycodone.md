@@ -1,7 +1,8 @@
 ---
 name: Oxycodone
 class: "Strong μ-opioid agonist"
-classZh: "鴉片類止痛劑"
+classZh: "鴉片類止痛藥"
+groups: ["鴉片類止痛藥"]
 routes: ["PO"]
 highAlert: true
 doses:

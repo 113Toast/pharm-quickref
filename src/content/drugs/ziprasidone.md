@@ -1,7 +1,8 @@
 ---
 name: Ziprasidone
 class: "Second-generation (atypical) antipsychotic"
-classZh: "第二代抗精神病藥"
+classZh: "抗精神病藥（第二代）"
+groups: ["抗精神病藥"]
 routes: ["PO", "IM"]
 doses:
   - { id: scz, label: "思覺失調症", route: "PO", start: "40 mg/day", dose: "第 2 階 80 mg/day → 第 3 階 160 mg/day，仿單上限 160 mg/day", note: "分 2 次，隨餐", ref: "2025 INTEGRATE" }

@@ -2,6 +2,7 @@
 name: Atogepant
 class: "CGRP receptor antagonist (gepant)"
 classZh: "偏頭痛用藥（gepant）"
+groups: ["偏頭痛預防"]
 routes: ["PO"]
 doses:
   - { id: migraine, label: "偏頭痛預防", route: "PO", dose: "60 mg QD", note: "強效 CYP3A4 抑制劑或腎功能差要減量", ref: "Dtsch Arztebl Int 2026 綜論" }

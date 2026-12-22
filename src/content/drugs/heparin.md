@@ -3,6 +3,7 @@ name: Heparin
 aliases: ["UFH", "Unfractionated heparin"]
 class: "Indirect thrombin inhibitor"
 classZh: "抗凝血劑（肝素類）"
+groups: ["抗凝血劑"]
 routes: ["IV", "SC"]
 highAlert: true
 doses:

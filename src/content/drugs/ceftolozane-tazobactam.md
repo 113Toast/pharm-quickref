@@ -3,6 +3,7 @@ name: Ceftolozane/tazobactam
 aliases: ["C/T", "Zerbaxa"]
 class: "Cephalosporin + β-lactamase inhibitor"
 classZh: "β-lactam：頭孢菌素"
+groups: ["頭孢菌素"]
 routes: ["IV"]
 doses:
   - { id: book1, label: "一般劑量", route: "IV", dose: "1.5 g q8h", note: "CrCl≈50 用 25–50%；CrCl≈10：未研究", ref: "Katzung Ch43 p.842, 844, 846" }

@@ -3,6 +3,7 @@ name: Morphine
 aliases: ["MS Contin", "Morphine sulfate"]
 class: "Strong μ-opioid agonist"
 classZh: "鴉片類止痛藥"
+groups: ["鴉片類止痛藥"]
 routes: ["PO", "IV", "IM", "SC"]
 highAlert: true
 doses:

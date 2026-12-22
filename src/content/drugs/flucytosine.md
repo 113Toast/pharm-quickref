@@ -3,6 +3,7 @@ name: Flucytosine
 aliases: ["5-FC", "5-Fluorocytosine", "Ancobon"]
 class: "Pyrimidine analog antifungal"
 classZh: "抗黴菌藥"
+groups: ["抗黴菌藥"]
 routes: ["PO"]
 doses:
   - { id: std, label: "腎功能正常", route: "PO", dose: "100 mg/kg/day 分次", ref: "Katzung Ch48 p.901" }

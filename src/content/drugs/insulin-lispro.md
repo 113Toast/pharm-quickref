@@ -4,6 +4,7 @@ aliases: ["Insulin aspart", "Insulin glulisine", "Rapid-acting insulin analog", 
 brands: ["Humalog", "Novolog", "Apidra", "Fiasp", "Lyumjev"]
 class: "Rapid-acting insulin analog"
 classZh: "胰島素"
+groups: ["胰島素與升糖素"]
 routes: ["SC", "IV"]
 highAlert: true
 doses:

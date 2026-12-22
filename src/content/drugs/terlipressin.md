@@ -2,6 +2,7 @@
 name: Terlipressin
 class: "Vasopressin analog (V1 agonist)"
 classZh: "升壓素類似物"
+groups: ["肝膽與胰臟用藥", "垂體荷爾蒙與雄性素"]
 routes: ["IV"]
 source:
   chapter: 37

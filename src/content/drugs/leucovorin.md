@@ -3,6 +3,7 @@ name: Leucovorin (folinic acid)
 terms: ["folinic acid", "calcium folinate"]
 class: "Reduced folate"
 classZh: "葉酸還原型（解救劑）"
+groups: ["化療輔助與保護藥", "解毒劑"]
 routes: ["IV", "IM", "PO"]
 source:
   chapter: 54

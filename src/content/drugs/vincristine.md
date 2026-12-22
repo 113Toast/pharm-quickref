@@ -2,6 +2,7 @@
 name: Vincristine
 class: "Vinca alkaloid"
 classZh: "化療（vinca 生物鹼）"
+groups: ["化療藥"]
 routes: ["IV"]
 highAlert: true
 source:

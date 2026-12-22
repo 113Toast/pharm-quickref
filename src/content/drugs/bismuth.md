@@ -2,6 +2,7 @@
 name: Bismuth subsalicylate / subcitrate
 class: "Bismuth compound"
 classZh: "鉍劑"
+groups: ["胃黏膜保護劑"]
 routes: ["PO"]
 source:
   chapter: 62

@@ -2,6 +2,7 @@
 name: Tamoxifen
 class: "Selective estrogen receptor modulator (SERM)"
 classZh: "抗荷爾蒙（SERM）"
+groups: ["荷爾蒙治療"]
 routes: ["PO"]
 source:
   chapter: 54

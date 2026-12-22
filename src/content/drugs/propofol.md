@@ -2,6 +2,7 @@
 name: Propofol
 class: "Intravenous general anesthetic (alkylphenol)"
 classZh: "靜脈麻醉劑"
+groups: ["全身麻醉與鎮靜藥"]
 routes: ["IV"]
 highAlert: true
 doses:

@@ -3,6 +3,7 @@ name: Tetracycline
 aliases: ["Tetracycline hydrochloride"]
 class: "Tetracycline"
 classZh: "四環黴素類"
+groups: ["四環黴素類"]
 routes: ["PO"]
 doses:
   - { id: hp, label: "H. pylori 四合一", route: "PO", dose: "500 mg QID", ref: "2024 ACG" }

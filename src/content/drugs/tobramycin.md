@@ -3,6 +3,7 @@ name: Tobramycin
 aliases: ["Aminoglycoside", "TOBI"]
 class: "Aminoglycoside"
 classZh: "胺基醣苷類"
+groups: ["胺基醣苷類"]
 routes: ["IV", "IM", "吸入", "眼用"]
 highAlert: true
 doses:

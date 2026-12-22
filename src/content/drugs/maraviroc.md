@@ -2,6 +2,7 @@
 name: Maraviroc
 class: "CCR5 antagonist"
 classZh: "抗 HIV（進入抑制劑）"
+groups: ["抗 HIV 藥"]
 routes: ["PO"]
 source:
   chapter: 49

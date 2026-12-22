@@ -2,6 +2,7 @@
 name: Baricitinib
 class: "JAK1/JAK2 inhibitor (tsDMARD)"
 classZh: "類風濕性關節炎用藥（JAK 抑制劑）"
+groups: ["類風濕性關節炎用藥（DMARD）"]
 routes: ["PO"]
 doses:
   - { id: ra, label: "類風濕性關節炎", route: "PO", dose: "2 mg QD", note: "歐洲可用 4 mg；eGFR <60 減量或避免", ref: "Katzung Ch36 p.687" }

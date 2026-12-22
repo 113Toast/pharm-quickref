@@ -4,6 +4,7 @@ aliases: ["Ampicillin/sulbactam", "Unasyn", "Aminopenicillin"]
 terms: ["ampicillin-sulbactam", "amp/sulbactam"]
 class: "Aminopenicillin (± sulbactam)"
 classZh: "β-lactam：青黴素類"
+groups: ["青黴素類"]
 routes: ["IV", "PO"]
 doses:
   - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "2 g q4h", ref: "2004 IDSA" }

@@ -3,6 +3,7 @@ name: Albuterol
 aliases: ["Salbutamol", "SABA", "Ventolin", "Levalbuterol"]
 class: "Short-acting β2 agonist (SABA)"
 classZh: "氣喘／COPD 用藥"
+groups: ["支氣管擴張劑"]
 routes: ["吸入", "PO"]
 doses:
   - { id: acute, label: "氣喘急性發作，中度", route: "MDI＋吸藥輔助器", dose: "4–6 噴，每 20–30 分鐘 1 次，最多 3 次", note: "每次只按 1 噴；或霧化 2.5 mg", ref: "GINA 2026" }

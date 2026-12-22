@@ -2,7 +2,8 @@
 name: Nystatin
 aliases: ["Polyene", "Mycostatin", "制黴菌素"]
 class: "Polyene antifungal (topical)"
-classZh: "抗黴菌藥"
+classZh: "抗黴菌藥（polyene）"
+groups: ["抗黴菌藥", "外用抗感染藥"]
 routes: ["局部", "PO（不吸收）"]
 source:
   chapter: 48

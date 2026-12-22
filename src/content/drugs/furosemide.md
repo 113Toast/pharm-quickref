@@ -3,6 +3,7 @@ name: Furosemide
 aliases: ["Loop diuretic"]
 class: "Loop diuretic"
 classZh: "環利尿劑"
+groups: ["利尿劑"]
 routes: ["PO", "IV"]
 doses:
   - { id: ascites, label: "肝硬化腹水", route: "PO", start: "40 mg QD", dose: "與 spironolactone 同比例增加，最多 160 mg/day", ref: "2021 AASLD" }

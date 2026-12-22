@@ -3,6 +3,7 @@ name: Nebivolol
 aliases: ["Vasodilating β-blocker", "Nebilet", "Bystolic"]
 class: "Highly β1-selective antagonist with NO-mediated vasodilation"
 classZh: "β 阻斷劑"
+groups: ["β 阻斷劑"]
 routes: ["PO"]
 source:
   chapter: 10

@@ -2,6 +2,7 @@
 name: Somatostatin
 class: "Hypothalamic peptide hormone"
 classZh: "體抑素"
+groups: ["垂體荷爾蒙與雄性素"]
 routes: ["IV"]
 source:
   chapter: 37

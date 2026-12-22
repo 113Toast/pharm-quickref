@@ -3,6 +3,7 @@ name: Levetiracetam
 aliases: ["Keppra", "Brivaracetam"]
 class: "SV2A ligand antiseizure medication"
 classZh: "抗癲癇藥"
+groups: ["抗癲癇藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: adult, label: "成人", route: "PO／IV", start: "500–1000 mg/day 分 2 次", dose: "每 2–4 週加 1000 mg，最多 3000 mg/day", ref: "Katzung Ch24 p.442" }

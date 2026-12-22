@@ -3,6 +3,7 @@ name: Celecoxib
 aliases: ["Celebrex", "Meloxicam", "Etodolac"]
 class: "COX-2 selective inhibitor"
 classZh: "NSAID"
+groups: ["NSAID 與 acetaminophen"]
 routes: ["PO"]
 doses:
   - { id: oa-ra, label: "OA、RA、AS", route: "PO", dose: "100–200 mg BID", ref: "Katzung Ch36 p.678" }

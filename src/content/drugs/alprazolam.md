@@ -2,7 +2,8 @@
 name: Alprazolam
 aliases: ["Xanax"]
 class: "Benzodiazepine (triazolo, intermediate-acting)"
-classZh: "抗焦慮藥（benzodiazepine）"
+classZh: "Benzodiazepine"
+groups: ["抗焦慮藥與 benzodiazepine"]
 routes: ["PO"]
 doses:
   - { id: anxiety, label: "焦慮或恐慌，短期", route: "PO", dose: "0.25–0.5 mg，每天 2–3 次", note: "綜論所列總量 1–4 mg/day", ref: "Katzung Ch22 表 22-3" }

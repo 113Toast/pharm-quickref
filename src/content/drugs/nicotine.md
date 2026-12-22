@@ -3,6 +3,7 @@ name: Nicotine replacement therapy
 terms: ["NRT", "nicotine patch", "nicotine gum"]
 class: "Nicotinic agonist"
 classZh: "戒菸（尼古丁替代）"
+groups: ["戒菸、戒酒與成癮治療"]
 routes: ["Transdermal", "Buccal", "Inhalation"]
 source:
   chapter: 32

@@ -1,7 +1,7 @@
 ---
 title: "失眠"
 titleEn: "Insomnia"
-system: "神經與精神"
+system: "精神與睡眠"
 order: 9
 summary: "慢性失眠第一線是失眠認知行為治療，單靠睡眠衛教不夠。要用藥時選低劑量 doxepin、食慾素受體拮抗劑或 Z-drug，最低劑量、最短時間。不建議 benzodiazepine、trazodone、抗組織胺、抗精神病藥或褪黑激素治慢性失眠。Z-drug 健保首次最多 7 天。"
 aliases: ["Insomnia", "失眠", "安眠藥", "Hypnotic", "Z-drug", "Zolpidem", "Stilnox", "使蒂諾斯", "Eszopiclone", "Zaleplon", "Suvorexant", "Lemborexant", "Daridorexant", "DORA", "CBT-I", "睡眠衛生", "褪黑激素", "Melatonin"]

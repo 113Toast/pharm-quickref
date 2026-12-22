@@ -3,6 +3,7 @@ name: Tadalafil
 aliases: ["Cialis"]
 class: "Phosphodiesterase-5 inhibitor"
 classZh: "PDE5 抑制劑"
+groups: ["勃起功能障礙用藥", "肺動脈高壓用藥", "攝護腺肥大用藥"]
 routes: ["PO"]
 doses:
   - { id: bph, label: "攝護腺肥大", route: "PO", dose: "5 mg QD", note: "CrCl 30–50 從 2.5 mg 開始；<30 不建議", ref: "2026 AUA（專業媒體摘要）" }

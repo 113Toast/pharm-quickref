@@ -2,7 +2,8 @@
 name: Foscarnet
 aliases: ["Foscavir"]
 class: "Pyrophosphate analog (DNA polymerase inhibitor)"
-classZh: "抗病毒藥"
+classZh: "抗 CMV"
+groups: ["抗疱疹與 CMV 藥"]
 routes: ["IV"]
 highAlert: true
 doses:

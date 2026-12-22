@@ -2,6 +2,7 @@
 name: Plecanatide
 class: "Guanylate cyclase-C agonist"
 classZh: "便秘用藥（GC-C 致效劑）"
+groups: ["便秘用藥"]
 routes: ["PO"]
 source:
   chapter: 62

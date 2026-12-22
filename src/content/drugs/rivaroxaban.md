@@ -3,6 +3,7 @@ name: Rivaroxaban
 aliases: ["DOAC", "NOAC", "Factor Xa inhibitor"]
 class: "Direct factor Xa inhibitor"
 classZh: "抗凝血劑（口服）"
+groups: ["抗凝血劑"]
 routes: ["PO"]
 highAlert: true
 doses:
