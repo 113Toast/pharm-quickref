@@ -10,11 +10,13 @@ const link = (href, text) => el('a', { href, className: ['al'] }, [txt(text)]);
 
 function doseTable(doses) {
   const any = (k) => doses.some((d) => d[k]);
-  const cols = [['情境', (d) => d.label], any('route') && ['途徑', (d) => d.route], any('start') && ['起始', (d) => d.start],
-    [doses.every((d) => d.start) ? '維持或目標' : '劑量', (d) => d.dose], any('note') && ['備註', (d) => d.note]].filter(Boolean);
-  const row = (d) => el('tr', {}, [...cols.map(([, f]) => el('td', f(d) ? {} : { className: ['none'] }, [txt(f(d) || '—')])),
-    el('td', {}, [txt(`〔${d.ref}〕`), ...(d.verify ? [el('span', { className: ['verify'] }, [txt(d.verify)])] : [])])]);
-  return el('table', {}, [
+  const goal = doses.every((d) => d.start) ? '維持或目標' : '劑量';
+  // 第三個值是樣式用的 class；第四個值是手機版顯示在數字前面的欄名
+  const cols = [['情境', (d) => d.label, 'd-label'], any('route') && ['途徑', (d) => d.route, 'd-route'], any('start') && ['起始', (d) => d.start, 'd-dose', '起始'],
+    [goal, (d) => d.dose, 'd-dose', any('start') && goal], any('note') && ['備註', (d) => d.note, 'd-note']].filter(Boolean);
+  const row = (d) => el('tr', {}, [...cols.map(([, f, cls, name]) => el('td', { className: f(d) ? [cls] : [cls, 'none'], ...(name && { dataL: name }) }, [txt(f(d) || '—')])),
+    el('td', { className: ['d-src'] }, [txt(`〔${d.ref}〕`), ...(d.verify ? [el('span', { className: ['verify'] }, [txt(d.verify)])] : [])])]);
+  return el('table', { className: ['doses'] }, [
     el('thead', {}, [el('tr', {}, [...cols.map(([h]) => el('th', {}, [txt(h)])), el('th', {}, [txt('來源')])])]),
     el('tbody', {}, doses.map(row)),
   ]);

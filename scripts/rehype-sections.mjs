@@ -1,4 +1,5 @@
 // 把 markdown 內文依 h2 切成 <section class="sec">，大螢幕時可排成多欄卡片。
+// 「給藥途徑與劑量」加上 sec-dose，用劑量底色標出。
 // 含 4 欄以上表格的段落加上 wide，讓它橫跨整列。
 // 〔講義〕〔2025 AHA/ACC〕這類來源標記包成 <span class="ref">，講義、指引、課本用不同顏色。
 function markRefs(node) {
@@ -18,6 +19,8 @@ function markRefs(node) {
   node.children = kids;
 }
 
+const text = (n) => n.value ?? (n.children || []).map(text).join('');
+
 export default function rehypeSections() {
   return (tree) => {
     markRefs(tree);
@@ -25,7 +28,7 @@ export default function rehypeSections() {
     let cur = null;
     for (const node of tree.children) {
       if (node.type === 'element' && node.tagName === 'h2') {
-        cur = { type: 'element', tagName: 'section', properties: { className: ['sec'] }, children: [node] };
+        cur = { type: 'element', tagName: 'section', properties: { className: text(node).startsWith('給藥途徑與劑量') ? ['sec', 'sec-dose'] : ['sec'] }, children: [node] };
         out.push(cur);
       } else if (cur) cur.children.push(node);
       else out.push(node);

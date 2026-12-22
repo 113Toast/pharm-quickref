@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import SourceLine from '../../components/SourceLine.astro';
+import Toc from '../../components/Toc.astro';
 import { groupAnchor, groupSystem, systemAnchor } from '../../data/taxonomy.mjs';
 
 export async function getStaticPaths() {
@@ -9,7 +10,7 @@ export async function getStaticPaths() {
   return drugs.map((d) => ({ params: { slug: d.id }, props: { d } }));
 }
 const { d } = Astro.props;
-const { Content } = await render(d);
+const { Content, headings } = await render(d);
 const f = d.data;
 const system = groupSystem(f.groups[0])!;
 const all = await getCollection('drugs');
@@ -19,13 +20,14 @@ const inDis = dis.filter((x) => x.data.drugs.includes(d.id));
 ---
 <Base title={f.name} description={`${f.name}：${f.classZh}`} current={d.id} section="drugs">
   <article data-pagefind-body data-pagefind-meta={`rel:drugs/${d.id}.html`}>
-    <p class="mute" style="margin:0"><a href="/drugs.html">藥物</a> › <a href={`/drugs.html#${systemAnchor(system)}`}>{system}</a> › <a href={`/drugs.html#${groupAnchor(f.groups[0])}`}>{f.groups[0]}</a></p>
+    <nav class="crumbs" aria-label="所在分類"><ol><li><a href="/drugs.html">藥物</a></li><li><a href={`/drugs.html#${systemAnchor(system)}`}>{system}</a></li><li><a href={`/drugs.html#${groupAnchor(f.groups[0])}`}>{f.groups[0]}</a></li></ol></nav>
     <h1 data-pagefind-meta="title">{f.name}</h1>
-    {f.zh && <p style="margin:-6px 0 6px;font-size:18px">{f.zh}</p>}
+    {f.zh && <p class="subtitle">{f.zh}</p>}
     <ul class="chips">
-      {f.highAlert && <li class="chip hot">高警訊藥品（依院內清單確認）</li>}
-      {f.routes.map((r) => <li class="chip">{r}</li>)}
+      {f.highAlert && <li class="badge danger">高警訊藥品（依院內清單確認）</li>}
+      {f.routes.map((r) => <li class="badge">{r}</li>)}
     </ul>
+    <Toc headings={headings} />
     <div class="card">
       <dl class="facts">
         <dt>機轉分類</dt><dd>{f.classZh}（{f.class}）</dd>
@@ -54,6 +56,6 @@ const inDis = dis.filter((x) => x.data.drugs.includes(d.id));
         <ul class="chips">{inDis.map((t) => <li><a class="chip" href={`/diseases/${t.id}.html`}>{t.data.title}</a></li>)}</ul>
       </>
     )}
-    <p class="mute" style="font-size:14px;margin-top:24px">最後整理：{f.updated}</p>
+    <p class="mute small">最後整理：{f.updated}</p>
   </article>
 </Base>

@@ -18,7 +18,7 @@ const idx = [
 const tree = buildTree(drugs, dis);
 ---
 <Base title="藥師速查" section="home" home>
-  <h1 class="home-h">藥師速查</h1>
+  <h1>藥師速查</h1>
   <p class="mute" id="hint">在上方搜尋框輸入英文學名、商品名、中文分類或疾病，結果會即時列在這裡，下方另列內文全文搜尋結果。</p>
 
   <section id="res" aria-live="polite"></section>
@@ -51,11 +51,10 @@ const tree = buildTree(drugs, dis);
         </details>
       ))}
     </div>
-    <p class="mute" style="margin-top:16px">目前收錄 {drugs.length} 個藥、{dis.length} 個治療學頁面。<a href="/drugs.html">看全部藥物</a>・<a href="/about.html#offline">安裝到手機、離線使用</a></p>
+    <p class="mute">目前收錄 {drugs.length} 個藥、{dis.length} 個治療學頁面。<a href="/drugs.html">看全部藥物</a>・<a href="/about.html#offline">安裝到手機、離線使用</a></p>
   </section>
 
   <script type="application/json" id="idx" set:html={JSON.stringify(idx)} />
-  <style>.home-h{font-size:clamp(24px,5vw,32px);margin:4px 0 4px}#hint{margin:0 0 8px}</style>
   <script is:inline>
   {
     const idx = JSON.parse(document.getElementById('idx').textContent);

@@ -1,0 +1,174 @@
+/* 元件。順序與 docs/design-system.md 的「元件」一節相同。 */
+
+/* 按鈕 */
+.btn { font: inherit; font-weight: 600; min-height: var(--tap); padding: var(--s-2) var(--s-4); border: 1px solid transparent; border-radius: var(--r-md); background: var(--c-brand); color: var(--c-on-brand); cursor: pointer; transition: filter var(--motion); }
+.btn:hover { filter: brightness(1.15); }
+.btn:active { filter: brightness(.9); }
+.btn.invert { background: var(--c-on-brand); color: var(--c-brand); }
+.btn.invert:hover { filter: brightness(.93); }
+.icon-btn { flex: none; display: grid; place-items: center; width: var(--tap); height: var(--tap); padding: 0; border: 0; border-radius: var(--r-md); background: none; color: inherit; cursor: pointer; transition: background var(--motion); }
+.icon-btn:hover { background: color-mix(in srgb, currentColor 14%, transparent); }
+
+/* 搜尋框：永遠白底，在深藍頁首上最醒目 */
+input[type=search] { display: block; width: 100%; min-height: var(--tap); font: inherit; font-size: max(16px, var(--t-md)); line-height: 1.4; padding: var(--s-2) 14px; border: 1px solid transparent; border-radius: var(--r-md); background: var(--c-field); color: var(--c-on-field); color-scheme: light; }
+input[type=search]::placeholder { color: var(--c-field-hint); opacity: 1; }
+
+/* 標籤 .chip 可以點；徽章 .badge 只是資訊，不能點，所以外形不同 */
+.chips { display: flex; flex-wrap: wrap; gap: var(--s-2); padding: 0; margin: var(--s-2) 0; list-style: none; }
+.chip { display: inline-flex; align-items: center; min-height: var(--tap); padding: 6px 14px; border: 1px solid var(--c-line); border-radius: var(--r-full); background: var(--c-surface); color: var(--c-link); font-size: .9375rem; line-height: 1.35; text-decoration: none; transition: background var(--motion), border-color var(--motion); }
+.chip:hover { background: var(--c-active); border-color: var(--c-link); }
+.chip:active { background: var(--c-active); }
+.chip.dose { background: var(--c-dose-bg); border-color: var(--c-dose-line); color: var(--c-dose); font-weight: 700; }
+.badge { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border: 1px solid var(--c-control); border-radius: var(--r-sm); font-size: var(--t-sm); line-height: 1.5; font-weight: 600; }
+.badge.danger { background: var(--c-danger-solid); border-color: var(--c-danger-solid); color: var(--c-on-danger); }
+
+/* 圖示：需查證、警示 */
+.badge.danger::before, .verify::before, .prose blockquote::before { content: ""; flex: none; display: inline-block; width: 1.1em; height: 1.1em; background: currentColor; mask: var(--i-alert) center / contain no-repeat; }
+
+/* 需查證：琥珀色＋問號，可出現在句子中間，也可以是整行 */
+.verify { padding: 1px 5px; border-radius: var(--r-sm); background: var(--c-verify-bg); color: var(--c-verify); font-weight: 600; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.verify::before { width: 1em; height: 1em; margin-inline-end: 4px; vertical-align: -.12em; mask-image: var(--i-verify); }
+
+/* 警示：內文的引用區塊一律是用藥安全警語 */
+.prose blockquote { position: relative; margin: var(--s-3) 0; padding: var(--s-3) var(--s-4) var(--s-3) 44px; border: 1px solid var(--c-danger-line); border-radius: var(--r-md); background: var(--c-danger-bg); }
+.prose blockquote::before { position: absolute; left: 14px; top: calc(var(--s-3) + .2em); width: 20px; height: 20px; color: var(--c-danger); }
+.prose blockquote p { margin: 0 0 var(--s-1); }
+.prose blockquote p:last-child { margin: 0; }
+.prose blockquote strong { color: var(--c-danger); }
+
+/* 出處標籤 */
+.ref { display: inline-block; max-width: 100%; padding: 0 6px; margin: 0 2px; border-radius: var(--r-sm); font-size: var(--t-xs); line-height: 1.55; font-weight: 500; vertical-align: 1px; }
+.ref.lec { background: var(--c-lecture-bg); color: var(--c-lecture); }
+.ref.gl { background: var(--c-guideline-bg); color: var(--c-guideline); }
+.ref.bk { background: var(--c-textbook-bg); color: var(--c-textbook); }
+.legend { font-size: var(--t-sm); color: var(--c-mute); margin: var(--s-2) 0 0; }
+.legend.verify { padding: 6px 10px; color: var(--c-verify); }
+
+/* 麵包屑、頁內導覽 */
+.crumbs ol { display: flex; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; font-size: var(--t-sm); color: var(--c-mute); }
+.crumbs li, .crumbs a { display: inline-flex; align-items: center; min-height: var(--tap); }
+.crumbs li + li::before { content: "›"; padding-inline: var(--s-2); }
+.toc { margin: var(--s-3) 0; }
+.toc ul { margin: 0; }
+@media (max-width: 959px) {
+  .toc { margin-inline: calc(-1 * clamp(16px, 3vw, 40px)); }
+  .toc ul { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding: 4px clamp(16px, 3vw, 40px); }
+  .toc ul::-webkit-scrollbar { display: none; }
+  .toc li, .toc .chip { flex: none; white-space: nowrap; }
+}
+
+/* 卡片與基本資料 */
+.card { background: var(--c-surface); border: 1px solid var(--c-line); border-radius: var(--r-lg); padding: 14px var(--s-4); margin: var(--s-3) 0; }
+.card > :first-child { margin-top: 0; }
+.facts { display: grid; grid-template-columns: 5em minmax(0, 1fr); gap: var(--s-2) var(--s-3); margin: 0; font-size: .9375rem; }
+.facts dt { color: var(--c-mute); }
+.facts dd { margin: 0; }
+@media (min-width: 1200px) {
+  .facts { grid-template-columns: 5em minmax(0, 1fr) 5em minmax(0, 1fr); }
+}
+
+/* 內文 */
+.prose ul, .prose ol { padding-left: 1.3em; }
+.prose li { margin: 6px 0; }
+.prose li, .prose p { max-width: var(--measure); }
+.prose li::marker { color: var(--c-mute); }
+.al { text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); }
+.al:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+
+/* 劑量：段落、劑量表、句中劑量 */
+.prose .dose { color: var(--c-dose); font-weight: 700; font-variant-numeric: tabular-nums; }
+.prose .sec-dose { padding: var(--s-4); margin-block: var(--s-4); border: 1px solid var(--c-dose-line); border-radius: var(--r-lg); background: var(--c-dose-bg); }
+.prose .sec-dose + .sec { border-top-color: transparent; }
+.prose .sec-dose > h2 { color: var(--c-dose); }
+.prose .sec-dose table { background: var(--c-bg); border: 1px solid var(--c-dose-line); border-radius: var(--r-md); border-collapse: separate; border-spacing: 0; overflow: hidden; }
+.prose .sec-dose tr:last-child > td { border-bottom: 0; }
+.doses .d-label { font-weight: 600; }
+.doses .d-dose { color: var(--c-dose); font-size: 1.0625rem; font-weight: 700; }
+@media (min-width: 1200px) {
+  .prose .sec-dose { margin-block: 0; padding: var(--s-4) 20px 20px; }
+  .prose .sec-dose + .sec { border-top-color: var(--c-line); }
+}
+
+/* 手機：劑量表改成一筆一張，劑量數字放大；4 欄以上的其他表格改直排（.stack 由 Base.astro 加上） */
+@media (max-width: 600px) {
+  table { font-size: var(--t-sm); }
+  .doses thead, .stack thead { display: none; }
+  .doses tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px var(--s-2); padding: var(--s-3); border-bottom: 1px solid var(--c-dose-line); }
+  .doses tr:last-child { border-bottom: 0; }
+  .doses td { padding: 0; border: 0; flex: 1 0 100%; }
+  .doses .d-label { flex: 0 1 auto; font-size: .9375rem; }
+  .doses .d-route { flex: none; padding: 0 var(--s-2); border: 1px solid var(--c-control); border-radius: var(--r-sm); font-size: var(--t-xs); font-weight: 600; }
+  .doses .d-dose { font-size: var(--t-lg); line-height: 1.45; }
+  .doses [data-l]::before { content: attr(data-l) " "; color: var(--c-mute); font-size: var(--t-sm); font-weight: 400; }
+  .doses .d-src .ref { margin-left: 0; }
+  .stack tr { display: grid; padding-block: var(--s-2); border-bottom: 1px solid var(--c-line); }
+  .stack td { display: flow-root; border: 0; padding: 2px 0; padding-inline-start: 6.5em; }
+  .stack td::before { content: attr(data-l); float: inline-start; width: 6em; margin-inline-start: -6.5em; color: var(--c-mute); font-size: var(--t-xs); }
+  .doses td.none, .stack td:empty, .stack td.none { display: none; }
+  .prose .sec-dose .stack tr { padding-inline: var(--s-3); }
+}
+
+/* 折疊區 */
+.acc summary, .more summary, .tree summary { cursor: pointer; }
+.acc summary { display: flex; justify-content: space-between; align-items: center; gap: var(--s-3); list-style: none; min-height: 48px; padding: var(--s-2) var(--s-1); border-radius: var(--r-sm); }
+.acc summary:hover { background: var(--c-surface); }
+.acc summary::-webkit-details-marker { display: none; }
+.acc summary::after { content: ""; flex: none; width: 8px; height: 8px; margin: -4px 6px 0 0; border: solid var(--c-mute); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.acc details[open] > summary::after { margin-top: 4px; transform: rotate(225deg); }
+.acc summary > :first-child { flex: 1; }
+.acc summary .n { flex: none; color: var(--c-mute); font-size: var(--t-sm); font-variant-numeric: tabular-nums; }
+.acc .sys { border-bottom: 1px solid var(--c-line); }
+.acc .sys > summary { font-size: var(--t-lg); min-height: 52px; }
+.acc .sys[open] { padding-bottom: var(--s-3); }
+.acc h3 { margin: var(--s-3) var(--s-1) 0; font-size: var(--t-sm); color: var(--c-mute); }
+.acc h4 { margin: var(--s-1) 0 6px; font-size: var(--t-sm); }
+.acc .grp { margin-left: var(--s-3); border-top: 1px solid var(--c-line); }
+.acc h3 + .grp { border-top: 0; }
+.acc .grp .chips { margin: 0 0 var(--s-3); }
+.more summary { display: flex; align-items: center; min-height: var(--tap); color: var(--c-link); }
+.more summary::before { content: "＋"; margin-right: var(--s-1); }
+.more[open] summary::before { content: "－"; }
+.more summary::-webkit-details-marker { display: none; }
+.more p { margin: 0 0 var(--s-1); }
+
+/* 清單列（搜尋結果、藥物列表、治療學列表） */
+.list { list-style: none; padding: 0; margin: 0; }
+.list a { display: flex; justify-content: space-between; align-items: center; gap: var(--s-3); min-height: 48px; padding: 10px var(--s-1); border-bottom: 1px solid var(--c-line); color: var(--c-ink); text-decoration: none; }
+.list a:hover { background: var(--c-surface); }
+.list a:active { background: var(--c-active); }
+.list b { color: var(--c-link); }
+.list a:hover b { text-decoration: underline; }
+.list a span:last-child { color: var(--c-mute); font-size: var(--t-sm); line-height: 1.45; text-align: end; }
+.list a.fl { display: block; }
+.list a.fl span { color: inherit; font-size: inherit; text-align: start; }
+.list small { display: block; margin-top: 2px; font-size: var(--t-sm); }
+
+/* 側欄導覽 */
+.side ul { list-style: none; margin: 0; padding: 0; }
+.side a, .tree summary { display: flex; align-items: center; min-height: 36px; padding: 5px var(--s-3); border-radius: var(--r-sm); line-height: 1.4; }
+.side a { color: var(--c-ink); text-decoration: none; }
+.side a:hover, .tree summary:hover { background: var(--c-active); }
+.side a.on { background: var(--c-active); color: var(--c-link); font-weight: 700; }
+.main-nav a { font-weight: 600; }
+.side-h { margin: 20px var(--s-3) 6px; font-size: var(--t-xs); color: var(--c-mute); font-weight: 600; }
+.tree summary { list-style: none; gap: var(--s-2); }
+.tree summary::-webkit-details-marker { display: none; }
+.tree summary::before { content: ""; flex: none; width: 6px; height: 6px; border: solid var(--c-mute); border-width: 0 2px 2px 0; transform: rotate(-45deg); transition: transform var(--motion); }
+.tree details[open] > summary::before { transform: rotate(45deg); }
+.tree .n { color: var(--c-mute); font-size: var(--t-xs); }
+.tree details ul { padding-left: 14px; }
+.tree details a { font-size: var(--t-sm); }
+@media (max-width: 959px), (pointer: coarse) {
+  .side a, .tree summary { min-height: var(--tap); }
+}
+
+/* 狀態列：離線提醒、更新提示 */
+#net-bar { background: var(--c-verify-bg); color: var(--c-verify); border-bottom: 1px solid var(--c-line); padding: var(--s-2) var(--s-4); font-size: var(--t-sm); font-weight: 600; }
+#update-bar { position: fixed; z-index: 8; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); transform: translateX(-50%); display: flex; align-items: center; gap: var(--s-1); width: max-content; max-width: calc(100vw - 24px); padding: 6px 6px 6px 16px; border: 1px solid rgb(255 255 255 / .25); border-radius: var(--r-lg); background: var(--c-brand); color: var(--c-on-brand); box-shadow: var(--shadow-overlay); font-size: .9375rem; --c-focus: var(--c-focus-on-brand); }
+#update-now { flex: none; }
+
+/* 最窄的手機：三欄表格放不下時縮小內距，長英文藥名允許斷行，避免右側被切掉 */
+@media (max-width: 380px) {
+  th, td { padding-inline: 5px; }
+  td { overflow-wrap: anywhere; }
+}
