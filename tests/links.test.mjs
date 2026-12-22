@@ -53,5 +53,5 @@ test('摘要文字會跳脫 HTML', () => {
 });
 
 test('來源標記〔…〕裡的病名不加連結', () => {
-  assert.deepEqual(links(run('drugs/amiodarone', el('p', text('AF 維持〔2023 ACC/AHA AF〕')))), ['../diseases/arrhythmia.html']);
+  assert.deepEqual(links(run('drugs/amiodarone', el('p', text('AF 維持〔2023 ACC/AHA AF〕')))), ['/diseases/arrhythmia.html']);
 });
