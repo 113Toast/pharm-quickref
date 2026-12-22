@@ -2,6 +2,7 @@
 title: "腦中風"
 titleEn: "Stroke"
 system: "心血管"
+singleSource: true
 order: 50
 summary: "急性缺血性中風 4.5 小時內用 alteplase 或 tenecteplase（2026 AHA/ASA 兩者並列），打藥前血壓要 <185/110，打完 24 小時內不給抗血栓藥。輕微中風或高風險 TIA 用 aspirin + clopidogrel 約 21 天；非心因性長期單一抗血小板，心因性（AF）用 DOAC。所有缺血性中風都用高強度 statin，血壓目標 <130/80。"
 aliases: ["Stroke", "中風", "腦梗塞", "缺血性中風", "AIS", "TIA", "暫時性腦缺血", "ICH", "腦出血", "SAH", "Alteplase", "rt-PA", "Tenecteplase", "TNK", "血栓溶解", "NIHSS", "ABCD2", "DAPT"]
@@ -42,11 +43,11 @@ updated: "2026-12-22"
 ## 血栓溶解治療
 | 藥物 | 劑量 | 時間窗 |
 |---|---|---|
-| Alteplase | 0.9 mg/kg（最多 90 mg）：10% 於 1 分鐘推注，其餘 60 分鐘輸注 | 發作 3 小時內 IA；3–4.5 小時 IB |
-| Tenecteplase | 0.25 mg/kg（最多 25 mg）單次推注 | 4.5 小時內，與 alteplase 並列 |
+| Alteplase | {{alteplase.stroke}} | 發作 3 小時內 IA；3–4.5 小時 IB |
+| Tenecteplase | {{tenecteplase.stroke}} | 4.5 小時內，與 alteplase 並列 |
 
 - alteplase 劑量與時間窗〔講義〕。
-- tenecteplase 與 alteplase 並列〔2026 AHA/ASA〕；tenecteplase 劑量 <span class="verify">需查證台灣仿單與健保適應症</span>。
+- tenecteplase 與 alteplase 並列，劑量依指引〔2026 AHA/ASA〕；台灣適應症與健保 <span class="verify">需查證</span>。
 - 選擇標準〔2026 AHA/ASA〕：
   - 有失能性神經缺損就盡快打，不論 NIHSS 分數。
   - **非失能性輕微缺損不打**，改用 DAPT。
@@ -84,9 +85,9 @@ updated: "2026-12-22"
 - 打藥前目標與不打藥時的容許值〔講義〕。
 - 打藥後 24 小時 <180/105〔2026 AHA/ASA〕 <span class="verify">講義未提，需查證</span>。
 - 藥物〔講義〕：
-  - **labetalol** 10–20 mg IV 1–2 分鐘，可重複。
-  - **nicardipine** 5 mg/h，每 5–15 分鐘加 2.5 mg/h，最多 15 mg/h。
-  - **clevidipine** 1–2 mg/h，每 2–5 分鐘加倍，最多 21 mg/h。
+  - **labetalol** {{labetalol.stroke}}。
+  - **nicardipine** {{nicardipine.stroke}}。
+  - **clevidipine** {{clevidipine.stroke}}。
 
 ## 抗血小板（急性期）
 | 情況 | 方案 |
@@ -96,17 +97,17 @@ updated: "2026-12-22"
 
 〔講義〕
 - **DAPT**：
-  - 劑量：aspirin 160–325 mg 負荷 → 50–100 mg QD；clopidogrel 300–600 mg 負荷 → 75 mg QD〔講義〕。
+  - 劑量：aspirin {{aspirin.stroke-load}}；clopidogrel {{clopidogrel.stroke-load}}〔講義〕。
   - **通常限 21 天**，之後改單一抗血小板〔講義〕。
-  - 最好在發作 24 小時內開始〔2021 AHA/ASA〕；INSPIRES 試驗顯示 72 小時內開始仍有益 <span class="verify">需查證 2026 版的時間窗</span>。
-- 單用 aspirin：160–325 mg/day，發作 24–48 小時內開始（打完血栓溶解劑則 24 小時後）〔講義〕。
+  - 最好在發作 24 小時內開始〔2021 AHA/ASA〕；未打血栓溶解劑、推定為粥狀硬化者，24–72 小時內開始也合理〔2026 AHA/ASA〕。
+- 單用 aspirin：{{aspirin.stroke-acute}}，發作 24–48 小時內開始（打完血栓溶解劑則 24 小時後）〔講義〕。
 - 替代：ticagrelor + aspirin 30 天（CYP2C19 功能不良者 ticagrelor 較好）、cilostazol〔講義〕〔2021 AHA/ASA〕 <span class="verify">需查證</span>。
 
 ## 次級預防
 - **非心因性：抗血小板**〔講義〕：
-  - aspirin 50–325 mg QD（IA）。
-  - aspirin 25 mg + ER dipyridamole 200 mg BID（IB）。
-  - clopidogrel 75 mg QD（IIaB）。
+  - aspirin {{aspirin.stroke-prev}}（IA）。
+  - aspirin + dipyridamole 複方 {{dipyridamole.stroke-prev}}（IB）。
+  - clopidogrel {{clopidogrel.stroke-prev}}（IIaB）。
   - 長期 DAPT 不建議（出血增加）。
 - **心因性（AF）：口服抗凝**〔講義〕：
   - warfarin INR 2.5。
@@ -126,7 +127,7 @@ updated: "2026-12-22"
 
 ## 出血性中風
 - **SAH**：早期夾閉或栓塞動脈瘤防再出血〔講義〕。
-- **SAH 用 nimodipine** 60 mg PO q4h × 21 天，預防血管痙攣造成的缺血 <span class="verify">講義未提，需查證</span>。
+- **SAH 用 nimodipine** {{nimodipine.sah}}，預防血管痙攣造成的缺血 <span class="verify">講義未提，需查證</span>。
 - 小腦出血合併惡化、腦幹壓迫或水腦：早期手術〔講義〕。
 - 水腦合併意識下降：腦室外引流（EVD）〔講義〕。
 - **ICH 血壓**：輕中度 ICH、SBP 150–220 者，目標收縮壓 140（維持 130–150），避免降到 <130〔2022 AHA/ASA ICH〕。

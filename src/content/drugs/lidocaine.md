@@ -5,12 +5,15 @@ class: "Class 1B antiarrhythmic"
 classZh: "抗心律不整藥"
 routes: ["IV"]
 highAlert: true
+doses:
+  - { id: arrest, label: "VF／無脈 VT，電擊無效", route: "IV", start: "1–1.5 mg/kg", dose: "第二劑 0.5–0.75 mg/kg", ref: "2025 AHA ACLS" }
+  - { id: vt, label: "心室性心律不整", route: "IV", start: "負荷 150–200 mg，約 15 分鐘內給完", dose: "維持 2–4 mg/min", ref: "Katzung Ch14 p.248–249" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "248–249"
 related: ["mexiletine", "amiodarone", "procainamide"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,10 +25,7 @@ updated: "2026-12-21"
 - 不建議急性心肌梗塞時常規預防性使用（可能增加死亡率）。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 負荷 | IV | 150–200 mg，約 15 分鐘內給完（單次輸注或分次慢推） |
-| 維持 | IV | 2–4 mg/min |
+{{doses}}
 
 - 目標血中濃度 **2–6 mcg/mL**；首渡效應大，口服只有 3% 進入血中，所以只能注射。t½ 1–2 小時。
 - **心衰竭**：分布體積與清除率都下降 → 負荷與維持劑量都要減。

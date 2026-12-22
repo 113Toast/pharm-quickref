@@ -4,12 +4,14 @@ class: "Class 3 antiarrhythmic (IKr blocker)"
 classZh: "抗心律不整藥"
 routes: ["IV"]
 highAlert: true
+doses:
+  - { id: af, label: "AF／AFL 轉律", route: "IV", dose: "1 mg 輸注 10 分鐘；<60 kg 用 0.01 mg/kg", note: "需要時可重複一次", ref: "2023 ACC/AHA AF" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "252"
 related: ["dofetilide", "amiodarone"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -19,8 +21,9 @@ updated: "2026-12-21"
 - 心房撲動與顫動的**急性藥物轉律**（對撲動效果較好），平均約 20 分鐘轉回。
 
 ## 給藥途徑與劑量
+{{doses}}
+
 - IV。肝臟快速清除，t½ 平均 6 小時，代謝物由腎排除。
-- 劑量：書中未載，需查仿單。
 
 ## 主要副作用
 - **過度 QT 延長與 torsades de pointes**（最重要）。

@@ -5,12 +5,14 @@ class: "Phosphodiesterase-3 inhibitor (bipyridine)"
 classZh: "心衰竭用藥（強心劑）"
 routes: ["IV"]
 highAlert: true
+doses:
+  - { id: shock, label: "急性失代償、心輸出量不足", route: "IV", start: "負荷 50 mcg/kg 推 10 分鐘", dose: "0.375–0.75 mcg/kg/min，每日最多 1.13 mg/kg", note: "腎功能差降低輸注速率：CrCl 50：0.43；40：0.38；30：0.33；20：0.28；10：0.23；5：0.2 mcg/kg/min", ref: "FDA 仿單" }
 source:
   chapter: 13
   chapterTitle: "Drugs Used in Heart Failure"
   pages: "226, 233"
 related: ["dobutamine", "dopamine"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,8 +23,10 @@ updated: "2026-12-21"
 - 慢性心衰竭長期使用會**增加死亡率**。
 
 ## 給藥途徑與劑量
+{{doses}}
+
 - IV。t½ 3–6 小時，10–40% 由尿排除。
-- 起始與維持劑量：書中未載，需查仿單。腎功能調整：需查證。
+- 維持量下限：休克講義寫 0.125 mcg/kg/min〔講義〕，仿單為 0.375。
 
 ## 主要副作用
 - **心律不整**。

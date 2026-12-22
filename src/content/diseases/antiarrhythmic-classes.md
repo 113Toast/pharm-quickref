@@ -2,6 +2,7 @@
 title: "抗心律不整藥分類比較（Vaughan Williams）"
 titleEn: "Antiarrhythmic drugs: Singh–Vaughan Williams classes"
 system: "心血管"
+singleSource: true
 order: 45
 summary: "Class 1 阻鈉（1A 延長 APD、1B 縮短、1C 不變）、Class 2 β-blocker、Class 3 延長 APD（多為阻 IKr，注意 torsades）、Class 4 非 DHP 類 CCB；adenosine、Mg、digoxin 不在分類中。"
 aliases: ["Vaughan Williams", "Antiarrhythmics", "抗心律不整", "心房顫動", "AF", "Torsades", "QT prolongation", "PSVT"]
@@ -12,7 +13,7 @@ textbook:
     pages: "243–257"
 drugs: ["procainamide", "lidocaine", "mexiletine", "flecainide", "propafenone", "esmolol", "sotalol", "amiodarone", "dronedarone", "dofetilide", "ibutilide", "verapamil", "diltiazem", "adenosine", "magnesium-sulfate", "digoxin", "ivabradine", "ranolazine"]
 related: ["arrhythmia"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 分類一覽
@@ -34,7 +35,7 @@ updated: "2026-12-21"
 ## 常見情境
 | 情境 | 書中建議 |
 |---|---|
-| PSVT 轉律 | **Adenosine** 6 mg → 12 mg IV（首選）；verapamil IV 為替代 |
+| PSVT 轉律 | **Adenosine** {{adenosine.psvt}}（首選）；verapamil IV 為替代 |
 | AF 速率控制 | CCB（verapamil、diltiazem）± β-blocker；合併心衰竭時 digoxin 或 IV amiodarone |
 | AF 轉律 | 緊急（低血壓、心絞痛）→ 直流電整流；選擇性 → ibutilide IV，或監測下單次大劑量 propafenone／flecainide |
 | AF 維持竇性節律 | 依有無結構性心臟病選藥（圖 14–11）；amiodarone 最常用；dofetilide、sotalol、dronedarone |

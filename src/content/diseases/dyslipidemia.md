@@ -2,6 +2,7 @@
 title: "血脂異常"
 titleEn: "Dyslipidemia"
 system: "心血管"
+singleSource: true
 order: 30
 summary: "2026 ACC/AHA 用 PREVENT 估 10 年風險並恢復 LDL-C 目標：初級預防 <100（高風險 <70）；已有 ASCVD <70，極高風險 <55（non-HDL <85）。Statin 是首選，東亞人從較低劑量開始；未達標加 ezetimibe 或 PCSK9 抑制劑，不必先試 ezetimibe。Lp(a) 一生至少驗一次。"
 aliases: ["高血脂", "LDL", "Statin", "PCSK9", "Ezetimibe", "Lp(a)", "ApoB", "PREVENT", "高三酸甘油酯", "Hypertriglyceridemia", "FH", "家族性高膽固醇血症", "Statin intolerance"]
@@ -16,7 +17,7 @@ guidelines:
     note: "講義大部分表格為圖片，數字依指引摘要補上"
 drugs: []
 related: ["lipid-drugs", "hypertension", "stroke"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 檢驗
@@ -76,13 +77,13 @@ updated: "2026-12-21"
 ## Statin 強度
 | 強度 | 預期 LDL 降幅 | 藥物與每日劑量 |
 |---|---|---|
-| 高 | ≥50% | atorvastatin 40–80 mg；rosuvastatin 20–40 mg |
-| 中 | 30–49% | atorvastatin 10–20；rosuvastatin 5–10；simvastatin 20–40；pravastatin 40–80；lovastatin 40–80；fluvastatin XL 80；pitavastatin 1–4 mg |
-| 低 | <30% | simvastatin 10；pravastatin 10–20；lovastatin 20；fluvastatin 20–40 mg |
+| 高 | ≥50% | atorvastatin {{atorvastatin.high}}；rosuvastatin {{rosuvastatin.high}} |
+| 中 | 30–49% | atorvastatin {{atorvastatin.mod}}；rosuvastatin {{rosuvastatin.mod}}；simvastatin {{simvastatin.mod}}；pravastatin {{pravastatin.mod}}；lovastatin {{lovastatin.mod}}；fluvastatin {{fluvastatin.mod}}；pitavastatin {{pitavastatin.mod}} |
+| 低 | <30% | simvastatin {{simvastatin.low}}；pravastatin {{pravastatin.low}}；lovastatin {{lovastatin.low}}；fluvastatin {{fluvastatin.low}} |
 
 <span class="verify">講義此表為圖片；以上沿用 2018 ACC/AHA 的強度分級，需對照 2026 版</span>
 
-- **東亞人（中日韓）對 statin 較敏感、血中濃度較高，從較低劑量開始**；rosuvastatin 在亞洲人起始 5 mg〔講義〕〔FDA 仿單〕。
+- **東亞人（中日韓）對 statin 較敏感、血中濃度較高，從較低劑量開始**；rosuvastatin 在亞洲人起始 {{rosuvastatin.asian}}〔講義〕〔FDA 仿單〕。
 - 除了強度，也要看病人實際降幅是否達標〔講義〕。
 
 ## 非 statin 降 LDL 藥

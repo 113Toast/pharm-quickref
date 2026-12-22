@@ -9,8 +9,8 @@ const { drugs, diseases, pending, doses, titles, drugMatcher, diseaseMatcher } =
 const errors = [], missing = new Map(), handwritten = new Map();
 const drugIds = new Set(drugs.map((d) => d.id)), disIds = new Set(diseases.map((d) => d.id));
 
-// 劑量數字，例如 5 mg、80 U/kg、0.1 mcg/kg/min；排除濃度（mg/dL、ng/mL）
-const DOSE = /\d[\d,.–-]*\s?(?:mg|mcg|µg|g|U|IU)(?![A-Za-z])(?!\/(?:d?L|mL|g|day 以上))/;
+// 劑量數字，例如 5 mg、80 U/kg、0.1 mcg/kg/min；排除濃度與規格（mg/dL、ng/mL、4 mg/4 mL）
+const DOSE = /\d[\d,.–-]*\s?(?:mg|mcg|µg|g|U|IU)(?![A-Za-z])(?!\/(?:d?L|\d*\s?mL|g|day 以上))/;
 // 常見藥名字尾：抓出清單以外的新藥名
 const LOOKS_LIKE_DRUG = /\b[a-z]{3,}(?:pril|sartan|olol|dipine|statin|azole|cillin|mycin|floxacin|cycline|penem|xaban|gatran|gliflozin|gliptin|glutide|parin|mab|tinib|vir|prazole|tidine|setron|thiazide|semide|lukast|terol)\b/gi;
 // 字尾相符但屬於類別名或化學名

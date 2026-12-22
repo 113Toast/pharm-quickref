@@ -6,12 +6,14 @@ class: "Miscellaneous antiarrhythmic (electrolyte)"
 classZh: "抗心律不整藥"
 routes: ["IV"]
 highAlert: true
+doses:
+  - { id: tdp, label: "Torsades de pointes", route: "IV", dose: "1–2 g", note: "以硫酸鎂計", ref: "心律不整講義" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "254–255"
 related: ["digoxin", "sotalol", "dofetilide"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,9 +24,7 @@ updated: "2026-12-21"
 - **Torsades de pointes**（即使血鎂正常也可能有效）。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 | 備註 |
-|---|---|---|
-| IV | 1 g（以硫酸鎂計），20 分鐘輸注 | 必要時重複一次 |
+{{doses}}
 
 ## 主要副作用
 - 書中未載，需查仿單（如高血鎂、低血壓）。<span class="verify">需查證</span>
@@ -41,3 +41,6 @@ updated: "2026-12-21"
 ## 藥師重點
 - Torsades 處理（Ch14 p.255）：停用可疑藥物、矯正低血鉀、提高心跳（節律器或 isoproterenol），並給 IV 鎂。
 - 濃度單位（%、mEq）院內規格不同，需查證院內品項。
+
+## 與課本差異
+- 課本為 1 g 輸注 20 分鐘，必要時重複一次〔Katzung Ch14〕。

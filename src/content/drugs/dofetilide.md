@@ -4,12 +4,14 @@ class: "Class 3 antiarrhythmic (IKr blocker)"
 classZh: "抗心律不整藥"
 routes: ["PO"]
 highAlert: true
+doses:
+  - { id: af, label: "AF 轉律與維持", route: "PO", dose: "CrCl >60：500 mcg BID；40–60：250 mcg BID；20–39：125 mcg BID；<20：禁用", note: "第一劑後 2–3 小時 QTc 增加 >15% 或 >500 ms，劑量減半（125 mcg BID 改 QD）", ref: "FDA 仿單" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "252"
 related: ["sotalol", "ibutilide", "verapamil"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -19,8 +21,9 @@ updated: "2026-12-21"
 - 心房顫動：維持竇性節律，也可轉回竇性節律。
 
 ## 給藥途徑與劑量
+{{doses}}
+
 - PO，生體可用率 100%；80% 以原型由腎排除。
-- **劑量依估算 CrCl 決定**（具體數值書中未載，需查仿單）。
 - **必須住院起始**：先測 QTc、K⁺、Mg²⁺；負荷期間每次給藥前（第二劑起）量 QTc。
 
 ## 主要副作用
@@ -39,3 +42,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 是書中少數明確要求「依腎功能給劑量」並「住院起始」的抗心律不整藥。
+
+## 與課本差異
+- 課本未載數值〔Katzung Ch14 p.252〕；依仿單補上。

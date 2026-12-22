@@ -6,6 +6,7 @@ routes: ["IV"]
 highAlert: true
 doses:
   - { id: emergency, label: "高血壓急症", route: "IV", start: "負荷 500–1000 mcg/kg 推 1 分鐘", dose: "50 mcg/kg/min 輸注，每次加 50，最高 300 mcg/kg/min", ref: "2025 AHA/ACC 表 26" }
+  - { id: af, label: "AF 急性速率控制", route: "IV", start: "500 mcg/kg 推 1 分鐘", dose: "50–300 mcg/kg/min", ref: "2023 ACC/AHA AF" }
 source:
   chapter: 11
   chapterTitle: "Antihypertensive Agents"

@@ -4,6 +4,10 @@ aliases: ["Statin", "Mevalotin"]
 class: "HMG-CoA reductase inhibitor (statin)"
 classZh: "降血脂藥"
 routes: ["PO"]
+doses:
+  - { id: range, label: "劑量範圍", route: "PO", dose: "最多 80 mg QD", ref: "Katzung Ch35 p.665–667" }
+  - { id: mod, label: "中強度", route: "PO", dose: "40–80 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
+  - { id: low, label: "低強度", route: "PO", dose: "10–20 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
 source:
   chapter: 35
   chapterTitle: "Agents Used in Dyslipidemia"
@@ -19,9 +23,7 @@ updated: "2026-12-22"
 - 降低 LDL 與心血管事件。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO | 最大 80 mg/day | QD，晚上 |
+{{doses}}
 
 - 效價與 lovastatin 相近；吸收**不受食物影響**；劑量反應曲線在高劑量趨平。
 
