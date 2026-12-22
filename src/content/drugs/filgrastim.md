@@ -7,6 +7,7 @@ routes: ["SC", "IV"]
 doses:
   - { id: mobilize, label: "幹細胞動員（Katzung）", route: "SC", dose: "5–10 mcg/kg QD × 4 天，第 5 天採集", ref: "Katzung Ch33 p.635" }
   - { id: chemo, label: "化療後嗜中性球低下", route: "SC／IV", dose: "5 mcg/kg QD", ref: "FDA 仿單", verify: "Katzung 未列此劑量" }
+  - { id: pegfilgrastim, label: "Pegfilgrastim，化療後預防", route: "SC", dose: "6 mg 每療程 1 次", note: "化療後 24 小時以上才打", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }
 source:
   chapter: 33
   chapterTitle: "Agents Used in Cytopenias; Hematopoietic Growth Factors"

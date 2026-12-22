@@ -8,6 +8,7 @@ doses:
   - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "2 g q8h", ref: "2004 IDSA" }
   - { id: book1, label: "一般", route: "IV", dose: "0.5–1 g q8h", note: "CrCl≈50 用 66%；CrCl≈10 用 50%", ref: "Katzung Ch43 p.842, 846" }
   - { id: book2, label: "Meropenem/vaborbactam", route: "IV", dose: "4 g（各 2 g）q8h，3 小時輸注", note: "CrCl≈50 用 50%；CrCl≈10 用 16%", ref: "Katzung Ch43 p.842, 846" }
+  - { id: fn, label: "發燒性嗜中性球低下", route: "IV", dose: "500 mg q6h", note: "多數指引用 1 g q8h；腎功能差減量", ref: "Montefiore Einstein FN 流程" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"

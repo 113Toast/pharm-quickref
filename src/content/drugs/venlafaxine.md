@@ -6,6 +6,7 @@ routes: ["PO"]
 doses:
   - { id: mdd, label: "重鬱症", route: "PO", start: "XR 37.5 mg QD", dose: "75–225 mg QD，最多 225 mg/day", ref: "BC 憂鬱症指引 2026 草案" }
   - { id: anxiety, label: "焦慮症、恐慌（XR）", route: "PO", start: "37.5 mg QD", dose: "75–225 mg/day", ref: "焦慮症用藥綜論 PMC7786299", verify: "起始量依一般仿單，需查證" }
+  - { id: menopause, label: "熱潮紅", route: "PO", dose: "37.5–150 mg/day（XR）", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }
 source:
   chapter: 30
   chapterTitle: "Antidepressant Agents"

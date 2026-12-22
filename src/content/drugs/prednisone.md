@@ -11,6 +11,11 @@ doses:
   - { id: asthma-child, label: "氣喘急性發作（6–11 歲）", route: "PO", dose: "1–2 mg/kg/day（最多 40 mg），3–5 天", ref: "GINA 2026" }
   - { id: copd, label: "COPD 急性惡化", route: "PO", dose: "40 mg QD，5 天", note: "不需漸減", ref: "GOLD 2026" }
   - { id: gout, label: "痛風急性發作", route: "PO", dose: "30–35 mg/day，3–5 天", ref: "2016 EULAR", verify: "需對照原文" }
+  - { id: sle, label: "紅斑性狼瘡維持", route: "PO", dose: "≤5 mg/day，最好停用", ref: "2025 ACR SLE" }
+  - { id: ln, label: "狼瘡腎炎，脈衝後口服", route: "PO", start: "≤0.5 mg/kg/day，最多 40 mg/day", dose: "6 個月內減到 ≤5 mg/day", ref: "2024 ACR LN" }
+  - { id: transplant, label: "腎移植維持", route: "PO", dose: "5 mg/day", ref: "2024 腎移植綜論" }
+  - { id: irae-2, label: "免疫治療副作用第 2 級", route: "PO", dose: "0.5–1 mg/kg/day", ref: "2018 ASCO irAE" }
+  - { id: irae-3, label: "免疫治療副作用第 3–4 級", route: "PO 或 IV", dose: "1–2 mg/kg/day（或同量 methylprednisolone IV），改善後 4–6 週以上漸減", ref: "2018 ASCO irAE" }
 source:
   chapter: 39
   chapterTitle: "Adrenocorticosteroids & Adrenocortical Antagonists"

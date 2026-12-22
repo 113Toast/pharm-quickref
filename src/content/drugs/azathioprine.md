@@ -8,6 +8,7 @@ routes: ["PO"]
 doses:
   - { id: ibd, label: "IBD 維持", route: "PO", dose: "2–3 mg/kg/day", ref: "IBD 講義" }
   - { id: ibd-katzung, label: "IBD（TPMT 正常）", route: "PO", dose: "2–2.5 mg/kg/day", ref: "Katzung Ch62 p.1175" }
+  - { id: sle, label: "紅斑性狼瘡", route: "PO", dose: "2–3 mg/kg/day", ref: "2025 ACR SLE 表 5" }
 source:
   chapter: 62
   chapterTitle: "Drugs Used in the Treatment of Gastrointestinal Diseases"

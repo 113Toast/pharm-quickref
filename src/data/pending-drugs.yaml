@@ -83,6 +83,8 @@ gepotidacin:
 granisetron:
 grazoprevir:
 guselkumab:
+  doses:
+    - { id: psoriasis, label: "乾癬", route: "SC", start: "100 mg 第 0、4 週", dose: "100 mg 每 8 週", ref: "McMaster Textbook 表 4.5-2" }
 icosapent ethyl: { terms: ["icosapent"] }
 insulin:
   doses:
@@ -139,6 +141,7 @@ rilpivirine:
 rituximab:
   doses:
     - { id: ra, label: "類風濕性關節炎", route: "IV", dose: "1000 mg × 2 次，間隔 2 週", ref: "Katzung Ch36 p.689" }
+    - { id: sle, label: "狼瘡，難治", route: "IV", dose: "1 g，第 1、15 天", ref: "2025 ACR SLE 表 5" }
 rolapitant:
 saxagliptin:
 senna:
@@ -151,6 +154,9 @@ somatostatin:
 spectinomycin:
 streptomycin:
 tacrolimus:
+  doses:
+    - { id: sle, label: "狼瘡與狼瘡腎炎", route: "PO", dose: "0.05–0.1 mg/kg/day 分 2 次", ref: "2025 ACR SLE 表 5" }
+    - { id: kidney, label: "腎移植維持（速放型）", route: "PO", dose: "0.05 mg/kg BID，依谷濃度調整", ref: "UNC 移植流程 2017" }
 tamoxifen:
 tenecteplase:
   doses:
@@ -332,3 +338,97 @@ fomepizole:
 deferoxamine:
   doses:
     - { id: iron, label: "嚴重鐵中毒", route: "IV", dose: "15 mg/kg/h", note: "100 mg 約結合鐵 8.5 mg", ref: "Katzung Ch58 p.1103" }
+mycophenolate-mofetil:
+  terms: ["Mycophenolate", "CellCept", "MMF"]
+  doses:
+    - { id: sle, label: "狼瘡與狼瘡腎炎", route: "PO", dose: "2–3 g/day 分次，最多 3 g/day", ref: "2025 ACR SLE 表 5" }
+    - { id: kidney, label: "腎移植維持", route: "PO", dose: "750–1000 mg BID", ref: "UNC 移植流程 2017" }
+cyclophosphamide:
+  doses:
+    - { id: sle, label: "狼瘡，每月脈衝", route: "IV", dose: "750–1000 mg/m² 每月 1 次 × 6，每次最多 1200 mg", ref: "2025 ACR SLE 表 5" }
+    - { id: eurolupus, label: "狼瘡腎炎低劑量", route: "IV", dose: "500 mg 每 2 週 × 6 次", ref: "一般 Euro-Lupus 方案", verify: "需對照原文" }
+belimumab:
+  terms: ["Benlysta"]
+  doses:
+    - { id: sle, label: "狼瘡與狼瘡腎炎", route: "IV 或 SC", dose: "IV 10 mg/kg 每 2 週 × 3 次，再每 4 週；或 SC 200 mg 每週", note: "腎炎 SC 起始量較高，需查仿單", ref: "2025 ACR SLE 表 5" }
+anifrolumab:
+  doses:
+    - { id: sle, label: "紅斑性狼瘡（非腎炎）", route: "IV", dose: "300 mg 每 4 週", ref: "2025 ACR SLE 表 5" }
+voclosporin:
+  doses:
+    - { id: ln, label: "狼瘡腎炎", route: "PO", dose: "23.7 mg BID", note: "不可併強效 CYP3A4 抑制劑", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }
+calcipotriol:
+  terms: ["Calcipotriene", "Daivonex"]
+  doses:
+    - { id: psoriasis, label: "乾癬", route: "外用", dose: "每天 1–2 次", note: "體表面積 <30% 時每週最多 75 g", ref: "AAFP 乾癬綜論 2023" }
+acitretin:
+  terms: ["Soriatane"]
+  doses:
+    - { id: psoriasis, label: "乾癬", route: "PO", dose: "25–50 mg/day，隨餐", ref: "AAFP 乾癬綜論 2023" }
+apremilast:
+  terms: ["Otezla"]
+  doses:
+    - { id: psoriasis, label: "乾癬", route: "PO", start: "10 mg/day，5 天內加到足量", dose: "30 mg BID", note: "GFR <30 用 30 mg QD", ref: "AAFP 乾癬綜論 2023" }
+deucravacitinib:
+  doses:
+    - { id: psoriasis, label: "乾癬", route: "PO", dose: "6 mg QD", ref: "AAFP 乾癬綜論 2023" }
+secukinumab:
+  doses:
+    - { id: psoriasis, label: "乾癬", route: "SC", start: "300 mg 第 0–4 週每週 1 次", dose: "300 mg 每 4 週", ref: "McMaster Textbook 表 4.5-2" }
+ixekizumab:
+  doses:
+    - { id: psoriasis, label: "乾癬", route: "SC", start: "160 mg 一次，再 80 mg 每 2 週到第 12 週", dose: "80 mg 每 4 週", ref: "McMaster Textbook 表 4.5-2" }
+brodalumab:
+  doses:
+    - { id: psoriasis, label: "乾癬", route: "SC", start: "210 mg 第 0、1、2 週", dose: "210 mg 每 2 週", ref: "McMaster Textbook 表 4.5-2" }
+bimekizumab:
+  doses:
+    - { id: psoriasis, label: "乾癬", route: "SC", start: "320 mg 第 0、4、8、12、16 週", dose: "320 mg 每 8 週", ref: "McMaster Textbook 表 4.5-2" }
+risankizumab:
+  doses:
+    - { id: psoriasis, label: "乾癬", route: "SC", start: "150 mg 第 0、4 週", dose: "150 mg 每 12 週", ref: "McMaster Textbook 表 4.5-2" }
+tildrakizumab:
+  doses:
+    - { id: psoriasis, label: "乾癬", route: "SC", start: "100 mg 第 0、4 週", dose: "100 mg 每 12 週", ref: "McMaster Textbook 表 4.5-2" }
+basiliximab:
+  doses:
+    - { id: kidney, label: "腎移植誘導，低風險", route: "IV", dose: "20 mg，第 0、4 天", ref: "UNC 移植流程 2017" }
+anti-thymocyte-globulin:
+  terms: ["Thymoglobulin", "抗胸腺細胞球蛋白"]
+  doses:
+    - { id: induction, label: "腎移植誘導，高風險（兔）", route: "IV", dose: "2 mg/kg/day，第 0、1、2 天", note: "各院總量不同", ref: "UNC 移植流程 2017" }
+    - { id: rejection, label: "嚴重或類固醇無效排斥（兔）", route: "IV", dose: "1.5 mg/kg/day × 7–14 天", note: "依白血球與血小板減量", ref: "UNC 移植流程 2017" }
+ulipristal:
+  terms: ["Ella"]
+  doses:
+    - { id: ec, label: "緊急避孕", route: "PO", dose: "30 mg 單次", ref: "2024 CDC SPR" }
+levonorgestrel:
+  doses:
+    - { id: ec, label: "緊急避孕", route: "PO", dose: "1.5 mg 單次", note: "或 0.75 mg 兩次，間隔 12 小時", ref: "2024 CDC SPR" }
+estradiol:
+  doses:
+    - { id: menopause-po, label: "更年期，口服", route: "PO", start: "低劑量開始", dose: "0.5–2 mg/day", ref: "巴西更年期心血管指引 2024" }
+    - { id: menopause-td, label: "更年期，貼片", route: "貼片", dose: "25–50 mcg/day", note: "每週換 1 或 2 次，依產品", ref: "巴西更年期心血管指引 2024" }
+conjugated-estrogens:
+  terms: ["Premarin", "Conjugated estrogens"]
+  doses:
+    - { id: menopause, label: "更年期", route: "PO", start: "低劑量開始", dose: "0.3–1.25 mg/day", ref: "Katzung Ch40 表 40-1" }
+progesterone:
+  doses:
+    - { id: menopause, label: "更年期，有子宮者（微粒化）", route: "PO", dose: "連續：100 mg HS；週期：200 mg HS，每月 12–14 天", ref: "巴西更年期心血管指引 2024", verify: "週期用法依一般仿單，需查證" }
+fezolinetant:
+  doses:
+    - { id: menopause, label: "熱潮紅", route: "PO", dose: "45 mg QD", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }
+elinzanetant:
+  doses:
+    - { id: menopause, label: "熱潮紅", route: "PO", dose: "120 mg HS", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }
+rasburicase:
+  doses:
+    - { id: tls-prophylaxis, label: "腫瘤溶解症候群預防，高風險", route: "IV", dose: "3 mg 單次，必要時每日重複", note: "G6PD 缺乏禁用", ref: "NHS Scotland TLS 流程" }
+    - { id: tls-treatment, label: "腫瘤溶解症候群治療", route: "IV", dose: "0.2 mg/kg/day，最多 15 mg", note: "G6PD 缺乏禁用", ref: "NHS Scotland TLS 流程" }
+dexrazoxane:
+  doses:
+    - { id: extravasation, label: "Anthracycline 外滲", route: "IV，對側手臂", dose: "第 1、2 天 1000 mg/m²（最多 2000 mg），第 3 天 500 mg/m²（最多 1000 mg）", note: "6 小時內開始", ref: "2026 ONS/ASCO 外滲" }
+hyaluronidase:
+  doses:
+    - { id: extravasation, label: "Vinca 類外滲", route: "SC，外滲處周圍", dose: "150 U，分 5 針", note: "2–4 小時內；每針換針頭", ref: "2026 ONS/ASCO 外滲" }

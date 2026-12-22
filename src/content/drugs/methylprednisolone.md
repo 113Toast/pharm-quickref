@@ -7,6 +7,8 @@ routes: ["PO", "IV", "IM"]
 doses:
   - { id: asthma, label: "氣喘急性發作", route: "IV", dose: "0.5–1 mg/kg q6–12h，5–10 天", ref: "Katzung Ch20 p.378" }
   - { id: ibd, label: "UC 重度住院", route: "IV", dose: "60 mg/day", ref: "IBD 講義" }
+  - { id: sle-pulse, label: "狼瘡嚴重發作或腎炎，脈衝", route: "IV", dose: "250–1000 mg/day × 1–3 天", ref: "2025 ACR SLE、2024 ACR LN" }
+  - { id: rejection, label: "腎移植急性細胞型排斥", route: "IV", dose: "500 mg/day × 3 天", ref: "UNC 移植流程 2017" }
 source:
   chapter: 39
   chapterTitle: "Adrenocorticosteroids & Adrenocortical Antagonists"

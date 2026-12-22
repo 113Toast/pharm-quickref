@@ -6,6 +6,7 @@ classZh: "β-lactam：Carbapenem／Monobactam"
 routes: ["IV"]
 doses:
   - { id: book1, label: "一般劑量", route: "IV", dose: "1–2 g q8h", ref: "Katzung Ch43 p.845" }
+  - { id: fn, label: "發燒性嗜中性球低下，β-lactam 過敏", route: "IV", dose: "2 g q8h，併 vancomycin", ref: "Montefiore Einstein FN 流程" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"

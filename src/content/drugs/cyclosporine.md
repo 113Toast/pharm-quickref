@@ -7,6 +7,8 @@ routes: ["PO", "IV"]
 highAlert: true
 doses:
   - { id: uc, label: "UC，IV 類固醇無效", route: "IV", dose: "2–4 mg/kg/day", ref: "IBD 講義" }
+  - { id: sle, label: "狼瘡", route: "PO", dose: "3–5 mg/kg/day 分 2 次", ref: "2025 ACR SLE 表 5" }
+  - { id: psoriasis, label: "乾癬", route: "PO", dose: "2.5–4 mg/kg/day 分 2 次，12–16 週", note: "每 2 週加 0.5 mg/kg", ref: "AAFP 乾癬綜論 2023" }
 source:
   chapter: 36
   chapterTitle: "Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"

@@ -7,6 +7,8 @@ routes: ["PO"]
 doses:
   - { id: leprosy, label: "痲瘋（成人）", route: "PO", dose: "100 mg QD（併 rifampin ± clofazimine）", ref: "Katzung Ch47 p.895" }
   - { id: clofazimine, label: "Clofazimine（多菌型痲瘋）", route: "PO", dose: "100–200 mg/day", ref: "Katzung Ch47 p.896" }
+  - { id: sle, label: "狼瘡，水疱或血管炎皮疹", route: "PO", dose: "50 mg/day，最多 150 mg/day", note: "先驗 G6PD", ref: "2025 ACR SLE 表 5" }
+  - { id: pjp-prophylaxis, label: "移植後肺囊蟲預防（磺胺過敏）", route: "PO", dose: "100 mg QD", note: "先驗 G6PD", ref: "UNC 移植流程 2017" }
 source:
   chapter: 47
   chapterTitle: "Antimycobacterial Drugs"

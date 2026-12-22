@@ -6,6 +6,7 @@ classZh: "生物製劑（抗 TNF）"
 routes: ["SC"]
 doses:
   - { id: ra, label: "類風濕性關節炎", route: "SC", dose: "50 mg 每週", ref: "Katzung Ch36 p.692" }
+  - { id: psoriasis, label: "乾癬", route: "SC", start: "50 mg 每週 2 次 × 12 週", dose: "50 mg 每週 1 次", ref: "McMaster Textbook 表 4.5-2" }
 source:
   chapter: 36
   chapterTitle: "Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
