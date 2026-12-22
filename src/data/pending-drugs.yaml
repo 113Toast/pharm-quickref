@@ -30,9 +30,6 @@ ethacrynic acid:
 abacavir:
 alirocumab:
 alvimopan:
-amitriptyline:
-  doses:
-    - { id: neuropathic, label: "神經病變痛", route: "PO", start: "10–25 mg HS", dose: "最多 150 mg HS", ref: "MSD Manual" }
 atazanavir:
 atovaquone:
 cabotegravir:
@@ -49,9 +46,6 @@ cimetidine:
 cinacalcet:
 cisplatin:
 clofazimine:
-codeine:
-  doses:
-    - { id: naive, label: "中度疼痛", route: "PO", dose: "25–50 mg", ref: "MD Anderson 癌痛流程" }
 colistin:
 conivaptan:
 cycloserine:
@@ -85,7 +79,6 @@ etelcalcetide:
 etrasimod:
 evinacumab:
 evocalcet:
-fluoxetine:
 fosaprepitant:
   doses:
     - { id: cinv, label: "CINV", route: "IV", dose: "150 mg，D1 單次", ref: "噁心嘔吐講義" }
@@ -93,7 +86,6 @@ gepotidacin:
 granisetron:
 grazoprevir:
 guselkumab:
-haloperidol:
 icosapent ethyl: { terms: ["icosapent"] }
 insulin:
   doses:
@@ -117,26 +109,11 @@ linaclotide:
   doses:
     - { id: cic, label: "慢性便秘", route: "PO", dose: "145 mcg QD", ref: "便秘腹瀉講義" }
 lomitapide:
-lorazepam:
-  doses:
-    - { id: status, label: "癲癇重積第一線", route: "IV", dose: "0.1 mg/kg，每次最多 4 mg，5–10 分鐘後可再 1 次", ref: "AES 2016、ESETT（2025 急診綜論）" }
 maraviroc:
 meclizine:
 meperidine:
-midazolam:
-  doses:
-    - { id: status, label: "癲癇重積第一線，沒有 IV", route: "IM", dose: ">40 kg 給 10 mg；13–40 kg 給 5 mg，單次", ref: "AES 2016、ESETT（2025 急診綜論）" }
-    - { id: refractory, label: "頑固型癲癇重積", route: "IV", start: "0.2 mg/kg", dose: "0.05–2 mg/kg/h", ref: "AES 2016、ESETT（2025 急診綜論）" }
 mirikizumab:
-morphine:
-  doses:
-    - { id: acs, label: "急性冠心症持續胸痛", route: IV, dose: "2–4 mg，必要時每 5–15 分鐘重複", ref: "2025 ACC/AHA ACS" }
-    - { id: naive-po, label: "中重度疼痛，未用過鴉片類", route: "PO", dose: "5–15 mg", ref: "MD Anderson 癌痛流程" }
-    - { id: naive-iv, label: "中重度疼痛，未用過鴉片類", route: "IV／SC", dose: "2–3 mg", ref: "MD Anderson 癌痛流程" }
 mupirocin:
-naloxone:
-  doses:
-    - { id: opioid, label: "鴉片類過量，呼吸 ≤8 次/分且叫不醒", route: "IV", dose: "0.02 mg 慢推，每 2 分鐘重複到呼吸改善", note: "0.4 mg 加 NS 稀釋成 10 mL（0.04 mg/mL），每次 0.5 mL", ref: "MD Anderson 癌痛流程" }
 netupitant:
   doses:
     - { id: cinv, label: "CINV，netupitant/palonosetron", route: "PO", dose: "300/0.5 mg，D1", ref: "噁心嘔吐講義" }
@@ -147,15 +124,11 @@ nirsevimab:
 norfloxacin:
   doses:
     - { id: sbp, label: "SBP 預防", route: "PO", dose: "400 mg/day", ref: "肝硬化講義" }
-olanzapine:
-  doses:
-    - { id: cinv, label: "CINV", route: "PO", dose: "5–10 mg/day", note: "有嗜睡疑慮可用 5 mg", ref: "2020 ASCO", verify: "需查證" }
 olezarsen:
 oxymetazoline:
 ozanimod:
 palonosetron:
 pamidronate:
-paroxetine:
 patiromer:
 pentamidine:
 peramivir:
@@ -199,9 +172,6 @@ tinidazole:
   doses:
     - { id: trich, label: "滴蟲（替代）", route: "PO", dose: "2 g 單次", ref: "2021 CDC" }
 tolvaptan:
-tramadol:
-  doses:
-    - { id: naive, label: "中度疼痛", route: "PO", dose: "30–60 mg", note: "CrCl <30：q12h，最多 200 mg/day", ref: "MD Anderson 癌痛流程", verify: "台灣常用規格 50 mg" }
 trastuzumab:
 vernakalant:
 vonoprazan:
@@ -226,17 +196,9 @@ prasugrel:
   terms: ["Efient"]
   doses:
     - { id: acs, label: "急性冠心症做 PCI", route: "PO", start: "負荷 60 mg", dose: "10 mg QD；<60 kg 或 ≥75 歲 5 mg QD", note: "曾中風或 TIA 禁用", ref: "2025 ACC/AHA ACS", verify: "台灣品項的劑量較低，需查仿單" }
-fentanyl:
-  doses:
-    - { id: acs, label: "急性冠心症持續胸痛", route: IV, dose: "25–50 mcg，必要時重複，最多 100 mcg", ref: "2025 ACC/AHA ACS" }
-    - { id: patch, label: "癌痛穩定後換貼片（口服 morphine 每日總量 → 貼片）", route: "經皮", dose: "30–90 mg → 25 mcg/h；91–150 mg → 50 mcg/h；151–210 mg → 75 mcg/h；211–270 mg → 100 mcg/h，每 72 小時換", note: "不可用這個表把貼片換回其他鴉片類", ref: "MD Anderson 癌痛流程" }
 depemokimab:
   doses:
     - { id: asthma, label: "嚴重嗜酸性球氣喘（≥12 歲）", route: SC, dose: "100 mg 每 26 週", ref: "GINA 2026" }
-diazepam:
-  doses:
-    - { id: status, label: "癲癇重積第一線替代", route: "IV", dose: "0.15–0.2 mg/kg，每次最多 10 mg，可再 1 次", ref: "AES 2016、ESETT（2025 急診綜論）" }
-    - { id: status-pr, label: "癲癇重積，沒有 IV 或 IM 可用", route: "PR", dose: "0.2–0.5 mg/kg，最多 20 mg，單次", ref: "AES 2016、ESETT（2025 急診綜論）" }
 propofol:
   doses:
     - { id: refractory, label: "頑固型癲癇重積（已插管）", route: "IV", start: "1–2 mg/kg", dose: "30–200 mcg/kg/min", ref: "AES 2016、ESETT（2025 急診綜論）" }
