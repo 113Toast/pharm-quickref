@@ -4,6 +4,10 @@ aliases: ["DPP-4 inhibitor", "Nesina", "Saxagliptin", "Vildagliptin"]
 class: "DPP-4 inhibitor"
 classZh: "DPP-4 抑制劑"
 routes: ["PO"]
+doses:
+  - { id: std, label: "腎功能正常", route: "PO", dose: "25 mg QD", ref: "Katzung Ch41" }
+  - { id: ckd3, label: "CrCl 30–60", route: "PO", dose: "12.5 mg QD", ref: "Katzung Ch41" }
+  - { id: ckd4, label: "CrCl <30", route: "PO", dose: "6.25 mg QD", ref: "Katzung Ch41" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -19,11 +23,14 @@ updated: "2026-12-22"
 - 第 2 型糖尿病：加在 metformin、SU、pioglitazone 上 HbA1c 降約 0.5–0.6%。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+同類藥（課本）：
+
 | 藥物 | CrCl | 劑量 |
 |---|---|---|
-| Alogliptin | 正常 | 25 mg QD |
-| Alogliptin | 30–60 | 12.5 mg QD |
-| Alogliptin | < 30 | 6.25 mg QD |
 | Saxagliptin | — | 2.5–5 mg QD（腎功能不全與強效 CYP3A4 抑制劑或誘導劑併用時調整） |
 | Vildagliptin | — | 50 mg QD–BID |
 

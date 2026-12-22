@@ -4,7 +4,7 @@ titleEn: "Tuberculosis"
 system: "感染症"
 singleSource: true
 order: 65
-summary: "標準：2HRZE/4HR 共 26 週；空洞且第 8 週培養仍陽性延長為 31 週；DOT。INH 加 pyridoxine {{pyridoxine.inh}}。肝毒性：>3×ULN 有症狀或 >5×ULN 停藥，ALT <2.5×ULN 後每 7 天加回一藥。新選項：≥12 歲 4 個月 2HPZM/2HPM；兒童非重症 4 個月；Rif 抗藥 ≥14 歲 6 個月 BPaLM。LTBI：3HP、4R、1HP、3HR、9H。"
+summary: "標準：2HRZE/4HR 共 26 週；空洞且第 8 週培養仍陽性延長為 31 週；DOT。INH 加 pyridoxine {{pyridoxine.inh-prophylaxis}}。肝毒性：>3×ULN 有症狀或 >5×ULN 停藥，ALT <2.5×ULN 後每 7 天加回一藥。新選項：≥12 歲 4 個月 2HPZM/2HPM；兒童非重症 4 個月；Rif 抗藥 ≥14 歲 6 個月 BPaLM。LTBI：3HP、4R、1HP、3HR、9H。"
 aliases: ["TB", "結核", "肺結核", "Tuberculosis", "RIPE", "HRZE", "Isoniazid", "INH", "Rifampin", "Rifampicin", "Pyrazinamide", "Ethambutol", "Rifapentine", "DOT", "都治", "MDR-TB", "多重抗藥", "XDR-TB", "Bedaquiline", "Pretomanid", "BPaLM", "HPZM", "LTBI", "潛伏結核", "3HP", "1HP", "4R", "9H", "結核性腦膜炎"]
 terms: ["結核病", "肺結核", "活動性結核", "結核"]
 lecture:
@@ -44,7 +44,7 @@ updated: "2026-12-22"
 | 藥物 | 角色 | 主要副作用與監測 |
 |---|---|---|
 | Rifampin（R） | 滅菌力最強，縮短療程的關鍵 | 體液橘紅色；**強效 CYP 誘導劑**；膽汁鬱積；血小板低下 |
-| Isoniazid（H） | 早期殺菌力最強 | 肝毒性；周邊神經病變 → **pyridoxine {{pyridoxine.inh}}** |
+| Isoniazid（H） | 早期殺菌力最強 | 肝毒性；周邊神經病變 → **pyridoxine {{pyridoxine.inh-prophylaxis}}** |
 | Pyrazinamide（Z） | 酸性環境殺菌；使療程縮為 6 個月 | 肝毒性、高尿酸、關節痛 |
 | Ethambutol（E） | 抑菌，防抗藥 | 視神經炎（視力、紅綠色盲）：基準＋每月；依腎功能調整 |
 

@@ -2,6 +2,7 @@
 title: "胃食道逆流"
 titleEn: "Gastroesophageal reflux disease (GERD)"
 system: "消化與肝膽"
+singleSource: true
 order: 40
 summary: "典型症狀：火燒心、反酸；警示症狀（吞嚥困難或吞嚥痛、體重減輕、出血、貧血）要做內視鏡。生活型態＋抑酸為主；中重度或侵蝕性直接用 PPI 每日一次 4–8 週，早餐前 15–30 分鐘。Vonoprazan（P-CAB）不需酸活化、不受 CYP2C19 影響，重度食道炎（LA C/D）效果較好。長期以最低有效劑量維持。"
 aliases: ["GERD", "胃食道逆流", "逆流性食道炎", "Reflux esophagitis", "火燒心", "Heartburn", "NERD", "Barrett", "巴瑞特食道", "LA 分級", "PPI", "H2RA", "Vonoprazan", "P-CAB", "Alginate", "制酸劑", "Antacid", "Metoclopramide"]
@@ -16,7 +17,7 @@ guidelines:
     year: 2024
 drugs: []
 related: ["pud"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 基本概念
@@ -56,16 +57,16 @@ updated: "2026-12-21"
 |---|---|---|
 | 制酸劑 | 輕度、偶發 | 立即但短暫；鋁便秘、鎂腹瀉；與 FQ、tetracycline、鐵等間隔 |
 | Alginate | 輕度 | 形成浮筏保護食道；併用制酸劑較好 |
-| H2RA | 輕中度 | 6–12 週；famotidine 20 mg BID；有耐受性 |
+| H2RA | 輕中度 | 6–12 週；famotidine {{famotidine.gerd}}；有耐受性 |
 | **PPI** | 中重度、侵蝕性 | **每日一次 4–8 週**；侵蝕性可至 16 週或一天兩次 |
 | P-CAB（vonoprazan） | 侵蝕性、PPI 反應差 | 不需酸活化，餐前後皆可 |
 | 促蠕動劑（metoclopramide） | 輔助 | 錐體外症狀、遲發性運動障礙；腎功能差減量 |
 
 〔講義〕
-- PPI 標準劑量：omeprazole 20、esomeprazole 20–40、lansoprazole 15–30、pantoprazole 40、rabeprazole 20 mg〔講義〕。
+- PPI 標準劑量：omeprazole {{omeprazole.gerd}}、esomeprazole {{esomeprazole.gerd}}、lansoprazole {{lansoprazole.gerd}}、pantoprazole {{pantoprazole.gerd}}、rabeprazole {{rabeprazole.gerd}}〔講義〕。
 - PPI 早餐前 15–30 分鐘；夜間症狀可改晚餐前〔講義〕。
 - PPI 療效：8 週症狀緩解約 83%、癒合約 78%，優於 H2RA〔講義〕。
-- 講義：最嚴重（LA C/D）用 PPI 復發約 40%，vonoprazan 20 mg <5%〔講義〕。
+- 講義：最嚴重（LA C/D）用 PPI 復發約 40%，vonoprazan（{{vonoprazan.gerd}}）<5%〔講義〕。
 - 侵蝕性食道炎癒合與維持：vonoprazan 在 LA C/D 優於 PPI；NERD 或輕度可先用 PPI〔2024 AGA〕 <span class="verify">需查證劑量與療程</span>。
 - **Metoclopramide 不建議單獨用於 GERD**〔2022 ACG〕 <span class="verify">需查證</span>。
 

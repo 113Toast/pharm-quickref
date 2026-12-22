@@ -5,6 +5,7 @@ class: "Fluoroquinolone"
 classZh: "氟喹諾酮類"
 routes: ["PO", "IV"]
 doses:
+  - { id: sbp, label: "SBP 預防", route: "PO", dose: "500 mg/day", ref: "2021 AASLD" }
   - { id: cystitis, label: "單純性膀胱炎（保留用）", route: "PO", dose: "250 mg q12h", ref: "泌尿道感染講義" }
   - { id: pyelo, label: "腎盂腎炎", route: "PO", dose: "500 mg q12h", ref: "泌尿道感染講義" }
 source:

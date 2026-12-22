@@ -4,6 +4,9 @@ aliases: ["ICS", "Inhaled corticosteroid", "Pulmicort", "Beclomethasone", "Cicle
 class: "Inhaled corticosteroid (ICS)"
 classZh: "氣喘／COPD 用藥"
 routes: ["吸入"]
+doses:
+  - { id: uc, label: "UC 輕中度（MMX 劑型）", route: "PO", dose: "9 mg/day，≤8 週", ref: "IBD 講義" }
+  - { id: cd, label: "CD 輕中度迴盲部誘導", route: "PO", dose: "9 mg/day", note: "不用於維持", ref: "2025 ACG" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
@@ -20,6 +23,10 @@ updated: "2026-12-22"
 - COPD：只用於嚴重阻塞、有急性惡化史，或合併氣喘者；可用血中嗜酸性球判斷。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
 - 吸入；乾粉或霧化（兒童）。劑量：書中未載，需查仿單或指引劑量表。
 - 控制不佳時可加倍 ICS 或加 LABA（後者較佳）。
 - **Ciclesonide** 是前驅藥，在肺活化，口咽副作用較少。

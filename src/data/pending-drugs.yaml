@@ -46,10 +46,14 @@ andexanet alfa: { terms: ["andexanet", "Andexxa"] }
 # ── 以下只有名稱，劑量仍在疾病頁內文 ──
 vitamin K1: { terms: ["phytonadione"] }
 finerenone:
+  doses:
+    - { id: restart, label: "高血鉀停藥後重新開始", route: "PO", dose: "10 mg QD", ref: "CKD 講義" }
 aliskiren:
 indapamide:
 ethacrynic acid:
 acetaminophen:
+  doses:
+    - { id: cirrhosis, label: "肝硬化止痛", route: "PO", dose: "≤2 g/day", ref: "需查證", verify: "需查證" }
 abacavir:
 acyclovir:
   doses:
@@ -58,6 +62,8 @@ acyclovir:
 adalimumab:
 alirocumab:
 allopurinol:
+  doses:
+    - { id: ckd, label: "CKD 合併痛風", route: "PO", start: "50–100 mg/day", dose: "慢慢加量", ref: "CKD 講義" }
 alteplase:
   terms: ["rt-PA"]
   doses:
@@ -65,10 +71,15 @@ alteplase:
 alvimopan:
 amitriptyline:
 aprepitant:
+  doses:
+    - { id: cinv, label: "CINV", route: "PO", dose: "D1 125 mg、D2–3 80 mg", ref: "噁心嘔吐講義" }
 atazanavir:
 atovaquone:
 bictegravir:
 bisacodyl:
+  doses:
+    - { id: po, label: "便秘", route: "PO", dose: "5–15 mg", ref: "便秘腹瀉講義" }
+    - { id: pr, label: "便秘", route: "栓劑", dose: "10 mg", ref: "便秘腹瀉講義" }
 bismuth subsalicylate: { terms: ["bismuth"] }
 cabotegravir:
 carbamazepine:
@@ -105,6 +116,8 @@ colistin:
 conivaptan:
 cycloserine:
 cyclosporine:
+  doses:
+    - { id: uc, label: "UC，IV 類固醇無效", route: "IV", dose: "2–4 mg/kg/day", ref: "IBD 講義" }
 darunavir:
 delamanid:
 denosumab:
@@ -116,6 +129,8 @@ dextromethorphan:
 dimenhydrinate:
 diphenhydramine:
 diphenoxylate:
+  doses:
+    - { id: diarrhea, label: "腹瀉", route: "PO", dose: "5 mg QID，最多 20 mg/day", ref: "便秘腹瀉講義" }
 dipyridamole:
   doses:
     - { id: stroke-prev, label: "中風次級預防，合併 aspirin 25 mg", route: "PO", dose: "ER 200 mg BID", ref: "腦中風講義" }
@@ -137,6 +152,11 @@ eptifibatide:
 eravacycline:
 ertugliflozin:
 esomeprazole:
+  doses:
+    - { id: liver, label: "嚴重肝病", route: "PO", dose: "最多 20 mg/day", ref: "消化性潰瘍講義" }
+    - { id: gerd, label: "GERD", route: "PO", dose: "20–40 mg QD", ref: "GERD 講義" }
+    - { id: pud, label: "消化性潰瘍", route: "PO", dose: "20–40 mg/day", ref: "消化性潰瘍講義" }
+    - { id: sup, label: "壓力性潰瘍預防", route: "IV／PO", dose: "40 mg IV q12–24h", ref: "消化性潰瘍講義" }
 etelcalcetide:
 etrasimod:
 evinacumab:
@@ -145,13 +165,21 @@ famciclovir:
   doses:
     - { id: hsv-first, label: "生殖器皰疹初次", route: "PO", dose: "250 mg TID", ref: "2021 CDC" }
 famotidine:
+  doses:
+    - { id: gerd, label: "GERD", route: "PO", dose: "20 mg BID", ref: "GERD 講義" }
+    - { id: pud, label: "消化性潰瘍", route: "PO", dose: "20 mg BID 或 40 mg HS", ref: "消化性潰瘍講義" }
+    - { id: sup, label: "壓力性潰瘍預防", route: "IV", dose: "20 mg IV q12h", ref: "消化性潰瘍講義" }
 febuxostat:
+  doses:
+    - { id: ckd, label: "CrCl <30", route: "PO", dose: "最多 40 mg/day", ref: "CKD 講義" }
 fluoxetine:
 fluvastatin:
   doses:
     - { id: mod, label: "中強度", route: "PO", dose: "XL 80 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
     - { id: low, label: "低強度", route: "PO", dose: "20–40 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
 fosaprepitant:
+  doses:
+    - { id: cinv, label: "CINV", route: "IV", dose: "150 mg，D1 單次", ref: "噁心嘔吐講義" }
 gabapentin:
 ganciclovir:
 gepotidacin:
@@ -165,6 +193,7 @@ guselkumab:
 haloperidol:
 hydrocortisone:
   doses:
+    - { id: ibd, label: "IBD 重度住院", route: "IV", dose: "100 mg q6–8h（約 300 mg/day）", ref: "IBD 講義" }
     - { id: cap, label: "重症社區型肺炎", route: "IV", dose: "200 mg/day，約 4–8 天後減量", ref: "CAPE COD 試驗", verify: "需查證指引原文" }
     - { id: shock, label: "敗血性休克", route: "IV", dose: "200 mg/day（50 mg q6h 或連續輸注）", ref: "2021 SSC", verify: "2026 版劑量需對照原文" }
 hydroxychloroquine:
@@ -175,32 +204,57 @@ insulin:
 lactulose:
 lamivudine:
 lansoprazole:
+  doses:
+    - { id: gerd, label: "GERD", route: "PO", dose: "15–30 mg QD", ref: "GERD 講義" }
+    - { id: pud, label: "消化性潰瘍", route: "PO", dose: "15–30 mg/day", ref: "消化性潰瘍講義" }
 lanthanum:
+  doses:
+    - { id: phos, label: "高血磷", route: "PO", dose: "1500–3000 mg/day，隨餐分次", ref: "水分電解質講義" }
 ledipasvir:
 lenacapavir:
 lenalidomide:
 levetiracetam:
 levothyroxine:
 linaclotide:
+  doses:
+    - { id: cic, label: "慢性便秘", route: "PO", dose: "145 mcg QD", ref: "便秘腹瀉講義" }
 lithium:
 lomitapide:
 loperamide:
+  doses:
+    - { id: diarrhea, label: "腹瀉", route: "PO", start: "4 mg", dose: "每次稀便後 2 mg，最多 16 mg/day", ref: "便秘腹瀉講義" }
 lorazepam:
 lovastatin:
   doses:
     - { id: mod, label: "中強度", route: "PO", dose: "40–80 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
     - { id: low, label: "低強度", route: "PO", dose: "20 mg", ref: "2018 ACC/AHA（2026 版需對照）" }
 lubiprostone:
+  doses:
+    - { id: cic, label: "慢性便秘", route: "PO", dose: "24 mcg BID 隨餐", ref: "便秘腹瀉講義" }
 maraviroc:
 meclizine:
 meperidine:
 mesalamine:
+  doses:
+    - { id: pr, label: "UC 直腸炎", route: "栓劑", dose: "1 g/day", ref: "IBD 講義" }
+    - { id: enema, label: "UC 左側", route: "灌腸", dose: "2–4 g/day", ref: "IBD 講義" }
+    - { id: po, label: "UC 廣泛型誘導", route: "PO", dose: "2.4–4.8 g/day", ref: "IBD 講義" }
+    - { id: maint, label: "UC 維持", route: "PO", dose: "約 2–2.4 g/day", ref: "IBD 講義" }
 methotrexate:
+  terms: ["MTX"]
+  doses:
+    - { id: cd, label: "CD 維持", route: "SC／IM", dose: "25 mg/週", ref: "IBD 講義" }
 methylnaltrexone:
 methylprednisolone:
+  doses:
+    - { id: asthma, label: "氣喘急性發作", route: "IV", dose: "0.5–1 mg/kg q6–12h，5–10 天", ref: "Katzung Ch20 p.378" }
+    - { id: ibd, label: "UC 重度住院", route: "IV", dose: "60 mg/day", ref: "IBD 講義" }
 metoclopramide:
 metronidazole:
   doses:
+    - { id: hp, label: "H. pylori 四合一", route: "PO", dose: "500 mg TID–QID", ref: "2024 ACG" }
+    - { id: hp-triple, label: "H. pylori 三合一，PCN 過敏", route: "PO", dose: "500 mg BID", ref: "消化性潰瘍講義" }
+    - { id: cd, label: "CD 會陰病灶", route: "PO", dose: "10–20 mg/kg/day", ref: "IBD 講義" }
     - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "500 mg", ref: "2013 ASHP/IDSA" }
     - { id: pid, label: "PID", route: "PO／IV", dose: "500 mg q12h，共 14 天", ref: "2021 CDC" }
     - { id: bv, label: "細菌性陰道炎、女性滴蟲", route: "PO", dose: "500 mg BID × 7 天", ref: "2021 CDC" }
@@ -208,12 +262,18 @@ metronidazole:
 midazolam:
 mirikizumab:
 misoprostol:
+  doses:
+    - { id: pud, label: "NSAID 潰瘍預防", route: "PO", dose: "100–200 mcg QID", ref: "消化性潰瘍講義" }
 morphine:
 mupirocin:
 naloxone:
 natalizumab:
 neomycin:
+  doses:
+    - { id: he, label: "肝腦病變", route: "PO", dose: "500–1000 mg QID", ref: "肝硬化講義" }
 netupitant:
+  doses:
+    - { id: cinv, label: "CINV，netupitant/palonosetron", route: "PO", dose: "300/0.5 mg，D1", ref: "噁心嘔吐講義" }
 nimodipine:
   doses:
     - { id: sah, label: "SAH 預防血管痙攣", route: "PO", dose: "60 mg q4h × 21 天", ref: "需查證", verify: "講義未提" }
@@ -223,10 +283,22 @@ nitrofurantoin:
     - { id: cystitis, label: "單純性膀胱炎", route: "PO", dose: "100 mg BID", ref: "泌尿道感染講義" }
     - { id: prophylaxis, label: "反覆 UTI 預防", route: "PO", dose: "50 mg QD", ref: "泌尿道感染講義" }
 norfloxacin:
+  doses:
+    - { id: sbp, label: "SBP 預防", route: "PO", dose: "400 mg/day", ref: "肝硬化講義" }
 octreotide:
+  doses:
+    - { id: varices, label: "靜脈曲張出血", route: "IV", start: "50 mcg 推注", dose: "50 mcg/h，2–5 天", ref: "肝硬化講義" }
+    - { id: hrs, label: "肝腎症候群，併 midodrine", route: "SC", dose: "100–200 mcg TID", ref: "肝硬化講義" }
+    - { id: diarrhea, label: "類癌、VIPoma 腹瀉", route: "SC", start: "50 mcg QD–BID", dose: "可至 600 mcg/day", ref: "便秘腹瀉講義" }
 olanzapine:
+  doses:
+    - { id: cinv, label: "CINV", route: "PO", dose: "5–10 mg/day", note: "有嗜睡疑慮可用 5 mg", ref: "2020 ASCO", verify: "需查證" }
 olezarsen:
 omeprazole:
+  doses:
+    - { id: gerd, label: "GERD", route: "PO", dose: "20 mg QD", ref: "GERD 講義" }
+    - { id: pud, label: "消化性潰瘍", route: "PO", dose: "20–40 mg/day", ref: "消化性潰瘍講義" }
+    - { id: sup, label: "壓力性潰瘍預防", route: "IV／PO", dose: "20–40 mg PO/NG q12–24h", ref: "消化性潰瘍講義" }
 ondansetron:
 oseltamivir:
 oxymetazoline:
@@ -234,6 +306,10 @@ ozanimod:
 palonosetron:
 pamidronate:
 pantoprazole:
+  doses:
+    - { id: gerd, label: "GERD", route: "PO", dose: "40 mg QD", ref: "GERD 講義" }
+    - { id: pud, label: "消化性潰瘍", route: "PO", dose: "40–80 mg/day", ref: "消化性潰瘍講義" }
+    - { id: sup, label: "壓力性潰瘍預防", route: "IV／PO", dose: "40 mg IV／PO q24h", ref: "消化性潰瘍講義" }
 paroxetine:
 patiromer:
 pentamidine:
@@ -243,17 +319,27 @@ pibrentasvir:
 plecanatide:
 polymyxin B: { terms: ["polymyxin"] }
 prednisone:
+  doses:
+    - { id: asthma, label: "氣喘急性發作", route: "PO", dose: "30–60 mg/day，5–10 天", ref: "Katzung Ch20 p.378" }
+    - { id: ibd, label: "IBD 中重度誘導", route: "PO", dose: "40–60 mg/day", ref: "IBD 講義" }
 pregabalin:
 probenecid:
 prochlorperazine:
+  doses:
+    - { id: nv, label: "噁心嘔吐", route: "PO", dose: "5–10 mg q6–8h", ref: "噁心嘔吐講義" }
 promethazine:
 prucalopride:
 psyllium:
 quinidine:
 rabeprazole:
+  doses:
+    - { id: gerd, label: "GERD", route: "PO", dose: "20 mg QD", ref: "GERD 講義" }
+    - { id: pud, label: "消化性潰瘍", route: "PO", dose: "20–40 mg/day", ref: "消化性潰瘍講義" }
 ramosetron:
 ranitidine:
 rifaximin:
+  doses:
+    - { id: he, label: "肝腦病變", route: "PO", dose: "550 mg BID", ref: "肝硬化講義" }
 rilpivirine:
 risankizumab:
 ritonavir:
@@ -262,6 +348,8 @@ rolapitant:
 saxagliptin:
 senna:
 sevelamer:
+  doses:
+    - { id: phos, label: "高血磷", route: "PO", dose: "0.8–1.6 g TID 隨餐", ref: "水分電解質講義" }
 sofosbuvir:
   doses:
     - { id: hcv, label: "C 肝，sofosbuvir/velpatasvir", route: "PO", dose: "400/100 mg QD", ref: "2026 AASLD/IDSA" }
@@ -269,7 +357,12 @@ somatostatin:
 spectinomycin:
 streptomycin:
 sucralfate:
+  doses:
+    - { id: pud, label: "消化性潰瘍", route: "PO", dose: "1 g QID", ref: "消化性潰瘍講義" }
 sulfasalazine:
+  doses:
+    - { id: uc, label: "UC 廣泛型誘導", route: "PO", start: "500 mg/day", dose: "4–6 g/day", ref: "IBD 講義" }
+    - { id: cd, label: "CD 輕度結腸型", route: "PO", dose: "3–6 g/day", ref: "IBD 講義" }
 tacrolimus:
 tamoxifen:
 tenecteplase:
@@ -306,9 +399,31 @@ vedolizumab:
 velpatasvir:
 vernakalant:
 vonoprazan:
-voxilaprevir:
-zoledronic acid:
-zoliflodacin:
-pyridoxine:
   doses:
-    - { id: inh, label: "預防 isoniazid 神經病變", route: "PO", dose: "25–50 mg/day", ref: "結核病講義" }
+    - { id: hp, label: "H. pylori，併 amoxicillin", route: "PO", dose: "20 mg BID", ref: "2024 ACG" }
+    - { id: gerd, label: "重度食道炎", route: "PO", dose: "20 mg QD", ref: "GERD 講義" }
+voxilaprevir:
+zoliflodacin:
+tetracycline:
+  doses:
+    - { id: hp, label: "H. pylori 四合一", route: "PO", dose: "500 mg QID", ref: "2024 ACG" }
+albumin:
+  doses:
+    - { id: lvp, label: "大量放腹水 >5 L", route: "IV", dose: "每抽 1 L 補 6–8 g", ref: "2021 AASLD" }
+    - { id: sbp, label: "SBP", route: "IV", dose: "第 1 天 1.5 g/kg、第 3 天 1 g/kg", ref: "2021 AASLD" }
+peg-3350:
+  terms: ["PEG 3350"]
+  doses:
+    - { id: constipation, label: "便秘", route: "PO", dose: "17 g/day", ref: "便秘腹瀉講義" }
+zoledronic-acid:
+  terms: ["zoledronic acid"]
+  doses:
+    - { id: hyperca, label: "惡性高血鈣", route: "IV", dose: "4 mg 單次", ref: "水分電解質講義" }
+azathioprine:
+  terms: ["AZA"]
+  doses:
+    - { id: ibd, label: "IBD 維持", route: "PO", dose: "2–3 mg/kg/day", ref: "IBD 講義" }
+mercaptopurine:
+  terms: ["6-MP"]
+  doses:
+    - { id: ibd, label: "IBD 維持", route: "PO", dose: "1–1.5 mg/kg/day", ref: "IBD 講義" }

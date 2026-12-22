@@ -2,6 +2,7 @@
 title: "糖尿病用藥總覽"
 titleEn: "Glucose-lowering drugs"
 system: "內分泌與代謝"
+singleSource: true
 order: 10
 summary: "第 2 型糖尿病從 metformin 開始；有心血管或腎臟疾病優先加 SGLT2 抑制劑或 GLP-1 RA。比較各類藥的降糖幅度、低血糖、體重與腎功能限制；胰島素依起效與作用時間分速效、短效、中效、長效。"
 aliases: ["Diabetes", "糖尿病", "T2DM", "T1DM", "Insulin", "胰島素", "Hypoglycemia", "低血糖", "DKA", "HHS", "降血糖藥"]
@@ -52,17 +53,17 @@ updated: "2026-12-22"
 ## 腎功能調整
 | 藥物 | 腎功能下降時 |
 |---|---|
-| Metformin | eGFR 30–45 減量；**< 30 禁用** |
+| Metformin | eGFR 30–45 {{metformin.ckd}}；**< 30 禁用** |
 | Glyburide | 避免 |
 | Glipizide、repaglinide | 可用 |
-| Sitagliptin | eGFR 30–50 用 50 mg；< 30 用 25 mg |
-| Alogliptin | CrCl 30–60 用 12.5 mg；< 30 用 6.25 mg |
+| Sitagliptin | eGFR 30–50 用 {{sitagliptin.ckd3}}；< 30 用 {{sitagliptin.ckd4}} |
+| Alogliptin | CrCl 30–60 用 {{alogliptin.ckd3}}；< 30 用 {{alogliptin.ckd4}} |
 | Linagliptin | 不需調整 |
 | SGLT2 抑制劑（控糖） | eGFR < 45 不建議；**< 30 禁用** |
 
 ## 急症處理
-- **低血糖**：清醒 → 口服葡萄糖；意識不清 → **glucagon 1 mg SC/IM 或鼻噴 3 mg**，或 50% 葡萄糖 20–50 mL IV〔Ch41 p.806〕。
-- **DKA**：生理食鹽水補液 + **regular insulin IV 約 0.1 U/kg/h** + 補鉀，監測血糖、血鉀、酸鹼〔Ch41 p.806〕。
+- **低血糖**：清醒 → 口服葡萄糖；意識不清 → **glucagon {{glucagon.hypo}} SC/IM 或鼻噴 {{glucagon.hypo-nasal}}**，或 50% 葡萄糖 20–50 mL IV〔Ch41 p.806〕。
+- **DKA**：生理食鹽水補液 + **regular insulin IV {{insulin-regular.dka}}** + 補鉀，監測血糖、血鉀、酸鹼〔Ch41 p.806〕。
 - **高滲透壓高血糖狀態（HHS）**：血糖 > 600 mg/dL、血漿滲透壓 > 320 mOsm/kg；重點是大量補液與胰島素〔Ch41 p.806〕。
 
 ## 藥師重點

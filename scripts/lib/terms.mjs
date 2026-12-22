@@ -29,7 +29,7 @@ const CLASS_LIKE = /(inhibitor|agonist|antagonist|blocker|diuretic|antiarrhythmi
 // 含有藥名或病名、但意思不同的片語：整段略過，不加連結
 const SKIP = [
   'dopamine 拮抗', 'dopamine 受體', 'dopamine antagonist', 'dopamine d2', '抗 dopamine',
-  '肺高血壓', '肺動脈高血壓', '抗心律不整', '致心律不整', '過敏性休克', '嗜酸性球肺炎', '間質性肺炎', '過敏性肺炎',
+  '肺高血壓', '肺動脈高血壓', '抗心律不整', '致心律不整', '過敏性休克', '嗜酸性球肺炎', '間質性肺炎', '過敏性肺炎', '結核菌素',
 ];
 
 const readMd = (dir) => readdirSync(join(CONTENT, dir)).filter((f) => f.endsWith('.md')).map((f) => {

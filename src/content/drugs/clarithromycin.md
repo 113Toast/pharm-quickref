@@ -5,6 +5,7 @@ class: "Macrolide"
 classZh: "巨環內酯類"
 routes: ["PO"]
 doses:
+  - { id: hp, label: "H. pylori 三合一", route: "PO", dose: "500 mg BID", note: "只在藥敏確認敏感時用", ref: "消化性潰瘍講義" }
   - { id: gas, label: "A 群鏈球菌咽炎，PCN 過敏", route: "PO", dose: "15 mg/kg/day 分 q12h（最多 250 mg q12h）", ref: "上呼吸道感染講義" }
 source:
   chapter: 44

@@ -2,8 +2,9 @@
 title: "腹瀉與便秘"
 titleEn: "Diarrhea and constipation"
 system: "消化與肝膽"
+singleSource: true
 order: 20
-summary: "腹瀉：急性 <14 天、持續 >14 天、慢性 >30 天；補液（ORS）是主軸。Loperamide 起始 4 mg、每次稀便 2 mg、最多 16 mg/day，發燒或血便的感染性腹瀉避免。便秘：纖維＋水分＋運動為基礎；2023 AGA-ACG 強建議 PEG、短期 bisacodyl／picosulfate，OTC 無效再用 linaclotide、plecanatide、prucalopride。"
+summary: "腹瀉：急性 <14 天、持續 >14 天、慢性 >30 天；補液（ORS）是主軸。Loperamide 有每日上限，發燒或血便的感染性腹瀉避免。便秘：纖維＋水分＋運動為基礎；2023 AGA-ACG 強建議 PEG、短期 bisacodyl／picosulfate，OTC 無效再用 linaclotide、plecanatide、prucalopride。"
 aliases: ["腹瀉", "Diarrhea", "止瀉", "Loperamide", "Imodium", "Bismuth subsalicylate", "Octreotide", "ORS", "口服補液", "Bristol", "便秘", "Constipation", "瀉劑", "Laxative", "PEG", "Polyethylene glycol", "Bisacodyl", "Senna", "Sennoside", "Magnesium oxide", "氧化鎂", "Lactulose", "Docusate", "Linaclotide", "Lubiprostone", "Prucalopride", "Methylnaltrexone", "OIC", "鴉片便秘"]
 terms: []
 lecture:
@@ -14,7 +15,7 @@ guidelines:
     year: 2023
 drugs: []
 related: ["ibd"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 腹瀉：分類與機轉
@@ -39,11 +40,11 @@ updated: "2026-12-21"
 
 | 類別 | 藥物 | 成人劑量 | 重點 |
 |---|---|---|---|
-| 止蠕動 | **Loperamide** | 起始 4 mg，每次稀便後 2 mg，**最多 16 mg/day** | 感染性腹瀉可能延長病原停留 |
-| 止蠕動 | Diphenoxylate | 5 mg QID，最多 20 mg/day | 含 atropine |
+| 止蠕動 | **Loperamide** | {{loperamide.diarrhea}} | 感染性腹瀉可能延長病原停留 |
+| 止蠕動 | Diphenoxylate | {{diphenoxylate.diarrhea}} | 含 atropine |
 | 吸附劑 | Kaolin-pectin、attapulgite、polycarbophil | 依劑型 | 也會吸附其他藥物，需間隔服用 |
 | 抗分泌 | **Bismuth subsalicylate** | 2 錠或 30 mL q30–60 min，最多 8 劑/day | 旅行者腹瀉；含水楊酸，糞便與舌頭變黑 |
-| 體抑素類似物 | Octreotide | 50 mcg SC QD–BID，可至 600 mcg/day | 類癌、VIPoma 腹瀉；膽結石 |
+| 體抑素類似物 | Octreotide | SC {{octreotide.diarrhea}} | 類癌、VIPoma 腹瀉；膽結石 |
 | 酵素 | Lactase | 隨乳製品 | 乳糖不耐 |
 | 益生菌 | Lactobacillus | 2 錠 TID–QID | 證據有限 |
 
@@ -65,9 +66,9 @@ updated: "2026-12-21"
 
 | 起效時間 | 類別與藥物 |
 |---|---|
-| 1–3 天（軟便） | 纖維（psyllium、methylcellulose、polycarbophil）、PEG 3350 17 g、docusate、lactulose、sorbitol |
-| 6–12 小時 | bisacodyl 口服 5–15 mg、senna、低劑量鎂鹽 |
-| 1–6 小時（水瀉） | 高劑量鎂鹽、磷酸鈉、bisacodyl 栓劑 10 mg、PEG 清腸液 4 L |
+| 1–3 天（軟便） | 纖維（psyllium、methylcellulose、polycarbophil）、PEG 3350 {{peg-3350.constipation}}、docusate、lactulose、sorbitol |
+| 6–12 小時 | bisacodyl 口服 {{bisacodyl.po}}、senna、低劑量鎂鹽 |
+| 1–6 小時（水瀉） | 高劑量鎂鹽、磷酸鈉、bisacodyl 栓劑 {{bisacodyl.pr}}、PEG 清腸液 4 L |
 | <30 分鐘 | 甘油栓劑 |
 
 〔講義〕
@@ -96,8 +97,8 @@ updated: "2026-12-21"
 **處方藥與鴉片拮抗劑**〔講義〕：
 | 藥物 | 機轉 | 重點 |
 |---|---|---|
-| Lubiprostone | 活化 ClC-2 氯離子通道 | 24 mcg BID 隨餐；噁心、腹瀉 |
-| Linaclotide | GC-C 促效 → cGMP → CFTR 分泌 | 145 mcg；<18 歲禁用 |
+| Lubiprostone | 活化 ClC-2 氯離子通道 | {{lubiprostone.cic}}；噁心、腹瀉 |
+| Linaclotide | GC-C 促效 → cGMP → CFTR 分泌 | {{linaclotide.cic}}；<18 歲禁用 |
 | Alvimopan | 腸道 μ 拮抗 | 腸切除術後，最多 15 劑 |
 | Methylnaltrexone | 周邊 μ 拮抗 | 鴉片引起便秘 |
 

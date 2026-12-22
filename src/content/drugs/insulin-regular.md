@@ -6,6 +6,9 @@ class: "Short-acting insulin"
 classZh: "胰島素"
 routes: ["SC", "IV"]
 highAlert: true
+doses:
+  - { id: dka, label: "DKA", route: "IV", dose: "約 0.1 U/kg/h", ref: "Katzung Ch41 p.806" }
+  - { id: hyperk, label: "高血鉀", route: "IV", dose: "10 U，併 glucose 25 g", note: "注意低血糖", ref: "水分電解質講義", verify: "需查證劑量" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -22,13 +25,18 @@ updated: "2026-12-22"
 - U500：高度胰島素阻抗病人。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+作用時間（課本）：
+
 | 項目 | 數值 |
 |---|---|
 | 起效 | 30–60 分鐘 |
 | 高峰 | 約 2 小時 |
 | 作用時間 | 6–8 小時（劑量大時更長） |
 | 餐前給藥 | **餐前約 45 分鐘**（試驗顯示最佳） |
-| DKA | IV 起始約 **0.1 U/kg/h** |
 
 - 吸收變異約 25%（速效類似物約 5%）。
 - **U500**：作用曲線類似 NPH；用 vial 時需 U500 專用針筒；若用 U100 或結核菌素針筒，要同時記錄**單位與體積**以免過量。筆型以 5 單位為級距。

@@ -4,6 +4,7 @@ class: "Nonselective β + α1 blocker"
 classZh: "β 阻斷劑（含 α 阻斷）"
 routes: ["PO"]
 doses:
+  - { id: varices, label: "食道靜脈曲張預防", route: "PO", dose: "6.25–12.5 mg QD", ref: "肝硬化講義" }
   - { id: htn, label: "高血壓", route: "PO", start: "6.25 mg BID", dose: "12.5–50 mg/day，分 2 次", ref: "2025 AHA/ACC" }
   - { id: hf, label: "HFrEF", route: "PO", start: "3.125 mg BID", dose: "25 mg BID（>85 kg 為 50 mg BID）", ref: "2022 AHA/ACC/HFSA" }
 source:
