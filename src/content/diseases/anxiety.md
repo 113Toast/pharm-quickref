@@ -13,7 +13,7 @@ guidelines:
   - name: "焦慮症藥物治療綜論（劑量表，PMC7786299）"
     year: 2021
     note: "劑量來源；年份需查證"
-drugs: ["sertraline", "paroxetine", "fluoxetine", "pregabalin", "lorazepam", "propranolol"]
+drugs: ["escitalopram", "sertraline", "paroxetine", "citalopram", "fluoxetine", "fluvoxamine", "venlafaxine", "duloxetine", "pregabalin", "lorazepam", "propranolol"]
 related: ["depression", "insomnia"]
 updated: "2026-12-22"
 ---

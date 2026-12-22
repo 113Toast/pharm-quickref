@@ -14,7 +14,7 @@ guidelines:
     year: 2023
   - name: "AAFP 雙極性疾患綜論（劑量與監測）"
     year: 2021
-drugs: ["lithium", "valproic-acid", "lamotrigine", "carbamazepine", "quetiapine", "olanzapine", "haloperidol"]
+drugs: ["lithium", "valproic-acid", "lamotrigine", "carbamazepine", "quetiapine", "olanzapine", "risperidone", "lurasidone", "cariprazine", "ziprasidone", "haloperidol"]
 related: ["depression", "schizophrenia", "epilepsy"]
 updated: "2026-12-22"
 ---
