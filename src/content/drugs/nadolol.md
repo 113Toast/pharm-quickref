@@ -4,6 +4,8 @@ aliases: ["Nonselective β-blocker", "Corgard"]
 class: "Nonselective β antagonist"
 classZh: "β 阻斷劑"
 routes: ["PO"]
+doses:
+  - { id: varices, label: "食道靜脈曲張預防", route: "PO", dose: "20–160 mg QD；有腹水最多 80 mg QD", note: "調到心跳 55–60、收縮壓 ≥90", ref: "2020 門脈高壓綜論" }
 source:
   chapter: 10
   chapterTitle: "Adrenoceptor Antagonist Drugs"
@@ -20,7 +22,11 @@ updated: "2026-12-22"
 - 偏頭痛預防、心絞痛、高血壓。
 
 ## 給藥途徑與劑量
-- t½ **14–24 小時（β 阻斷劑中最長）**；**腎衰竭時延長**。生體可用率約 33%。劑量：書中未載，需查仿單。
+依適應症：
+
+{{doses}}
+
+- t½ **14–24 小時（β 阻斷劑中最長）**；**腎衰竭時延長**。生體可用率約 33%。其他適應症劑量：書中未載，需查仿單。
 
 ## 主要副作用
 - **支氣管收縮**（非選擇性較明顯）、四肢冰冷、間歇性跛行或雷諾現象加重。
@@ -44,3 +50,6 @@ updated: "2026-12-22"
 
 ## 藥師重點
 - 肝硬化使用時要平衡出血預防與血壓、心輸出量下降。
+
+## 與課本差異
+- 靜脈曲張：講義寫 20–80 mg QD〔講義〕；沒有腹水時綜論上限較高。

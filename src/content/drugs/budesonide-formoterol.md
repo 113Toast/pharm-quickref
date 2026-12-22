@@ -4,6 +4,8 @@ aliases: ["ICS-LABA", "SMART", "MART", "Symbicort", "Maintenance and reliever th
 class: "ICS + LABA combination"
 classZh: "氣喘／COPD 用藥"
 routes: ["吸入"]
+doses:
+  - { id: smart, label: "SMART（維持加緩解）", route: "吸入", dose: "budesonide 80 mcg/formoterol 12.5 mcg BID，有症狀時加用", ref: "Katzung Ch20 p.377", verify: "美國產品規格為 80/4.5 mcg，需對照仿單" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
@@ -20,9 +22,9 @@ updated: "2026-12-22"
 - 輕度氣喘也可只在需要時使用低劑量 ICS-formoterol。<span class="verify">指引細節需查最新 GINA</span>
 
 ## 給藥途徑與劑量
-| 用法 | 途徑 | 劑量 |
-|---|---|---|
-| SMART | 吸入 | **budesonide 80 mcg/formoterol 12.5 mcg** BID 維持 + 有症狀時加用 |
+依適應症：
+
+{{doses}}
 
 - 每日加用上限：書中未載，需查仿單。
 

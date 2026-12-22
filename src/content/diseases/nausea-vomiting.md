@@ -2,6 +2,7 @@
 title: "噁心嘔吐（CINV、PONV）"
 titleEn: "Nausea and vomiting, CINV and PONV"
 system: "消化與肝膽"
+singleSource: true
 order: 70
 summary: "依受體選藥：CTZ（D2、5-HT3、NK1）、前庭（H1、M1）、皮質（GABA）。CINV 高致吐：NK1＋5-HT3＋dexamethasone＋olanzapine；中致吐：5-HT3＋dexamethasone（± NK1）；低致吐：單一藥。延遲性（24–120 小時）靠 NK1、palonosetron。PONV 重在多機轉預防，救援選不同類。懷孕：pyridoxine → doxylamine＋pyridoxine。"
 aliases: ["噁心", "嘔吐", "N/V", "Nausea", "Vomiting", "止吐", "Antiemetic", "CINV", "化療嘔吐", "PONV", "術後噁心嘔吐", "Ondansetron", "Granisetron", "Palonosetron", "Aprepitant", "Fosaprepitant", "NK1", "5-HT3", "Olanzapine", "Dexamethasone", "Metoclopramide", "Prochlorperazine", "Scopolamine", "動暈症", "妊娠嘔吐"]
@@ -16,7 +17,7 @@ guidelines:
     year: 2020
 drugs: []
 related: ["gerd"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 受體與路徑
@@ -34,13 +35,13 @@ updated: "2026-12-21"
 ## 止吐藥
 | 類別 | 代表藥 | 重點副作用 |
 |---|---|---|
-| 抗膽鹼 | scopolamine 貼片 1 mg q3d（出發前 4 小時，耳後） | 口乾、散瞳；青光眼、BPH 禁用 |
+| 抗膽鹼 | scopolamine {{scopolamine.motion}}（出發前 4 小時，耳後） | 口乾、散瞳；青光眼、BPH 禁用 |
 | 抗組織胺 | diphenhydramine、dimenhydrinate、meclizine、promethazine | 鎮靜、抗膽鹼 |
-| Phenothiazine（D2） | prochlorperazine 5–10 mg q6–8h | 錐體外症狀、低血壓 |
+| Phenothiazine（D2） | prochlorperazine {{prochlorperazine.nv}} | 錐體外症狀、低血壓 |
 | Butyrophenone（D2） | droperidol、haloperidol | QT 延長 |
 | Benzamide（D2） | metoclopramide | 錐體外、遲發性運動障礙（黑框）；腎排除 |
 | 5-HT3 拮抗劑 | ondansetron、granisetron、palonosetron、ramosetron | 頭痛、便秘、QT |
-| NK1 拮抗劑 | aprepitant、fosaprepitant、netupitant、rolapitant | 抑制 CYP3A4（dexamethasone 需減量） |
+| NK1 拮抗劑 | aprepitant、fosaprepitant、netupitant、rolapitant | 抑制 CYP3A4（併用的類固醇需減量） |
 | 類固醇 | dexamethasone | 失眠、高血糖 |
 | 非典型抗精神病 | olanzapine | 嗜睡 |
 | BZD | lorazepam | 預期性噁心 |
@@ -52,9 +53,9 @@ updated: "2026-12-21"
 **NK1 劑量**〔講義〕：
 | 藥物 | 劑量 |
 |---|---|
-| Aprepitant 口服 | D1 125 mg、D2–3 80 mg |
-| Fosaprepitant | 150 mg IV D1 單次 |
-| Netupitant/palonosetron | 300/0.5 mg 口服 D1 |
+| Aprepitant 口服 | {{aprepitant.cinv}} |
+| Fosaprepitant | IV {{fosaprepitant.cinv}} |
+| Netupitant/palonosetron | 口服 {{netupitant.cinv}} |
 
 ## 化療引起 N/V（CINV）
 - 急性：化療後 24 小時內；延遲性：24–120 小時〔講義〕。
@@ -69,7 +70,7 @@ updated: "2026-12-21"
 | 低 | 單一藥（dexamethasone 或 metoclopramide） | — |
 
 〔講義〕〔2020 ASCO〕
-- Olanzapine 5–10 mg；有嗜睡疑慮可用 5 mg〔2020 ASCO〕 <span class="verify">需查證</span>。
+- Olanzapine {{olanzapine.cinv}}；有嗜睡疑慮用低劑量〔2020 ASCO〕 <span class="verify">需查證</span>。
 - 多天化療：每個化療日及之後 2 天都給〔講義〕。
 - 預防後仍突破：加不同機轉的藥〔講義〕。
 - 台灣健保對 NK1 給付有化療藥品限制 <span class="verify">需查證</span>。

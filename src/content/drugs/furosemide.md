@@ -5,6 +5,7 @@ class: "Loop diuretic"
 classZh: "環利尿劑"
 routes: ["PO", "IV"]
 doses:
+  - { id: ascites, label: "肝硬化腹水", route: "PO", start: "40 mg QD", dose: "與 spironolactone 同比例增加，最多 160 mg/day", ref: "2021 AASLD" }
   - { id: htn, label: "高血壓", route: "PO", dose: "20–80 mg/day，分 2 次", ref: "2025 AHA/ACC" }
   - { id: hf, label: "心衰竭水腫", route: "PO", start: "20–40 mg QD 或 BID", dose: "每日最多 600 mg", ref: "2022 VA 心衰竭速查" }
   - { id: adhf, label: "急性失代償（住院）", route: "IV", dose: "原本口服日劑量的 1–2.5 倍", ref: "2022 AHA/ACC/HFSA", verify: "需查證" }

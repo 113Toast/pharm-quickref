@@ -2,6 +2,7 @@
 title: "消化性潰瘍與幽門桿菌"
 titleEn: "Peptic ulcer disease and H. pylori"
 system: "消化與肝膽"
+singleSource: true
 order: 30
 summary: "三大類：H. pylori、NSAID、壓力相關黏膜損傷。H. pylori 陽性一律根除；2024 ACG 首選 bismuth 四合一 14 天，不再建議未經藥敏的 clarithromycin 三合一；替代 vonoprazan＋amoxicillin 14 天、rifabutin 三合一。療程結束 ≥4 週確認根除。NSAID 潰瘍：能停就停；需續用加 PPI 或 misoprostol。重症壓力性出血預防：凝血異常、休克、慢性肝病（2024 SCCM/ASHP）。"
 aliases: ["PUD", "消化性潰瘍", "胃潰瘍", "十二指腸潰瘍", "Peptic ulcer", "H. pylori", "幽門桿菌", "Helicobacter pylori", "除菌", "Bismuth quadruple", "Vonoprazan", "P-CAB", "NSAID 潰瘍", "Misoprostol", "PPI", "Omeprazole", "Esomeprazole", "Pantoprazole", "Famotidine", "H2RA", "Sucralfate", "SUP", "壓力性潰瘍", "Stress ulcer prophylaxis", "上消化道出血", "UGIB", "ZES"]
@@ -16,7 +17,7 @@ guidelines:
     year: 2024
 drugs: []
 related: ["gerd", "cirrhosis"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 病因
@@ -50,16 +51,16 @@ updated: "2026-12-21"
 **講義方案**（較舊）〔講義〕：
 | 方案 | 內容 | 療程 |
 |---|---|---|
-| PPI 三合一 | PPI BID ＋ clarithromycin 500 mg BID ＋ amoxicillin 1 g BID（過敏改 metronidazole 500 mg BID） | 14 天 |
-| Bismuth 四合一 | PPI ＋ bismuth ＋ tetracycline 500 mg QID ＋ metronidazole | 10–14 天 |
+| PPI 三合一 | PPI BID ＋ clarithromycin {{clarithromycin.hp}} ＋ amoxicillin {{amoxicillin.hp-triple}}（過敏改 metronidazole {{metronidazole.hp-triple}}） | 14 天 |
+| Bismuth 四合一 | PPI ＋ bismuth ＋ tetracycline {{tetracycline.hp}} ＋ metronidazole | 10–14 天 |
 | 序列療法 | PPI＋amoxicillin 5 天 → PPI＋clarithromycin＋metronidazole 5 天 | 10 天 |
-| 救援 | Bismuth 四合一；或 PPI＋amoxicillin＋levofloxacin 500 mg QD | 10–14 天 |
+| 救援 | Bismuth 四合一；或 PPI＋amoxicillin＋levofloxacin {{levofloxacin.hp}} | 10–14 天 |
 
 **2024 ACG 更新**：
 | 情境 | 建議方案（14 天） |
 |---|---|
-| 初次治療，首選 | **Bismuth 四合一**：PPI BID ＋ bismuth ＋ tetracycline 500 mg QID ＋ metronidazole 500 mg TID–QID |
-| 初次治療，替代 | Vonoprazan 20 mg BID ＋ amoxicillin 1 g TID；或 rifabutin 三合一 |
+| 初次治療，首選 | **Bismuth 四合一**：PPI BID ＋ bismuth ＋ tetracycline {{tetracycline.hp}} ＋ metronidazole {{metronidazole.hp}} |
+| 初次治療，替代 | Vonoprazan {{vonoprazan.hp}} ＋ amoxicillin {{amoxicillin.hp}}；或 rifabutin 三合一 |
 | Clarithromycin 藥敏未知 | 不建議 clarithromycin 三合一；若要用，以 vonoprazan 取代 PPI |
 | 治療失敗 | 未用過就 bismuth 四合一；已用過可用 rifabutin 三合一；levofloxacin 三合一只限確認敏感 |
 
@@ -80,16 +81,16 @@ updated: "2026-12-21"
 - 止痛可改 acetaminophen〔講義〕。
 
 ## 抗潰瘍藥物
-| 藥物 | 常用劑量 | 重點 |
+| 藥物 | 潰瘍治療劑量 | 重點 |
 |---|---|---|
-| Omeprazole | 20–40 mg/day | 抑制 CYP2C19，影響 clopidogrel 活化 |
-| Esomeprazole | 20–40 mg/day | 嚴重肝病最多 20 mg/day |
-| Lansoprazole | 15–30 mg/day | 有口溶錠 |
-| Pantoprazole | 40–80 mg/day | 交互作用較少 |
-| Rabeprazole | 20–40 mg/day | 不可壓碎 |
-| Famotidine | 20 mg BID 或 40 mg HS | 腎功能不全要調整 |
-| Sucralfate | 1 g QID | 鋁在腎衰竭蓄積；影響其他藥吸收 |
-| Misoprostol | 100–200 mcg QID | **孕婦禁用** |
+| Omeprazole | {{omeprazole.pud}} | 抑制 CYP2C19，影響 clopidogrel 活化 |
+| Esomeprazole | {{esomeprazole.pud}} | 嚴重肝病要減量（{{esomeprazole.liver}}） |
+| Lansoprazole | {{lansoprazole.pud}} | 有口溶錠 |
+| Pantoprazole | {{pantoprazole.pud}} | 交互作用較少 |
+| Rabeprazole | {{rabeprazole.pud}} | 不可壓碎 |
+| Famotidine | {{famotidine.pud}} | 腎功能不全要調整 |
+| Sucralfate | {{sucralfate.pud}} | 鋁在腎衰竭蓄積；影響其他藥吸收 |
+| Misoprostol | {{misoprostol.pud}} | **孕婦禁用** |
 
 〔講義〕
 - PPI 在**早餐前 15–30 分鐘**吃；dexlansoprazole 不受進食影響〔講義〕。
@@ -110,10 +111,10 @@ updated: "2026-12-21"
 
 | 藥物 | 預防劑量 |
 |---|---|
-| Famotidine | 20 mg IV q12h |
-| Pantoprazole | 40 mg IV／PO q24h |
-| Omeprazole | 20–40 mg PO/NG q12–24h |
-| Esomeprazole | 40 mg IV q12–24h |
+| Famotidine | {{famotidine.sup}} |
+| Pantoprazole | {{pantoprazole.sup}} |
+| Omeprazole | {{omeprazole.sup}} |
+| Esomeprazole | {{esomeprazole.sup}} |
 
 〔講義〕
 

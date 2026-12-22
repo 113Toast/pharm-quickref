@@ -7,6 +7,7 @@ classZh: "抗心律不整藥"
 routes: ["IV"]
 highAlert: true
 doses:
+  - { id: hypomg, label: "低血鎂合併低血鈣", route: "IV", start: "2 g 輸注 10–20 分鐘", dose: "之後 1 g/h", ref: "水分電解質講義" }
   - { id: tdp, label: "Torsades de pointes", route: "IV", dose: "1–2 g", note: "以硫酸鎂計", ref: "心律不整講義" }
 source:
   chapter: 14

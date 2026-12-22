@@ -2,8 +2,9 @@
 title: "發炎性腸道疾病"
 titleEn: "Inflammatory bowel disease (UC and Crohn's disease)"
 system: "消化與肝膽"
+singleSource: true
 order: 10
-summary: "UC：直腸起始、連續、黏膜層，5-ASA 是輕中度核心（誘導＋維持）。CD：任何部位、跳躍、跨膜，5-ASA 效果差；迴盲部輕中度用 budesonide 9 mg。類固醇只誘導不維持。新指引：中重度 UC 與 CD 都建議早期使用進階治療（生物製劑或小分子），不必先等 thiopurine 失敗；thiopurine 或 MTX 單用不建議用於 UC。"
+summary: "UC：直腸起始、連續、黏膜層，5-ASA 是輕中度核心（誘導＋維持）。CD：任何部位、跳躍、跨膜，5-ASA 效果差；迴盲部輕中度用 budesonide。類固醇只誘導不維持。新指引：中重度 UC 與 CD 都建議早期使用進階治療（生物製劑或小分子），不必先等 thiopurine 失敗；thiopurine 或 MTX 單用不建議用於 UC。"
 aliases: ["IBD", "發炎性腸道疾病", "潰瘍性結腸炎", "UC", "Ulcerative colitis", "克隆氏症", "克隆氏病", "Crohn's disease", "CD", "Mesalamine", "5-ASA", "Sulfasalazine", "Budesonide", "Azathioprine", "Infliximab", "Adalimumab", "Vedolizumab", "Ustekinumab", "Risankizumab", "Tofacitinib", "Upadacitinib", "毒性巨結腸"]
 terms: ["潰瘍性結腸炎", "克隆氏症", "克隆氏病", "發炎性腸道疾病"]
 lecture:
@@ -16,7 +17,7 @@ guidelines:
     year: 2025
 drugs: []
 related: ["diarrhea-constipation"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## UC 與 CD 的差別
@@ -79,15 +80,15 @@ updated: "2026-12-21"
 ## UC 治療
 | 嚴重度 | 誘導 | 維持 |
 |---|---|---|
-| 輕中度、直腸炎 | mesalamine 栓劑 1 g/day | 栓劑每 1–2 天 |
-| 輕中度、左側 | mesalamine 灌腸 2–4 g/day ± 口服 | 減量 |
-| 輕中度、廣泛 | 口服 mesalamine 2.4–4.8 g/day 或 sulfasalazine 4–6 g/day；替代 budesonide MMX 9 mg（≤8 週） | mesalamine 約 2–2.4 g/day |
-| 中重度 | prednisone 40–60 mg/day；或進階治療 | 進階治療 ± 免疫調節劑 |
-| 重度住院 | IV hydrocortisone 300 mg/day 分次或 methylprednisolone 60 mg/day | — |
-| 3–7 天 IV 類固醇無效 | cyclosporine IV 2–4 mg/kg/day 或 infliximab | 轉 AZA/6-MP 或 infliximab |
+| 輕中度、直腸炎 | mesalamine 栓劑 {{mesalamine.pr}} | 栓劑每 1–2 天 |
+| 輕中度、左側 | mesalamine 灌腸 {{mesalamine.enema}} ± 口服 | 減量 |
+| 輕中度、廣泛 | 口服 mesalamine {{mesalamine.po}} 或 sulfasalazine {{sulfasalazine.uc.dose}}；替代 budesonide MMX {{budesonide.uc}} | mesalamine {{mesalamine.maint}} |
+| 中重度 | prednisone {{prednisone.ibd}}；或進階治療 | 進階治療 ± 免疫調節劑 |
+| 重度住院 | IV hydrocortisone {{hydrocortisone.ibd}} 或 methylprednisolone {{methylprednisolone.ibd}} | — |
+| 3–7 天 IV 類固醇無效 | cyclosporine IV {{cyclosporine.uc}} 或 infliximab | 轉 AZA/6-MP 或 infliximab |
 
 〔講義〕
-- Sulfasalazine 從 500 mg/day 開始，每幾天增加〔講義〕。
+- Sulfasalazine 從 {{sulfasalazine.uc.start}} 開始，每幾天增加〔講義〕。
 - 類固醇誘導緩解後 2–4 週內逐步停用〔講義〕。
 - **病人不可自行停藥**：反覆發炎增加纖維化與大腸癌風險〔講義〕。
 
@@ -102,18 +103,18 @@ updated: "2026-12-21"
 ## CD 治療
 | 情境 | 講義處方 |
 |---|---|
-| 輕中度、迴腸或升結腸 | **budesonide 9 mg/day** |
-| 輕度結腸 | sulfasalazine 3–6 g/day |
-| 會陰病灶 | metronidazole 10–20 mg/kg/day ± ciprofloxacin |
-| 中重度 | prednisone 40–60 mg/day；類固醇難治或瘻管加 anti-TNF |
-| 重度 | IV hydrocortisone 100 mg q6–8h；無效改 infliximab |
-| 維持 | AZA 2–3 mg/kg/day、6-MP 1–1.5 mg/kg/day、MTX 25 mg/週、anti-TNF |
+| 輕中度、迴腸或升結腸 | **budesonide {{budesonide.cd}}** |
+| 輕度結腸 | sulfasalazine {{sulfasalazine.cd}} |
+| 會陰病灶 | metronidazole {{metronidazole.cd}} ± ciprofloxacin |
+| 中重度 | prednisone {{prednisone.ibd}}；類固醇難治或瘻管加 anti-TNF |
+| 重度 | IV hydrocortisone {{hydrocortisone.ibd}}；無效改 infliximab |
+| 維持 | AZA {{azathioprine.ibd}}、6-MP {{mercaptopurine.ibd}}、MTX {{methotrexate.cd}}、anti-TNF |
 
 〔講義〕
 
 **2025 ACG 更新**：
 - **Mesalamine 不建議**用於 CD 的誘導與維持；sulfasalazine 只限輕度結腸型〔2025 ACG〕。
-- Budesonide 9 mg 用於輕中度迴盲部 CD 誘導，**不用於維持**〔2025 ACG〕。
+- Budesonide 用於輕中度迴盲部 CD 誘導，**不用於維持**〔2025 ACG〕。
 - 類固醇只誘導，盡量 **<3 個月**並盡快減量〔2025 ACG〕。
 - 中重度：不必先等 thiopurine 或 MTX 失敗，可直接用進階治療〔2025 ACG〕。
 - 曾用過 anti-TNF：risankizumab 優於 ustekinumab〔2025 ACG〕。

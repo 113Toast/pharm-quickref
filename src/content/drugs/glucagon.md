@@ -4,6 +4,9 @@ aliases: ["升糖素", "Baqsimi", "Hypoglycemia rescue"]
 class: "Pancreatic hormone"
 classZh: "胰島素"
 routes: ["SC", "IM", "IV", "鼻噴"]
+doses:
+  - { id: hypo, label: "嚴重低血糖", route: "SC／IM", dose: "1 mg", ref: "Katzung Ch41 p.806" }
+  - { id: hypo-nasal, label: "嚴重低血糖", route: "鼻噴", dose: "3 mg", ref: "Katzung Ch41 p.806" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -20,10 +23,9 @@ updated: "2026-12-22"
 - 其他用途（β-blocker 中毒、放射檢查放鬆腸道）：書中 p.789 提及，需查證。<span class="verify">需查證</span>
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量（成人） |
-|---|---|
-| SC 或 IM | 1 mg |
-| 鼻噴 | 3 mg |
+依適應症：
+
+{{doses}}
 
 - 約 15 分鐘內恢復意識，之後應進食糖分。
 

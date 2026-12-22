@@ -4,6 +4,8 @@ aliases: ["Biguanide", "Glucophage", "雙胍類"]
 class: "Biguanide"
 classZh: "口服降血糖藥"
 routes: ["PO"]
+doses:
+  - { id: ckd, label: "eGFR 30–45", route: "PO", dose: "最多 1000 mg/day（如 500 mg BID）", note: "<30 禁用", ref: "CKD 講義、Katzung Ch41" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -20,12 +22,18 @@ updated: "2026-12-22"
 - 預防第 2 型糖尿病（DPP 研究）。UKPDS：肥胖病人可降低心血管與小血管疾病。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 情境 | 途徑 | 劑量 |
 |---|---|---|
 | 起始 | PO | 500 mg QD 隨餐，逐步增加 |
 | 常用 | PO | 500 mg QD–BID → 1000 mg BID |
 | 最大 | PO | 2550 mg/day（850 mg TID）；> 2000 mg 效益有限 |
-| 老人、eGFR 30–45 | PO | 較低劑量（如 500 mg BID） |
+| 老人 | PO | 較低劑量（如 500 mg BID） |
 
 - t½ 1.5–3 小時，不與蛋白結合、不代謝，以原型由腎排除。
 

@@ -5,6 +5,7 @@ class: "Third-generation cephalosporin"
 classZh: "β-lactam：頭孢菌素"
 routes: ["IV", "IM"]
 doses:
+  - { id: varices, label: "靜脈曲張出血預防感染", route: "IV", dose: "1 g/day，最多 7 天", ref: "2022 Baveno VII" }
   - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "2 g q12h", ref: "2004 IDSA" }
   - { id: ie, label: "心內膜炎", route: "IV", dose: "2 g QD", ref: "2023 ESC（心內膜炎講義）" }
   - { id: ie-efs, label: "E. faecalis 心內膜炎，併 ampicillin", route: "IV", dose: "2 g q12h", ref: "心內膜炎講義" }

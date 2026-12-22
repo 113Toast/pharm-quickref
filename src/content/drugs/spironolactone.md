@@ -6,6 +6,7 @@ class: "Mineralocorticoid receptor antagonist"
 classZh: "保鉀利尿劑"
 routes: ["PO"]
 doses:
+  - { id: ascites, label: "肝硬化腹水", route: "PO", start: "100 mg QD", dose: "與 furosemide 同比例增加，最多 400 mg/day", ref: "2021 AASLD" }
   - { id: htn, label: "高血壓（頑固性）", route: "PO", dose: "25–100 mg QD", ref: "2025 AHA/ACC" }
   - { id: hf, label: "HFrEF", route: "PO", start: "12.5–25 mg QD", dose: "25–50 mg QD", note: "eGFR >30 且 K <5.0 才開始", ref: "2022 AHA/ACC/HFSA" }
 source:

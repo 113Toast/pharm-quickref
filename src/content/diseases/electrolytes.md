@@ -2,6 +2,7 @@
 title: "水分與電解質"
 titleEn: "Fluids and electrolytes (Na, K, Ca, P, Mg)"
 system: "腎臟與電解質"
+singleSource: true
 order: 20
 summary: "血鈉反映水平衡，不代表容積。慢性低血鈉矯正 ≤8–12 mEq/L／24 h，避免 ODS；重症狀用 3% NaCl。高血鉀：有 ECG 變化先給 IV calcium，再 insulin＋glucose、β2 促效劑移入細胞，最後用利尿劑、SZC／patiromer 或透析排出。IV 補鉀一般 ≤10 mEq/h，用生理食鹽水稀釋。低血鉀、低血鈣常要先補鎂。磷結合劑隨餐吃。"
 aliases: ["電解質", "Electrolytes", "輸液", "IV fluids", "低血鈉", "Hyponatremia", "高血鈉", "Hypernatremia", "SIADH", "ODS", "3% NaCl", "低血鉀", "Hypokalemia", "KCl", "高血鉀", "Hyperkalemia", "Calcium gluconate", "SZC", "Lokelma", "Patiromer", "Kalimate", "低血鈣", "高血鈣", "Hypercalcemia", "Cinacalcet", "低血磷", "高血磷", "Sevelamer", "Lanthanum", "低血鎂", "Magnesium sulfate"]
@@ -14,7 +15,7 @@ guidelines:
     year: 2014
 drugs: ["furosemide", "spironolactone", "hydrochlorothiazide", "acetazolamide"]
 related: ["aki", "ckd", "acid-base"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 輸液
@@ -94,7 +95,7 @@ updated: "2026-12-21"
 
 〔講義〕
 - 陽離子交換劑：優先 **SZC** 或 **patiromer**；盡量避免 SPS（腸壞死風險）〔講義〕。
-- Regular insulin 10 U IV ＋ glucose 25 g；注意低血糖 <span class="verify">需查證劑量</span>。
+- Regular insulin IV {{insulin-regular.hyperk}}；注意低血糖 <span class="verify">需查證劑量</span>。
 
 ## 鈣
 - 校正鈣 ＝ 總鈣 ＋ 0.8 ×（4.0 − 白蛋白）；游離鈣是黃金標準〔講義〕。
@@ -102,10 +103,10 @@ updated: "2026-12-21"
 | | 原因 | 治療 |
 |---|---|---|
 | 低血鈣 | 副甲狀腺低下、缺維生素 D、CKD、胰臟炎、bisphosphonate、denosumab、**低血鎂** | 有症狀：IV calcium（不可與 bicarbonate、phosphate 同管）；慢性：口服鈣＋活性維生素 D |
-| 高血鈣 | 惡性腫瘤（住院最常見）、原發性副甲狀腺亢進（門診最常見）、thiazide、lithium | 水合；calcitonin（快）；zoledronic acid 4 mg 或 pamidronate；denosumab；cinacalcet |
+| 高血鈣 | 惡性腫瘤（住院最常見）、原發性副甲狀腺亢進（門診最常見）、thiazide、lithium | 水合；calcitonin（快）；zoledronic acid {{zoledronic-acid.hyperca}} 或 pamidronate；denosumab；cinacalcet |
 
 〔講義〕
-- 低血鈣合併低血鎂：MgSO₄ 2 g 於 10–20 分鐘，之後 1 g/h〔講義〕。
+- 低血鈣合併低血鎂：magnesium sulfate IV {{magnesium-sulfate.hypomg}}〔講義〕。
 
 | 鈣鹽 | 元素鈣 |
 |---|---|
@@ -129,8 +130,8 @@ updated: "2026-12-21"
 | 磷結合劑 | 重點 |
 |---|---|
 | 碳酸鈣、醋酸鈣 | 隨餐；高血鈣者不宜 |
-| Sevelamer | 不含鈣與金屬；0.8–1.6 g TID 隨餐 |
-| Lanthanum | 1500–3000 mg/day 隨餐，需嚼碎 <span class="verify">嚼碎需查證</span> |
+| Sevelamer | 不含鈣與金屬；{{sevelamer.phos}} |
+| Lanthanum | {{lanthanum.phos}}，需嚼碎 <span class="verify">嚼碎需查證</span> |
 
 〔講義〕
 - **磷結合劑一定要隨餐**〔講義〕。

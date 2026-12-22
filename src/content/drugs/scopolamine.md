@@ -5,6 +5,7 @@ class: "Muscarinic antagonist (tertiary amine)"
 classZh: "抗膽鹼藥"
 routes: ["經皮", "PO", "IM", "IV"]
 doses:
+  - { id: motion, label: "動暈症（貼片）", route: "外用", dose: "1 mg 貼片，每 3 天換一片", note: "出發前 4 小時貼耳後", ref: "噁心嘔吐講義" }
   - { id: "d1", label: "貼片", dose: "一片可維持 48–72 小時血中濃度", ref: "Katzung Ch8 p.130, 134–136" }
   - { id: "d2", label: "PO", dose: "0.4 mg TID（表 8–3）", ref: "Katzung Ch8 p.130, 134–136" }
 source:

@@ -4,6 +4,8 @@ aliases: ["ProAmatine", "Droxidopa", "Orthostatic hypotension"]
 class: "α1 agonist prodrug"
 classZh: "擬交感藥（升壓劑）"
 routes: ["PO"]
+doses:
+  - { id: hrs, label: "肝腎症候群，併 octreotide", route: "PO", dose: "7.5–12.5 mg TID", ref: "肝硬化講義" }
 source:
   chapter: 9
   chapterTitle: "Adrenoceptor Agonists & Sympathomimetic Drugs"
@@ -20,7 +22,11 @@ updated: "2026-12-22"
 - **慢性姿勢性低血壓**（自律神經功能受損）。
 
 ## 給藥途徑與劑量
-- PO。劑量與給藥時間：書中未載，需查仿單。
+依適應症：
+
+{{doses}}
+
+- PO。其他適應症的劑量與給藥時間：書中未載，需查仿單。
 
 ## 主要副作用
 - **平躺時高血壓**。

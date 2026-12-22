@@ -5,6 +5,7 @@ class: "Fluoroquinolone (respiratory)"
 classZh: "氟喹諾酮類"
 routes: ["PO", "IV"]
 doses:
+  - { id: hp, label: "H. pylori 救援三合一", route: "PO", dose: "500 mg QD", note: "只在藥敏確認敏感時用", ref: "2024 ACG" }
   - { id: cystitis, label: "單純性膀胱炎（保留用）", route: "PO", dose: "250 mg QD", ref: "泌尿道感染講義" }
   - { id: pyelo, label: "腎盂腎炎", route: "PO", dose: "750 mg QD", ref: "泌尿道感染講義" }
   - { id: sinusitis, label: "鼻竇炎（替代）", route: "PO", dose: "500 mg QD", ref: "上呼吸道感染講義" }

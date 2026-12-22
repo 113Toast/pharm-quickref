@@ -2,6 +2,7 @@
 title: "慢性腎臟病與腎功能劑量調整"
 titleEn: "Chronic kidney disease and renal dose adjustment"
 system: "腎臟與電解質"
+singleSource: true
 order: 30
 summary: "KDIGO 分期＝GFR（G1–G5）＋白蛋白尿（A1–A3）。護腎基石：最大耐受劑量 ACEI/ARB＋SGLT2i（eGFR ≥20 即可開始，用到透析）；第 2 型糖尿病有殘餘蛋白尿加 finerenone；血糖未達標加 GLP-1 RA。仿單多以 Cockcroft-Gault（CrCl）調劑量，兩者不一致時依較差者。負荷劑量通常不減；β-lactam 減劑量，aminoglycoside 延長間隔。"
 aliases: ["CKD", "慢性腎臟病", "腎功能不全", "KDIGO", "eGFR", "CrCl", "Cockcroft-Gault", "CKD-EPI", "白蛋白尿", "UACR", "腎功能劑量調整", "Renal dosing", "透析", "Dialysis", "Hemodialysis", "SGLT2 抑制劑", "Finerenone", "腎性貧血", "ESA", "CKD-MBD", "次發性副甲狀腺亢進", "痛風", "Allopurinol", "Febuxostat", "Sick day rule"]
@@ -14,7 +15,7 @@ guidelines:
     year: 2024
 drugs: ["captopril", "enalapril", "lisinopril", "losartan", "spironolactone", "furosemide"]
 related: ["aki", "electrolytes", "acid-base", "hypertension"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 定義與分期
@@ -52,14 +53,14 @@ updated: "2026-12-21"
 - SGLT2i 開始後持續使用到透析或移植〔2024 KDIGO〕。
 - 血壓目標：可耐受時收縮壓 **<120 mmHg**（標準化量測）〔2024 KDIGO〕。
 - Statin 是為了心血管，不是為了保腎〔講義〕。
-- **Finerenone**：開始前測鉀，1 個月後再測；高血鉀停藥，K ≤5.0 後從 10 mg 重新開始〔講義〕。
+- **Finerenone**：開始前測鉀，1 個月後再測；高血鉀停藥，K ≤5.0 後從 {{finerenone.restart}} 重新開始〔講義〕。
 - Finerenone 高血鉀與男性女乳症較 spironolactone 少〔講義〕。
 
 ## 併發症
 | 併發症 | 重點 |
 |---|---|
 | 貧血 | EPO 不足；查鐵（TSAT、ferritin）、B12、葉酸；Hb 追蹤：G3 每年、G4–5 每 6 個月、透析每 3 個月 |
-| 高尿酸、痛風 | allopurinol 首選，50–100 mg 起始慢慢加，驗 **HLA-B*5801**；febuxostat CrCl <30 最多 40 mg（心血管死亡黑框）；急性發作用類固醇，避免 NSAID；colchicine 會蓄積 |
+| 高尿酸、痛風 | allopurinol 首選，{{allopurinol.ckd.start}} 起始慢慢加，驗 **HLA-B*5801**；febuxostat CrCl <30 {{febuxostat.ckd}}（心血管死亡黑框）；急性發作用類固醇，避免 NSAID；colchicine 會蓄積 |
 | 高血鉀 | 飲食與藥物調整（見〈水分與電解質〉） |
 | 代謝性酸中毒 | 補碳酸氫鈉可能延緩惡化，注意鈉負荷 |
 | CKD-MBD | 高磷、低鈣、PTH 升高 → 限磷＋磷結合劑、活性維生素 D、擬鈣劑 |
@@ -99,7 +100,7 @@ updated: "2026-12-21"
 **CKD 高風險藥物**〔講義〕：
 | 藥物 | 腎功能調整 |
 |---|---|
-| Metformin | eGFR 30–45 最多 1000 mg/day；**<30 禁用** |
+| Metformin | eGFR 30–45 {{metformin.ckd}}；**<30 禁用** |
 | DPP-4 抑制劑 | sitagliptin、saxagliptin、alogliptin 減量；**linagliptin 不需調整** |
 | Sulfonylurea | glipizide 較安全；glyburide 避免 |
 | NSAID | 避免長期使用，改 acetaminophen |

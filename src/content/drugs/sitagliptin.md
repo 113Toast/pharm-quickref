@@ -4,6 +4,10 @@ aliases: ["DPP-4 inhibitor", "Gliptin", "Januvia", "Janumet"]
 class: "DPP-4 inhibitor"
 classZh: "DPP-4 抑制劑"
 routes: ["PO"]
+doses:
+  - { id: std, label: "eGFR >50", route: "PO", dose: "100 mg QD", ref: "Katzung Ch41" }
+  - { id: ckd3, label: "eGFR 30–50", route: "PO", dose: "50 mg QD", ref: "Katzung Ch41" }
+  - { id: ckd4, label: "eGFR <30", route: "PO", dose: "25 mg QD", ref: "Katzung Ch41" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -19,11 +23,9 @@ updated: "2026-12-22"
 - 第 2 型糖尿病：HbA1c 降 0.5–1.0%（中等效果），**體重中性**。
 
 ## 給藥途徑與劑量
-| eGFR（mL/min/1.73m²） | 劑量 |
-|---|---|
-| 正常或 > 50 | 100 mg QD |
-| 30–50 | 50 mg QD |
-| < 30 | 25 mg QD |
+依適應症：
+
+{{doses}}
 
 - 生體可用率 > 85%，t½ 約 12 小時；主要經尿排除（部分腎小管分泌）。
 

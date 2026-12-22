@@ -4,6 +4,8 @@ aliases: ["Nonselective β-blocker", "Inderal", "β-blocker"]
 class: "Nonselective β antagonist"
 classZh: "β 阻斷劑"
 routes: ["PO", "IV"]
+doses:
+  - { id: varices, label: "食道靜脈曲張預防", route: "PO", dose: "20–160 mg BID；有腹水最多 80 mg BID", note: "調到心跳 55–60、收縮壓 ≥90", ref: "2020 門脈高壓綜論" }
 source:
   chapter: 10
   chapterTitle: "Adrenoceptor Antagonist Drugs"
@@ -23,8 +25,12 @@ updated: "2026-12-22"
 - **嬰兒血管瘤**。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
 - 口服**首渡效應大**，生體可用率約 30% 且隨劑量增加；個體差異大。t½ 3.5–6 小時；有 24 小時緩釋劑型。
-- 各適應症劑量：書中未載，需查仿單。
+- 其他適應症劑量：書中未載，需查仿單。
 
 ## 主要副作用
 - **支氣管收縮**（非選擇性較明顯）、四肢冰冷、間歇性跛行或雷諾現象加重。
@@ -49,3 +55,6 @@ updated: "2026-12-22"
 
 ## 藥師重點
 - 同一劑量口服與靜脈注射濃度差很多，換途徑時不能等量換算。
+
+## 與課本差異
+- 靜脈曲張：講義兩張表分別寫 10–40 與 20–80 mg BID〔講義〕，彼此不一致；現依門脈高壓綜論。

@@ -2,6 +2,7 @@
 title: "氣喘與 COPD 用藥總覽"
 titleEn: "Drugs used in asthma & COPD"
 system: "呼吸"
+singleSource: true
 order: 10
 summary: "氣喘的核心是抗發炎（ICS），緩解藥傾向低劑量 ICS-formoterol；LABA 絕不單用於氣喘。COPD 以長效支氣管擴張劑（LAMA、LABA）為主，ICS 只給有急性惡化史或合併氣喘者。嚴重第 2 型氣喘可加生物製劑。"
 aliases: ["Asthma", "氣喘", "COPD", "慢性阻塞性肺病", "Inhaler", "吸入劑", "Bronchodilator", "支氣管擴張劑", "SMART", "Biologics"]
@@ -33,8 +34,8 @@ updated: "2026-12-22"
 
 ## 氣喘處置重點
 - 依嚴重度逐步加藥：ICS → ICS-LABA → 加 LAMA 或生物製劑。ICS 控制不佳時，**加 LABA 比加倍 ICS 好**〔Ch20 p.376–377〕。
-- **SMART**：budesonide 80 mcg/formoterol 12.5 mcg BID，有症狀時再加用〔Ch20 p.377〕。
-- 急性發作：albuterol **4 噴每 20 分鐘 × 1 小時**；嚴重時給氧、連續霧化 albuterol、全身性類固醇（prednisone 30–60 mg/day 或 methylprednisolone 0.5–1 mg/kg 每 6–12 小時，共 5–10 天）〔Ch20 p.373, 376, 378〕。
+- **SMART**：{{budesonide-formoterol.smart}}〔Ch20 p.377〕。
+- 急性發作：albuterol **{{albuterol.acute}}**；嚴重時給氧、連續霧化 albuterol、全身性類固醇（prednisone {{prednisone.asthma}} 或 methylprednisolone {{methylprednisolone.asthma}}）〔Ch20 p.373, 376, 378〕。
 
 ## 生物製劑
 | 藥物 | 目標 | 途徑與頻次 | 重點 |

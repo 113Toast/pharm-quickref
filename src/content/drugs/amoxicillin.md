@@ -5,6 +5,8 @@ class: "Aminopenicillin"
 classZh: "β-lactam：青黴素類"
 routes: ["PO"]
 doses:
+  - { id: hp, label: "H. pylori，併 vonoprazan", route: "PO", dose: "1 g TID", ref: "2024 ACG" }
+  - { id: hp-triple, label: "H. pylori 三合一", route: "PO", dose: "1 g BID", ref: "消化性潰瘍講義" }
   - { id: cap, label: "門診肺炎（美國首選）", route: "PO", dose: "1 g TID", ref: "2019 ATS/IDSA" }
   - { id: aom, label: "急性中耳炎（兒童）", route: "PO", dose: "80–90 mg/kg/day 分 BID", ref: "上呼吸道感染講義" }
   - { id: gas, label: "A 群鏈球菌咽炎", route: "PO", dose: "50 mg/kg QD（最多 1 g）或 25 mg/kg BID（最多 500 mg）", ref: "上呼吸道感染講義" }
