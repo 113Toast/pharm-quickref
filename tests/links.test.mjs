@@ -44,6 +44,10 @@ test('劑量只從資料讀取；引用錯誤會讓建置失敗', () => {
   assert.throws(() => run('diseases/vte', el('p', text('{{carvedilol.nope}}'))));
 });
 
+test('藥物分類名稱不連到單一藥物', () => {
+  assert.deepEqual(links(run('diseases/pneumonia', el('p', text('macrolide、carbapenem、statin、ACEI、DOAC、FQ、SGLT2i、aminoglycoside')))), []);
+});
+
 test('摘要文字會跳脫 HTML', () => {
   assert.equal(linkHtml('<b> K<5 & losartan', 'disease'), '&lt;b&gt; K&lt;5 &amp; <a class="al" href="/drugs/losartan.html">losartan</a>');
 });

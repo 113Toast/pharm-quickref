@@ -6,6 +6,7 @@ classZh: "SGLT2 抑制劑"
 routes: ["PO"]
 doses:
   - { id: hf, label: "心衰竭", route: "PO", dose: "10 mg QD", note: "不需調升；eGFR ≥25 才開始", ref: "2022 AHA/ACC/HFSA" }
+  - { id: t2dm, label: "第二型糖尿病", route: "PO", dose: "10 mg QD", note: "肝衰竭 5 mg QD", ref: "Katzung Ch41 p.802" }
 source:
   chapter: 13
   chapterTitle: "Drugs Used in Heart Failure"
@@ -27,10 +28,14 @@ updated: "2026-12-22"
 - 手術前停 3 天〔FDA 仿單〕。
 
 ## 主要副作用
-- 泌尿生殖道感染、正常血糖酮酸中毒〔講義〕；體液不足。
+- **生殖器黴菌感染、泌尿道感染**（約 8–9%），罕見 Fournier 壞疽、腎盂腎炎〔Katzung Ch41 p.802〕。
+- 體液不足、低血壓；Cr 上升。
+- **正常血糖型酮酸中毒**〔Katzung Ch41 p.802〕〔講義〕。
 
 ## 禁忌與注意
 - 心衰竭起始要 eGFR ≥25〔2022 VA 心衰竭速查〕；透析者不用。
+- 控糖用途：eGFR < 45 一般不建議，**< 30 禁用**〔Katzung Ch41 p.802〕。
+- 第 1 型糖尿病或易酮症者不可使用。
 
 ## 重要交互作用
 - 書中未載，需查仿單。
@@ -42,4 +47,4 @@ updated: "2026-12-22"
 - 心衰竭好處屬類別效應。
 
 ## 與課本差異
-- 課本未載劑量〔Katzung Ch13 p.228〕；依指引補上。
+- 課本心衰竭章未載劑量〔Katzung Ch13 p.228〕；心衰竭劑量依指引補上。

@@ -53,6 +53,8 @@ for (const [coll, list] of [['drugs', drugs], ['diseases', diseases]]) {
   }
 }
 
+const stale = pending.filter((p) => drugIds.has(p.id) || drugs.some((d) => d.data.name.toLowerCase() === p.id.toLowerCase()));
+if (stale.length) console.log(`\n⚠ 已有藥物頁，請從 pending-drugs.yaml 刪除：${stale.map((p) => p.id).join('、')}`);
 if (missing.size) {
   const rows = [...missing].sort((a, b) => b[1].size - a[1].size || a[0].localeCompare(b[0]));
   console.log(`\n⚠ 疾病頁提到、但還沒有藥物頁：${rows.length} 個藥`);

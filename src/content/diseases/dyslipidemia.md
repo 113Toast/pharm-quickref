@@ -15,7 +15,7 @@ guidelines:
     year: 2026
     note: "講義大部分表格為圖片，數字依指引摘要補上"
 drugs: []
-related: ["hypertension", "stroke"]
+related: ["lipid-drugs", "hypertension", "stroke"]
 updated: "2026-12-21"
 ---
 

@@ -65,27 +65,21 @@ acetaminophen:
 abacavir:
 acyclovir:
 adalimumab:
-albuterol:
 alirocumab:
 allopurinol:
-alogliptin:
 alteplase: { terms: ["rt-PA"] }
 alvimopan:
 amitriptyline:
 amphotericin B: { terms: ["amphotericin"] }
 aprepitant:
 atazanavir:
-atorvastatin:
 atovaquone:
 atropine:
 bedaquiline:
-bempedoic acid:
 bictegravir:
 bisacodyl:
 bismuth subsalicylate: { terms: ["bismuth"] }
-budesonide:
 cabotegravir:
-canagliflozin:
 carbamazepine:
 carboplatin:
 cefadroxil:
@@ -141,24 +135,17 @@ ethambutol:
 etrasimod:
 evinacumab:
 evocalcet:
-evolocumab:
-ezetimibe:
 famciclovir:
 famotidine:
 febuxostat:
-fenofibrate:
 fluconazole:
 fluoxetine:
-fluticasone:
 fluvastatin:
 fosaprepitant:
 gabapentin:
 ganciclovir:
-gemfibrozil:
 gepotidacin:
 glecaprevir:
-glipizide:
-glyburide:
 golimumab:
 granisetron:
 grazoprevir:
@@ -168,7 +155,6 @@ hydrocortisone:
 hydroxychloroquine:
 ibuprofen:
 icosapent ethyl: { terms: ["icosapent"] }
-inclisiran:
 infliximab:
 insulin:
 isoniazid:
@@ -185,8 +171,6 @@ lenalidomide:
 levetiracetam:
 levothyroxine:
 linaclotide:
-linagliptin:
-liraglutide:
 lithium:
 lomitapide:
 loperamide:
@@ -197,7 +181,6 @@ maraviroc:
 meclizine:
 meperidine:
 mesalamine:
-metformin:
 methotrexate:
 methylnaltrexone:
 methylprednisolone:
@@ -236,11 +219,8 @@ peramivir:
 phenylephrine:
 phenytoin:
 pibrentasvir:
-pioglitazone:
-pitavastatin:
 plecanatide:
 polymyxin B: { terms: ["polymyxin"] }
-pravastatin:
 prednisone:
 pregabalin:
 pretomanid:
@@ -264,14 +244,10 @@ risankizumab:
 ritonavir:
 rituximab:
 rolapitant:
-rosuvastatin:
 saxagliptin:
 scopolamine:
-semaglutide:
 senna:
 sevelamer:
-simvastatin:
-sitagliptin:
 sofosbuvir:
 somatostatin:
 spectinomycin:
@@ -284,7 +260,6 @@ tenecteplase:
 tenofovir:
 terlipressin:
 thalidomide:
-theophylline:
 ticagrelor:
 tinidazole:
 tofacitinib:

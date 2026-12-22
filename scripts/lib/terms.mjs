@@ -18,7 +18,13 @@ const CLASS_WORDS = new Set([
   'Group 1 carbapenem', 'FQ', 'Oxazolidinone', 'Magnesium', 'Osmotic diuretic', 'PDE3 inhibitor', 'Bipyridine', 'Antistaphylococcal penicillin', 'MSSA',
   'Antipseudomonal penicillin', 'NAPA', 'Neprilysin inhibitor', 'Glycylcycline', 'Sulfonamide', 'MRSA', 'Coumarin', 'VKA', 'Vitamin K antagonist',
   'ASA', 'C/T', 'SNP',
+  'GLP-1 RA', 'Glinide', 'Glitazone', 'TZD', 'Thiazolidinedione', 'Meglitinide', 'Biguanide', 'Gliptin', 'SU', 'RI', 'U500', '70/30',
+  'Premixed insulin', '短效胰島素', '中效胰島素', '長效胰島素', '速效胰島素', '預混胰島素', 'Hypoglycemia rescue', '升糖素',
+  'ICS-LABA', 'SMART', 'MART', 'Maintenance and reliever therapy', 'SAMA', 'LAMA', 'LTRA', 'Methylxanthine', 'Xanthine', 'Vitamin B3',
+  'PCSK9 mAb', 'PCSK9 siRNA', '膽酸結合樹脂',
 ]);
+// 新章節常把分類寫在別名裡；這些字尾一律視為分類
+const CLASS_LIKE = /(inhibitor|agonist|antagonist|blocker|diuretic|antiarrhythmic|cephalosporin|sequestrant|analog|corticosteroid|類)$|^anti-/i;
 
 // 含有藥名或病名、但意思不同的片語：整段略過，不加連結
 const SKIP = [
@@ -71,9 +77,9 @@ export function buildMatcher(entries) {
   };
 }
 
-function drugTerms(d) {
+function drugTerms(d, classes) {
   const f = d.data;
-  const list = [f.name, ...(f.zh ? [f.zh] : []), ...(f.aliases || []).filter((a) => !CLASS_WORDS.has(a)),
+  const list = [f.name, ...(f.zh ? [f.zh] : []), ...(f.aliases || []).filter((a) => !CLASS_WORDS.has(a) && !CLASS_LIKE.test(a) && !classes.has(a.toLowerCase())),
     ...(f.brands || []).map((b) => b.replace(/（.*?）/g, '').trim()), ...(f.terms || [])];
   if (f.name.includes('/')) list.push(f.name.replace('/', '-'), f.name.replace('/', ' + '));
   return list.filter(Boolean);
@@ -84,14 +90,18 @@ export function loadSite() {
   if (cache) return cache;
   const drugs = readMd('drugs'), diseases = readMd('diseases');
   const pending = Object.entries(parse(readFileSync(PENDING, 'utf8'))).map(([id, v]) => ({ id, data: { name: id, ...(v || {}) } }));
-  const drugEntries = drugs.flatMap((d) => drugTerms(d).map((t) => [t, `/drugs/${d.id}.html`]));
-  const pendingEntries = pending.flatMap((d) => [d.data.name, ...(d.data.terms || [])].map((t) => [t, `pending:${d.id}`]));
+  // 等於任何一個藥的英文分類的別名（例如 Macrolide）也是分類，不是藥名
+  const classes = new Set(drugs.map((d) => d.data.class.toLowerCase()));
+  const drugEntries = drugs.flatMap((d) => drugTerms(d, classes).map((t) => [t, `/drugs/${d.id}.html`]));
+  // 已建立藥物頁、但還沒從 pending 清掉的藥，以藥物頁為準
+  const known = new Set(drugEntries.map(([t]) => key(t)));
+  const pendingEntries = pending.filter((d) => !known.has(key(d.data.name))).flatMap((d) => [d.data.name, ...(d.data.terms || [])].map((t) => [t, `pending:${d.id}`]));
   const diseaseEntries = diseases.flatMap((d) => (d.data.terms || []).map((t) => {
     const [term, hash] = t.split('#');
     return [term, `/diseases/${d.id}.html${hash ? `#${hash}` : ''}`];
   }));
   const doses = new Map();
-  for (const d of [...drugs, ...pending]) for (const x of d.data.doses || []) doses.set(`${d.id}.${x.id}`, x);
+  for (const d of [...pending, ...drugs]) for (const x of d.data.doses || []) doses.set(`${d.id}.${x.id}`, x);
   const titles = new Map();
   for (const d of diseases) for (const t of [d.data.title, d.data.title.replace(/（.*$/, ''), ...(d.data.aliases || []), ...(d.data.terms || []).map((x) => x.split('#')[0])]) if (!titles.has(t)) titles.set(t, `/diseases/${d.id}.html`);
   cache = {

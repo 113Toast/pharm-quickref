@@ -12,6 +12,9 @@ export function getStaticPaths() {
     'antiarrhythmic-classes': 'antiarrhythmic-classes.html',
     'antibiotic-spectrum': 'antibiotic-spectrum.html',
     'antibiotic-monitoring': 'antibiotic-monitoring.html',
+    'asthma-copd-drugs': 'asthma-copd-drugs.html',
+    'diabetes-drugs': 'diabetes-drugs.html',
+    'lipid-drugs': 'lipid-drugs.html',
   };
   return Object.entries(moved).map(([slug, to]) => ({ params: { slug }, props: { to } }));
 }

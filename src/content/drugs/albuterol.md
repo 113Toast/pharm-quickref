@@ -1,0 +1,45 @@
+---
+name: Albuterol
+aliases: ["Salbutamol", "SABA", "Ventolin", "Levalbuterol"]
+class: "Short-acting β2 agonist (SABA)"
+classZh: "氣喘／COPD 用藥"
+routes: ["吸入", "PO"]
+source:
+  chapter: 20
+  chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
+  pages: "367–369, 376, 378"
+related: ["ipratropium", "budesonide-formoterol", "terbutaline"]
+updated: "2026-12-22"
+---
+
+## 機轉
+- 選擇性 **β2 致效劑** → 活化腺苷酸環化酶、cAMP 上升 → 支氣管平滑肌放鬆；也抑制肥大細胞釋放介質。
+
+## 適應症
+- 氣喘與 COPD 的**急性症狀緩解**、運動誘發支氣管收縮的預防。
+
+## 給藥途徑與劑量
+| 情境 | 途徑 | 劑量 |
+|---|---|---|
+| 一般緩解 | MDI | 100–400 mcg（1–4 噴） |
+| 霧化 | Nebulizer | 2.5–5 mg |
+| 急性發作 | MDI | **4 噴每 20 分鐘 × 1 小時**，再依反應 |
+| 嚴重發作 | Nebulizer | 連續霧化（併氧氣、全身性類固醇） |
+
+- 吸入後 **15 分鐘內**達最大效果，持續 3–4 小時。MDI 用法正確時與霧化效果相當。
+
+## 主要副作用
+- **骨骼肌顫抖**、心搏過速（心律不整罕見）、**低血鉀**、乳酸中毒。
+- 規則使用會產生**耐受（tachyphylaxis）**。
+
+## 禁忌與注意
+- 需要頻繁使用 SABA 代表控制不佳，應加強控制藥物。
+
+## 重要交互作用
+- 非選擇性 β-blocker 會拮抗其作用。<span class="verify">書中本章未明列</span>
+
+## 監測
+- 使用頻率、症狀、尖峰呼氣流速；大劑量時注意血鉀、心跳。
+
+## 藥師重點
+- 現行做法傾向以**低劑量 ICS-formoterol** 作為緩解藥（見 budesonide-formoterol），單用 SABA 不再是首選。
