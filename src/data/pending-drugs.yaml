@@ -2,82 +2,40 @@
 #   1. 疾病頁要用到的劑量先放在這裡（用 {{藥名.id}} 引用），建立藥物頁時整段搬過去。
 #   2. npm run check 用這份清單統計「疾病頁提到、但沒有藥物頁」的藥。
 # 建好藥物頁後請把該藥從這裡刪掉。欄位格式與藥物頁 frontmatter 的 doses 相同。
-valsartan:
-  doses:
-    - { id: hf, label: HFrEF, route: PO, start: "20–40 mg BID", dose: "160 mg BID", ref: "2022 AHA/ACC/HFSA" }
-fenoldopam:
-  doses:
-    - { id: emergency, label: 高血壓急症, route: IV, start: "0.1–0.3 mcg/kg/min", dose: "每 15 分鐘加 0.05–0.1，最高 1.6 mcg/kg/min", ref: "2025 AHA/ACC 表 26" }
-vitamin K1: { terms: ["phytonadione"] }
-indapamide:
-ethacrynic acid:
 abacavir:
-alirocumab:
-alvimopan:
 atazanavir:
 atovaquone:
 cabotegravir:
 carboplatin:
 cefiderocol:
 chloramphenicol:
-cimetidine:
 cisplatin:
 clofazimine:
 colistin:
-conivaptan:
 cycloserine:
 delamanid:
-dexlansoprazole:
-dextromethorphan:
-dimenhydrinate:
-diphenhydramine:
 doravirine:
-doxylamine:
-droperidol:
 elbasvir:
 enfuvirtide:
-eptifibatide:
 eravacycline:
-ertugliflozin:
 etrasimod:
-evinacumab:
-evocalcet:
 gepotidacin:
-granisetron:
 grazoprevir:
-icosapent ethyl: { terms: ["icosapent"] }
 lenacapavir:
 lenalidomide:
-lomitapide:
 maraviroc:
-meclizine:
-meperidine:
 mirikizumab:
 mupirocin:
 nirsevimab:
 olezarsen:
-oxymetazoline:
 ozanimod:
-palonosetron:
-patiromer:
 pentamidine:
 peramivir:
-plecanatide:
-promethazine:
-psyllium:
-ramosetron:
-ranitidine:
 rilpivirine:
-rolapitant:
-saxagliptin:
-somatostatin:
 spectinomycin:
 streptomycin:
 tamoxifen:
-terlipressin:
 thalidomide:
-tolvaptan:
 trastuzumab:
-vernakalant:
 voxilaprevir:
 zoliflodacin:
