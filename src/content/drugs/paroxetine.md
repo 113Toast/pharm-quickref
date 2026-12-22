@@ -1,0 +1,33 @@
+---
+name: Paroxetine
+aliases: ["Paxil", "Seroxat"]
+class: "Selective serotonin reuptake inhibitor (SSRI)"
+classZh: "抗憂鬱藥"
+routes: ["PO"]
+doses:
+  - { id: mdd, label: "憂鬱症常用範圍", route: "PO", dose: "20–60 mg/day", ref: "Katzung Ch30 p.573" }
+source:
+  chapter: 30
+  chapterTitle: "Antidepressant Agents"
+  pages: "573–576"
+related: ["fluoxetine", "sertraline"]
+updated: "2026-12-22"
+---
+
+## 機轉
+- SSRI，有較明顯抗膽鹼作用。<span class="verify">需查證</span>
+
+## 適應症
+- 重度憂鬱症、焦慮症。
+
+## 給藥途徑與劑量
+{{doses}}
+
+## 主要副作用
+- 嗜睡、體重增加、性功能障礙、抗膽鹼；**停藥症候群較明顯**（t½ 短）。<span class="verify">需查證</span>
+
+## 重要交互作用
+- **強效 CYP2D6 抑制**（降低 tamoxifen 療效等）；血清素症候群。<span class="verify">需查證</span>
+
+## 藥師重點
+- 停藥要慢慢減量；老人避免（抗膽鹼）。<span class="verify">需查證</span>
