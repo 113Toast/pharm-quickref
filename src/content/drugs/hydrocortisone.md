@@ -12,6 +12,8 @@ doses:
   - { id: addison, label: "原發性腎上腺功能不全（維持）", route: "PO", dose: "20–30 mg/day（壓力時增加），併 fludrocortisone", ref: "Katzung Ch39 p.747" }
   - { id: cah, label: "先天性腎上腺增生（兒童）", route: "PO", dose: "12–18 mg/m²/day，分 2 次（早上 2/3、傍晚 1/3）", ref: "Katzung Ch39 p.747" }
   - { id: surgery-cushing, label: "庫欣手術當天", route: "IV 連續輸注", dose: "最多 300 mg，之後緩慢減到替代劑量", ref: "Katzung Ch39 p.747" }
+  - { id: storm, label: "甲狀腺風暴", route: "IV", start: "300 mg", dose: "100 mg q8h", ref: "2016 ATA", verify: "取自次級摘要，需對照原表" }
+  - { id: myxedema, label: "黏液水腫昏迷，排除腎上腺功能不全前", route: "IV", dose: "50–100 mg q6–8h", ref: "UCSF Hospital Handbook" }
 source:
   chapter: 39
   chapterTitle: "Adrenocorticosteroids & Adrenocortical Antagonists"

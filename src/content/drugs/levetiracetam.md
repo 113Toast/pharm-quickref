@@ -6,6 +6,7 @@ classZh: "抗癲癇藥"
 routes: ["PO", "IV"]
 doses:
   - { id: adult, label: "成人", route: "PO／IV", start: "500–1000 mg/day 分 2 次", dose: "每 2–4 週加 1000 mg，最多 3000 mg/day", ref: "Katzung Ch24 p.442" }
+  - { id: status, label: "癲癇重積第二線", route: "IV", dose: "60 mg/kg 單次，最多 4500 mg", ref: "AES 2016、ESETT（2025 急診綜論）" }
 source:
   chapter: 24
   chapterTitle: "Antiseizure Medications"

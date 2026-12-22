@@ -6,6 +6,7 @@ classZh: "抗癲癇藥"
 routes: ["PO"]
 doses:
   - { id: epilepsy, label: "局部發作", route: "PO", start: "900 mg/day 分 3 次（急需時可到 3600）", dose: "依反應調整，部分需更高", ref: "Katzung Ch24 p.439" }
+  - { id: neuropathic, label: "神經病變痛", route: "PO", start: "100–300 mg，每天 1–3 次", dose: "最多 3600 mg/day", note: "依 CrCl 減量", ref: "MD Anderson 癌痛流程" }
 source:
   chapter: 24
   chapterTitle: "Antiseizure Medications"

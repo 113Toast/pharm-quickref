@@ -8,7 +8,7 @@ highAlert: true
 doses:
   - { id: adult, label: "成人口服維持", route: "PO", start: "常用 300 mg/day（常不足 10 mcg/mL）", dose: "依濃度調整，每次只加 25–30 mg/day", ref: "Katzung Ch24 p.438" }
   - { id: peds, label: "兒童", route: "PO", dose: "5 mg/kg/day，穩定後依濃度調整", ref: "Katzung Ch24 p.438" }
-  - { id: loading, label: "負荷劑量／癲癇重積第二線", route: "IV（首選 fosphenytoin）", dose: "書中未載劑量，需查仿單", ref: "Katzung Ch24 p.438、p.455–456", verify: "需查仿單" }
+  - { id: loading, label: "癲癇重積第二線（fosphenytoin）", route: "IV", dose: "20 mg PE/kg 單次，最多 1500 mg PE", note: "PE＝phenytoin 當量；要監測心電圖與血壓", ref: "AES 2016、ESETT（2025 急診綜論）", verify: "台灣若只有 phenytoin，輸注速率上限需查仿單" }
 source:
   chapter: 24
   chapterTitle: "Antiseizure Medications"

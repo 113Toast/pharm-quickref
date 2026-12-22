@@ -6,7 +6,7 @@ classZh: "痛風藥"
 routes: ["PO"]
 doses:
   - { id: ckd, label: "CrCl <30", route: "PO", dose: "最多 40 mg/day", ref: "CKD 講義" }
-  - { id: gout, label: "慢性痛風高尿酸", route: "PO", dose: "40 或 80 mg QD（目標尿酸 < 6 mg/dL）", ref: "Katzung Ch36 p.697" }
+  - { id: gout, label: "慢性痛風高尿酸", route: "PO", start: "≤40 mg QD", dose: "必要時 80 mg QD（目標尿酸 <6 mg/dL）", ref: "2020 ACR、Katzung Ch36 p.697" }
 source:
   chapter: 36
   chapterTitle: "Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"

@@ -5,7 +5,7 @@ system: "腎臟與電解質"
 singleSource: true
 order: 30
 summary: "KDIGO 分期＝GFR（G1–G5）＋白蛋白尿（A1–A3）。護腎基石：最大耐受劑量 ACEI/ARB＋SGLT2i（eGFR ≥20 即可開始，用到透析）；第 2 型糖尿病有殘餘蛋白尿加 finerenone；血糖未達標加 GLP-1 RA。仿單多以 Cockcroft-Gault（CrCl）調劑量，兩者不一致時依較差者。負荷劑量通常不減；β-lactam 減劑量，aminoglycoside 延長間隔。"
-aliases: ["CKD", "慢性腎臟病", "腎功能不全", "KDIGO", "eGFR", "CrCl", "Cockcroft-Gault", "CKD-EPI", "白蛋白尿", "UACR", "腎功能劑量調整", "Renal dosing", "透析", "Dialysis", "Hemodialysis", "SGLT2 抑制劑", "Finerenone", "腎性貧血", "ESA", "CKD-MBD", "次發性副甲狀腺亢進", "痛風", "Allopurinol", "Febuxostat", "Sick day rule"]
+aliases: ["CKD", "慢性腎臟病", "腎功能不全", "KDIGO", "eGFR", "CrCl", "Cockcroft-Gault", "CKD-EPI", "白蛋白尿", "UACR", "腎功能劑量調整", "Renal dosing", "透析", "Dialysis", "Hemodialysis", "SGLT2 抑制劑", "Finerenone", "CKD-MBD", "次發性副甲狀腺亢進", "Allopurinol", "Febuxostat", "Sick day rule"]
 terms: ["慢性腎臟病", "慢性腎病", "CKD"]
 lecture:
   - lecturer: "陳靖文 藥師（高雄榮總）"
@@ -13,6 +13,8 @@ lecture:
 guidelines:
   - name: "KDIGO 慢性腎臟病評估與處置臨床指引"
     year: 2024
+  - name: "KDIGO CKD 貧血指引"
+    year: 2026
 drugs: ["captopril", "enalapril", "lisinopril", "losartan", "spironolactone", "furosemide"]
 related: ["aki", "electrolytes", "acid-base", "hypertension"]
 updated: "2026-12-22"
@@ -59,8 +61,8 @@ updated: "2026-12-22"
 ## 併發症
 | 併發症 | 重點 |
 |---|---|
-| 貧血 | EPO 不足；查鐵（TSAT、ferritin）、B12、葉酸；Hb 追蹤：G3 每年、G4–5 每 6 個月、透析每 3 個月 |
-| 高尿酸、痛風 | allopurinol 首選，{{allopurinol.ckd.start}} 起始慢慢加，驗 **HLA-B*5801**；febuxostat CrCl <30 {{febuxostat.ckd}}（心血管死亡黑框）；急性發作用類固醇，避免 NSAID；colchicine 會蓄積 |
+| 貧血 | EPO 不足；查鐵（TSAT、ferritin）、B12、葉酸；Hb 追蹤：G3 每年、G4 每年 2 次、G5 與透析每 3 個月〔2026 KDIGO〕；補鐵與 ESA 見〈貧血〉 |
+| 高尿酸、痛風 | allopurinol 首選，{{allopurinol.ckd.start}} 起始慢慢加，驗 **HLA-B*5801**；febuxostat CrCl <30 {{febuxostat.ckd}}（心血管死亡黑框）；急性發作用類固醇，避免 NSAID；colchicine 會蓄積；見〈痛風〉 |
 | 高血鉀 | 飲食與藥物調整（見〈水分與電解質〉） |
 | 代謝性酸中毒 | 補碳酸氫鈉可能延緩惡化，注意鈉負荷 |
 | CKD-MBD | 高磷、低鈣、PTH 升高 → 限磷＋磷結合劑、活性維生素 D、擬鈣劑 |

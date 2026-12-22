@@ -10,6 +10,7 @@ doses:
   - { id: asthma, label: "氣喘急性發作（成人）", route: "PO", dose: "40–50 mg QD，5–7 天", note: "prednisolone 同劑量；短於 2 週不需漸減", ref: "GINA 2026" }
   - { id: asthma-child, label: "氣喘急性發作（6–11 歲）", route: "PO", dose: "1–2 mg/kg/day（最多 40 mg），3–5 天", ref: "GINA 2026" }
   - { id: copd, label: "COPD 急性惡化", route: "PO", dose: "40 mg QD，5 天", note: "不需漸減", ref: "GOLD 2026" }
+  - { id: gout, label: "痛風急性發作", route: "PO", dose: "30–35 mg/day，3–5 天", ref: "2016 EULAR", verify: "需對照原文" }
 source:
   chapter: 39
   chapterTitle: "Adrenocorticosteroids & Adrenocortical Antagonists"

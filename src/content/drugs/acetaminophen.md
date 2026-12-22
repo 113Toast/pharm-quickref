@@ -7,6 +7,7 @@ routes: ["PO", "IV"]
 doses:
   - { id: cirrhosis, label: "肝硬化止痛", route: "PO", dose: "≤2 g/day", ref: "需查證", verify: "需查證" }
   - { id: adult, label: "急性疼痛、發燒", route: "PO", dose: "325–500 mg QID（成人多數情況 ≤ 4 g/day）", ref: "Katzung Ch36 p.694" }
+  - { id: pain, label: "輕中度疼痛", route: "PO", dose: "500–1000 mg q6h，最多 4 g/day", note: "長期使用建議 ≤3 g/day", ref: "MD Anderson 癌痛流程" }
 source:
   chapter: 36
   chapterTitle: "Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
