@@ -7,6 +7,8 @@ routes: ["IV", "IM", "吸入", "眼用"]
 highAlert: true
 doses:
   - { id: daily, label: "每日一次給藥、綠膿桿菌心內膜炎", route: "IV", dose: "5–7 mg/kg q24h", note: "CrCl >60；心內膜炎 peak 15–20、trough <2", ref: "Katzung Ch45、心內膜炎講義" }
+  - { id: book1, label: "傳統", route: "IV/IM", dose: "5–7 mg/kg/day 分 q8h", ref: "Katzung Ch45 p.870–871, 873" }
+  - { id: book2, label: "囊性纖維化", route: "吸入", dose: "300 mg BID，用 28 天停 28 天循環", ref: "Katzung Ch45 p.870–871, 873" }
 source:
   chapter: 45
   chapterTitle: "Aminoglycosides & Spectinomycin"
@@ -24,16 +26,7 @@ updated: "2026-12-22"
 - 眼用 0.3% 藥膏、眼藥水：表淺眼部感染。
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 傳統 | IV/IM | 5–7 mg/kg/day 分 q8h |
-| 囊性纖維化 | 吸入 | 300 mg BID，用 28 天停 28 天循環 |
 
 ## 主要副作用
 - **腎毒性**（通常可逆）：Cr 上升或 CrCl 下降。neomycin、tobramycin、gentamicin 腎毒性最強。

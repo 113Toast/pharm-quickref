@@ -4,6 +4,8 @@ aliases: ["Glibenclamide", "Sulfonylurea", "Daonil"]
 class: "Second-generation sulfonylurea"
 classZh: "口服降血糖藥"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "一般劑量", route: "PO", dose: "起始 ≤ 2.5 mg/day；維持 5–10 mg/day 早上一次；不建議 > 20 mg/day", ref: "Katzung Ch41 p.796–797" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -19,9 +21,7 @@ updated: "2026-12-22"
 - 第 2 型糖尿病。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 |
-|---|---|
-| PO | 起始 ≤ 2.5 mg/day；維持 5–10 mg/day 早上一次；不建議 > 20 mg/day |
+{{doses}}
 
 - 微粒化劑型與一般劑型不一定生體相等，換藥時需重新調整劑量。
 

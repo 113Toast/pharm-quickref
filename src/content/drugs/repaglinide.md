@@ -4,6 +4,9 @@ aliases: ["Meglitinide", "Glinide", "NovoNorm", "Nateglinide", "Mitiglinide"]
 class: "Meglitinide"
 classZh: "口服降血糖藥"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "Repaglinide", route: "PO", dose: "每餐前 0.25–4 mg（最多 16 mg/day）", ref: "Katzung Ch41 p.797" }
+  - { id: book2, label: "Nateglinide", route: "PO", dose: "餐前 60 或 120 mg（HbA1c 輕度上升用 60 mg）", ref: "Katzung Ch41 p.797" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -20,10 +23,7 @@ updated: "2026-12-22"
 - **無硫結構**：對 SU 或含硫藥物嚴重過敏者可用。
 
 ## 給藥途徑與劑量
-| 藥物 | 途徑 | 劑量 |
-|---|---|---|
-| Repaglinide | PO | 每餐前 0.25–4 mg（最多 16 mg/day） |
-| Nateglinide | PO | 餐前 60 或 120 mg（HbA1c 輕度上升用 60 mg） |
+{{doses}}
 
 - Repaglinide：1 小時達峰，作用 4–7 小時，CYP3A4 代謝，t½ 1 小時。
 - Nateglinide：CYP2C9、3A4 代謝，t½ 約 1 小時，作用約 4 小時。

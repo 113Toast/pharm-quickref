@@ -4,6 +4,8 @@ aliases: ["Fibrate", "PPAR-α agonist", "Tricor"]
 class: "Fibric acid derivative"
 classZh: "降血脂藥"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "Tricor", route: "PO", dose: "48 mg 錠 1–3 顆，或 145 mg 1 顆，QD", ref: "Katzung Ch35 p.668" }
 source:
   chapter: 35
   chapterTitle: "Agents Used in Dyslipidemia"
@@ -20,9 +22,7 @@ updated: "2026-12-22"
 - 與 statin 併用時**首選的 fibrate**。
 
 ## 給藥途徑與劑量
-| 劑型 | 途徑 | 劑量 |
-|---|---|---|
-| Tricor | PO | 48 mg 錠 1–3 顆，或 145 mg 1 顆，QD |
+{{doses}}
 
 - 異丙酯前驅藥，腸道完全水解；t½ 20 小時；60% 以 glucuronide 經尿排除。
 

@@ -4,12 +4,14 @@ aliases: ["CZA", "Avycaz", "Zavicefta"]
 class: "Cephalosporin + β-lactamase inhibitor"
 classZh: "β-lactam：頭孢菌素"
 routes: ["IV"]
+doses:
+  - { id: book1, label: "一般劑量", route: "IV", dose: "2.5 g q8h", note: "CrCl≈50 用 25–50%；CrCl≈10 用 6.25–12.5%", ref: "Katzung Ch43 p.842, 844, 846" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "842, 844, 846"
 related: ["ceftolozane-tazobactam", "meropenem", "ceftazidime"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,9 +23,7 @@ updated: "2026-12-21"
 - 可作為 CRE（產 carbapenemase 菌）的選項之一。
 
 ## 給藥途徑與劑量
-| 途徑 | 成人 | CrCl≈50 | CrCl≈10 |
-|---|---|---|---|
-| IV | 2.5 g q8h | 25–50% | 6.25–12.5% |
+{{doses}}
 
 - t½ 2–3 小時，腎排除。
 

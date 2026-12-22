@@ -6,6 +6,11 @@ classZh: "硝酸鹽類"
 routes: ["SL", "IV", "經皮貼片", "軟膏", "頰黏膜", "PO"]
 doses:
   - { id: emergency, label: "高血壓急症、急性肺水腫", route: "IV", start: "5 mcg/min", dose: "每 3–5 分鐘加 5，最高 200 mcg/min", ref: "2025 AHA/ACC 表 26" }
+  - { id: book1, label: "SL 舌下", route: "SL", dose: "0.15–1.2 mg", note: "作用時間 10–30 分鐘", ref: "Katzung Ch12 p.203–208, 216" }
+  - { id: book2, label: "PO 持續釋放", route: "PO", dose: "6.5–13 mg，每 6–8 小時", note: "作用時間 6–8 小時", ref: "Katzung Ch12 p.203–208, 216" }
+  - { id: book3, label: "2% 軟膏", route: "外用", dose: "1–1.5 吋，每 4 小時", note: "作用時間 3–6 小時", ref: "Katzung Ch12 p.203–208, 216" }
+  - { id: book4, label: "頰黏膜緩釋", route: "頰黏膜", dose: "1–2 mg，每 4 小時", note: "作用時間 3–6 小時", ref: "Katzung Ch12 p.203–208, 216" }
+  - { id: book5, label: "經皮貼片", route: "經皮", dose: "10–25 mg／24 小時（每天一片）", note: "作用時間 8–10 小時", ref: "Katzung Ch12 p.203–208, 216" }
 source:
   chapter: 12
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
@@ -26,14 +31,6 @@ updated: "2026-12-22"
 
 ## 給藥途徑與劑量
 {{doses}}
-
-| 劑型 | 劑量 | 作用時間 |
-|---|---|---|
-| SL 舌下 | 0.15–1.2 mg | 10–30 分鐘 |
-| PO 持續釋放 | 6.5–13 mg，每 6–8 小時 | 6–8 小時 |
-| 2% 軟膏 | 1–1.5 吋，每 4 小時 | 3–6 小時 |
-| 頰黏膜緩釋 | 1–2 mg，每 4 小時 | 3–6 小時 |
-| 經皮貼片 | 10–25 mg／24 小時（每天一片） | 8–10 小時 |
 
 - 口服首渡效應大（BA < 10–20%），所以急性用 SL。SL 1–3 分鐘起效。
 - 原藥半衰期 2–8 分鐘；1,2-dinitro 代謝物提供口服時大部分療效。

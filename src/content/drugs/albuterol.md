@@ -6,6 +6,9 @@ classZh: "氣喘／COPD 用藥"
 routes: ["吸入", "PO"]
 doses:
   - { id: acute, label: "氣喘急性發作", route: "MDI", dose: "4 噴每 20 分鐘 × 1 小時，再依反應", ref: "Katzung Ch20 p.373" }
+  - { id: book1, label: "一般緩解", route: "MDI", dose: "100–400 mcg（1–4 噴）", ref: "Katzung Ch20 p.367–369, 376, 378" }
+  - { id: book2, label: "霧化", route: "Nebulizer", dose: "2.5–5 mg", ref: "Katzung Ch20 p.367–369, 376, 378" }
+  - { id: book3, label: "嚴重發作", route: "Nebulizer", dose: "連續霧化（併氧氣、全身性類固醇）", ref: "Katzung Ch20 p.367–369, 376, 378" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
@@ -21,17 +24,7 @@ updated: "2026-12-22"
 - 氣喘與 COPD 的**急性症狀緩解**、運動誘發支氣管收縮的預防。
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 一般緩解 | MDI | 100–400 mcg（1–4 噴） |
-| 霧化 | Nebulizer | 2.5–5 mg |
-| 嚴重發作 | Nebulizer | 連續霧化（併氧氣、全身性類固醇） |
 
 - 吸入後 **15 分鐘內**達最大效果，持續 3–4 小時。MDI 用法正確時與霧化效果相當。
 

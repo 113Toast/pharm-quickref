@@ -4,6 +4,9 @@ aliases: ["PCSK9 inhibitor", "PCSK9 mAb", "Repatha", "Alirocumab", "Praluent"]
 class: "PCSK9 monoclonal antibody"
 classZh: "降血脂藥"
 routes: ["SC"]
+doses:
+  - { id: book1, label: "Evolocumab", route: "SC", dose: "140 mg 每 14 天，或 420 mg 每月", ref: "Katzung Ch35 p.671" }
+  - { id: book2, label: "Alirocumab", route: "SC", dose: "75 或 150 mg 每 14 天，或 300 mg 每月", ref: "Katzung Ch35 p.671" }
 source:
   chapter: 35
   chapterTitle: "Agents Used in Dyslipidemia"
@@ -20,10 +23,7 @@ updated: "2026-12-22"
 - 可單用或與 statin、bempedoic acid、ezetimibe 併用。
 
 ## 給藥途徑與劑量
-| 藥物 | 途徑 | 劑量 |
-|---|---|---|
-| Evolocumab | SC | 140 mg 每 14 天，或 420 mg 每月 |
-| Alirocumab | SC | 75 或 150 mg 每 14 天，或 300 mg 每月 |
+{{doses}}
 
 ## 主要副作用
 - 注射部位反應、上呼吸道與類流感症狀；罕見過敏。

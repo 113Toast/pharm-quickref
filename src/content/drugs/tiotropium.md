@@ -4,6 +4,10 @@ aliases: ["LAMA", "Spiriva", "Umeclidinium", "Aclidinium", "Glycopyrrolate inhal
 class: "Long-acting muscarinic antagonist (LAMA)"
 classZh: "氣喘／COPD 用藥"
 routes: ["吸入"]
+doses:
+  - { id: book1, label: "Tiotropium", route: "吸入", dose: "18 mcg（乾粉）QD（作用 24 小時）", ref: "Katzung Ch20 p.371–372, 376, 378" }
+  - { id: book2, label: "Umeclidinium", route: "吸入", dose: "62.5 mcg QD", ref: "Katzung Ch20 p.371–372, 376, 378" }
+  - { id: book3, label: "Aclidinium", route: "吸入", dose: "400 mcg BID（作用 12 小時）", ref: "Katzung Ch20 p.371–372, 376, 378" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
@@ -20,11 +24,7 @@ updated: "2026-12-22"
 - 氣喘：ICS-LABA 控制不佳時的加用藥（tiotropium 已核准）。
 
 ## 給藥途徑與劑量
-| 藥物 | 途徑 | 劑量 | 頻次 |
-|---|---|---|---|
-| Tiotropium | 吸入 | 18 mcg（乾粉） | QD（作用 24 小時） |
-| Umeclidinium | 吸入 | 62.5 mcg | QD |
-| Aclidinium | 吸入 | 400 mcg | BID（作用 12 小時） |
+{{doses}}
 
 ## 主要副作用
 - **口乾**（用吸藥輔助器或減量）。

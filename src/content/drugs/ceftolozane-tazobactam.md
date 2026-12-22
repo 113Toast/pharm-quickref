@@ -4,12 +4,14 @@ aliases: ["C/T", "Zerbaxa"]
 class: "Cephalosporin + β-lactamase inhibitor"
 classZh: "β-lactam：頭孢菌素"
 routes: ["IV"]
+doses:
+  - { id: book1, label: "一般劑量", route: "IV", dose: "1.5 g q8h", note: "CrCl≈50 用 25–50%；CrCl≈10：未研究", ref: "Katzung Ch43 p.842, 844, 846" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "842, 844, 846"
 related: ["ceftazidime-avibactam", "piperacillin-tazobactam"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,9 +22,7 @@ updated: "2026-12-21"
 - 複雜性腹腔內感染、複雜性 UTI、院內與呼吸器相關肺炎。
 
 ## 給藥途徑與劑量
-| 途徑 | 成人 | CrCl≈50 | CrCl≈10 |
-|---|---|---|---|
-| IV | 1.5 g q8h | 25–50% | 未研究 |
+{{doses}}
 
 - 肺炎劑量是否不同：書中未載，需查仿單。
 

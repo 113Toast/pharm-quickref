@@ -13,6 +13,10 @@ doses:
   - { id: syphilis-late, label: "晚期潛伏、時間不明（benzathine）", route: "IM", dose: "240 萬單位，每週 1 次 × 3 週", ref: "2021 CDC" }
   - { id: gas, label: "A 群鏈球菌咽炎（benzathine）", route: "IM", dose: "≥27 kg 120 萬單位；<27 kg 60 萬單位，單次", ref: "上呼吸道感染講義" }
   - { id: gas-v, label: "A 群鏈球菌咽炎（penicillin V）", route: "PO", dose: "成人 250 mg q6h 或 500 mg BID；兒童 250 mg BID–TID", ref: "上呼吸道感染講義" }
+  - { id: book1, label: "Penicillin G", route: "IV", dose: "400–2400 萬單位/day，分 4–6 次（或連續輸注）", note: "依菌種、部位、嚴重度", ref: "Katzung Ch43 p.836–840" }
+  - { id: book2, label: "Penicillin G", route: "IV", dose: "100–400 萬單位 q4–6h", note: "成人一般劑量（表 43–1）", ref: "Katzung Ch43 p.836–840" }
+  - { id: book3, label: "Penicillin V", route: "PO", dose: "0.25–0.5 g QID", note: "輕微感染", ref: "Katzung Ch43 p.836–840" }
+  - { id: book4, label: "Benzathine penicillin G", route: "IM", dose: "120 萬單位，每 3–4 週一次", note: "預防 A 群鏈球菌再感染", ref: "Katzung Ch43 p.836–840" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
@@ -30,18 +34,7 @@ updated: "2026-12-22"
 - Penicillin V（口服）只用於輕微感染（吸收差、需 QID、抗菌譜窄），多以 amoxicillin 取代。
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 劑型 | 途徑 | 劑量 | 用途 |
-|---|---|---|---|
-| Penicillin G | IV | 4–24 百萬單位/day，分 4–6 次（或連續輸注） | 依菌種、部位、嚴重度 |
-| Penicillin G | IV | 1–4 百萬單位 q4–6h | 成人一般劑量（表 43–1） |
-| Penicillin V | PO | 0.25–0.5 g QID | 輕微感染 |
-| Benzathine penicillin G | IM | 1.2 百萬單位，每 3–4 週一次 | 預防 A 群鏈球菌再感染 |
 
 - **腎功能調整**（表 43–1）：CrCl ≈ 50 → 50–75%；CrCl ≈ 10 → 25%。
 - t½ 約 30 分鐘（腎衰竭可達 10 小時）；約 90% 經腎小管分泌排除。

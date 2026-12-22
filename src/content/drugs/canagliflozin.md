@@ -4,6 +4,9 @@ aliases: ["SGLT2 inhibitor", "Gliflozin", "Invokana", "Ertugliflozin"]
 class: "SGLT2 inhibitor"
 classZh: "SGLT2 抑制劑"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "Canagliflozin", route: "PO", dose: "100 mg QD，腎功能正常可到 300 mg", ref: "Katzung Ch41 p.801–802" }
+  - { id: book2, label: "Ertugliflozin", route: "PO", dose: "5 mg QD，必要時 15 mg", ref: "Katzung Ch41 p.801–802" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -21,10 +24,7 @@ updated: "2026-12-22"
 - 糖尿病腎病（有蛋白尿、已用 ACEI/ARB）：降低末期腎病、Cr 倍增與腎因死亡。
 
 ## 給藥途徑與劑量
-| 藥物 | 途徑 | 劑量 |
-|---|---|---|
-| Canagliflozin | PO | 100 mg QD，腎功能正常可到 300 mg |
-| Ertugliflozin | PO | 5 mg QD，必要時 15 mg |
+{{doses}}
 
 ## 主要副作用
 - **生殖器黴菌感染、泌尿道感染**（約 8–9%），也有腎盂腎炎、敗血症、**Fournier 壞疽**。

@@ -4,12 +4,14 @@ aliases: ["Glycylcycline", "Tygacil"]
 class: "Glycylcycline"
 classZh: "四環黴素類"
 routes: ["IV"]
+doses:
+  - { id: book1, label: "一般劑量", route: "IV", dose: "負荷 100 mg，之後 50 mg q12h", ref: "Katzung Ch44 p.856–858" }
 source:
   chapter: 44
   chapterTitle: "Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, Oxazolidinones, & Pleuromutilins"
   pages: "856–858"
 related: ["doxycycline", "minocycline", "meropenem"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,9 +24,7 @@ updated: "2026-12-21"
 - 血中與尿中濃度低：**UTI 與原發性菌血症可能無效**。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 |
-|---|---|
-| IV | 負荷 100 mg，之後 50 mg q12h |
+{{doses}}
 
 - 只有 IV；t½ 36 小時但仍需 BID。主要經膽汁排除，**腎功能不全不需調整**。
 

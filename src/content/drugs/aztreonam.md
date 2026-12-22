@@ -4,12 +4,14 @@ aliases: ["Monobactam"]
 class: "Monobactam"
 classZh: "β-lactam：Carbapenem／Monobactam"
 routes: ["IV"]
+doses:
+  - { id: book1, label: "一般劑量", route: "IV", dose: "1–2 g q8h", ref: "Katzung Ch43 p.845" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "845"
 related: ["ceftazidime", "meropenem"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,9 +22,7 @@ updated: "2026-12-21"
 - **Penicillin 過敏性休克病史**者的 G(−) 嚴重感染（肺炎、腦膜炎、敗血症）。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 |
-|---|---|
-| IV | 1–2 g q8h |
+{{doses}}
 
 - t½ 1–2 小時。腎功能調整：書中未載，需查仿單。
 

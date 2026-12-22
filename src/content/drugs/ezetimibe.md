@@ -4,6 +4,8 @@ aliases: ["Cholesterol absorption inhibitor", "NPC1L1 inhibitor", "Ezetrol"]
 class: "Intestinal sterol absorption inhibitor"
 classZh: "降血脂藥"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "一般劑量", route: "PO", dose: "10 mg QD", ref: "Katzung Ch35 p.670–671" }
 source:
   chapter: 35
   chapterTitle: "Agents Used in Dyslipidemia"
@@ -20,9 +22,7 @@ updated: "2026-12-22"
 - **植物固醇血症**首選。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO | 10 mg | QD |
+{{doses}}
 
 - 腸道結合成活性 glucuronide，有腸肝循環，t½ 22 小時；80% 由糞便排除。
 

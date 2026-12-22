@@ -6,6 +6,8 @@ classZh: "β-lactam：青黴素類"
 routes: ["IV", "IM"]
 doses:
   - { id: ie, label: "MSSA 心內膜炎", route: "IV", dose: "12 g/day 分 4–6 次", ref: "心內膜炎講義" }
+  - { id: book1, label: "Oxacillin／Nafcillin", route: "IV", dose: "1–2 g q4–6h（8–12 g/day）", ref: "Katzung Ch43 p.838–840" }
+  - { id: book2, label: "Dicloxacillin／Cloxacillin", route: "PO", dose: "0.25–0.5 g q4–6h（QID），飯前 1 小時或飯後", ref: "Katzung Ch43 p.838–840" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
@@ -22,16 +24,7 @@ updated: "2026-12-22"
 - 對 Listeria、腸球菌、**MRSA** 無效。
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 藥物 | 途徑 | 成人劑量 |
-|---|---|---|
-| Oxacillin／Nafcillin | IV | 1–2 g q4–6h（8–12 g/day） |
-| Dicloxacillin／Cloxacillin | PO | 0.25–0.5 g q4–6h（QID），飯前 1 小時或飯後 |
 
 - 經腎與膽汁排除，**腎衰竭不需調整**（表 43–1）。Nafcillin 主要經膽汁排除。
 

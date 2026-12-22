@@ -6,6 +6,7 @@ classZh: "其他蛋白質合成抑制劑"
 routes: ["PO", "IV"]
 doses:
   - { id: vre-ie, label: "VRE 心內膜炎", route: "PO／IV", dose: "600 mg q12h，≥6 週", ref: "心內膜炎講義" }
+  - { id: book1, label: "一般劑量", route: "PO／IV", dose: "600 mg BID", ref: "Katzung Ch44 p.864" }
 source:
   chapter: 44
   chapterTitle: "Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, Oxazolidinones, & Pleuromutilins"
@@ -23,15 +24,7 @@ updated: "2026-12-22"
 - 仿單外：多重抗藥結核、Nocardia。
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO／IV | 600 mg | BID |
 
 - **口服生體可用率 100%**（可直接 IV 轉 PO）；t½ 4–6 小時；CSF 濃度約血中 60–70%。
 - 不誘導也不抑制 CYP450。

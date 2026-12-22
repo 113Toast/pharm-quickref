@@ -7,6 +7,10 @@ routes: ["PO", "IV"]
 doses:
   - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "1.5 g", ref: "2013 ASHP/IDSA" }
   - { id: aom, label: "急性中耳炎（兒童）", route: "PO", dose: "30 mg/kg/day 分 BID", ref: "上呼吸道感染講義" }
+  - { id: book1, label: "Cefuroxime axetil", route: "PO", dose: "250–500 mg BID", ref: "Katzung Ch43 p.842–843, 845", verify: "腎功能調整需查證" }
+  - { id: book2, label: "Cefuroxime axetil（兒童）", route: "PO", dose: "20–40 mg/kg/day（最多 1 g/day）", ref: "Katzung Ch43 p.842–843, 845" }
+  - { id: book3, label: "Cefuroxime", route: "IV", dose: "0.75–1.5 g q8h", note: "CrCl≈50 用 66%；CrCl≈10 用 25–33%", ref: "Katzung Ch43 p.842–843, 845" }
+  - { id: book4, label: "Cefuroxime（兒童）", route: "IV", dose: "50–100 mg/kg/day 分 3–4 次", ref: "Katzung Ch43 p.842–843, 845" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
@@ -24,16 +28,7 @@ updated: "2026-12-22"
 - 雖可通過血腦屏障，但治療腦膜炎**不如 ceftriaxone**。
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 劑型 | 途徑 | 成人 | 兒童 | CrCl≈50 | CrCl≈10 |
-|---|---|---|---|---|---|
-| Cefuroxime axetil | PO | 250–500 mg BID | 20–40 mg/kg/day（最多 1 g/day） | 需查證 | 需查證 |
-| Cefuroxime | IV | 0.75–1.5 g q8h | 50–100 mg/kg/day 分 3–4 次 | 66% | 25–33% |
 
 - 肌肉注射會痛，應避免。
 

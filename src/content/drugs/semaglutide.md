@@ -4,6 +4,9 @@ aliases: ["GLP-1 receptor agonist", "Ozempic", "Rybelsus", "Wegovy"]
 class: "GLP-1 receptor agonist"
 classZh: "GLP-1 受體致效劑"
 routes: ["SC", "PO"]
+doses:
+  - { id: book1, label: "注射", route: "SC", dose: "0.25 mg 每週 × 4 週 → 0.5 mg 每週；可加到 1 mg，再 4 週後可到 2 mg", ref: "Katzung Ch41 p.800" }
+  - { id: book2, label: "口服", route: "PO", dose: "3 mg QD × 1 個月 → 7 mg QD，必要時 14 mg", ref: "Katzung Ch41 p.800" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -21,10 +24,7 @@ updated: "2026-12-22"
 - 體重控制（2.4 mg 劑型）。<span class="verify">原文寫「daily」，Wegovy 實為每週，需查仿單</span>
 
 ## 給藥途徑與劑量
-| 劑型 | 途徑 | 劑量 |
-|---|---|---|
-| 注射 | SC | 0.25 mg 每週 × 4 週 → 0.5 mg 每週；可加到 1 mg，再 4 週後可到 2 mg |
-| 口服 | PO | 3 mg QD × 1 個月 → 7 mg QD，必要時 14 mg |
+{{doses}}
 
 - **口服生體可用率只有 0.4–1%**：空腹配一杯水吞服，**等 30 分鐘**才可吃喝或服用其他藥物。
 

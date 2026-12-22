@@ -4,6 +4,8 @@ aliases: ["Fibrate", "Lopid"]
 class: "Fibric acid derivative"
 classZh: "降血脂藥"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "一般劑量", route: "PO", dose: "600 mg QD–BID，隨餐吸收較好", ref: "Katzung Ch35 p.667–668" }
 source:
   chapter: 35
   chapterTitle: "Agents Used in Dyslipidemia"
@@ -19,9 +21,7 @@ updated: "2026-12-22"
 - 嚴重高三酸甘油脂血症、dysbetalipoproteinemia。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO | 600 mg | QD–BID，**隨餐吸收較好** |
+{{doses}}
 
 - 完全吸收、高度蛋白結合；t½ 1.5 小時；70% 以原型經腎排除。
 

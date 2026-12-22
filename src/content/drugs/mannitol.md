@@ -4,12 +4,14 @@ aliases: ["Osmotic diuretic"]
 class: "Osmotic diuretic"
 classZh: "滲透性利尿劑"
 routes: ["IV"]
+doses:
+  - { id: book1, label: "降顱內壓／眼壓", route: "IV", dose: "1–2 g/kg", ref: "Katzung Ch15 p.275–276" }
 source:
   chapter: 15
   chapterTitle: "Diuretic Agents"
   pages: "275–276"
 related: ["furosemide"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,9 +23,7 @@ updated: "2026-12-21"
 - 部分腎臟科醫師用於預防剛開始血液透析的不良反應（證據有限）。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 降顱內壓／眼壓 | IV | 1–2 g/kg |
+{{doses}}
 
 - 顱內壓應在 60–90 分鐘內下降（需監測）。
 - 口服不吸收，只會造成滲透性腹瀉。不代謝，30–60 分鐘內經腎絲球排出。

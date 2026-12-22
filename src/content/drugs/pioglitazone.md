@@ -4,6 +4,8 @@ aliases: ["Thiazolidinedione", "TZD", "Glitazone", "Actos"]
 class: "Thiazolidinedione (PPAR-γ agonist)"
 classZh: "口服降血糖藥"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "一般劑量", route: "PO", dose: "起始 15–30 mg，最多 45 mg，QD", ref: "Katzung Ch41 p.798–799" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -20,9 +22,7 @@ updated: "2026-12-22"
 - 降 TG、升 HDL；改善 NAFLD；非糖尿病胰島素阻抗的中風或 TIA 病人可降低再中風或心肌梗塞。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO | 起始 15–30 mg，最多 45 mg | QD |
+{{doses}}
 
 - CYP2C8、3A4 代謝成活性代謝物；膽酸結合樹脂降低吸收。
 

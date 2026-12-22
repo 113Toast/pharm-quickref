@@ -4,6 +4,8 @@ aliases: ["Sulfonylurea", "SU", "Amaryl"]
 class: "Second-generation sulfonylurea"
 classZh: "口服降血糖藥"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "一般劑量", route: "PO", dose: "起始 1 mg，最多 8 mg/day，QD", ref: "Katzung Ch41 p.796–797" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -19,9 +21,7 @@ updated: "2026-12-22"
 - 第 2 型糖尿病（單用或併用）。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO | 起始 1 mg，最多 8 mg/day | QD |
+{{doses}}
 
 - 所有 SU 中**有效劑量最低**；多次給藥 t½ 5–9 小時；肝臟完全代謝成弱活性或無活性代謝物。
 

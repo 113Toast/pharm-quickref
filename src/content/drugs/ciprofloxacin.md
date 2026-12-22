@@ -8,6 +8,7 @@ doses:
   - { id: sbp, label: "SBP 預防", route: "PO", dose: "500 mg/day", ref: "2021 AASLD" }
   - { id: cystitis, label: "單純性膀胱炎（保留用）", route: "PO", dose: "250 mg q12h", ref: "泌尿道感染講義" }
   - { id: pyelo, label: "腎盂腎炎", route: "PO", dose: "500 mg q12h", ref: "泌尿道感染講義" }
+  - { id: book1, label: "一般劑量", route: "PO", dose: "500 mg BID", ref: "Katzung Ch46 p.880–884" }
 source:
   chapter: 46
   chapterTitle: "Sulfonamides, Trimethoprim, & Quinolones"
@@ -26,15 +27,7 @@ updated: "2026-12-22"
 - 對肺炎鏈球菌較弱（不是「呼吸道 FQ」）；**淋病不再建議**（抗藥普遍）。
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO | 500 mg | BID（表 46–1） |
 
 - t½ 3–5 小時，生體可用率 70%，**腎排除**：CrCl < 50 需調整。
 - IV 劑量：書中未載，需查仿單。

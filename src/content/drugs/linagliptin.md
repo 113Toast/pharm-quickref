@@ -4,6 +4,8 @@ aliases: ["DPP-4 inhibitor", "Trajenta"]
 class: "DPP-4 inhibitor"
 classZh: "DPP-4 抑制劑"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "一般劑量", route: "PO", dose: "5 mg QD", ref: "Katzung Ch41 p.801" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -19,9 +21,7 @@ updated: "2026-12-22"
 - 第 2 型糖尿病：加在 metformin、SU 或 pioglitazone 上，HbA1c 降 0.4–0.6%。
 
 ## 給藥途徑與劑量
-| 途徑 | 劑量 | 頻次 |
-|---|---|---|
-| PO | 5 mg | QD |
+{{doses}}
 
 - 主要經膽汁排除，**腎衰竭不需調整**。
 

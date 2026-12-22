@@ -4,6 +4,10 @@ aliases: ["Bile acid sequestrant", "Colestipol", "Colesevelam", "膽酸結合樹
 class: "Bile acid–binding resin"
 classZh: "降血脂藥"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "Cholestyramine、colestipol 顆粒", route: "PO", dose: "4–5 g/day 起，逐步增加至 20 g/day（最多 30–32 g/day）；兒童 10–20 g/day", ref: "Katzung Ch35 p.669–670" }
+  - { id: book2, label: "Colestipol 錠", route: "PO", dose: "1 g 錠整顆吞，最多 16 g/day", ref: "Katzung Ch35 p.669–670" }
+  - { id: book3, label: "Colesevelam", route: "PO", dose: "625 mg 錠最多 6 顆/day，或懸液 3750 mg/day", ref: "Katzung Ch35 p.669–670" }
 source:
   chapter: 35
   chapterTitle: "Agents Used in Dyslipidemia"
@@ -22,11 +26,7 @@ updated: "2026-12-22"
 - 毛地黃中毒（結合配醣體）。
 
 ## 給藥途徑與劑量
-| 藥物 | 途徑 | 劑量 |
-|---|---|---|
-| Cholestyramine、colestipol 顆粒 | PO | 4–5 g/day 起，逐步增加至 20 g/day（最多 30–32 g/day）；兒童 10–20 g/day |
-| Colestipol 錠 | PO | 1 g 錠整顆吞，最多 16 g/day |
-| Colesevelam | PO | 625 mg 錠最多 6 顆/day，或懸液 3750 mg/day |
+{{doses}}
 
 - 顆粒與果汁或水混合靜置 1 分鐘；分 2–3 次隨餐服用。
 

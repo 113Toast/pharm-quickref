@@ -7,6 +7,8 @@ routes: ["PO", "IV"]
 doses:
   - { id: chlamydia, label: "披衣菌（孕婦首選；其他人替代）", route: "PO", dose: "1 g 單次", ref: "2021 CDC" }
   - { id: gas, label: "A 群鏈球菌咽炎，PCN 過敏", route: "PO", dose: "12 mg/kg QD × 1 天，再 6 mg/kg QD × 4 天", ref: "上呼吸道感染講義" }
+  - { id: book1, label: "社區型肺炎", route: "PO", dose: "第 1 天 500 mg，第 2–5 天 250 mg QD", ref: "Katzung Ch44 p.861" }
+  - { id: book2, label: "IV", route: "IV", dose: "書中未載", ref: "Katzung Ch44 p.861", verify: "需查仿單" }
 source:
   chapter: 44
   chapterTitle: "Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, Oxazolidinones, & Pleuromutilins"
@@ -25,16 +27,7 @@ updated: "2026-12-22"
 - 不能耐受 amoxicillin 者的心內膜炎預防替代之一。
 
 ## 給藥途徑與劑量
-依適應症：
-
 {{doses}}
-
-課本一般劑量：
-
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 社區型肺炎 | PO | 第 1 天 500 mg，第 2–5 天 250 mg QD |
-| IV | IV | 書中未載，需查仿單 |
 
 ## 主要副作用
 - 腸胃耐受性好。

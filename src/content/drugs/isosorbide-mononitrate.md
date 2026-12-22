@@ -4,12 +4,14 @@ aliases: ["ISMN", "Isosorbide-5-mononitrate"]
 class: "Organic nitrate"
 classZh: "硝酸鹽類"
 routes: ["PO"]
+doses:
+  - { id: book1, label: "一般劑量", route: "PO", dose: "20 mg，每 12 小時", note: "作用時間 6–10 小時", ref: "Katzung Ch12 p.204, 207–208" }
 source:
   chapter: 12
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
   pages: "204, 207–208"
 related: ["nitroglycerin", "isosorbide-dinitrate"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,9 +22,7 @@ updated: "2026-12-21"
 - 慢性穩定型心絞痛的預防性維持治療。
 
 ## 給藥途徑與劑量
-| 劑型 | 劑量 | 作用時間 |
-|---|---|---|
-| PO | 20 mg，每 12 小時 | 6–10 小時 |
+{{doses}}
 
 - 緩釋劑型的每日一次用法：書中未載，需查仿單。
 

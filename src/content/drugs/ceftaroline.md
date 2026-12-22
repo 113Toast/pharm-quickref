@@ -4,12 +4,15 @@ aliases: ["Ceftaroline", "Anti-MRSA cephalosporin", "5th generation cephalospori
 class: "Anti-MRSA cephalosporin"
 classZh: "β-lactam：頭孢菌素"
 routes: ["IV"]
+doses:
+  - { id: book1, label: "核准適應症", route: "IV", dose: "600 mg q12h", ref: "Katzung Ch43 p.842, 844–845" }
+  - { id: book2, label: "複雜感染（仿單外）", route: "IV", dose: "600 mg q8h", ref: "Katzung Ch43 p.842, 844–845" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "842, 844–845"
 related: ["vancomycin", "daptomycin", "ceftriaxone"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,10 +24,7 @@ updated: "2026-12-21"
 - 仿單外：菌血症、心內膜炎、骨髓炎（常併用其他藥）。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 核准適應症 | IV | 600 mg q12h |
-| 複雜感染（仿單外） | IV | 600 mg q8h |
+{{doses}}
 
 - t½ 約 2.7 小時，腎排除；CrCl≈50 → 50–66%，CrCl≈10 → 33%。
 
