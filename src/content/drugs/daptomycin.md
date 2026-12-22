@@ -4,12 +4,15 @@ aliases: ["Lipopeptide", "Cubicin"]
 class: "Cyclic lipopeptide"
 classZh: "醣肽類／脂肽類（抗 MRSA）"
 routes: ["IV"]
+doses:
+  - { id: ie, label: "MRSA 心內膜炎", route: "IV", dose: "10 mg/kg QD", ref: "心內膜炎講義" }
+  - { id: ie-vre, label: "VRE 或持續菌血症", route: "IV", dose: "10–12 mg/kg QD", ref: "心內膜炎講義" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "849–850"
 related: ["vancomycin", "linezolid", "ceftaroline"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,10 +24,16 @@ updated: "2026-12-21"
 - **不可治療肺炎**：肺表面張力素會拮抗 daptomycin。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 情境 | 途徑 | 劑量 | 頻次 |
 |---|---|---|---|
 | 皮膚軟組織 | IV | 4 mg/kg | q24h |
-| 菌血症、心內膜炎 | IV | 6 mg/kg | q24h |
+| 菌血症 | IV | 6 mg/kg | q24h |
 | 嚴重感染（專家建議） | IV | 8–10 mg/kg | q24h |
 | CrCl < 30 | IV | 同劑量 | **q48h** |
 
@@ -44,3 +53,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 可單用或與第二種抗菌藥併用作為 vancomycin 替代。
+
+## 與課本差異
+- 心內膜炎：課本為 6 mg/kg q24h〔Katzung Ch43〕；講義依 ESC 用 10 mg/kg。

@@ -4,12 +4,15 @@ aliases: ["Fluoroquinolone", "FQ", "氟喹諾酮"]
 class: "Fluoroquinolone"
 classZh: "氟喹諾酮類"
 routes: ["PO", "IV"]
+doses:
+  - { id: cystitis, label: "單純性膀胱炎（保留用）", route: "PO", dose: "250 mg q12h", ref: "泌尿道感染講義" }
+  - { id: pyelo, label: "腎盂腎炎", route: "PO", dose: "500 mg q12h", ref: "泌尿道感染講義" }
 source:
   chapter: 46
   chapterTitle: "Sulfonamides, Trimethoprim, & Quinolones"
   pages: "880–884"
 related: ["levofloxacin", "moxifloxacin", "trimethoprim-sulfamethoxazole"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,6 +25,12 @@ updated: "2026-12-21"
 - 對肺炎鏈球菌較弱（不是「呼吸道 FQ」）；**淋病不再建議**（抗藥普遍）。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 途徑 | 劑量 | 頻次 |
 |---|---|---|
 | PO | 500 mg | BID（表 46–1） |

@@ -52,6 +52,9 @@ ethacrynic acid:
 acetaminophen:
 abacavir:
 acyclovir:
+  doses:
+    - { id: hsv-first, label: "生殖器皰疹初次", route: "PO", dose: "400 mg TID", ref: "2021 CDC" }
+    - { id: hsv-supp, label: "生殖器皰疹抑制", route: "PO", dose: "400 mg BID", ref: "2021 CDC" }
 adalimumab:
 alirocumab:
 allopurinol:
@@ -71,12 +74,23 @@ cabotegravir:
 carbamazepine:
 carboplatin:
 cefadroxil:
+  doses:
+    - { id: gas, label: "A 群鏈球菌咽炎，PCN 過敏", route: "PO", dose: "30 mg/kg QD（最多 1 g）", ref: "上呼吸道感染講義" }
 cefiderocol:
 cefixime:
 cefotaxime:
+  doses:
+    - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "2 g q4–6h", ref: "2004 IDSA" }
 cefotetan:
+  doses:
+    - { id: pid, label: "PID 住院", route: "IV", dose: "2 g q12h", ref: "2021 CDC" }
 cefoxitin:
+  doses:
+    - { id: pid, label: "PID 住院", route: "IV", dose: "2 g q6h", ref: "2021 CDC" }
+    - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "2 g", ref: "2013 ASHP/IDSA" }
 cefpodoxime:
+  doses:
+    - { id: aom, label: "急性中耳炎（兒童）", route: "PO", dose: "10 mg/kg/day 分 BID", ref: "上呼吸道感染講義" }
 certolizumab:
 chloramphenicol:
 cilostazol:
@@ -95,6 +109,8 @@ darunavir:
 delamanid:
 denosumab:
 dexamethasone:
+  doses:
+    - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "0.15 mg/kg（成人常用 10 mg）q6h × 4 天", ref: "中樞神經感染講義" }
 dexlansoprazole:
 dextromethorphan:
 dimenhydrinate:
@@ -114,6 +130,9 @@ elbasvir:
 emtricitabine:
 enfuvirtide:
 entecavir:
+  doses:
+    - { id: hbv, label: "慢性 B 肝", route: "PO", dose: "0.5 mg QD，空腹", ref: "病毒性肝炎講義", verify: "需查證仿單" }
+    - { id: hbv-lam, label: "曾對 lamivudine 抗藥", route: "PO", dose: "1 mg QD，空腹", ref: "病毒性肝炎講義", verify: "需查證仿單" }
 eptifibatide:
 eravacycline:
 ertugliflozin:
@@ -123,6 +142,8 @@ etrasimod:
 evinacumab:
 evocalcet:
 famciclovir:
+  doses:
+    - { id: hsv-first, label: "生殖器皰疹初次", route: "PO", dose: "250 mg TID", ref: "2021 CDC" }
 famotidine:
 febuxostat:
 fluoxetine:
@@ -135,6 +156,8 @@ gabapentin:
 ganciclovir:
 gepotidacin:
 glecaprevir:
+  doses:
+    - { id: hcv, label: "C 肝，glecaprevir/pibrentasvir", route: "PO", dose: "300/120 mg QD 隨餐", ref: "2026 AASLD/IDSA" }
 golimumab:
 granisetron:
 grazoprevir:
@@ -142,6 +165,7 @@ guselkumab:
 haloperidol:
 hydrocortisone:
   doses:
+    - { id: cap, label: "重症社區型肺炎", route: "IV", dose: "200 mg/day，約 4–8 天後減量", ref: "CAPE COD 試驗", verify: "需查證指引原文" }
     - { id: shock, label: "敗血性休克", route: "IV", dose: "200 mg/day（50 mg q6h 或連續輸注）", ref: "2021 SSC", verify: "2026 版劑量需對照原文" }
 hydroxychloroquine:
 ibuprofen:
@@ -176,6 +200,11 @@ methylnaltrexone:
 methylprednisolone:
 metoclopramide:
 metronidazole:
+  doses:
+    - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "500 mg", ref: "2013 ASHP/IDSA" }
+    - { id: pid, label: "PID", route: "PO／IV", dose: "500 mg q12h，共 14 天", ref: "2021 CDC" }
+    - { id: bv, label: "細菌性陰道炎、女性滴蟲", route: "PO", dose: "500 mg BID × 7 天", ref: "2021 CDC" }
+    - { id: trich-m, label: "男性滴蟲", route: "PO", dose: "2 g 單次", ref: "2021 CDC" }
 midazolam:
 mirikizumab:
 misoprostol:
@@ -190,6 +219,9 @@ nimodipine:
     - { id: sah, label: "SAH 預防血管痙攣", route: "PO", dose: "60 mg q4h × 21 天", ref: "需查證", verify: "講義未提" }
 nirsevimab:
 nitrofurantoin:
+  doses:
+    - { id: cystitis, label: "單純性膀胱炎", route: "PO", dose: "100 mg BID", ref: "泌尿道感染講義" }
+    - { id: prophylaxis, label: "反覆 UTI 預防", route: "PO", dose: "50 mg QD", ref: "泌尿道感染講義" }
 norfloxacin:
 octreotide:
 olanzapine:
@@ -231,6 +263,8 @@ saxagliptin:
 senna:
 sevelamer:
 sofosbuvir:
+  doses:
+    - { id: hcv, label: "C 肝，sofosbuvir/velpatasvir", route: "PO", dose: "400/100 mg QD", ref: "2026 AASLD/IDSA" }
 somatostatin:
 spectinomycin:
 streptomycin:
@@ -242,10 +276,15 @@ tenecteplase:
   doses:
     - { id: stroke, label: "急性缺血性中風", route: "IV", dose: "0.25 mg/kg（最多 25 mg）單次推注", ref: "2026 AHA/ASA" }
 tenofovir:
+  doses:
+    - { id: tdf, label: "慢性 B 肝（TDF）", route: "PO", dose: "300 mg QD", ref: "病毒性肝炎講義" }
+    - { id: taf, label: "慢性 B 肝（TAF）", route: "PO", dose: "25 mg QD 隨餐", ref: "病毒性肝炎講義" }
 terlipressin:
 thalidomide:
 ticagrelor:
 tinidazole:
+  doses:
+    - { id: trich, label: "滴蟲（替代）", route: "PO", dose: "2 g 單次", ref: "2021 CDC" }
 tofacitinib:
 tolvaptan:
 topiramate:
@@ -254,6 +293,10 @@ trastuzumab:
 upadacitinib:
 ustekinumab:
 valacyclovir:
+  doses:
+    - { id: hsv-first, label: "生殖器皰疹初次", route: "PO", dose: "1 g BID", ref: "2021 CDC" }
+    - { id: hsv-rec, label: "生殖器皰疹復發", route: "PO", dose: "500 mg BID × 3 天或 1 g QD × 5 天", ref: "2021 CDC" }
+    - { id: hsv-supp, label: "生殖器皰疹抑制", route: "PO", dose: "500 mg QD", note: "或 1 g QD", ref: "2021 CDC" }
 valganciclovir:
 valproic acid:
 vasopressin:
@@ -266,3 +309,6 @@ vonoprazan:
 voxilaprevir:
 zoledronic acid:
 zoliflodacin:
+pyridoxine:
+  doses:
+    - { id: inh, label: "預防 isoniazid 神經病變", route: "PO", dose: "25–50 mg/day", ref: "結核病講義" }

@@ -2,6 +2,7 @@
 title: "泌尿道感染與攝護腺炎"
 titleEn: "Urinary tract infections & prostatitis"
 system: "感染症"
+singleSource: true
 order: 20
 summary: "單純性膀胱炎：nitrofurantoin 5 天、fosfomycin 單劑、SMX-TMP 3 天；FQ 留給腎盂腎炎。2025 IDSA 複雜性 UTI（含腎盂腎炎、男性、導尿管）：有敗血症用三四代頭孢、pip-tazo、carbapenem 或 FQ；無敗血症避免 carbapenem；FQ 5–7 天、非 FQ 7 天，菌血症也 7 天。無症狀菌尿除懷孕與泌尿手術前不治療。"
 aliases: ["UTI", "泌尿道感染", "膀胱炎", "Cystitis", "腎盂腎炎", "Pyelonephritis", "cUTI", "複雜性泌尿道感染", "攝護腺炎", "Prostatitis", "無症狀菌尿", "Asymptomatic bacteriuria", "CAUTI", "導尿管", "Nitrofurantoin", "Fosfomycin", "反覆性泌尿道感染"]
@@ -19,7 +20,7 @@ guidelines:
     year: 2019
 drugs: []
 related: ["sepsis"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 分類
@@ -44,12 +45,12 @@ updated: "2026-12-21"
 ## 急性單純性膀胱炎（非懷孕女性）
 | 藥物 | 劑量 | 療程 | 重點 |
 |---|---|---|---|
-| Nitrofurantoin（macrocrystal） | 100 mg BID | 5 天 | 首選之一；只在尿液有濃度，不能治腎盂腎炎；CrCl <30 避免 <span class="verify">腎功能門檻需查證</span> |
-| SMX-TMP | 1 DS BID | 3 天 | 當地抗藥 <20% 才經驗性使用〔2010 IDSA〕 |
-| Fosfomycin | 3 g 單次 | 1 天 | 方便，療效略低 |
-| Ciprofloxacin | 250 mg q12h | 3 天 | **保留給可能的腎盂腎炎**（附帶傷害） |
-| Levofloxacin | 250 mg QD | 3 天 | 同上 |
-| Amoxicillin-clavulanate | 500 mg q8h | 5–7 天 | β-lactam 效果較差，作替代 |
+| Nitrofurantoin（macrocrystal） | {{nitrofurantoin.cystitis}} | 5 天 | 首選之一；只在尿液有濃度，不能治腎盂腎炎；CrCl <30 避免 <span class="verify">腎功能門檻需查證</span> |
+| SMX-TMP | {{trimethoprim-sulfamethoxazole.cystitis}} | 3 天 | 當地抗藥 <20% 才經驗性使用〔2010 IDSA〕 |
+| Fosfomycin | {{fosfomycin.cystitis}} | 1 天 | 方便，療效略低 |
+| Ciprofloxacin | {{ciprofloxacin.cystitis}} | 3 天 | **保留給可能的腎盂腎炎**（附帶傷害） |
+| Levofloxacin | {{levofloxacin.cystitis}} | 3 天 | 同上 |
+| Amoxicillin-clavulanate | {{amoxicillin-clavulanate.uti}} | 5–7 天 | β-lactam 效果較差，作替代 |
 
 〔講義〕
 - 3 天 SMX-TMP 或 FQ 優於單劑〔講義〕。
@@ -88,15 +89,15 @@ updated: "2026-12-21"
   - **FQ 5–7 天，非 FQ 7 天**，不需 10–14 天。
   - 合併**革蘭氏陰性菌血症也 7 天**（不是 14 天）。
   - 疑似急性細菌性攝護腺炎的男性可能需 10–14 天。
-- 講義表格的腎盂腎炎療程（SMX-TMP 14 天、levofloxacin 750 mg 5 天、cipro 7–10 天等）較舊；**依 2025 IDSA 縮短**〔講義〕〔2025 IDSA〕。
+- 講義表格的腎盂腎炎療程（SMX-TMP 14 天、levofloxacin 5 天、cipro 7–10 天等）較舊；**依 2025 IDSA 縮短**〔講義〕〔2025 IDSA〕。
 
 ## 口服用藥一覽
 | 藥物 | 劑量 | 用途 |
 |---|---|---|
-| SMX-TMP | 1 DS BID | 單純（3 天）、複雜、腎盂腎炎 |
-| Ciprofloxacin | 250 mg q12h（單純）；500 mg q12h（腎盂腎炎） | — |
-| Levofloxacin | 250 mg QD（單純）；750 mg QD（腎盂腎炎 5 天） | — |
-| Amoxicillin-clavulanate | 500 mg q8h | — |
+| SMX-TMP | {{trimethoprim-sulfamethoxazole.cystitis}} | 單純（3 天）、複雜、腎盂腎炎 |
+| Ciprofloxacin | {{ciprofloxacin.cystitis}}（單純）；{{ciprofloxacin.pyelo}}（腎盂腎炎） | — |
+| Levofloxacin | {{levofloxacin.cystitis}}（單純）；{{levofloxacin.pyelo}}（腎盂腎炎 5 天） | — |
+| Amoxicillin-clavulanate | {{amoxicillin-clavulanate.uti}} | — |
 
 〔講義〕
 - 抗生素特性〔講義〕：
@@ -110,8 +111,8 @@ updated: "2026-12-21"
 - 女性下泌尿道症狀：用短療程〔講義〕。
 - 短療程後復發：2 週；2 週後再復發：再 2–4 週；6 週後仍復發：泌尿科檢查，考慮 6 個月以上〔講義〕。
 - 預防（6 個月，每月追尿液培養）〔講義〕：
-  - SMX-TMP 半顆 SS QD。
-  - nitrofurantoin 50 mg QD。
+  - SMX-TMP {{trimethoprim-sulfamethoxazole.uti-prophylaxis}}。
+  - nitrofurantoin {{nitrofurantoin.prophylaxis}}。
 - 男性反覆感染：SMX-TMP 6 週治癒率較高〔講義〕。
 
 ## 懷孕

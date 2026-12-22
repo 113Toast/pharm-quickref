@@ -4,12 +4,14 @@ aliases: ["Carbapenem", "Meropenem/vaborbactam"]
 class: "Carbapenem"
 classZh: "β-lactam：Carbapenem／Monobactam"
 routes: ["IV"]
+doses:
+  - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "2 g q8h", ref: "2004 IDSA" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "842, 846"
 related: ["imipenem-cilastatin", "ertapenem", "cefepime"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -23,10 +25,15 @@ updated: "2026-12-21"
 - 嗜中性球低下發燒（± aminoglycoside）。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 情境 | 途徑 | 成人 | CrCl≈50 | CrCl≈10 |
 |---|---|---|---|---|
 | 一般 | IV | 0.5–1 g q8h | 66% | 50% |
-| 腦膜炎 | IV | 2 g q8h | | |
 | Meropenem/vaborbactam | IV | 4 g（各 2 g）q8h，3 小時輸注 | 50% | 16% |
 
 - 兒童 60–120 mg/kg/day 分 3 次（最多 2 g q8h）。

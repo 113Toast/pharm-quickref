@@ -4,12 +4,16 @@ aliases: ["Fluoroquinolone", "Respiratory fluoroquinolone", "Cravit"]
 class: "Fluoroquinolone (respiratory)"
 classZh: "氟喹諾酮類"
 routes: ["PO", "IV"]
+doses:
+  - { id: cystitis, label: "單純性膀胱炎（保留用）", route: "PO", dose: "250 mg QD", ref: "泌尿道感染講義" }
+  - { id: pyelo, label: "腎盂腎炎", route: "PO", dose: "750 mg QD", ref: "泌尿道感染講義" }
+  - { id: sinusitis, label: "鼻竇炎（替代）", route: "PO", dose: "500 mg QD", ref: "上呼吸道感染講義" }
 source:
   chapter: 46
   chapterTitle: "Sulfonamides, Trimethoprim, & Quinolones"
   pages: "880–884"
 related: ["ciprofloxacin", "moxifloxacin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,6 +25,12 @@ updated: "2026-12-21"
 - 披衣菌尿道炎或子宮頸炎的替代（CDC）；炭疽預防；部分結核與非結核分枝桿菌療程。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 途徑 | 劑量 | 頻次 |
 |---|---|---|
 | PO | 500 mg | QD（表 46–1） |

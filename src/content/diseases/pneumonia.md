@@ -2,6 +2,7 @@
 title: "肺炎（CAP、HAP、VAP）"
 titleEn: "Pneumonia"
 system: "感染症"
+singleSource: true
 order: 10
 summary: "CAP 依嚴重度選藥：門診健康者 macrolide 或 doxycycline（美國首選 amoxicillin）；有共病用呼吸道 FQ 或 β-lactam + macrolide／doxycycline；ICU 用 β-lactam + azithromycin 或 FQ。HAP／VAP 用抗綠膿 β-lactam，有 MDR 或高死亡風險再加 vancomycin 與第二個抗綠膿藥。CAP 至少 5 天（2025 ATS：門診穩定者可 3 天），HAP／VAP 7 天。2025 ATS：重症 CAP 建議類固醇。"
 aliases: ["Pneumonia", "CAP", "社區型肺炎", "HAP", "院內肺炎", "VAP", "呼吸器相關肺炎", "CURB-65", "PSI", "Atypical pneumonia", "非典型肺炎", "吸入性肺炎", "Aspiration pneumonia", "MDR"]
@@ -23,7 +24,7 @@ guidelines:
     year: 2016
 drugs: []
 related: ["upper-respiratory-infection", "sepsis", "tuberculosis"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 分類與常見菌
@@ -56,7 +57,7 @@ updated: "2026-12-21"
 ## CAP 經驗性治療
 | 情境 | 建議 |
 |---|---|
-| 門診，無共病、3 個月內沒用過抗生素 | macrolide 或 doxycycline〔講義〕；美國 2019 首選 **amoxicillin 1 g TID**，doxycycline 或 macrolide（當地肺炎鏈球菌對 macrolide 抗藥 <25% 才用）為替代〔2019 ATS/IDSA〕 |
+| 門診，無共病、3 個月內沒用過抗生素 | macrolide 或 doxycycline〔講義〕；美國 2019 首選 **amoxicillin {{amoxicillin.cap}}**，doxycycline 或 macrolide（當地肺炎鏈球菌對 macrolide 抗藥 <25% 才用）為替代〔2019 ATS/IDSA〕 |
 | 門診，有共病或近 3 個月用過抗生素 | 呼吸道 FQ（levofloxacin、moxifloxacin），或 β-lactam（amoxicillin-clavulanate、cefuroxime 等）+ macrolide 或 doxycycline〔講義〕 |
 | 住院非 ICU | 呼吸道 FQ，或 β-lactam（ceftriaxone、ampicillin-sulbactam 等）+ macrolide 或 doxycycline〔講義〕 |
 | ICU | β-lactam + azithromycin，或 β-lactam + 呼吸道 FQ〔講義〕 |
@@ -75,7 +76,7 @@ updated: "2026-12-21"
 - **類固醇**〔2025 ATS〕：
   - 非重症住院 CAP：**強烈不建議**全身性類固醇。
   - **重症 CAP：建議使用**。
-  - 常用方案為 hydrocortisone 200 mg/day 約 4–8 天後減量（CAPE COD 試驗）<span class="verify">藥物與劑量需查證指引原文</span>。
+  - 常用方案為 hydrocortisone {{hydrocortisone.cap}}（CAPE COD 試驗）<span class="verify">藥物與劑量需查證指引原文</span>。
 - 有專業時可用肺部超音波取代胸部 X 光〔2025 ATS〕。
 
 ## HAP／VAP 經驗性治療

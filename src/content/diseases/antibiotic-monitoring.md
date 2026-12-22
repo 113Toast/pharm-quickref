@@ -2,6 +2,7 @@
 title: "抗生素常見監測與 TDM"
 titleEn: "Antibiotic monitoring and therapeutic drug monitoring"
 system: "感染症"
+singleSource: true
 order: 85
 summary: "Vancomycin 以 AUC:MIC 400–600 為目標；aminoglycoside 每日一次給藥看 18–24 小時濃度 < 1 mcg/mL，傳統給藥峰值 5–10、谷值 < 2；daptomycin 每週 CPK；linezolid 看血小板；FQ 與 macrolide 注意 QT。"
 aliases: ["TDM", "Therapeutic drug monitoring", "抗生素監測", "Vancomycin AUC", "Aminoglycoside level", "Trough", "Peak", "谷濃度", "峰濃度"]
@@ -21,7 +22,7 @@ textbook:
     pages: "879–884"
 drugs: ["vancomycin", "gentamicin", "tobramycin", "amikacin", "daptomycin", "linezolid", "piperacillin-tazobactam", "imipenem-cilastatin", "trimethoprim-sulfamethoxazole", "ciprofloxacin", "levofloxacin", "moxifloxacin", "azithromycin", "clarithromycin", "erythromycin", "doxycycline"]
 related: ["antibiotic-spectrum"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 血中濃度目標（書中數值）
@@ -29,9 +30,9 @@ updated: "2026-12-21"
 |---|---|---|---|
 | Vancomycin | 嚴重感染 | **AUC:MIC 400–600**（指引偏好 AUC） | 依計算工具 |
 | Vancomycin | 傳統 trough | 嚴重感染 **15–20 mcg/mL** | 下一劑前 |
-| Gentamicin／tobramycin | 每日一次 5–7 mg/kg | 18–24 小時濃度 **< 1 mcg/mL** | 第 2–3 天起；可用 nomogram |
+| Gentamicin／tobramycin | 每日一次 {{gentamicin.daily}} | 18–24 小時濃度 **< 1 mcg/mL** | 第 2–3 天起；可用 nomogram |
 | Gentamicin／tobramycin | 傳統 q8h | 峰值 **5–10**（重症 8–10）；谷值 **< 2**（< 1 最佳） | 峰值：給藥後 30–60 分鐘；谷值：下一劑前 |
-| Amikacin | 每日一次 15 mg/kg | 18–24 小時 < 1 mcg/mL | 同上 |
+| Amikacin | 每日一次 {{amikacin.daily}} | 18–24 小時 < 1 mcg/mL | 同上 |
 | Amikacin | q12h | 峰值 20–40；谷值 4–8 | 同上 |
 
 - Aminoglycoside 谷值 > 2 mcg/mL 可預測毒性。CrCl < 60 改用傳統給藥。

@@ -4,12 +4,14 @@ aliases: ["Macrolide", "Klaricid"]
 class: "Macrolide"
 classZh: "巨環內酯類"
 routes: ["PO"]
+doses:
+  - { id: gas, label: "A 群鏈球菌咽炎，PCN 過敏", route: "PO", dose: "15 mg/kg/day 分 q12h（最多 250 mg q12h）", ref: "上呼吸道感染講義" }
 source:
   chapter: 44
   chapterTitle: "Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, Oxazolidinones, & Pleuromutilins"
   pages: "860–861"
 related: ["erythromycin", "azithromycin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,6 +22,12 @@ updated: "2026-12-21"
 - 呼吸道感染、MAC 感染（Ch47）、幽門桿菌合併療法（書中於 erythromycin 段提到 *H. pylori* 敏感）。<span class="verify">幽門桿菌處方需查證</span>
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 劑型 | 途徑 | 劑量 |
 |---|---|---|
 | 一般錠 | PO | 250–500 mg BID |

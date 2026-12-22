@@ -2,8 +2,9 @@
 title: "手術預防性抗生素"
 titleEn: "Surgical antimicrobial prophylaxis"
 system: "感染症"
+singleSource: true
 order: 60
-summary: "劃刀前 60 分鐘內給完（vancomycin、FQ 120 分鐘內）。Cefazolin 2 g，≥120 kg 用 3 g。手術超過 2 個半衰期或大量失血要追加。多數手術單劑即可；2017 CDC 與 2022 SHEA/IDSA 建議縫合後就停，即使有引流管。大腸直腸：cefoxitin 或 cefazolin＋metronidazole，加口服抗生素與清腸。"
+summary: "劃刀前 60 分鐘內給完（vancomycin、FQ 120 分鐘內）。Cefazolin {{cefazolin.surgical}}。手術超過 2 個半衰期或大量失血要追加。多數手術單劑即可；2017 CDC 與 2022 SHEA/IDSA 建議縫合後就停，即使有引流管。大腸直腸：cefoxitin 或 cefazolin＋metronidazole，加口服抗生素與清腸。"
 aliases: ["手術預防", "預防性抗生素", "Surgical prophylaxis", "SSI", "手術部位感染", "Cefazolin", "術中追加", "Redosing", "傷口分類", "Wound class", "Clean-contaminated", "On call"]
 terms: ["手術預防"]
 lecture:
@@ -18,7 +19,7 @@ guidelines:
     year: 2022
 drugs: []
 related: ["ssti", "sepsis"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 為什麼要預防
@@ -46,14 +47,14 @@ updated: "2026-12-21"
 ### 劑量
 | 藥物 | 成人劑量 | 建議追加間隔 |
 |---|---|---|
-| **Cefazolin** | **2 g；≥120 kg 用 3 g** | 4 小時 |
-| Cefoxitin | 2 g | 2 小時 |
-| Cefuroxime | 1.5 g | 4 小時 |
-| Clindamycin | 900 mg | 6 小時 |
-| Vancomycin | 15 mg/kg | 不需追加 |
-| Metronidazole | 500 mg | 不需追加 |
-| Gentamicin | 5 mg/kg（單次） | 不需追加 |
-| Ertapenem | 1 g | 不需追加 |
+| **Cefazolin** | **{{cefazolin.surgical}}** | 4 小時 |
+| Cefoxitin | {{cefoxitin.surgical}} | 2 小時 |
+| Cefuroxime | {{cefuroxime.surgical}} | 4 小時 |
+| Clindamycin | {{clindamycin.surgical}} | 6 小時 |
+| Vancomycin | {{vancomycin.surgical}} | 不需追加 |
+| Metronidazole | {{metronidazole.surgical}} | 不需追加 |
+| Gentamicin | {{gentamicin.surgical}} | 不需追加 |
+| Ertapenem | {{ertapenem.surgical}} | 不需追加 |
 
 - Cefazolin 劑量〔講義〕；其餘依〔2013 ASHP/IDSA〕整理 <span class="verify">需查證院內規範</span>。
 

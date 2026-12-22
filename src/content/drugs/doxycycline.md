@@ -4,12 +4,17 @@ aliases: ["Tetracycline", "四環黴素類"]
 class: "Tetracycline"
 classZh: "四環黴素類"
 routes: ["PO", "IV"]
+doses:
+  - { id: chlamydia, label: "披衣菌、淋病併用", route: "PO", dose: "100 mg BID × 7 天", ref: "2021 CDC" }
+  - { id: pid, label: "PID", route: "PO／IV", dose: "100 mg q12h，共 14 天", ref: "2021 CDC" }
+  - { id: sinusitis, label: "鼻竇炎（成人替代）", route: "PO", dose: "100 mg q12h", ref: "上呼吸道感染講義" }
+  - { id: pep, label: "Doxy-PEP", route: "PO", dose: "200 mg 單次，72 小時內", ref: "2024 CDC" }
 source:
   chapter: 44
   chapterTitle: "Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, Oxazolidinones, & Pleuromutilins"
   pages: "856–859"
 related: ["minocycline", "tigecycline", "azithromycin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -23,6 +28,12 @@ updated: "2026-12-21"
 - 幽門桿菌合併療法、痤瘡、支氣管炎急性惡化、社區型肺炎、鉤端螺旋體病、瘧疾預防等。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 途徑 | 劑量 | 頻次 |
 |---|---|---|
 | PO／IV | 100 mg | QD–BID |

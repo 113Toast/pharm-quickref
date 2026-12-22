@@ -4,12 +4,20 @@ aliases: ["3rd generation cephalosporin", "第三代頭孢"]
 class: "Third-generation cephalosporin"
 classZh: "β-lactam：頭孢菌素"
 routes: ["IV", "IM"]
+doses:
+  - { id: meningitis, label: "細菌性腦膜炎", route: "IV", dose: "2 g q12h", ref: "2004 IDSA" }
+  - { id: ie, label: "心內膜炎", route: "IV", dose: "2 g QD", ref: "2023 ESC（心內膜炎講義）" }
+  - { id: ie-efs, label: "E. faecalis 心內膜炎，併 ampicillin", route: "IV", dose: "2 g q12h", ref: "心內膜炎講義" }
+  - { id: gonorrhea, label: "淋病、PID 門診", route: "IM", dose: "500 mg 單次", note: "體重 ≥150 kg 用 1 g", ref: "2021 CDC" }
+  - { id: pid, label: "PID 住院", route: "IV", dose: "1 g q24h", ref: "2021 CDC" }
+  - { id: aom, label: "急性中耳炎（兒童）", route: "IM/IV", dose: "50 mg/kg × 1–3 天", ref: "上呼吸道感染講義" }
+  - { id: sinusitis, label: "鼻竇炎需住院", route: "IV", dose: "1–2 g q12–24h", ref: "上呼吸道感染講義" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "842–845"
 related: ["cefepime", "ceftazidime", "vancomycin", "ampicillin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -23,11 +31,16 @@ updated: "2026-12-21"
 - *Enterobacter* 感染應避免（治療中會出現抗藥），即使體外敏感。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 情境 | 途徑 | 劑量 |
 |---|---|---|
 | 多數嚴重感染 | IV | 1 g q24h（範圍 1–4 g q24h） |
-| 腦膜炎 | IV | **2 g q12h** |
-| 心內膜炎、骨髓炎 | IV | 2 g q24h |
+| 骨髓炎 | IV | 2 g q24h |
 | 兒童 | IV | 50–100 mg/kg/day 分 1–2 次 |
 
 - t½ 7–8 小時；**主要經膽道排除，腎功能不全不需調整**（表 43–2）。

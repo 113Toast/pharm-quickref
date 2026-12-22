@@ -2,6 +2,7 @@
 title: "感染性心內膜炎"
 titleEn: "Infective endocarditis"
 system: "感染症"
+singleSource: true
 order: 35
 summary: "抗生素前抽 3 組血液培養，心超先 TTE 再 TEE，用 2023 Duke-ISCVID 診斷。治療要高劑量、殺菌、靜脈、長療程（NVE 4–6 週、PVE ≥6 週）。經驗性：急性 NVE vancomycin + cefepime；亞急性 NVE vancomycin + ampicillin-sulbactam。E. faecalis 用 ampicillin + ceftriaxone；MRSA 用 vancomycin（AUC 400–600）或 daptomycin。牙科預防只限高風險族群，amoxicillin 單次，clindamycin 已除名。"
 aliases: ["IE", "心內膜炎", "Infective endocarditis", "Endocarditis", "NVE", "PVE", "人工瓣膜心內膜炎", "Duke criteria", "Duke-ISCVID", "HACEK", "VGS", "草綠色鏈球菌", "腸球菌", "Vancomycin AUC", "牙科預防性抗生素", "培養陰性心內膜炎"]
@@ -21,7 +22,7 @@ guidelines:
     year: 2020
 drugs: []
 related: ["cns-infection", "sepsis", "stroke"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 觀念
@@ -48,10 +49,10 @@ updated: "2026-12-21"
 ## 經驗性治療
 | 類型 | 方案 | 涵蓋 |
 |---|---|---|
-| 急性 NVE（數天內） | vancomycin + **cefepime 2 g q8h** | S. aureus、β 溶血鏈球菌、GNB |
-| 亞急性 NVE（數週） | vancomycin + **ampicillin-sulbactam 3 g q6h** | S. aureus、草綠色鏈球菌、HACEK |
+| 急性 NVE（數天內） | vancomycin + **cefepime {{cefepime.ie}}** | S. aureus、β 溶血鏈球菌、GNB |
+| 亞急性 NVE（數週） | vancomycin + **ampicillin-sulbactam {{ampicillin.sulbactam}}** | S. aureus、草綠色鏈球菌、HACEK |
 | PVE，置換 1 年內 | vancomycin + cefepime；確定葡萄球菌後加 rifampin | 葡萄球菌、腸球菌、GNB |
-| PVE，置換超過 1 年 | vancomycin + ceftriaxone 2 g q24h | 葡萄球菌、草綠色鏈球菌、腸球菌 |
+| PVE，置換超過 1 年 | vancomycin + ceftriaxone {{ceftriaxone.ie}} | 葡萄球菌、草綠色鏈球菌、腸球菌 |
 
 〔講義〕（方案來源 DynaMed，非 ESC 固定處方，依當地抗藥性調整）
 - 結果出來後盡快降階〔講義〕。
@@ -61,11 +62,11 @@ updated: "2026-12-21"
 ## 草綠色鏈球菌（VGS）
 | 情境 | 方案 | 療程 |
 |---|---|---|
-| PCN 高度敏感（MIC ≤0.12–0.125） | penicillin G 12–18 MU/day 分 4–6 次或連續輸注；或 ceftriaxone 2 g QD | NVE 4 週、PVE 6 週 |
-| 同上，低風險 NVE 短療程 | β-lactam + gentamicin 3 mg/kg QD | 2 週 |
-| 相對抗藥（MIC >0.12 至 <0.5） | penicillin G 24 MU/day 4 週 + gentamicin 前 2 週；或 ceftriaxone 4 週 | 4 週 |
+| PCN 高度敏感（MIC ≤0.12–0.125） | penicillin G {{penicillin-g.ie}}；或 ceftriaxone {{ceftriaxone.ie}} | NVE 4 週、PVE 6 週 |
+| 同上，低風險 NVE 短療程 | β-lactam + gentamicin {{gentamicin.ie}} | 2 週 |
+| 相對抗藥（MIC >0.12 至 <0.5） | penicillin G {{penicillin-g.ie-r}} 4 週 + gentamicin 前 2 週；或 ceftriaxone 4 週 | 4 週 |
 | MIC ≥0.5、營養變異型鏈球菌 | 比照腸球菌：β-lactam + gentamicin | 4–6 週 |
-| β-lactam 過敏 | vancomycin 30 mg/kg/day 分 2 次 | NVE 4 週、PVE 6 週 |
+| β-lactam 過敏 | vancomycin {{vancomycin.ie}} | NVE 4 週、PVE 6 週 |
 
 〔講義〕
 - 2 週短療程不適用：膿瘍、CrCl <20、第八對腦神經受損、PVE〔講義〕。
@@ -73,9 +74,9 @@ updated: "2026-12-21"
 ## 葡萄球菌
 | 菌 | 方案 | 療程 |
 |---|---|---|
-| MSSA NVE | oxacillin 12 g/day 分 4–6 次；或 **cefazolin 6 g/day 分 3 次** | 4–6 週 |
-| MSSA PVE | 上述 + rifampin 900 mg/day（有效治療 3–5 天後加）+ gentamicin 前 2 週 | ≥6 週 |
-| MRSA | **vancomycin**（AUC 400–600）；替代 **daptomycin 10 mg/kg QD** | 6 週 |
+| MSSA NVE | oxacillin {{oxacillin.ie}}；或 **cefazolin {{cefazolin.ie}}** | 4–6 週 |
+| MSSA PVE | 上述 + rifampin {{rifampin.ie}}（有效治療 3–5 天後加）+ gentamicin 前 2 週 | ≥6 週 |
+| MRSA | **vancomycin**（AUC 400–600）；替代 **daptomycin {{daptomycin.ie}}** | 6 週 |
 | MRSE PVE | vancomycin + rifampin ≥6 週 + gentamicin 前 2 週，多需手術 | ≥6 週 |
 
 〔講義〕
@@ -93,36 +94,36 @@ updated: "2026-12-21"
 - **目標 AUC₂₄ 400–600 mg·h/L**（MIC 1），不再只看谷濃度 15–20〔講義〕〔2020 ASHP/IDSA〕。
 - 計算方式：貝氏軟體；或穩定態抽兩點（輸注後 1–2 小時 + 谷濃度）〔講義〕。
 - 劑量〔講義〕：
-  - 負荷 20–35 mg/kg（上限 3 g）。
-  - 維持 15–20 mg/kg q8–12h（實際體重）。
+  - 負荷：vancomycin {{vancomycin.auc.start}}。
+  - 維持：{{vancomycin.auc.dose}}。
   - 每劑輸注 ≥1 小時，避免輸注反應。
-- 達標仍持續菌血症：找病灶、考慮手術與 hVISA，改 daptomycin（≥8 mg/kg，嚴重時 10–12）〔講義〕。
+- 達標仍持續菌血症：找病灶、考慮手術與 hVISA，改 daptomycin {{daptomycin.ie-vre}}〔講義〕。
 
 ## 腸球菌
 | 方案 | 劑量 | 療程 |
 |---|---|---|
-| Amoxicillin／ampicillin + gentamicin | 200 mg/kg/day q4–6h + gentamicin 3 mg/kg/day | 4–6 週（gentamicin 2–6 週） |
-| **Ampicillin + ceftriaxone**（E. faecalis） | ampicillin 2 g q4h + ceftriaxone 2 g q12h | 6 週 |
-| PCN 過敏：vancomycin + gentamicin | 30 mg/kg/day q12h + 3 mg/kg/day | 6 週 |
+| Amoxicillin／ampicillin + gentamicin | ampicillin {{ampicillin.ie-gent}} + gentamicin {{gentamicin.ie}} | 4–6 週（gentamicin 2–6 週） |
+| **Ampicillin + ceftriaxone**（E. faecalis） | ampicillin {{ampicillin.ie-efs}} + ceftriaxone {{ceftriaxone.ie-efs}} | 6 週 |
+| PCN 過敏：vancomycin + gentamicin | vancomycin {{vancomycin.ie}} + gentamicin {{gentamicin.ie}} | 6 週 |
 
 〔講義〕
 - 單用 penicillin 或 vancomycin 只能抑菌〔講義〕。
 - **ampicillin + ceftriaxone 腎毒性較低**，適用 aminoglycoside 高度抗藥株；**對 E. faecium 無效**〔講義〕。
-- Gentamicin 分次給：1 mg/kg q8h，peak 3–5、trough <1（AHA）；ESC 2023 用 3 mg/kg QD〔講義〕。
+- Gentamicin：ESC 2023 每日一次；AHA 分次給，劑量與濃度目標見藥物頁〔講義〕。
 - **VRE**〔講義〕：
-  - linezolid 600 mg q12h ≥6 週：抑菌；骨髓抑制、與 SSRI 併用有血清素症候群。
-  - daptomycin 10–12 mg/kg/day：追蹤 CK。
+  - linezolid {{linezolid.vre-ie}}：抑菌；骨髓抑制、與 SSRI 併用有血清素症候群。
+  - daptomycin {{daptomycin.ie-vre}}：追蹤 CK。
   - 建議感染科會診。
 
 ## 其他菌
 - **HACEK**〔講義〕：
-  - 產 β-lactamase：ceftriaxone 2 g QD（NVE 4 週、PVE 6 週）。
+  - 產 β-lactamase：ceftriaxone {{ceftriaxone.ie}}（NVE 4 週、PVE 6 週）。
   - 不產：ampicillin + gentamicin。
 - **念珠菌**〔講義〕：
-  - lipid amphotericin B 3–5 mg/kg/day ± 5-FC，或高劑量 echinocandin。
-  - 早期手術，術後 ≥6 週，穩定後降階 fluconazole 400–800 mg/day。
+  - lipid amphotericin B {{amphotericin-b.ie}} ± 5-FC，或高劑量 echinocandin。
+  - 早期手術，術後 ≥6 週，穩定後降階 fluconazole {{fluconazole.ie-step}}。
 - **麴菌**：voriconazole + 手術〔講義〕。
-- **綠膿桿菌**：ceftazidime 2 g q8h（或 pip-tazo）+ tobramycin 5–7 mg/kg QD，peak 15–20、trough <2〔講義〕。
+- **綠膿桿菌**：ceftazidime {{ceftazidime.ie}}（或 pip-tazo）+ tobramycin {{tobramycin.daily}}，peak 15–20、trough <2〔講義〕。
 - **培養陰性 IE**〔講義〕：
   - Brucella：doxycycline + SMX-TMP + rifampin，3–6 個月。
   - Q 熱：doxycycline + hydroxychloroquine，≥18 個月。
@@ -144,6 +145,6 @@ updated: "2026-12-21"
   - 首選 amoxicillin。
   - 無法口服：ampicillin、cefazolin 或 ceftriaxone。
   - PCN 過敏：cephalexin、azithromycin、clarithromycin 或 doxycycline。
-- 成人 amoxicillin 2 g（兒童 50 mg/kg）〔2021 AHA〕。
+- 成人 amoxicillin {{amoxicillin.ie-prophylaxis}}〔2021 AHA〕。
 - **Clindamycin 已從預防用藥除名**（C. difficile 等不良反應較多）〔講義〕。
 - 日常刷牙造成的菌血症累積量更大 → 口腔衛生比預防性抗生素更重要〔講義〕。

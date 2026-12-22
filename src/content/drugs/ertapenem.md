@@ -4,12 +4,14 @@ aliases: ["Carbapenem", "Group 1 carbapenem"]
 class: "Carbapenem"
 classZh: "β-lactam：Carbapenem／Monobactam"
 routes: ["IV", "IM"]
+doses:
+  - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "1 g", ref: "2013 ASHP/IDSA" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "842, 846"
 related: ["meropenem", "imipenem-cilastatin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,6 +22,12 @@ updated: "2026-12-21"
 - **不可用於綠膿桿菌感染**。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 途徑 | 成人 | 兒童 | CrCl≈50 | CrCl≈10 |
 |---|---|---|---|---|
 | IV/IM | 1 g q24h | 30 mg/kg/day 分 2 次 | 100%（CrCl < 30 時 50%） | 50% |

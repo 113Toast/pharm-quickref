@@ -19,7 +19,7 @@ updated: "2026-12-22"
 - 抑制黴菌 CYP450 → 麥角固醇減少。
 
 ## 適應症
-- **抗菌譜最廣的 azole**：念珠菌、麴菌，且是第一個對**白黴菌（mucormycosis）**有效的 azole。
+- **抗菌譜最廣的 azole**：念珠菌、麴菌，且是第一個對**白黴菌**（mucormycosis）有效的 azole。
 - 侵襲性麴菌症救援治療；白血病誘導化療、異體骨髓移植合併 GVHD 的**預防**。
 - **Isavuconazole**：侵襲性麴菌症與白黴菌症；初步資料耐受性比 voriconazole 好。
 

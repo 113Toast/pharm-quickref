@@ -4,12 +4,15 @@ aliases: ["1st generation cephalosporin", "第一代頭孢"]
 class: "First-generation cephalosporin"
 classZh: "β-lactam：頭孢菌素"
 routes: ["IV", "IM"]
+doses:
+  - { id: ie, label: "MSSA 心內膜炎", route: "IV", dose: "6 g/day 分 3 次", ref: "心內膜炎講義" }
+  - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "2 g；≥120 kg 用 3 g", ref: "2013 ASHP/IDSA" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "841–843, 845"
 related: ["cephalexin", "oxacillin", "vancomycin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -23,6 +26,12 @@ updated: "2026-12-21"
 - **不能治療腦膜炎**（不進入 CNS）。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 途徑 | 成人 | 兒童 | CrCl≈50 | CrCl≈10 |
 |---|---|---|---|---|
 | IV/IM | 0.5–2 g q8h | 50–150 mg/kg/day 分 3–4 次 | 50% | 25% |

@@ -4,12 +4,14 @@ aliases: ["3rd generation cephalosporin", "Antipseudomonal cephalosporin"]
 class: "Third-generation cephalosporin (antipseudomonal)"
 classZh: "β-lactam：頭孢菌素"
 routes: ["IV"]
+doses:
+  - { id: ie, label: "綠膿桿菌心內膜炎", route: "IV", dose: "2 g q8h", ref: "心內膜炎講義" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "842–845"
 related: ["cefepime", "ceftazidime-avibactam", "aztreonam"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,6 +22,12 @@ updated: "2026-12-21"
 - 對 penicillin 不敏感的鏈球菌效果差（cefepime 較好）。
 
 ## 給藥途徑與劑量
+依適應症：
+
+{{doses}}
+
+課本一般劑量：
+
 | 途徑 | 成人 | 兒童 | CrCl≈50 | CrCl≈10 |
 |---|---|---|---|---|
 | IV | 1–2 g q8–12h | 100–300 mg/kg/day 分 3 次 | 50% | 25% |
