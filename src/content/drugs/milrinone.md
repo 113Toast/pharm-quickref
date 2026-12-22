@@ -10,7 +10,6 @@ source:
   chapterTitle: "Drugs Used in Heart Failure"
   pages: "226, 233"
 related: ["dobutamine", "dopamine"]
-topics: ["heart-failure-drugs"]
 updated: "2026-12-21"
 ---
 

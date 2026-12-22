@@ -9,7 +9,6 @@ source:
   chapterTitle: "Drugs Used in Heart Failure"
   pages: "230"
 related: ["digoxin"]
-topics: ["heart-failure-drugs"]
 updated: "2026-12-21"
 ---
 

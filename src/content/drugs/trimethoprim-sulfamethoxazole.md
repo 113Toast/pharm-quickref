@@ -1,6 +1,7 @@
 ---
 name: Trimethoprim/sulfamethoxazole
 aliases: ["TMP-SMX", "TMP-SMZ", "Co-trimoxazole", "Bactrim", "Baktar", "Sulfonamide"]
+terms: ["SMX-TMP", "SMX/TMP", "TMP/SMX"]
 class: "Folate antagonist combination"
 classZh: "磺胺類／葉酸拮抗劑"
 routes: ["PO", "IV"]
@@ -9,7 +10,6 @@ source:
   chapterTitle: "Sulfonamides, Trimethoprim, & Quinolones"
   pages: "877–880"
 related: ["ciprofloxacin", "fosfomycin"]
-topics: ["antibiotic-spectrum"]
 updated: "2026-12-21"
 ---
 

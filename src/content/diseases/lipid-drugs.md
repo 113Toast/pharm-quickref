@@ -1,13 +1,17 @@
 ---
 title: "降血脂藥總覽"
 titleEn: "Agents used in dyslipidemia"
+system: "心血管"
+order: 31
 summary: "Statin 是降 LDL 主力；選藥時看效價、代謝路徑（CYP3A4 vs 非 3A4）與交互作用。Ezetimibe、PCSK9 抗體、inclisiran、bempedoic acid 用於加強降 LDL；fibrate 與 niacin 主要處理高 TG；膽酸結合樹脂要注意與其他藥隔開。"
 aliases: ["Dyslipidemia", "Hyperlipidemia", "高血脂", "Statin", "降膽固醇", "LDL", "Triglyceride", "Lipid-lowering"]
-sources:
+terms: []
+textbook:
   - chapter: 35
     chapterTitle: "Agents Used in Dyslipidemia"
     pages: "665–672"
 drugs: ["atorvastatin", "rosuvastatin", "simvastatin", "pravastatin", "pitavastatin", "ezetimibe", "evolocumab", "inclisiran", "bempedoic-acid", "fenofibrate", "gemfibrozil", "niacin", "cholestyramine"]
+related: ["dyslipidemia"]
 updated: "2026-12-22"
 ---
 

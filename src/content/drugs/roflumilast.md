@@ -9,7 +9,6 @@ source:
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
   pages: "369–370, 378"
 related: ["theophylline", "tiotropium"]
-topics: ["asthma-copd-drugs"]
 updated: "2026-12-22"
 ---
 

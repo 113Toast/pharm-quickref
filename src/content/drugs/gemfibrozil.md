@@ -9,7 +9,6 @@ source:
   chapterTitle: "Agents Used in Dyslipidemia"
   pages: "667–668"
 related: ["fenofibrate"]
-topics: ["lipid-drugs"]
 updated: "2026-12-22"
 ---
 

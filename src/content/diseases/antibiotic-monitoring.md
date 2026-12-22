@@ -1,9 +1,12 @@
 ---
 title: "抗生素常見監測與 TDM"
 titleEn: "Antibiotic monitoring and therapeutic drug monitoring"
+system: "感染症"
+order: 85
 summary: "Vancomycin 以 AUC:MIC 400–600 為目標；aminoglycoside 每日一次給藥看 18–24 小時濃度 < 1 mcg/mL，傳統給藥峰值 5–10、谷值 < 2；daptomycin 每週 CPK；linezolid 看血小板；FQ 與 macrolide 注意 QT。"
 aliases: ["TDM", "Therapeutic drug monitoring", "抗生素監測", "Vancomycin AUC", "Aminoglycoside level", "Trough", "Peak", "谷濃度", "峰濃度"]
-sources:
+terms: []
+textbook:
   - chapter: 43
     chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
     pages: "839–850"
@@ -17,6 +20,7 @@ sources:
     chapterTitle: "Sulfonamides, Trimethoprim, & Quinolones"
     pages: "879–884"
 drugs: ["vancomycin", "gentamicin", "tobramycin", "amikacin", "daptomycin", "linezolid", "piperacillin-tazobactam", "imipenem-cilastatin", "trimethoprim-sulfamethoxazole", "ciprofloxacin", "levofloxacin", "moxifloxacin", "azithromycin", "clarithromycin", "erythromycin", "doxycycline"]
+related: ["antibiotic-spectrum"]
 updated: "2026-12-21"
 ---
 

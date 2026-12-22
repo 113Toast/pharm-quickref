@@ -4,7 +4,13 @@ titleEn: "Venous thromboembolism: DVT & PE"
 system: "心血管"
 order: 70
 summary: "多數能口服的病人優先 DOAC：rivaroxaban、apixaban 可直接口服起始；dabigatran、edoxaban 要先打 5–10 天注射抗凝。至少治療 3 個月，之後依誘發因子與出血風險決定是否延長（可用減量 DOAC）。UFH 看 aPTT，解毒用 protamine；HIT 立即停所有 heparin 改 argatroban。2026 AHA/ACC 把 PE 改分 A–E 五類。"
-aliases: ["VTE", "DVT", "深層靜脈血栓", "PE", "肺栓塞", "UFH", "Heparin nomogram", "aPTT", "LMWH", "Enoxaparin", "Fondaparinux", "DOAC", "HIT", "4T score", "Argatroban", "Bivalirudin", "Warfarin", "INR", "Protamine", "Idarucizumab", "Wells score", "癌症相關血栓", "橋接"]
+aliases: ["VTE", "DVT", "深層靜脈血栓", "PE", "肺栓塞", "UFH", "Heparin nomogram", "aPTT", "LMWH", "Enoxaparin", "Fondaparinux", "DOAC", "HIT", "4T score", "Argatroban", "Bivalirudin", "Warfarin", "INR", "Protamine", "Idarucizumab", "Wells score", "癌症相關血栓", "橋接", "抗凝血劑", "抗凝血劑監測與反轉", "Anticoagulation reversal", "DOAC reversal", "出血", "Bleeding", "4F-PCC", "Andexanet"]
+terms: ["靜脈血栓栓塞", "深層靜脈血栓", "肺栓塞", "VTE", "DVT", "PE", "HIT#hit"]
+singleSource: true
+textbook:
+  - chapter: 34
+    chapterTitle: "Drugs Used in Disorders of Coagulation"
+    pages: "643–650"
 lecture:
   - lecturer: "陳佳玲 老師"
     title: "Venous Thromboembolism（期末整理講義）"
@@ -17,8 +23,7 @@ guidelines:
     year: 2021
 drugs: ["heparin", "enoxaparin", "fondaparinux", "warfarin", "rivaroxaban", "apixaban", "dabigatran"]
 related: ["arrhythmia", "stroke", "shock"]
-topics: ["anticoagulant-reversal"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 基本觀念
@@ -57,12 +62,12 @@ updated: "2026-12-21"
 ## 初始治療怎麼選
 | 方案 | 藥物 | 說明 |
 |---|---|---|
-| 直接口服起始 | rivaroxaban 15 mg BID × 21 天 → 20 mg QD；apixaban 10 mg BID × 7 天 → 5 mg BID | 不需先打針 |
-| 先打針再轉口服 | LMWH／UFH／fondaparinux 5–10 天 → dabigatran 150 mg BID 或 edoxaban 60 mg QD（≤60 kg 30 mg） | — |
+| 直接口服起始 | rivaroxaban 或 apixaban（前段加量） | 不需先打針 |
+| 先打針再轉口服 | LMWH／UFH／fondaparinux 5–10 天 → dabigatran 或 edoxaban | — |
 | 先打針轉 warfarin | 與 heparin 同日開始，重疊至少 5 天且 INR ≥2 | 腎衰竭、抗磷脂症候群 |
 | 只用注射劑 | LMWH 長期 | 癌症、懷孕 |
 
-〔講義〕
+〔講義〕 各藥劑量見下方「各藥比較」。
 - 血行動力學不穩、可能要溶栓或手術、CrCl <30：用 **IV UFH**〔講義〕〔2026 AHA/ACC〕。
 - 中高臨床機率的 PE：**LMWH 優先於 IV UFH**〔講義〕。
 - 「warfarin 重疊至少 5 天且 INR ≥2 持續 24 小時」〔2021 CHEST〕 <span class="verify">講義只寫需重疊，天數依指引補上，需查證</span>。
@@ -72,9 +77,9 @@ updated: "2026-12-21"
 - 之後是否延長：
   - 暫時性誘發因子（手術、外傷）：3 個月停〔2021 CHEST〕。
   - 無誘發因子或持續性危險因子：考慮延長，延長期可用**減量 DOAC**〔2021 CHEST〕〔2026 AHA/ACC〕：
-    - apixaban 2.5 mg BID。
-    - rivaroxaban 10 mg QD。
-    - <span class="verify">減量劑量需查證仿單</span>
+    - apixaban {{apixaban.vte-ext}}。
+    - rivaroxaban {{rivaroxaban.vte-ext}}。
+    - 兩者都是完成至少 6 個月治療後才減量〔FDA 仿單〕。
 
 ## 各藥比較
 | 項目 | UFH | LMWH | Fondaparinux |
@@ -85,24 +90,31 @@ updated: "2026-12-21"
 | HIT | 2–5% | <1% | 無報告 |
 | 監測 | aPTT 或 anti-Xa | 一般不需（腎差、肥胖、懷孕驗 anti-Xa） | 不需 |
 | 逆轉 | protamine | protamine（部分） | 無解毒劑 |
-| 治療劑量 | 80 U/kg 推注 → 18 U/kg/h | enoxaparin 1 mg/kg q12h；dalteparin 200 U/kg QD | <50 kg 5 mg；50–100 kg 7.5 mg；>100 kg 10 mg QD |
+| 治療劑量 | {{heparin.vte}} | enoxaparin {{enoxaparin.vte}}；dalteparin {{dalteparin.vte}} | {{fondaparinux.vte}} |
 
 〔講義〕
 - **CrCl <30 時 LMWH 會蓄積**，指引傾向用 UFH〔講義〕。
-- enoxaparin CrCl <30 可改 1 mg/kg QD〔FDA 仿單〕。
+- enoxaparin 在 CrCl <30：治療 {{enoxaparin.vte-ckd}}；預防 {{enoxaparin.prophylaxis-ckd}}〔FDA 仿單〕。
+- **Fondaparinux 在 CrCl <30 禁用**〔FDA 仿單〕。
+- 開始抗凝前問出血史，抽基準 PT、aPTT；基準值延長要先找原因（因子缺乏、抑制物、lupus anticoagulant）〔Katzung Ch34〕。
+- 監測目標〔Katzung Ch34〕：
+  - UFH：anti-Xa 0.3–0.7 U/mL；aPTT 約基準 1.5–2.5 倍，由實驗室校正。要頻繁追血小板。
+  - Enoxaparin：給藥後 4 小時抽 anti-Xa，BID 給藥 0.5–1、QD 給藥約 1.5 U/mL。
 
 | DOAC | VTE 劑量 | 腎排除 | 半衰期 |
 |---|---|---|---|
-| Dabigatran | 注射 5–10 天 → 150 mg BID | >80% | 12–17 h |
-| Rivaroxaban | 15 mg BID × 21 天 → 20 mg QD（隨餐） | 66% | 5–9 h |
-| Apixaban | 10 mg BID × 7 天 → 5 mg BID | 25% | 8–15 h |
-| Edoxaban | 注射 5–10 天 → 60 mg QD（≤60 kg 30 mg） | 35% | 10–14 h |
+| Dabigatran | 注射 5–10 天 → {{dabigatran.vte}} | >80% | 12–17 h |
+| Rivaroxaban | {{rivaroxaban.vte}}（隨餐） | 66% | 5–9 h |
+| Apixaban | {{apixaban.vte}} | 25% | 8–15 h |
+| Edoxaban | 注射 5–10 天 → {{edoxaban.vte}} | 35% | 10–14 h |
 
 〔講義〕
 - **Dabigatran 衛教**〔講義〕：
   - 膠囊整顆吞，不可打開或嚼碎（吸收暴增）。
   - 留在原廠包裝防潮；瓶裝開封後 4 個月內用完。
   - 是 P-gp 受質，不經 CYP。
+- DOAC 通常不需監測；必要時 Xa 抑制劑測藥物專用 anti-Xa，dabigatran 看 aPTT、TT、ECT 估計〔Katzung Ch34〕。
+- 心房顫動的劑量不同，見〈心律不整〉頁。
 - **Apixaban**：受腎功能影響小，但 Child-Pugh C 不建議〔講義〕。
 
 ## UFH 調整表（範例）
@@ -132,11 +144,12 @@ updated: "2026-12-21"
 
 - **4T 分數**（各 0–2 分）：血小板下降程度、下降時間、血栓、有無其他原因。0–3 低、4–5 中、6–8 高機率〔講義〕。
 - 替代藥物〔講義〕：
-  - **Argatroban**：2 mcg/kg/min（重症 0.2–1），肝代謝，肝功能差要減量，會讓 INR 上升。
-  - **Bivalirudin**：0.15 mg/kg/h，腎排除 20%，腎差要減量。
+  - **Argatroban**：{{argatroban.hit}}，肝代謝，肝功能差要減量，會讓 INR 上升。
+  - **Bivalirudin**：{{bivalirudin.hit}}，腎排除 20%，腎差要減量。
+- 沒有合併直接凝血酶抑制劑就用 warfarin，可能造成皮膚壞死；fondaparinux 多數不與 HIT 抗體交叉反應〔Katzung Ch34〕。
 
 ## Warfarin 重點
-- 抑制 VKORC1；作用延遲 5–7 天〔講義〕。
+- 抑制 VKORC1；作用延遲 5–7 天〔講義〕。劑量：起始 {{warfarin.init}}，維持{{warfarin.maint}}。
 - 剛開始因 protein C（半衰期 8 小時）先下降，會短暫高凝；所以要與 heparin 重疊〔講義〕。
 - S 型經 CYP2C9，R 型經 1A2、3A4〔講義〕。
 - **INR 目標**：大多 2.5（2–3）；機械二尖瓣 3.0（2.5–3.5）〔講義〕。
@@ -158,25 +171,29 @@ updated: "2026-12-21"
 ## 出血與解毒
 | 藥物 | 解毒 |
 |---|---|
-| UFH | **protamine** 1 mg / 100 U（以近 2–3 小時給的量計），單次 ≤50 mg；快推會低血壓與過敏 |
-| LMWH | protamine 只能部分逆轉 |
-| Fondaparinux | 無解毒劑 |
-| Warfarin | vitamin K1；嚴重出血 IV vitamin K + **4F-PCC** |
-| Dabigatran | **idarucizumab** 5 g（2.5 g × 2，間隔 ≤15 分鐘）；也可透析 |
+| UFH | **protamine** {{protamine.ufh}}；快推會低血壓與過敏 |
+| LMWH | protamine {{protamine.lmwh}} |
+| Fondaparinux | 無解毒劑，**protamine 無效** |
+| Warfarin | INR 稍高、無出血可能只需停藥；vitamin K1；嚴重出血 IV vitamin K + **4F-PCC**（或 rFVIIa、FFP） |
+| Dabigatran | **idarucizumab** {{idarucizumab.reversal}}；也可透析 |
 | Xa 抑制劑 | 4F-PCC；**andexanet alfa 已於 2025 年 12 月停止在美國銷售**（血栓與死亡風險疑慮） |
 
 〔講義〕 台灣供應情形 <span class="verify">需查證</span>
+- Warfarin 半衰期長，單次 vitamin K 或 rFVIIa 可能不夠〔Katzung Ch34〕。各 INR 區間的 vitamin K 劑量 <span class="verify">需查證（參考 CHEST 等指引）</span>。
+- 反轉後病人回到原本的血栓風險，要提醒團隊規劃何時重新抗凝〔Katzung Ch34〕。
 
 ## 預防劑量
 | 藥物 | 劑量 |
 |---|---|
-| UFH | 5000 U SC q8–12h |
-| Enoxaparin | 40 mg SC QD 或 30 mg SC q12h |
-| Dalteparin | 2500–5000 IU SC QD |
-| Fondaparinux | 2.5 mg SC QD |
-| DOAC | 骨科手術：rivaroxaban、apixaban、dabigatran |
+| UFH | SC {{heparin.prophylaxis}} |
+| Enoxaparin | SC {{enoxaparin.prophylaxis}}；CrCl <30：{{enoxaparin.prophylaxis-ckd}} |
+| Dalteparin | SC {{dalteparin.prophylaxis}} |
+| Fondaparinux | SC {{fondaparinux.prophylaxis}}（體重 <50 kg、CrCl <30 禁用） |
+| Rivaroxaban | 髖 {{rivaroxaban.hip}}；膝 {{rivaroxaban.knee}} |
+| Apixaban | 髖 {{apixaban.hip}}；膝 {{apixaban.knee}} |
+| Dabigatran | 髖 {{dabigatran.hip}} |
 
-〔講義〕
+〔講義〕〔FDA 仿單〕
 
 ## 特殊族群
 - **癌症相關 VTE**〔講義〕：
@@ -189,3 +206,9 @@ updated: "2026-12-21"
   - 不常規使用，依適應症（如機械瓣膜）、近期血栓與手術出血風險決定。
   - LMWH 術前至少 24 小時停。
   - DOAC 不需要橋接。
+
+## 與課本差異
+- **HIT 發生率**：課本寫 UFH 1–4%，講義寫 2–5%〔Katzung Ch34〕。
+- **Xa 抑制劑反轉**：課本仍列 andexanet alfa；它已於 2025 年 12 月停止在美國銷售，改用 4F-PCC〔Katzung Ch34〕。
+- **Dabigatran 前的注射抗凝**：課本寫 5–7 天，仿單與講義為 5–10 天〔Katzung Ch34〕。
+- 各藥劑量的差異寫在藥物頁。

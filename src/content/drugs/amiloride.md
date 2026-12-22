@@ -5,13 +5,14 @@ brands: ["Midamor（美國）", "Moduretic（+HCTZ，美國）"]
 class: "Epithelial Na⁺ channel blocker"
 classZh: "保鉀利尿劑"
 routes: ["PO"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", dose: "5–10 mg/day，分 1–2 次", ref: "2025 AHA/ACC" }
 source:
   chapter: 15
   chapterTitle: "Diuretic Agents"
   pages: "273–275"
 related: ["spironolactone", "hydrochlorothiazide"]
-topics: ["diuretic-comparison"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -24,7 +25,9 @@ updated: "2026-12-21"
 - 鋰鹽引起的腎因性尿崩症。
 
 ## 給藥途徑與劑量
-- 錠劑 5 mg（單方或 + HCTZ 50 mg）。劑量與頻次：書中未載，需查仿單。
+{{doses}}
+
+- 錠劑 5 mg（單方或 + HCTZ 50 mg）。
 
 ## 主要副作用
 - 高血鉀、高氯性代謝性酸中毒。

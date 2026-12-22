@@ -1,6 +1,7 @@
 ---
 name: Amoxicillin/clavulanate
 aliases: ["Co-amoxiclav", "Augmentin", "β-lactamase inhibitor combination"]
+terms: ["amox/clav", "amoxicillin-clavulanic acid"]
 class: "Aminopenicillin + β-lactamase inhibitor"
 classZh: "β-lactam：青黴素類"
 routes: ["PO"]
@@ -9,7 +10,6 @@ source:
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "839–840, 846"
 related: ["amoxicillin", "ampicillin", "piperacillin-tazobactam"]
-topics: ["antibiotic-spectrum"]
 updated: "2026-12-21"
 ---
 

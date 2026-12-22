@@ -9,7 +9,6 @@ source:
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "845"
 related: ["ceftazidime", "meropenem"]
-topics: ["antibiotic-spectrum"]
 updated: "2026-12-21"
 ---
 

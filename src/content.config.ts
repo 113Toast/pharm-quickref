@@ -10,6 +10,18 @@ const source = z.object({
   pages: z.string(),
 });
 
+// 劑量只存在藥物頁這一處；疾病頁用 {{藥物檔名.id}} 引用（見 README）
+const dose = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  label: z.string(),                        // 情境，例如「高血壓」
+  route: z.string().optional(),
+  start: z.string().optional(),             // 起始劑量
+  dose: z.string(),                         // 常用、維持或目標劑量（含頻次）
+  note: z.string().optional(),
+  ref: z.string(),                          // 出處：指引年份簡稱、仿單、講義或課本頁碼
+  verify: z.string().optional(),            // 還需要查證的地方
+});
+
 const drugs = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/drugs' }),
   schema: z.object({
@@ -21,22 +33,10 @@ const drugs = defineCollection({
     classZh: z.string(),                      // 中文分類
     routes: z.array(z.string()).default([]),  // PO / IV / SC / SL / 外用…
     highAlert: z.boolean().default(false),    // 高警訊藥品（依醫院清單，需查證）
+    terms: z.array(z.string()).default([]),   // 額外的內文連結用詞（英文名、別名、商品名會自動納入）
+    doses: z.array(dose).default([]),
     source,
     related: z.array(z.string()).default([]), // 相關藥物 slug
-    topics: z.array(z.string()).default([]),  // 相關主題 slug
-    updated: z.string(),
-  }),
-});
-
-const topics = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/topics' }),
-  schema: z.object({
-    title: z.string(),
-    titleEn: z.string().optional(),
-    summary: z.string(),
-    aliases: z.array(z.string()).default([]),
-    sources: z.array(source),
-    drugs: z.array(z.string()).default([]),
     updated: z.string(),
   }),
 });
@@ -53,7 +53,10 @@ const diseases = defineCollection({
     system: z.enum(SYSTEMS),
     order: z.number().default(50),            // 同系統內排序
     summary: z.string(),
-    aliases: z.array(z.string()).default([]),
+    aliases: z.array(z.string()).default([]),  // 搜尋用
+    terms: z.array(z.string()).default([]),    // 藥物頁內文出現這些詞會連到本頁；「詞#章節id」可連到章節
+    singleSource: z.boolean().default(false),  // true：劑量都引用藥物頁，內文手寫劑量會讓檢查失敗
+    textbook: z.array(source).default([]),     // 教科書出處
     lecture: z.array(z.object({                // 課堂講義（沒有講義的單元留空）
       lecturer: z.string(),
       title: z.string(),
@@ -66,9 +69,8 @@ const diseases = defineCollection({
     })).default([]),
     drugs: z.array(z.string()).default([]),    // 本站藥物頁 slug
     related: z.array(z.string()).default([]),  // 其他疾病頁 slug
-    topics: z.array(z.string()).default([]),
     updated: z.string(),
   }),
 });
 
-export const collections = { drugs, topics, diseases };
+export const collections = { drugs, diseases };

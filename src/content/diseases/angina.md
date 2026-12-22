@@ -1,13 +1,17 @@
 ---
 title: "心絞痛用藥"
 titleEn: "Drug therapy of angina pectoris"
+system: "心血管"
+order: 25
 summary: "急性發作用 SL nitroglycerin；穩定型心絞痛維持用 β-blocker（首選）、CCB 或長效 nitrate；變異型用 nitrate + CCB，不用 β-blocker。"
 aliases: ["Angina", "穩定型心絞痛", "變異型心絞痛", "Variant angina", "急性冠心症", "ACS", "Unstable angina"]
-sources:
+terms: ["心絞痛", "變異型心絞痛", "急性冠心症"]
+textbook:
   - chapter: 12
     chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
     pages: "206–215"
 drugs: ["nitroglycerin", "isosorbide-dinitrate", "isosorbide-mononitrate", "amlodipine", "nifedipine", "diltiazem", "verapamil", "ranolazine", "ivabradine", "aspirin", "clopidogrel"]
+related: ["hypertension", "heart-failure"]
 updated: "2026-12-21"
 ---
 

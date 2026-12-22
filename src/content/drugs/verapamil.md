@@ -4,13 +4,16 @@ aliases: ["CCB", "Non-DHP"]
 class: "Non-dihydropyridine calcium channel blocker"
 classZh: "鈣離子通道阻斷劑（非 DHP）"
 routes: ["PO", "IV"]
+doses:
+  - { id: htn, label: "高血壓（SR）", route: "PO", dose: "120–360 mg/day，分 1–2 次", ref: "2017 ACC/AHA", verify: "2025 版範圍需對照原表" }
+  - { id: angina, label: "心絞痛", route: "PO", dose: "80–160 mg q8h", ref: "Katzung Ch12 p.209" }
+  - { id: iv, label: "靜脈", route: "IV", dose: "75–150 mcg/kg", ref: "Katzung Ch12 p.209" }
 source:
   chapter: 12
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
   pages: "209–212"
 related: ["diltiazem", "nifedipine"]
-topics: ["angina", "htn-drug-selection", "antiarrhythmic-classes"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,11 +23,7 @@ updated: "2026-12-21"
 - 心絞痛（含變異型）、高血壓、心律不整（上心室心搏過速，見 Ch14）、偏頭痛。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 心絞痛 | PO | 80–160 mg，每 8 小時 |
-| 高血壓（Ch11 表 11–2） | PO | 起始 180 mg/day，維持 240–480 mg/day |
-| — | IV | 75–150 mcg/kg |
+{{doses}}
 
 - BA 20–35%，半衰期約 6 小時。
 
@@ -46,3 +45,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 長者開 verapamil 一併評估便秘預防。
+
+## 與課本差異
+- 高血壓：課本為起始 180 mg/day、維持 240–480 mg/day〔Katzung Ch11 p.183〕；指引上限為 360 mg/day。

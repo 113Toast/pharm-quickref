@@ -4,12 +4,14 @@ aliases: ["SGLT2 inhibitor", "Gliflozin", "SGLT2I"]
 class: "SGLT2 inhibitor"
 classZh: "SGLT2 抑制劑"
 routes: ["PO"]
+doses:
+  - { id: hf, label: "心衰竭", route: "PO", dose: "10 mg QD", note: "不需調升；eGFR ≥20 才開始", ref: "2022 AHA/ACC/HFSA" }
+  - { id: t2dm, label: "第二型糖尿病", route: "PO", start: "10 mg QD", dose: "可加到 25 mg QD", ref: "Katzung Ch41 p.802" }
 source:
   chapter: 13
   chapterTitle: "Drugs Used in Heart Failure"
   pages: "228, 231"
 related: ["dapagliflozin", "sacubitril-valsartan", "spironolactone"]
-topics: ["heart-failure-drugs", "diabetes-drugs"]
 updated: "2026-12-22"
 ---
 
@@ -23,15 +25,18 @@ updated: "2026-12-22"
 - 第二型糖尿病（詳見 Ch41）。
 
 ## 給藥途徑與劑量
-- PO 10 mg QD，控糖可加到 25 mg QD（Ch41 p.802）。
+{{doses}}
+
+- 手術前停 3 天〔FDA 仿單〕。
 
 ## 主要副作用
-- **生殖器黴菌感染、泌尿道感染**（約 8–9%），罕見 Fournier 壞疽、腎盂腎炎（Ch41 p.802）。
+- **生殖器黴菌感染、泌尿道感染**（約 8–9%），罕見 Fournier 壞疽、腎盂腎炎〔Katzung Ch41 p.802〕。
 - 體液不足、低血壓；Cr 上升。
-- **正常血糖型 DKA**（Ch41 p.802）。
+- **正常血糖型酮酸中毒**〔Katzung Ch41 p.802〕〔講義〕。
 
 ## 禁忌與注意
-- 控糖用途：eGFR < 45 一般不建議，**< 30 禁用**（Ch41 p.802）；腎臟保護試驗收案到 eGFR 25。<span class="verify">心衰竭或 CKD 適應症的 eGFR 下限需查仿單</span>
+- 心衰竭起始要 eGFR ≥20〔2022 VA 心衰竭速查〕；透析者不用。
+- 控糖用途：eGFR < 45 一般不建議，**< 30 禁用**〔Katzung Ch41 p.802〕。
 - 第 1 型糖尿病或易酮症者不可使用。
 
 ## 重要交互作用
@@ -42,3 +47,6 @@ updated: "2026-12-22"
 
 ## 藥師重點
 - 心衰竭好處被認為是**類別效應**，部分可能來自排鈉作用。
+
+## 與課本差異
+- 課本心衰竭章未載劑量〔Katzung Ch13 p.228〕；心衰竭劑量依指引補上。

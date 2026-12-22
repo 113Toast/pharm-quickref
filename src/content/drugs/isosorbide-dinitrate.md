@@ -4,13 +4,14 @@ aliases: ["ISDN"]
 class: "Organic nitrate"
 classZh: "硝酸鹽類"
 routes: ["SL", "PO", "咀嚼錠"]
+doses:
+  - { id: hf, label: "HFrEF（合併 hydralazine）", route: "PO", start: "20 mg TID", dose: "40 mg TID", ref: "2022 VA 心衰竭速查" }
 source:
   chapter: 12
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
   pages: "204, 207–208"
 related: ["nitroglycerin", "isosorbide-mononitrate", "hydralazine"]
-topics: ["angina", "heart-failure-drugs"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,6 +22,8 @@ updated: "2026-12-21"
 - 心衰竭：與 hydralazine 合併（Ch11 p.194）。
 
 ## 給藥途徑與劑量
+{{doses}}
+
 | 劑型 | 劑量 | 作用時間 |
 |---|---|---|
 | SL（急性） | 2.5–5 mg | 10–60 分鐘 |

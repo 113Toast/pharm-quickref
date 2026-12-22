@@ -9,7 +9,6 @@ source:
   chapterTitle: "Agents Used in Dyslipidemia"
   pages: "670–671"
 related: ["atorvastatin", "simvastatin", "rosuvastatin", "evolocumab"]
-topics: ["lipid-drugs"]
 updated: "2026-12-22"
 ---
 

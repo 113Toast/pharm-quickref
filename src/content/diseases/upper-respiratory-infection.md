@@ -5,6 +5,7 @@ system: "感染症"
 order: 15
 summary: "大多是病毒，抗生素只給有細菌證據者。急性中耳炎：高劑量 amoxicillin 80–90 mg/kg/day。A 群鏈球菌咽炎：penicillin 或 amoxicillin 10 天（benzathine PCN 單次）。急性細菌性鼻竇炎：amoxicillin-clavulanate，成人 5–7 天。急性支氣管炎與細支氣管炎以支持療法為主。"
 aliases: ["URI", "上呼吸道感染", "中耳炎", "AOM", "咽炎", "Pharyngitis", "GABHS", "鏈球菌咽炎", "鼻竇炎", "Sinusitis", "急性支氣管炎", "Acute bronchitis", "慢性支氣管炎", "AECB", "細支氣管炎", "Bronchiolitis", "RSV"]
+terms: ["中耳炎", "鼻竇炎", "咽炎", "支氣管炎"]
 lecture:
   - lecturer: "李柏志 藥師（高雄長庚）"
     title: "Respiratory Tract Infections（嘉南藥理大學 藥物治療學(一)）"

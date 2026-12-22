@@ -9,7 +9,6 @@ source:
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
   pages: "367–369, 376, 378"
 related: ["ipratropium", "budesonide-formoterol", "terbutaline"]
-topics: ["asthma-copd-drugs"]
 updated: "2026-12-22"
 ---
 

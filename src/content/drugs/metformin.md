@@ -9,7 +9,6 @@ source:
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
   pages: "797–798, 805"
 related: ["glimepiride", "sitagliptin", "empagliflozin", "semaglutide"]
-topics: ["diabetes-drugs"]
 updated: "2026-12-22"
 ---
 

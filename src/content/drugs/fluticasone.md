@@ -9,7 +9,6 @@ source:
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
   pages: "372–373, 377"
 related: ["budesonide", "salmeterol"]
-topics: ["asthma-copd-drugs"]
 updated: "2026-12-22"
 ---
 

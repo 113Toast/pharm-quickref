@@ -5,6 +5,7 @@ system: "感染症"
 order: 50
 summary: "丹毒：penicillin × 10 天。蜂窩性組織炎：非化膿性多為鏈球菌，化膿性為金黃色葡萄球菌（考慮 MRSA）；至少 5 天，退燒 24–48 小時可轉口服。壞死性感染：立即清創＋vancomycin＋pip/tazo 或 ertapenem＋clindamycin（抑毒素）。糖尿病足：潰瘍 >2 cm² 或探及骨頭要懷疑骨髓炎。咬傷：amoxicillin/clavulanate。"
 aliases: ["SSTI", "皮膚感染", "軟組織感染", "丹毒", "Erysipelas", "蜂窩性組織炎", "Cellulitis", "膿瘍", "Abscess", "MRSA", "壞死性筋膜炎", "NSTI", "Necrotizing fasciitis", "糖尿病足", "Diabetic foot", "DFI", "骨髓炎", "咬傷", "Bite", "破傷風", "Tetanus", "Td", "TIG"]
+terms: ["皮膚及軟組織感染", "皮膚軟組織感染", "皮膚與軟組織感染", "皮膚感染", "軟組織感染", "蜂窩性組織炎", "壞死性筋膜炎", "糖尿病足"]
 lecture:
   - lecturer: "吳玉琴 藥師兼組長（成大醫院藥劑部）"
     title: "皮膚及軟組織感染（感染症藥物治療講義）"

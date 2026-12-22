@@ -5,13 +5,15 @@ class: "Indirect thrombin inhibitor"
 classZh: "抗凝血劑（肝素類）"
 routes: ["IV", "SC"]
 highAlert: true
+doses:
+  - { id: vte, label: "VTE 治療", route: "IV", start: "推注 80 U/kg", dose: "18 U/kg/h 連續輸注", note: "依 aPTT 或 anti-Xa 調整", ref: "陳佳玲老師 VTE 講義" }
+  - { id: prophylaxis, label: "VTE 預防", route: "SC", dose: "5000 U q8–12h", ref: "陳佳玲老師 VTE 講義" }
 source:
   chapter: 34
   chapterTitle: "Drugs Used in Disorders of Coagulation"
   pages: "643–646"
 related: ["enoxaparin", "fondaparinux", "warfarin"]
-topics: ["anticoagulant-reversal"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,10 +24,7 @@ updated: "2026-12-21"
 - 靜脈血栓栓塞（VTE）的預防與治療（其他臨床用途見本章臨床藥理段落）。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 治療（VTE） | IV | bolus 80–100 U/kg，接著連續輸注約 15–22 U/kg/hr |
-| 低劑量預防 | SC | 5000 U，每 8–12 小時 |
+{{doses}}
 
 > **絕對不可 IM**（注射部位血腫）。
 
@@ -50,6 +49,9 @@ updated: "2026-12-21"
 - 間歇給藥時於給藥後 6 小時測 aPTT 或 anti-Xa。
 
 ## 藥師重點
-- **反轉**：protamine sulfate，每 100 U 殘留 heparin 給 1 mg IV，速度 ≤ 50 mg／10 分鐘；過量 protamine 本身也有抗凝作用。
+- **反轉**：protamine sulfate，{{protamine.ufh}}；過量 protamine 本身也有抗凝作用。
 - 懷疑 HIT：停所有 heparin，改 argatroban（直接凝血酶抑制劑）。
 - 基準 aPTT 延長（因子缺乏、lupus anticoagulant）時用 anti-Xa 監測。
+
+## 與課本差異
+- VTE 治療：課本寫 bolus 80–100 U/kg，再輸注約 15–22 U/kg/hr〔Katzung Ch34 p.645〕；本頁採講義的體重式 nomogram 起始劑量，落在課本範圍內。

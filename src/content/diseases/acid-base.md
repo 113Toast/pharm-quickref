@@ -5,6 +5,7 @@ system: "腎臟與電解質"
 order: 40
 summary: "三步驟：pH → PaCO₂（呼吸）→ HCO₃（代謝）→ 看代償 → 算 AG。AG ＝ Na −（Cl ＋ HCO₃），正常 12 ± 4。代謝性酸中毒預期 PaCO₂ ＝ 1.5 × HCO₃ ＋ 8 ± 2（Winter）。高 AG：GOLDMARK（metformin 乳酸、acetaminophen 的 5-oxoproline、aspirin）；正常 AG：HARDUP（腹瀉、RTA、acetazolamide）。治療原因，pH <7.1 才考慮 bicarbonate。"
 aliases: ["酸鹼", "Acid-base", "ABG", "動脈血氣體", "代謝性酸中毒", "Metabolic acidosis", "代謝性鹼中毒", "Metabolic alkalosis", "呼吸性酸中毒", "呼吸性鹼中毒", "Anion gap", "陰離子間隙", "AG", "HAGMA", "NAGMA", "GOLDMARK", "MUDPILES", "HARDUP", "Winter formula", "水楊酸中毒", "Salicylate", "Sodium bicarbonate"]
+terms: ["代謝性酸中毒", "代謝性鹼中毒"]
 lecture:
   - lecturer: "陳靖文 藥師（高雄榮總）"
     title: "酸鹼失衡（腎臟與水電解質講義）"

@@ -5,6 +5,7 @@ system: "消化與肝膽"
 order: 30
 summary: "三大類：H. pylori、NSAID、壓力相關黏膜損傷。H. pylori 陽性一律根除；2024 ACG 首選 bismuth 四合一 14 天，不再建議未經藥敏的 clarithromycin 三合一；替代 vonoprazan＋amoxicillin 14 天、rifabutin 三合一。療程結束 ≥4 週確認根除。NSAID 潰瘍：能停就停；需續用加 PPI 或 misoprostol。重症壓力性出血預防：凝血異常、休克、慢性肝病（2024 SCCM/ASHP）。"
 aliases: ["PUD", "消化性潰瘍", "胃潰瘍", "十二指腸潰瘍", "Peptic ulcer", "H. pylori", "幽門桿菌", "Helicobacter pylori", "除菌", "Bismuth quadruple", "Vonoprazan", "P-CAB", "NSAID 潰瘍", "Misoprostol", "PPI", "Omeprazole", "Esomeprazole", "Pantoprazole", "Famotidine", "H2RA", "Sucralfate", "SUP", "壓力性潰瘍", "Stress ulcer prophylaxis", "上消化道出血", "UGIB", "ZES"]
+terms: ["消化性潰瘍", "胃潰瘍", "十二指腸潰瘍", "腸胃道潰瘍", "幽門桿菌", "H. pylori"]
 lecture:
   - lecturer: "呂美瑩 藥師"
     title: "消化性潰瘍與胃食道逆流（消化與肝膽疾病講義）"

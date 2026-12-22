@@ -11,7 +11,6 @@ source:
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
   pages: "791–794"
 related: ["insulin-regular", "insulin-glargine", "insulin-nph"]
-topics: ["diabetes-drugs"]
 updated: "2026-12-22"
 ---
 

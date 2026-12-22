@@ -1,13 +1,17 @@
 ---
 title: "糖尿病用藥總覽"
 titleEn: "Glucose-lowering drugs"
+system: "內分泌與代謝"
+order: 10
 summary: "第 2 型糖尿病從 metformin 開始；有心血管或腎臟疾病優先加 SGLT2 抑制劑或 GLP-1 RA。比較各類藥的降糖幅度、低血糖、體重與腎功能限制；胰島素依起效與作用時間分速效、短效、中效、長效。"
 aliases: ["Diabetes", "糖尿病", "T2DM", "T1DM", "Insulin", "胰島素", "Hypoglycemia", "低血糖", "DKA", "HHS", "降血糖藥"]
-sources:
+terms: ["第二型糖尿病", "第一型糖尿病", "第 1 型糖尿病", "第 2 型糖尿病", "糖尿病"]
+textbook:
   - chapter: 41
     chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
     pages: "785–806"
 drugs: ["metformin", "glimepiride", "gliclazide", "glipizide", "glyburide", "repaglinide", "pioglitazone", "acarbose", "sitagliptin", "linagliptin", "alogliptin", "liraglutide", "semaglutide", "dulaglutide", "tirzepatide", "empagliflozin", "dapagliflozin", "canagliflozin", "insulin-lispro", "insulin-regular", "insulin-nph", "insulin-glargine", "insulin-detemir", "insulin-degludec", "glucagon"]
+related: ["ckd"]
 updated: "2026-12-22"
 ---
 

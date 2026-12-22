@@ -9,7 +9,6 @@ source:
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
   pages: "372–373, 376–378"
 related: ["fluticasone", "budesonide-formoterol", "montelukast"]
-topics: ["asthma-copd-drugs"]
 updated: "2026-12-22"
 ---
 

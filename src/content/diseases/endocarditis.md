@@ -5,6 +5,7 @@ system: "感染症"
 order: 35
 summary: "抗生素前抽 3 組血液培養，心超先 TTE 再 TEE，用 2023 Duke-ISCVID 診斷。治療要高劑量、殺菌、靜脈、長療程（NVE 4–6 週、PVE ≥6 週）。經驗性：急性 NVE vancomycin + cefepime；亞急性 NVE vancomycin + ampicillin-sulbactam。E. faecalis 用 ampicillin + ceftriaxone；MRSA 用 vancomycin（AUC 400–600）或 daptomycin。牙科預防只限高風險族群，amoxicillin 單次，clindamycin 已除名。"
 aliases: ["IE", "心內膜炎", "Infective endocarditis", "Endocarditis", "NVE", "PVE", "人工瓣膜心內膜炎", "Duke criteria", "Duke-ISCVID", "HACEK", "VGS", "草綠色鏈球菌", "腸球菌", "Vancomycin AUC", "牙科預防性抗生素", "培養陰性心內膜炎"]
+terms: ["感染性心內膜炎", "心內膜炎"]
 lecture:
   - lecturer: "陳佳玲 老師"
     title: "Infective Endocarditis（期末整理講義）"

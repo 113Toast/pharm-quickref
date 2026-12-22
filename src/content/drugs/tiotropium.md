@@ -9,7 +9,6 @@ source:
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
   pages: "371–372, 376, 378"
 related: ["ipratropium", "formoterol", "salmeterol"]
-topics: ["asthma-copd-drugs"]
 updated: "2026-12-22"
 ---
 

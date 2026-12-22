@@ -1,13 +1,17 @@
 ---
 title: "抗心律不整藥分類比較（Vaughan Williams）"
 titleEn: "Antiarrhythmic drugs: Singh–Vaughan Williams classes"
+system: "心血管"
+order: 45
 summary: "Class 1 阻鈉（1A 延長 APD、1B 縮短、1C 不變）、Class 2 β-blocker、Class 3 延長 APD（多為阻 IKr，注意 torsades）、Class 4 非 DHP 類 CCB；adenosine、Mg、digoxin 不在分類中。"
 aliases: ["Vaughan Williams", "Antiarrhythmics", "抗心律不整", "心房顫動", "AF", "Torsades", "QT prolongation", "PSVT"]
-sources:
+terms: []
+textbook:
   - chapter: 14
     chapterTitle: "Agents Used in Cardiac Arrhythmias"
     pages: "243–257"
 drugs: ["procainamide", "lidocaine", "mexiletine", "flecainide", "propafenone", "esmolol", "sotalol", "amiodarone", "dronedarone", "dofetilide", "ibutilide", "verapamil", "diltiazem", "adenosine", "magnesium-sulfate", "digoxin", "ivabradine", "ranolazine"]
+related: ["arrhythmia"]
 updated: "2026-12-21"
 ---
 

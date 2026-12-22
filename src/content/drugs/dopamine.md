@@ -10,7 +10,6 @@ source:
   chapterTitle: "Drugs Used in Heart Failure"
   pages: "226, 231, 233"
 related: ["dobutamine", "milrinone"]
-topics: ["heart-failure-drugs"]
 updated: "2026-12-21"
 ---
 

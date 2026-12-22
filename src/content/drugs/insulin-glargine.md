@@ -11,7 +11,6 @@ source:
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
   pages: "791–793"
 related: ["insulin-degludec", "insulin-detemir", "insulin-lispro"]
-topics: ["diabetes-drugs"]
 updated: "2026-12-22"
 ---
 

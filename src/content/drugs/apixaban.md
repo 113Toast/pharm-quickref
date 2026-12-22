@@ -5,13 +5,19 @@ class: "Direct factor Xa inhibitor"
 classZh: "抗凝血劑（口服）"
 routes: ["PO"]
 highAlert: true
+doses:
+  - { id: vte, label: "DVT／PE 治療", route: "PO", start: "10 mg BID × 7 天", dose: "5 mg BID", ref: "FDA 仿單" }
+  - { id: vte-ext, label: "VTE 延長治療（滿 6 個月後）", route: "PO", dose: "2.5 mg BID", ref: "FDA 仿單" }
+  - { id: af, label: "非瓣膜性心房顫動", route: "PO", dose: "5 mg BID", ref: "FDA 仿單" }
+  - { id: af-low, label: "心房顫動減量", route: "PO", dose: "2.5 mg BID", note: "≥80 歲、≤60 kg、SCr ≥1.5 mg/dL 三項符合兩項", ref: "FDA 仿單" }
+  - { id: hip, label: "髖置換後預防", route: "PO", dose: "2.5 mg BID × 35 天", note: "術後 12–24 小時開始", ref: "FDA 仿單" }
+  - { id: knee, label: "膝置換後預防", route: "PO", dose: "2.5 mg BID × 12 天", note: "術後 12–24 小時開始", ref: "FDA 仿單" }
 source:
   chapter: 34
   chapterTitle: "Drugs Used in Disorders of Coagulation"
   pages: "648–649"
 related: ["rivaroxaban", "dabigatran", "warfarin"]
-topics: ["anticoagulant-reversal"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,14 +28,10 @@ updated: "2026-12-21"
 - 髖、膝關節置換術後 VTE 預防；VTE 治療與長期預防復發。
 
 ## 給藥途徑與劑量
-| 情境 | 劑量 |
-|---|---|
-| 心房顫動 | 5 mg BID |
-| VTE 治療 | 10 mg BID × 1 週，之後 5 mg BID |
-| 關節置換後預防、VTE 長期預防 | 2.5 mg BID |
+{{doses}}
 
-- 關節置換預防療程同 rivaroxaban（髖 35 天、膝 12 天）。
-- 心房顫動的減量條件（年齡、體重、SCr）：書中未載，<span class="verify">需查仿單</span>。
+- 併用 P-gp 與強效 CYP3A4 雙重抑制劑：5 或 10 mg BID 者減半；已是 2.5 mg BID 者避免併用〔FDA 仿單〕。
+- Child-Pugh C 不建議使用〔FDA 仿單〕。
 
 ## 主要副作用
 - 出血。
@@ -44,7 +46,8 @@ updated: "2026-12-21"
 - 不需常規監測；腎功能、肝功能、出血跡象。
 
 ## 藥師重點
-- **反轉**：andexanet alfa（劑量見 rivaroxaban 頁），或 4F-PCC。
+- **反轉**：大出血用 4F-PCC；andexanet alfa 已於 2025 年 12 月停止在美國銷售（FDA 安全通訊）。各藥解毒方式見〈VTE〉頁。
 
-> **更新**：andexanet alfa（Andexxa）已於 2025 年 12 月因血栓與死亡風險疑慮停止在美國銷售（FDA 安全通訊）。書中內容保留供參考；台灣供應情形需查證，實務上 Xa 抑制劑大出血多改用 4F-PCC。
-
+## 與課本差異
+- 心房顫動的減量條件課本未載〔Katzung Ch34 p.649〕；依仿單補上。
+- andexanet alfa：課本仍列為反轉劑，但已於 2025 年 12 月停止在美國銷售，現行做法見〈VTE〉頁。

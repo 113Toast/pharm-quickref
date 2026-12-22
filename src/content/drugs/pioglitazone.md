@@ -9,7 +9,6 @@ source:
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
   pages: "798–799"
 related: ["metformin", "fenofibrate"]
-topics: ["diabetes-drugs"]
 updated: "2026-12-22"
 ---
 

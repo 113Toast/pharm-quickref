@@ -9,7 +9,6 @@ source:
   chapterTitle: "Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, Oxazolidinones, & Pleuromutilins"
   pages: "864"
 related: ["vancomycin", "daptomycin"]
-topics: ["antibiotic-spectrum", "antibiotic-monitoring"]
 updated: "2026-12-21"
 ---
 

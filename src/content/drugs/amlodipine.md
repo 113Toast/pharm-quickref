@@ -4,13 +4,15 @@ aliases: ["CCB", "Dihydropyridine", "DHP"]
 class: "Dihydropyridine calcium channel blocker"
 classZh: "鈣離子通道阻斷劑（DHP）"
 routes: ["PO"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", dose: "2.5–10 mg QD", ref: "2025 AHA/ACC" }
+  - { id: angina, label: "心絞痛", route: "PO", dose: "5–10 mg QD", ref: "Katzung Ch12 p.209" }
 source:
   chapter: 12
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
   pages: "209–211"
 related: ["nifedipine", "diltiazem", "verapamil"]
-topics: ["angina", "htn-drug-selection"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,12 +22,9 @@ updated: "2026-12-21"
 - 高血壓（第一線之一）、心絞痛。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 | 頻次 |
-|---|---|---|---|
-| 高血壓／心絞痛 | PO | 5–10 mg | QD |
-| 高血壓起始（Ch11 表 11–2） | PO | 2.5 mg/day | QD |
+{{doses}}
 
-- BA 65–90%，**半衰期 30–50 小時**；腎功能不全不需調整（Ch11 p.183）。
+- BA 65–90%，**半衰期 30–50 小時**；腎功能不全不需調整〔Katzung Ch11 p.183〕。
 
 ## 主要副作用
 - 過度抑制鈣離子流入：心搏過緩、房室傳導阻滯、心跳停止、心衰竭（臨床上少見）。

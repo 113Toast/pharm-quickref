@@ -9,7 +9,6 @@ source:
   chapterTitle: "Drugs Used in Disorders of Coagulation"
   pages: "651–652"
 related: ["clopidogrel", "rivaroxaban", "warfarin"]
-topics: ["angina"]
 updated: "2026-12-21"
 ---
 

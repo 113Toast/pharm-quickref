@@ -4,13 +4,15 @@ aliases: ["ARB", "Angiotensin receptor blocker"]
 class: "Angiotensin II receptor blocker"
 classZh: "血管張力素受體阻斷劑（ARB）"
 routes: ["PO"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", dose: "50–100 mg/day，分 1–2 次", ref: "2025 AHA/ACC" }
+  - { id: hf, label: "HFrEF", route: "PO", start: "25–50 mg QD", dose: "50–150 mg QD", ref: "2022 AHA/ACC/HFSA" }
 source:
   chapter: 11
   chapterTitle: "Antihypertensive Agents"
   pages: "183, 185"
 related: ["captopril", "lisinopril", "spironolactone"]
-topics: ["htn-drug-selection", "heart-failure-drugs"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,12 +24,10 @@ updated: "2026-12-21"
 - 許多臨床醫師直接以 ARB 起始，以避開 ACEI 的乾咳與血管性水腫。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 起始 | 維持 |
-|---|---|---|---|
-| 高血壓 | PO | 50 mg/day | 25–100 mg/day |
+{{doses}}
 
 - 半衰期 1–2 小時，活性代謝物 3–4 小時；BA 約 36%。
-- 中度腎功能不全**不需**減量（依書中表格）。給藥頻次：書中未載，需查仿單。
+- 中度腎功能不全**不需**減量〔Katzung Ch11 p.183〕。
 
 ## 主要副作用
 - 與 ACEI 相似（低血壓、高血鉀、腎功能惡化），但乾咳與血管性水腫少見。
@@ -47,3 +47,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - ACEI 引起咳嗽時的替代選擇。ARB 也可能發生血管性水腫（少見）；曾因 ACEI 發生血管性水腫者能否改用 ARB，<span class="verify">需查證</span>。
+
+## 與課本差異
+- 高血壓：課本為起始 50 mg/day、維持 25–100 mg/day，未寫頻次〔Katzung Ch11 p.183〕。

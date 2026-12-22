@@ -5,6 +5,7 @@ system: "感染症"
 order: 40
 summary: "確診就盡快（甚至當天）開始 ART，不論 CD4。首選結構：2 個 NRTI + 1 個 INSTI，多為單一錠；DTG/3TC 雙藥在 2026 年 9 月 HHS 更新後不論病毒量都可用（B 肝合併或無基因型結果者仍不適用）。病毒量 <50 為目標，<200 即 U=U。CD4 <200 用 SMX-TMP 預防 PCP；<50 注意 MAC、CMV。Ritonavir、cobicistat 是強效 CYP3A4 抑制劑。"
 aliases: ["HIV", "愛滋", "AIDS", "ART", "HAART", "雞尾酒療法", "INSTI", "Dolutegravir", "Bictegravir", "Biktarvy", "Dovato", "DTG/3TC", "Cabotegravir", "U=U", "PCP", "肺囊蟲", "MAC", "CMV", "IRIS", "PrEP", "PEP"]
+terms: ["HIV", "肺囊蟲肺炎"]
 lecture:
   - lecturer: "吳玉琴 藥師兼組長（成大醫院藥劑部）"
     title: "HIV 現代治療與伺機性感染預防（感染症藥物治療講義）"

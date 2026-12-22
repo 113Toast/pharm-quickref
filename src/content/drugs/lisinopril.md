@@ -4,13 +4,15 @@ aliases: ["ACEI"]
 class: "ACE inhibitor"
 classZh: "ACE 抑制劑（ACEI）"
 routes: ["PO"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", dose: "10–40 mg QD", ref: "2017 ACC/AHA", verify: "2025 版範圍需對照原表" }
+  - { id: hf, label: "HFrEF", route: "PO", start: "2.5–5 mg QD", dose: "20–40 mg QD", ref: "2022 AHA/ACC/HFSA" }
 source:
   chapter: 11
   chapterTitle: "Antihypertensive Agents"
   pages: "183–185"
 related: ["captopril", "enalapril", "losartan"]
-topics: ["htn-drug-selection"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,9 +22,7 @@ updated: "2026-12-21"
 - 高血壓、心衰竭、心肌梗塞後；糖尿病或 CKD 合併蛋白尿。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 起始 | 維持 | 頻次 |
-|---|---|---|---|---|
-| 高血壓 | PO | 10 mg/day | 10–80 mg/day | QD |
+{{doses}}
 
 - 半衰期約 12 小時，口服 BA 約 25%。
 - 經腎排除 → **中度腎功能不全需減量**。
@@ -41,3 +41,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 肝功能不佳時不受前驅藥活化影響；腎功能才是調整重點。
+
+## 與課本差異
+- 高血壓：課本維持劑量上限寫到 80 mg/day〔Katzung Ch11 p.183〕；指引常用上限為 40 mg/day。

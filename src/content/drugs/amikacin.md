@@ -10,7 +10,6 @@ source:
   chapterTitle: "Aminoglycosides & Spectinomycin"
   pages: "871, 873"
 related: ["gentamicin", "tobramycin"]
-topics: ["antibiotic-monitoring"]
 updated: "2026-12-21"
 ---
 

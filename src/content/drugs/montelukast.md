@@ -9,7 +9,6 @@ source:
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
   pages: "373–374"
 related: ["budesonide"]
-topics: ["asthma-copd-drugs"]
 updated: "2026-12-22"
 ---
 

@@ -11,7 +11,6 @@ source:
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
   pages: "791–792, 795, 806"
 related: ["insulin-lispro", "insulin-nph", "glucagon"]
-topics: ["diabetes-drugs"]
 updated: "2026-12-22"
 ---
 

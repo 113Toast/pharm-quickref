@@ -9,7 +9,6 @@ source:
   chapterTitle: "Agents Used in Dyslipidemia"
   pages: "671"
 related: ["atorvastatin", "ezetimibe", "evolocumab"]
-topics: ["lipid-drugs"]
 updated: "2026-12-22"
 ---
 

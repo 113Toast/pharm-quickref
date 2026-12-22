@@ -8,8 +8,7 @@ source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "850–851"
-related: ["nitrofurantoin", "trimethoprim-sulfamethoxazole"]
-topics: ["antibiotic-spectrum"]
+related: ["trimethoprim-sulfamethoxazole"]
 updated: "2026-12-21"
 ---
 

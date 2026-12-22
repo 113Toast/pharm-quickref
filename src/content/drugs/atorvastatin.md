@@ -9,7 +9,6 @@ source:
   chapterTitle: "Agents Used in Dyslipidemia"
   pages: "665–667"
 related: ["rosuvastatin", "simvastatin", "ezetimibe", "fenofibrate"]
-topics: ["lipid-drugs"]
 updated: "2026-12-22"
 ---
 

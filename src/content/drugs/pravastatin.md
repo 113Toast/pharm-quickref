@@ -9,7 +9,6 @@ source:
   chapterTitle: "Agents Used in Dyslipidemia"
   pages: "665–667, 670"
 related: ["rosuvastatin", "atorvastatin"]
-topics: ["lipid-drugs"]
 updated: "2026-12-22"
 ---
 

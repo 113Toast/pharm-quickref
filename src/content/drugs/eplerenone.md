@@ -5,13 +5,15 @@ brands: ["Inspra（美國）"]
 class: "Mineralocorticoid receptor antagonist"
 classZh: "保鉀利尿劑"
 routes: ["PO"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", dose: "50–100 mg/day，分 1–2 次", ref: "2025 AHA/ACC" }
+  - { id: hf, label: "HFrEF", route: "PO", start: "25 mg QD", dose: "50 mg QD", note: "eGFR >30 且 K <5.0 才開始", ref: "2022 AHA/ACC/HFSA" }
 source:
   chapter: 15
   chapterTitle: "Diuretic Agents"
   pages: "273–275"
 related: ["spironolactone", "diltiazem"]
-topics: ["diuretic-comparison", "heart-failure-drugs"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -23,8 +25,9 @@ updated: "2026-12-21"
 - 低劑量可能減緩糖尿病白蛋白尿進展。
 
 ## 給藥途徑與劑量
-- 低劑量 25–50 mg/day（減少 aldosterone 纖維化、發炎作用的研究劑量）。錠劑 25、50、100 mg。
-- 各適應症標準劑量與頻次：書中未載，需查仿單。
+{{doses}}
+
+- 錠劑 25、50、100 mg。
 
 ## 主要副作用
 - 高血鉀、高氯性代謝性酸中毒。
@@ -42,3 +45,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 跟 spironolactone 最大差異：CYP3A4 交互作用、沒有女乳副作用。
+
+## 與課本差異
+- 課本只提到減少纖維化的研究劑量 25–50 mg/day，未載適應症標準劑量〔Katzung Ch15 p.273–275〕；本頁依指引補上。

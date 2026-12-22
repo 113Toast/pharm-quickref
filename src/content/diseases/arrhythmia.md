@@ -5,6 +5,7 @@ system: "心血管"
 order: 40
 summary: "AF 先算 CHA₂DS₂-VASc（ESC 2024 改用不計性別的 CHA₂DS₂-VA）決定抗凝，DOAC 為一線並依 CrCl 調劑量。選抗心律不整藥先問兩件事：作用在結（速率）還是心肌（節律）？心室結構與 LVEF 如何？結構越差只剩 amiodarone、dofetilide。ECG 警戒：QRS 增 >25%、QTc >500 或 QT 增 >60 ms 要調整。"
 aliases: ["AF", "Af", "心房顫動", "AFL", "心房撲動", "PSVT", "VT", "TdP", "Torsades", "QT 延長", "CHA2DS2-VASc", "CHA2DS2-VA", "Pill-in-the-pocket", "AAD", "抗心律不整", "Vaughan Williams", "Amiodarone 監測"]
+terms: ["心律不整", "心房顫動", "心房撲動", "AF", "PSVT", "torsades de pointes", "torsades", "TdP", "VT", "VF"]
 lecture:
   - lecturer: "Sheng-da Wang"
     title: "Arrhythmia v.1"
@@ -19,8 +20,7 @@ guidelines:
     note: "急救劑量一節"
 drugs: ["warfarin", "rivaroxaban", "apixaban", "dabigatran", "diltiazem", "verapamil", "esmolol", "carvedilol", "ivabradine", "heparin", "enoxaparin"]
 related: ["heart-failure", "stroke", "vte"]
-topics: ["anticoagulant-reversal"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 先看藥物的定位與分類
@@ -97,14 +97,14 @@ updated: "2026-12-21"
 
 | CrCl（mL/min） | Dabigatran | Rivaroxaban | Apixaban | Edoxaban |
 |---|---|---|---|---|
-| >95 | 150 mg BID | 20 mg QD（隨晚餐） | 5 mg BID | 避免（療效較差） |
-| 51–95 | 150 mg BID | 20 mg QD | 5 mg BID | 60 mg QD |
-| 31–50 | 150 mg BID | 15 mg QD | 5 mg BID | 30 mg QD |
-| 15–30 | 75 mg BID（美國） | 15 mg QD | 5 mg BID | 30 mg QD |
+| >95 | {{dabigatran.af}} | {{rivaroxaban.af}} | {{apixaban.af}} | 避免（療效較差） |
+| 51–95 | {{dabigatran.af}} | {{rivaroxaban.af}} | {{apixaban.af}} | {{edoxaban.af}} |
+| 31–50 | {{dabigatran.af}} | {{rivaroxaban.af-ckd}} | {{apixaban.af}} | {{edoxaban.af-ckd}} |
+| 15–30 | {{dabigatran.af-ckd}} | {{rivaroxaban.af-ckd}} | {{apixaban.af}} | {{edoxaban.af-ckd}} |
 | <15 或透析 | 禁用 | 禁用 | 資料有限，依仿單 | 禁用 |
 
 〔講義〕
-- **Apixaban 減為 2.5 mg BID**：≥80 歲、≤60 kg、SCr ≥1.5 三項符合兩項〔講義〕。
+- **Apixaban 減為 {{apixaban.af-low}}**：≥80 歲、≤60 kg、SCr ≥1.5 三項符合兩項〔講義〕。
 - 台灣有 dabigatran 110 mg BID，依台灣仿單與健保〔講義〕。
 - 腎功能用 **Cockcroft-Gault CrCl**，不是 eGFR〔講義〕。
 - 交互作用〔講義〕：
@@ -129,7 +129,7 @@ updated: "2026-12-21"
   - Xa 抑制劑：**4 因子 PCC**；andexanet alfa 已於 2025 年 12 月停止在美國銷售（陳佳玲老師 VTE 講義）。
   - Dabigatran：**idarucizumab**。
   - Warfarin：**4 因子 PCC + IV vitamin K**。
-- 細節見主題頁〈抗凝血劑監測與反轉〉。
+- 細節與劑量見〈VTE〉頁「出血與解毒」。
 
 ## 速率控制還是節律控制
 - 傾向**節律控制**：較年輕、AF 病史短、症狀多、心率難控制、左心房小、左心室功能差〔講義〕。

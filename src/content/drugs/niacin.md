@@ -9,7 +9,6 @@ source:
   chapterTitle: "Agents Used in Dyslipidemia"
   pages: "668–669"
 related: ["atorvastatin", "cholestyramine"]
-topics: ["lipid-drugs"]
 updated: "2026-12-22"
 ---
 

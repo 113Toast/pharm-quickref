@@ -5,13 +5,15 @@ brands: ["Aldactone（美國）", "Aldactazide（+HCTZ，美國）"]
 class: "Mineralocorticoid receptor antagonist"
 classZh: "保鉀利尿劑"
 routes: ["PO"]
+doses:
+  - { id: htn, label: "高血壓（頑固性）", route: "PO", dose: "25–100 mg QD", ref: "2025 AHA/ACC" }
+  - { id: hf, label: "HFrEF", route: "PO", start: "12.5–25 mg QD", dose: "25–50 mg QD", note: "eGFR >30 且 K <5.0 才開始", ref: "2022 AHA/ACC/HFSA" }
 source:
   chapter: 15
   chapterTitle: "Diuretic Agents"
   pages: "273–275"
 related: ["eplerenone", "amiloride", "captopril", "losartan"]
-topics: ["diuretic-comparison", "heart-failure-drugs"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -24,8 +26,10 @@ updated: "2026-12-21"
 - 女性痤瘡、女性型落髮（效果中等）。
 
 ## 給藥途徑與劑量
-- 書中只列錠劑含量 25、50、100 mg；適應症劑量與頻次：書中未載，需查仿單。
-- 痤瘡：每天 < 200 mg 也可能有效。
+{{doses}}
+
+- 錠劑含量 25、50、100 mg。
+- 痤瘡：每天 < 200 mg 也可能有效〔Katzung Ch15 p.275〕。
 
 ## 主要副作用
 - 高血鉀（最重要）。
@@ -48,3 +52,6 @@ updated: "2026-12-21"
 ## 藥師重點
 - RALES 發表後，spironolactone 使用、高血鉀住院與相關死亡都上升 → 腎功能明顯不全者不用或極謹慎、密切監測。
 - 固定劑量複方會讓兩藥無法分開調整，書中建議分開調。
+
+## 與課本差異
+- 課本未載高血壓與心衰竭的劑量，只列錠劑含量〔Katzung Ch15 p.273–275〕；本頁依指引補上。

@@ -9,7 +9,6 @@ source:
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "249, 256"
 related: ["propafenone"]
-topics: ["antiarrhythmic-classes"]
 updated: "2026-12-21"
 ---
 

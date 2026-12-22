@@ -4,13 +4,14 @@ aliases: ["Prazosin", "Terazosin", "α1 blocker"]
 class: "Selective α1 blocker"
 classZh: "α1 阻斷劑"
 routes: ["PO"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", start: "1 mg QD", dose: "1–16 mg QD", ref: "2025 AHA/ACC" }
 source:
   chapter: 11
   chapterTitle: "Antihypertensive Agents"
   pages: "183, 193"
 related: ["labetalol"]
-topics: ["htn-drug-selection"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -23,13 +24,10 @@ updated: "2026-12-21"
 - 多與 β-blocker、利尿劑合併。
 
 ## 給藥途徑與劑量
-| 藥品 | 途徑 | 劑量 | 頻次 |
-|---|---|---|---|
-| Doxazosin | PO | 起始 1 mg/day，需要時增至 4 mg/day 以上 | QD |
-| Terazosin | PO | 5–20 mg/day | 常可 QD |
-| Prazosin | PO | 起始 3 mg/day，維持 10–30 mg/day | 書中未載 |
+{{doses}}
 
-- 半衰期：doxazosin 22 小時、terazosin 12 小時、prazosin 3–4 小時。
+- 半衰期 22 小時。
+- 同類：terazosin 5–20 mg/day（半衰期 12 小時）、prazosin 起始 3 mg/day，維持 10–30 mg/day（半衰期 3–4 小時）〔Katzung Ch11 p.183〕。
 
 ## 主要副作用
 - **首劑現象**：第一劑後站立血壓驟降，低鹽低血容者較常見。
@@ -46,3 +44,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 衛教首劑睡前吃、起身放慢；跌倒高風險的長者特別提醒。
+
+## 與課本差異
+- 課本寫起始 1 mg/day，需要時增至 4 mg/day 以上，未寫上限〔Katzung Ch11 p.193〕。

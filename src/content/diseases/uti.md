@@ -5,6 +5,7 @@ system: "感染症"
 order: 20
 summary: "單純性膀胱炎：nitrofurantoin 5 天、fosfomycin 單劑、SMX-TMP 3 天；FQ 留給腎盂腎炎。2025 IDSA 複雜性 UTI（含腎盂腎炎、男性、導尿管）：有敗血症用三四代頭孢、pip-tazo、carbapenem 或 FQ；無敗血症避免 carbapenem；FQ 5–7 天、非 FQ 7 天，菌血症也 7 天。無症狀菌尿除懷孕與泌尿手術前不治療。"
 aliases: ["UTI", "泌尿道感染", "膀胱炎", "Cystitis", "腎盂腎炎", "Pyelonephritis", "cUTI", "複雜性泌尿道感染", "攝護腺炎", "Prostatitis", "無症狀菌尿", "Asymptomatic bacteriuria", "CAUTI", "導尿管", "Nitrofurantoin", "Fosfomycin", "反覆性泌尿道感染"]
+terms: ["泌尿道感染", "尿路感染", "膀胱炎", "腎盂腎炎", "攝護腺炎", "UTI", "cUTI"]
 lecture:
   - lecturer: "李柏志 藥師（高雄長庚）"
     title: "Urinary Tract Infections and Prostatitis（嘉南藥理大學 藥物治療學，2026.10.05）"

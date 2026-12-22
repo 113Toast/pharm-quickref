@@ -1,6 +1,7 @@
 ---
 name: Imipenem/cilastatin
 aliases: ["Carbapenem", "Imipenem/relebactam", "Tienam"]
+terms: ["imipenem"]
 class: "Carbapenem + dehydropeptidase inhibitor"
 classZh: "β-lactam：Carbapenem／Monobactam"
 routes: ["IV"]
@@ -9,7 +10,6 @@ source:
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "842, 846"
 related: ["meropenem", "ertapenem"]
-topics: ["antibiotic-spectrum"]
 updated: "2026-12-21"
 ---
 

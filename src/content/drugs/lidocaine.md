@@ -10,7 +10,6 @@ source:
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "248–249"
 related: ["mexiletine", "amiodarone", "procainamide"]
-topics: ["antiarrhythmic-classes"]
 updated: "2026-12-21"
 ---
 

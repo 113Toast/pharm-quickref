@@ -1,6 +1,7 @@
 ---
 name: Ampicillin
 aliases: ["Ampicillin/sulbactam", "Unasyn", "Aminopenicillin"]
+terms: ["ampicillin-sulbactam", "amp/sulbactam"]
 class: "Aminopenicillin (± sulbactam)"
 classZh: "β-lactam：青黴素類"
 routes: ["IV", "PO"]
@@ -9,7 +10,6 @@ source:
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "840, 846"
 related: ["amoxicillin", "amoxicillin-clavulanate", "gentamicin"]
-topics: ["antibiotic-spectrum"]
 updated: "2026-12-21"
 ---
 

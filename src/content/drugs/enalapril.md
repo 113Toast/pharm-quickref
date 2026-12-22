@@ -4,13 +4,16 @@ aliases: ["Enalaprilat", "ACEI"]
 class: "ACE inhibitor"
 classZh: "ACE 抑制劑（ACEI）"
 routes: ["PO", "IV（enalaprilat）"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", dose: "5–40 mg/day，分 1–2 次", ref: "2017 ACC/AHA", verify: "2025 版範圍需對照原表" }
+  - { id: hf, label: "HFrEF", route: "PO", start: "2.5 mg BID", dose: "10–20 mg BID", ref: "2022 AHA/ACC/HFSA" }
+  - { id: emergency, label: "高血壓急症", route: "IV（enalaprilat）", dose: "1.25 mg 推 5 分鐘；可加到 5 mg q6h", ref: "2025 AHA/ACC 表 26" }
 source:
   chapter: 11
   chapterTitle: "Antihypertensive Agents"
   pages: "184–185"
 related: ["captopril", "lisinopril", "losartan"]
-topics: ["htn-drug-selection", "hypertensive-emergency", "heart-failure-drugs"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,10 +24,7 @@ updated: "2026-12-21"
 - 高血壓、心衰竭、心肌梗塞後；糖尿病或 CKD 合併蛋白尿。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 | 頻次 |
-|---|---|---|---|
-| 高血壓 | PO | 10–20 mg | QD 或 BID |
-| 高血壓急症 | IV enalaprilat | 書中未載，需查仿單 | — |
+{{doses}}
 
 - 口服後 3–4 小時達 enalaprilat 高峰，enalaprilat 半衰期約 11 小時。
 - 主要經腎排除 → 腎功能不全需減量。
@@ -44,3 +44,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 前驅藥：靠肝臟活化；口服改靜脈時要換成 enalaprilat，劑量不可直接等換。<span class="verify">換算需查證</span>
+
+## 與課本差異
+- 高血壓：課本為 10–20 mg QD 或 BID〔Katzung Ch11 p.185〕，範圍較窄；enalaprilat 劑量課本未載。

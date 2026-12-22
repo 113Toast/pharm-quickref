@@ -9,7 +9,6 @@ source:
   chapterTitle: "Drugs Used in Disorders of Coagulation"
   pages: "652"
 related: ["aspirin"]
-topics: ["angina"]
 updated: "2026-12-21"
 ---
 

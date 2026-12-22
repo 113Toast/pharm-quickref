@@ -4,13 +4,16 @@ aliases: ["CCB", "Non-DHP"]
 class: "Non-dihydropyridine calcium channel blocker"
 classZh: "鈣離子通道阻斷劑（非 DHP）"
 routes: ["PO", "IV"]
+doses:
+  - { id: htn, label: "高血壓（ER）", route: "PO", dose: "120–360 mg QD", ref: "2017 ACC/AHA", verify: "2025 版範圍需對照原表" }
+  - { id: angina, label: "心絞痛", route: "PO", dose: "30–80 mg q6h", ref: "Katzung Ch12 p.209" }
+  - { id: iv, label: "靜脈", route: "IV", dose: "75–150 mcg/kg", ref: "Katzung Ch12 p.209" }
 source:
   chapter: 12
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
   pages: "209–212"
 related: ["verapamil", "amlodipine", "eplerenone"]
-topics: ["angina", "htn-drug-selection", "antiarrhythmic-classes"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,11 +25,7 @@ updated: "2026-12-21"
 - 非 Q 波心肌梗塞後可減少梗塞後心絞痛。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 |
-|---|---|---|
-| 心絞痛 | PO | 30–80 mg，每 6 小時 |
-| 高血壓（Ch11 表 11–2） | PO | 起始 120–140 mg/day，維持 240–360 mg/day |
-| — | IV | 75–150 mcg/kg |
+{{doses}}
 
 - BA 40–65%，半衰期 3–4 小時。
 
@@ -48,3 +47,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 開立前查是否併用 β-blocker、digoxin、CYP3A4 受質藥物。
+
+## 與課本差異
+- 高血壓：課本為起始 120–140 mg/day、維持 240–360 mg/day〔Katzung Ch11 p.183〕，與指引上限相同、下限較高。

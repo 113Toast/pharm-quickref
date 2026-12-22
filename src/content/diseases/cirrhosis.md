@@ -5,6 +5,7 @@ system: "消化與肝膽"
 order: 50
 summary: "腹水：限鈉 2 g/day，spironolactone：furosemide = 100：40 mg，最多 400：160；大量放腹水 >5 L 每公升補白蛋白 6–8 g。SBP：腹水 PMN >250/µL，抗生素＋白蛋白。靜脈曲張：carvedilol 等非選擇性 β 阻斷劑預防；急性出血用 terlipressin 或 octreotide＋預防性 ceftriaxone＋EVL。肝腦病變：lactulose 調到每天 2–3 次軟便，復發加 rifaximin。HRS-AKI：terlipressin 或 norepinephrine＋白蛋白。避免 NSAID。"
 aliases: ["肝硬化", "Cirrhosis", "門脈高壓", "Portal hypertension", "腹水", "Ascites", "SBP", "自發性細菌性腹膜炎", "食道靜脈曲張", "Varices", "EVL", "TIPS", "肝腦病變", "肝昏迷", "Hepatic encephalopathy", "HE", "肝腎症候群", "HRS", "Child-Pugh", "MELD", "Spironolactone", "Lactulose", "Rifaximin", "Terlipressin", "Octreotide", "Carvedilol", "Propranolol", "Albumin"]
+terms: ["肝硬化", "腹水", "肝腦病變", "肝腎症候群", "自發性細菌性腹膜炎"]
 lecture:
   - lecturer: "呂美瑩 藥師"
     title: "肝硬化、門脈高壓與病毒性肝炎（消化與肝膽疾病講義）"

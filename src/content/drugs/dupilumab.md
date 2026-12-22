@@ -9,7 +9,6 @@ source:
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
   pages: "375, 378"
 related: ["mepolizumab", "tezepelumab", "omalizumab"]
-topics: ["asthma-copd-drugs"]
 updated: "2026-12-22"
 ---
 

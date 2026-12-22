@@ -9,7 +9,6 @@ source:
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
   pages: "788–789, 806"
 related: ["insulin-regular", "glimepiride"]
-topics: ["diabetes-drugs"]
 updated: "2026-12-22"
 ---
 

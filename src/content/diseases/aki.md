@@ -5,6 +5,7 @@ system: "腎臟與電解質"
 order: 10
 summary: "KDIGO：48 小時內 SCr 上升 ≥0.3、7 天內 ≥1.5 倍基準，或尿量 <0.5 mL/kg/h 超過 6 小時。腎前、腎因、腎後三類；FENa <1% 多為腎前。先停腎毒性藥（triple whammy：ACEI/ARB＋NSAID＋利尿劑）。等張晶體液補容積；furosemide 只處理容量過載，不預防也不治療 AKI；低劑量 dopamine 無效。SCr 快速上升時以 GFR 很低來給藥。"
 aliases: ["AKI", "急性腎損傷", "急性腎衰竭", "ARF", "KDIGO", "FENa", "ATN", "AIN", "Triple whammy", "三重打擊", "腎毒性", "Nephrotoxicity", "顯影劑腎病變", "CI-AKI", "CA-AKI", "RRT", "透析適應症"]
+terms: ["急性腎損傷", "急性腎衰竭", "AKI"]
 lecture:
   - lecturer: "陳靖文 藥師（高雄榮總）"
     title: "急性腎損傷（腎臟與水電解質講義）"

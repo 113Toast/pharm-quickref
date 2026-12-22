@@ -4,13 +4,15 @@ aliases: ["ACEI", "ACE inhibitor"]
 class: "ACE inhibitor"
 classZh: "ACE 抑制劑（ACEI）"
 routes: ["PO"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", start: "25 mg BID–TID", dose: "12.5–150 mg/day，分 2–3 次", note: "飯前 1 小時服用（食物降低吸收 30–40%）", ref: "2017 ACC/AHA", verify: "2025 版範圍需對照原表" }
+  - { id: hf, label: "HFrEF", route: "PO", start: "6.25 mg TID", dose: "50 mg TID", ref: "2022 AHA/ACC/HFSA" }
 source:
   chapter: 11
   chapterTitle: "Antihypertensive Agents"
   pages: "183–185"
 related: ["enalapril", "lisinopril", "losartan", "spironolactone"]
-topics: ["htn-drug-selection"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -23,12 +25,10 @@ updated: "2026-12-21"
 - 糖尿病或慢性腎病合併蛋白尿：可減少蛋白尿、穩定腎功能（即使血壓不高）。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 起始劑量 | 維持劑量 |
-|---|---|---|---|
-| 高血壓（成人） | PO | 50–75 mg/day | 75–150 mg/day |
+{{doses}}
 
-- 半衰期約 2.2 小時，口服 BA 約 65%。給藥頻次：書中未載，需查仿單。
-- **中度腎功能不全需減量**（CrCl < 30 mL/min 時多數降壓藥需調整）。
+- 半衰期約 2.2 小時，口服 BA 約 65%。
+- **中度腎功能不全需減量**（CrCl < 30 mL/min 時多數降壓藥需調整）；起始劑量要更低、加量要更慢〔FDA 仿單〕。
 
 ## 主要副作用
 - 初次劑量低血壓：特別是已用利尿劑、限鹽、腸胃道體液流失等低血容者。
@@ -54,3 +54,6 @@ updated: "2026-12-21"
 - 開始前確認是否懷孕或計畫懷孕。
 - 病人主訴乾咳：可考慮換 ARB（咳嗽與血管性水腫較少）。
 - 開始前先確認病人是否脫水或剛加強利尿。
+
+## 與課本差異
+- 高血壓：課本為起始 50–75 mg/day、維持 75–150 mg/day，未寫頻次〔Katzung Ch11 p.183〕；本頁採指引範圍與仿單起始劑量。

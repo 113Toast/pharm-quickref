@@ -9,7 +9,6 @@ source:
   chapterTitle: "Sulfonamides, Trimethoprim, & Quinolones"
   pages: "880–884"
 related: ["ciprofloxacin", "moxifloxacin"]
-topics: ["antibiotic-spectrum"]
 updated: "2026-12-21"
 ---
 

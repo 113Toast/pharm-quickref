@@ -9,7 +9,6 @@ source:
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
   pages: "796–797"
 related: ["gliclazide", "glipizide", "glyburide", "metformin"]
-topics: ["diabetes-drugs"]
 updated: "2026-12-22"
 ---
 

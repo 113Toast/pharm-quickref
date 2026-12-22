@@ -1,13 +1,17 @@
 ---
 title: "氣喘與 COPD 用藥總覽"
 titleEn: "Drugs used in asthma & COPD"
+system: "呼吸"
+order: 10
 summary: "氣喘的核心是抗發炎（ICS），緩解藥傾向低劑量 ICS-formoterol；LABA 絕不單用於氣喘。COPD 以長效支氣管擴張劑（LAMA、LABA）為主，ICS 只給有急性惡化史或合併氣喘者。嚴重第 2 型氣喘可加生物製劑。"
 aliases: ["Asthma", "氣喘", "COPD", "慢性阻塞性肺病", "Inhaler", "吸入劑", "Bronchodilator", "支氣管擴張劑", "SMART", "Biologics"]
-sources:
+terms: ["氣喘", "COPD", "慢性阻塞性肺病"]
+textbook:
   - chapter: 20
     chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
     pages: "363–383"
 drugs: ["albuterol", "terbutaline", "salmeterol", "formoterol", "budesonide-formoterol", "ipratropium", "tiotropium", "budesonide", "fluticasone", "montelukast", "theophylline", "roflumilast", "omalizumab", "mepolizumab", "benralizumab", "dupilumab", "tezepelumab"]
+related: []
 updated: "2026-12-22"
 ---
 

@@ -9,7 +9,6 @@ source:
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
   pages: "369–370, 377–378"
 related: ["roflumilast"]
-topics: ["asthma-copd-drugs"]
 updated: "2026-12-22"
 ---
 

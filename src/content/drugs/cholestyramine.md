@@ -9,7 +9,6 @@ source:
   chapterTitle: "Agents Used in Dyslipidemia"
   pages: "669–670"
 related: ["ezetimibe", "atorvastatin", "digoxin", "warfarin"]
-topics: ["lipid-drugs"]
 updated: "2026-12-22"
 ---
 

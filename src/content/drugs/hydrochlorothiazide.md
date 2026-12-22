@@ -4,13 +4,15 @@ aliases: ["HCTZ", "Thiazide"]
 class: "Thiazide diuretic"
 classZh: "Thiazide 類利尿劑"
 routes: ["PO"]
+doses:
+  - { id: htn, label: "高血壓", route: "PO", dose: "25–50 mg QD", ref: "2017 ACC/AHA", verify: "2025 版範圍需對照原表" }
+  - { id: edema, label: "水腫等一般用途", route: "PO", dose: "25–100 mg 單次", ref: "Katzung Ch15 p.272" }
 source:
   chapter: 15
   chapterTitle: "Diuretic Agents"
   pages: "271–273"
 related: ["chlorthalidone", "metolazone", "furosemide", "spironolactone"]
-topics: ["diuretic-comparison", "htn-drug-selection"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,12 +24,9 @@ updated: "2026-12-21"
 - 特發性高尿鈣造成的腎結石、腎因性尿崩症。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 | 頻次 |
-|---|---|---|---|
-| 一般（表 15–6） | PO | 25–100 mg | 單次 |
-| 高血壓（Ch11 表 11–2） | PO | 起始 25 mg/day，維持 25–50 mg/day | QD |
+{{doses}}
 
-- 高血壓時 25–50 mg 的降壓效果就和高劑量差不多（Ch11 p.182）。半衰期約 12 小時。
+- 高血壓時 25–50 mg 的降壓效果就和高劑量差不多〔Katzung Ch11 p.182〕。半衰期約 12 小時。
 
 ## 主要副作用
 - 低血鉀代謝性鹼中毒（女性、體重過輕、用藥 > 5 年者風險較高）。

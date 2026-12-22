@@ -9,7 +9,6 @@ source:
   chapterTitle: "Diuretic Agents"
   pages: "266–268"
 related: ["furosemide"]
-topics: ["diuretic-comparison"]
 updated: "2026-12-21"
 ---
 

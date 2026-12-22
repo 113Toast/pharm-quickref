@@ -4,13 +4,14 @@ class: "β1-selective blocker (ultra-short acting)"
 classZh: "β 阻斷劑"
 routes: ["IV"]
 highAlert: true
+doses:
+  - { id: emergency, label: "高血壓急症", route: "IV", start: "負荷 500–1000 mcg/kg 推 1 分鐘", dose: "50 mcg/kg/min 輸注，每次加 50，最高 300 mcg/kg/min", ref: "2025 AHA/ACC 表 26" }
 source:
   chapter: 11
   chapterTitle: "Antihypertensive Agents"
   pages: "192–193, 195"
 related: ["labetalol", "nitroprusside"]
-topics: ["hypertensive-emergency", "antiarrhythmic-classes"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -21,10 +22,9 @@ updated: "2026-12-21"
 - 高血壓急症，特別是合併心搏過速時；或擔心惡化心衰竭、需要可以馬上停的藥時。
 
 ## 給藥途徑與劑量
-| 步驟 | 途徑 | 劑量 |
-|---|---|---|
-| 負荷劑量 | IV | 0.5–1 mg/kg |
-| 維持輸注 | IV | 起始 50–150 mcg/kg/min，每 5 分鐘可調升，最高 300 mcg/kg/min |
+{{doses}}
+
+- 半衰期 9–10 分鐘，停藥後很快消退。
 
 ## 主要副作用
 - 本章未個別列出；參考 β-blocker 共通作用（心搏過緩、低血壓）。<span class="verify">需查仿單</span>
@@ -40,3 +40,6 @@ updated: "2026-12-21"
 
 ## 藥師重點
 - 短效是最大優點：出問題停藥後很快退去。
+
+## 與課本差異
+- 課本輸注起始為 50–150 mcg/kg/min、每 5 分鐘調升〔Katzung Ch11 p.192〕；負荷與最高劑量與指引一致。

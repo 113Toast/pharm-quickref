@@ -5,13 +5,17 @@ class: "Low-molecular-weight heparin"
 classZh: "抗凝血劑（肝素類）"
 routes: ["SC"]
 highAlert: true
+doses:
+  - { id: vte, label: "VTE 治療", route: "SC", dose: "1 mg/kg q12h", note: "住院病人也可用 1.5 mg/kg QD", ref: "FDA 仿單" }
+  - { id: vte-ckd, label: "VTE 治療，CrCl <30", route: "SC", dose: "1 mg/kg QD", ref: "FDA 仿單" }
+  - { id: prophylaxis, label: "VTE 預防", route: "SC", dose: "40 mg QD 或 30 mg q12h", note: "內科與腹部手術 40 mg QD；膝置換 30 mg q12h；髖置換兩者皆可", ref: "FDA 仿單" }
+  - { id: prophylaxis-ckd, label: "VTE 預防，CrCl <30", route: "SC", dose: "30 mg QD", ref: "FDA 仿單" }
 source:
   chapter: 34
   chapterTitle: "Drugs Used in Disorders of Coagulation"
   pages: "644–646"
 related: ["heparin", "fondaparinux"]
-topics: ["anticoagulant-reversal"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -22,19 +26,15 @@ updated: "2026-12-21"
 - VTE 預防與治療、急性冠心症等血栓栓塞狀況。
 
 ## 給藥途徑與劑量
-| 情境 | 途徑 | 劑量 | 頻次 |
-|---|---|---|---|
-| 預防 | SC | 30 mg BID 或 40 mg QD | — |
-| 治療（全劑量） | SC | 1 mg/kg | q12h |
-| 治療（部分病人） | SC | 1.5 mg/kg | QD |
+{{doses}}
 
-- 腎功能不全、體重 > 150 kg 要小心，建議以 anti-Xa 指引劑量。腎功能不全的具體調整：書中未載，需查仿單。
+- 體重 > 150 kg 或腎功能不全要小心，建議以 anti-Xa 指引劑量〔Katzung Ch34 p.646〕。
 
 ## 主要副作用
 - 出血；HIT 風險比 UFH 低（但非零）。
 
 ## 禁忌與注意
-- 書中未另列 LMWH 專屬禁忌；肝素類共通禁忌見 Heparin 頁。<span class="verify">需查仿單</span>
+- 書中未另列 LMWH 專屬禁忌；肝素類共通禁忌見 [Heparin](/drugs/heparin.html) 頁。<span class="verify">需查仿單</span>
 
 ## 重要交互作用
 - 與其他抗凝、抗血小板藥併用出血風險增加。
@@ -47,3 +47,6 @@ updated: "2026-12-21"
 ## 藥師重點
 - **反轉**：protamine 只能部分中和；約 1 mg protamine 中和 1 mg enoxaparin（經驗有限）。
 - 腎功能變化時重新評估劑量。
+
+## 與課本差異
+- 課本只說腎功能不全要小心，未載具體調整〔Katzung Ch34 p.646〕；本頁依仿單補上 CrCl <30 的劑量。

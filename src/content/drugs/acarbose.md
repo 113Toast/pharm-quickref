@@ -9,7 +9,6 @@ source:
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
   pages: "799"
 related: ["metformin"]
-topics: ["diabetes-drugs"]
 updated: "2026-12-22"
 ---
 

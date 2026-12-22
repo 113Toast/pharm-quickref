@@ -9,7 +9,6 @@ source:
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
   pages: "836–840"
 related: ["amoxicillin", "oxacillin", "ceftriaxone"]
-topics: ["antibiotic-spectrum", "antibiotic-monitoring"]
 updated: "2026-12-21"
 ---
 

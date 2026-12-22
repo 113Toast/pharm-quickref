@@ -9,7 +9,6 @@ source:
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
   pages: "376–377"
 related: ["budesonide", "formoterol", "albuterol"]
-topics: ["asthma-copd-drugs"]
 updated: "2026-12-22"
 ---
 

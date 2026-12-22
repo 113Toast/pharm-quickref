@@ -5,6 +5,7 @@ system: "感染症"
 order: 10
 summary: "CAP 依嚴重度選藥：門診健康者 macrolide 或 doxycycline（美國首選 amoxicillin）；有共病用呼吸道 FQ 或 β-lactam + macrolide／doxycycline；ICU 用 β-lactam + azithromycin 或 FQ。HAP／VAP 用抗綠膿 β-lactam，有 MDR 或高死亡風險再加 vancomycin 與第二個抗綠膿藥。CAP 至少 5 天（2025 ATS：門診穩定者可 3 天），HAP／VAP 7 天。2025 ATS：重症 CAP 建議類固醇。"
 aliases: ["Pneumonia", "CAP", "社區型肺炎", "HAP", "院內肺炎", "VAP", "呼吸器相關肺炎", "CURB-65", "PSI", "Atypical pneumonia", "非典型肺炎", "吸入性肺炎", "Aspiration pneumonia", "MDR"]
+terms: ["社區型肺炎", "院內肺炎", "呼吸器相關肺炎", "肺炎", "CAP", "HAP", "VAP"]
 lecture:
   - lecturer: "李柏志 藥師（高雄長庚）"
     title: "Respiratory Tract Infections（嘉南藥理大學 藥物治療學(一)）"

@@ -1,9 +1,12 @@
 ---
 title: "常用抗生素抗菌譜比較"
 titleEn: "Antibacterial spectrum comparison"
+system: "感染症"
+order: 80
 summary: "依 Katzung Ch43–46 整理 β-lactam、glycopeptide、四環黴素、macrolide、aminoglycoside、TMP-SMX、FQ 的抗菌譜：誰能打 MRSA、綠膿桿菌、ESBL、厭氧菌、非典型菌，以及不能用的部位。"
 aliases: ["Antibiotic spectrum", "抗菌譜", "抗生素選擇", "MRSA", "Pseudomonas", "綠膿桿菌", "ESBL", "厭氧菌", "Anaerobes", "Atypical"]
-sources:
+terms: []
+textbook:
   - chapter: 43
     chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
     pages: "834–851"
@@ -17,6 +20,7 @@ sources:
     chapterTitle: "Sulfonamides, Trimethoprim, & Quinolones"
     pages: "877–884"
 drugs: ["penicillin-g", "oxacillin", "amoxicillin", "amoxicillin-clavulanate", "ampicillin", "piperacillin-tazobactam", "cefazolin", "cephalexin", "cefuroxime", "ceftriaxone", "ceftazidime", "cefepime", "ceftaroline", "ceftazidime-avibactam", "ceftolozane-tazobactam", "aztreonam", "meropenem", "imipenem-cilastatin", "ertapenem", "vancomycin", "teicoplanin", "daptomycin", "fosfomycin", "doxycycline", "minocycline", "tigecycline", "erythromycin", "clarithromycin", "azithromycin", "clindamycin", "linezolid", "gentamicin", "tobramycin", "amikacin", "trimethoprim-sulfamethoxazole", "ciprofloxacin", "levofloxacin", "moxifloxacin"]
+related: ["antibiotic-monitoring"]
 updated: "2026-12-21"
 ---
 
