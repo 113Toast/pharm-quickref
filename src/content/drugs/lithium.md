@@ -5,6 +5,8 @@ class: "Mood stabilizer"
 classZh: "精神科用藥"
 routes: ["PO"]
 highAlert: true
+doses:
+  - { id: bipolar, label: "雙極性疾患", route: "PO", start: "300 mg BID", dose: "900–1800 mg/day，依濃度調整", note: "給藥後 12 小時抽谷濃度", ref: "AAFP 雙極性綜論 2021" }
 source:
   chapter: 29
   chapterTitle: "Antipsychotic Agents & Lithium"
@@ -22,6 +24,8 @@ updated: "2026-12-22"
 - 憂鬱症增強療法、週期性憂鬱、情感思覺失調症（併抗精神病藥）。
 
 ## 給藥途徑與劑量
+{{doses}}
+
 - 劑量書中未載固定值，依血中濃度調整：目標血漿濃度約 **0.6–1.4 mEq/L**（Katzung 表 29-6）。<span class="verify">維持期目標需查指引</span>
 - 在最後一劑後 **10–12 小時抽血**；開始後約 **5 天**達穩定再測。
 - 調整劑量可用比例法：新劑量 = 目前劑量 × 目標濃度 ÷ 目前濃度。

@@ -8,6 +8,7 @@ highAlert: true
 doses:
   - { id: status, label: "癲癇重積第一線替代", route: "IV", dose: "0.15–0.2 mg/kg，每次最多 10 mg，可再 1 次", ref: "AES 2016、ESETT（2025 急診綜論）" }
   - { id: status-pr, label: "癲癇重積，沒有 IV 或 IM 可用", route: "PR", dose: "0.2–0.5 mg/kg，最多 20 mg，單次", ref: "AES 2016、ESETT（2025 急診綜論）" }
+  - { id: anxiety, label: "焦慮，短期", route: "PO", dose: "5 mg BID", ref: "Katzung Ch22 表 22-3" }
 source:
   chapter: 22
   chapterTitle: "Sedative-Hypnotic Drugs"

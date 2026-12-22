@@ -6,6 +6,7 @@ classZh: "抗憂鬱藥"
 routes: ["PO"]
 doses:
   - { id: mdd, label: "重鬱症", route: "PO", start: "25–50 mg QD", dose: "50–100 mg QD，最多 200 mg/day", ref: "BC 憂鬱症指引 2026 草案" }
+  - { id: anxiety, label: "恐慌、社交焦慮", route: "PO", start: "25 mg QD", dose: "50–200 mg/day", ref: "焦慮症用藥綜論 PMC7786299", verify: "起始量依一般仿單，需查證" }
 source:
   chapter: 30
   chapterTitle: "Antidepressant Agents"

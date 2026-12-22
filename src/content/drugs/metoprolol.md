@@ -7,6 +7,7 @@ routes: ["PO", "IV"]
 terms: ["metoprolol succinate", "metoprolol tartrate"]
 doses:
   - { id: "hf", label: "HFrEF（succinate）", route: "PO", start: "12.5–25 mg QD", dose: "200 mg QD", ref: "2022 AHA/ACC/HFSA" }
+  - { id: migraine, label: "偏頭痛預防", route: "PO", dose: "50–200 mg/day", ref: "J Headache Pain 2021 綜論" }
 source:
   chapter: 10
   chapterTitle: "Adrenoceptor Antagonist Drugs"

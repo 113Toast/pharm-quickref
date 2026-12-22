@@ -7,6 +7,7 @@ routes: ["PO", "IV", "IM", "舌下"]
 highAlert: true
 doses:
   - { id: status, label: "癲癇重積第一線", route: "IV", dose: "0.1 mg/kg，每次最多 4 mg，5–10 分鐘後可再 1 次", ref: "AES 2016、ESETT（2025 急診綜論）" }
+  - { id: anxiety, label: "焦慮，短期", route: "PO", dose: "1–2 mg，每天 1–2 次", ref: "Katzung Ch22 表 22-3" }
 source:
   chapter: 22
   chapterTitle: "Sedative-Hypnotic Drugs"

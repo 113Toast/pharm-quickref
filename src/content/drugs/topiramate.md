@@ -6,6 +6,7 @@ classZh: "抗癲癇藥"
 routes: ["PO"]
 doses:
   - { id: epilepsy, label: "癲癇", route: "PO", start: "25–50 mg/day，慢慢加量", dose: "維持 200–400 mg/day 分 2 次", ref: "Katzung Ch24 p.447" }
+  - { id: migraine, label: "偏頭痛預防", route: "PO", dose: "50–100 mg/day，最多 200 mg/day", ref: "J Headache Pain 2021 綜論" }
 source:
   chapter: 24
   chapterTitle: "Antiseizure Medications"

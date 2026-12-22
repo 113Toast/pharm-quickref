@@ -4,6 +4,10 @@ aliases: ["α1A-blocker", "Harnalidge", "Flomax", "Silodosin", "Alfuzosin", "攝
 class: "α1A-selective antagonist"
 classZh: "α1 阻斷劑"
 routes: ["PO"]
+doses:
+  - { id: bph, label: "Tamsulosin，攝護腺肥大", route: "PO", dose: "0.4 mg QD，固定餐後", ref: "Texas HHS BPH 用藥回顧 2023", verify: "台灣品項多為 0.2 mg 或 0.4 mg，需查仿單" }
+  - { id: silodosin, label: "Silodosin，攝護腺肥大", route: "PO", dose: "8 mg QD 隨餐；CrCl 30–50 用 4 mg QD", note: "CrCl <30 禁用", ref: "Texas HHS BPH 用藥回顧 2023", verify: "台灣仿單可能是 4 mg BID，需查證" }
+  - { id: alfuzosin, label: "Alfuzosin XL，攝護腺肥大", route: "PO", dose: "10 mg QD，同一餐後", note: "中重度肝功能差、強效 CYP3A4 抑制劑禁用", ref: "Texas HHS BPH 用藥回顧 2023" }
 source:
   chapter: 10
   chapterTitle: "Adrenoceptor Antagonist Drugs"
@@ -20,7 +24,9 @@ updated: "2026-12-22"
 - 輸尿管結石排出（> 5 mm 效果較明顯）。
 
 ## 給藥途徑與劑量
-- 生體可用率高，t½ 9–15 小時，肝臟代謝。劑量：書中未載，需查仿單。
+{{doses}}
+
+- 生體可用率高，t½ 9–15 小時，肝臟代謝。課本未列劑量。
 
 ## 主要副作用
 - 姿勢性低血壓（開始治療後短期內風險增加）。

@@ -8,6 +8,8 @@ highAlert: true
 doses:
   - { id: adult, label: "癲癇", route: "PO", start: "15 mg/kg/day，慢慢加量", dose: "25–30 mg/kg/day，部分需 60 mg/kg/day 以上", ref: "Katzung Ch24 p.446" }
   - { id: status, label: "癲癇重積第二線", route: "IV", dose: "40 mg/kg 單次，最多 3000 mg", ref: "AES 2016、ESETT（2025 急診綜論）" }
+  - { id: mania, label: "躁期", route: "PO", start: "15–20 mg/kg/day 分 2 次", dose: "1000–3000 mg/day，依濃度調整", ref: "AAFP 雙極性綜論 2021" }
+  - { id: migraine, label: "偏頭痛預防", route: "PO", dose: "500–1000 mg/day", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }
 source:
   chapter: 24
   chapterTitle: "Antiseizure Medications"
@@ -54,3 +56,6 @@ updated: "2026-12-22"
 
 ## 藥師重點
 - 育齡女性用藥要確認避孕與葉酸補充。<span class="verify">葉酸劑量需查證</span>
+
+## 與課本差異
+- **躁期起始量**：課本寫 750 mg/day 起、上限 60 mg/kg/day；AAFP 2021 依體重 15–20 mg/kg/day 起始〔Katzung Ch29 p.555〕。

@@ -6,6 +6,7 @@ routes: ["PO", "IM"]
 doses:
   - { id: scz, label: "思覺失調症", route: "PO", start: "1 mg/day", dose: "第 2 階 2 mg/day → 第 3 階 4 mg/day，仿單上限 16 mg/day", ref: "2025 INTEGRATE" }
   - { id: lai, label: "長效針（Consta）", route: "IM", dose: "25 mg 每 2 週，可加到 37.5–50 mg", note: "第一針後口服續用 3 週", ref: "UNC LAI 總表 2026" }
+  - { id: mania, label: "躁期", route: "PO", start: "2–3 mg/day", dose: "1–6 mg/day", ref: "AAFP 雙極性綜論 2021", verify: "範圍依一般仿單，需查證" }
 source:
   chapter: 29
   chapterTitle: "Antipsychotic Agents & Lithium"

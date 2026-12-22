@@ -5,6 +5,7 @@ classZh: "第二代抗精神病藥"
 routes: ["PO"]
 doses:
   - { id: scz, label: "思覺失調症", route: "PO", start: "1.5 mg/day", dose: "第 2 階 3 mg/day → 第 3 階 4.5 mg/day，仿單上限 6 mg/day", ref: "2025 INTEGRATE" }
+  - { id: bipolar-dep, label: "雙極性鬱期", route: "PO", start: "1.5 mg/day", dose: "1.5–3 mg/day", ref: "AAFP 雙極性綜論 2021", verify: "上限依一般仿單，需查證" }
 source:
   chapter: 29
   chapterTitle: "Antipsychotic Agents & Lithium"

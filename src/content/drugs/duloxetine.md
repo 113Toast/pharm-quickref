@@ -6,6 +6,7 @@ routes: ["PO"]
 doses:
   - { id: neuropathic, label: "神經病變痛", route: "PO", start: "20–30 mg QD", dose: "60 mg QD", ref: "MD Anderson 癌痛流程、MSD Manual" }
   - { id: mdd, label: "重鬱症", route: "PO", start: "30–60 mg QD", dose: "60 mg QD", ref: "BC 憂鬱症指引 2026 草案" }
+  - { id: anxiety, label: "廣泛性焦慮", route: "PO", start: "30 mg QD", dose: "30–60 mg/day", ref: "焦慮症用藥綜論 PMC7786299", verify: "起始量依一般仿單，需查證" }
 source:
   chapter: 30
   chapterTitle: "Antidepressant Agents"

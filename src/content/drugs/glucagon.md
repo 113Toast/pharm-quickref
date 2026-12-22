@@ -7,6 +7,8 @@ routes: ["SC", "IM", "IV", "鼻噴"]
 doses:
   - { id: hypo, label: "嚴重低血糖", route: "SC／IM", dose: "1 mg", ref: "Katzung Ch41 p.806" }
   - { id: hypo-nasal, label: "嚴重低血糖", route: "鼻噴", dose: "3 mg", ref: "Katzung Ch41 p.806" }
+  - { id: bb, label: "β-blocker 或鈣離子阻斷劑中毒", route: "IV", start: "2–10 mg 推注", dose: "1–15 mg/h", note: "常嘔吐，先保護呼吸道", ref: "2023 AHA 中毒更新" }
+  - { id: bb-anaphylaxis, label: "過敏性休克，正在吃 β-blocker", route: "IV", start: "1–5 mg，5 分鐘以上慢推", dose: "5–15 mcg/min", note: "兒童每公斤 20–30 mcg，最多 1 mg", ref: "一般仿單劑量", verify: "成人劑量需對照原文" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -43,3 +45,6 @@ updated: "2026-12-22"
 
 ## 藥師重點
 - 使用胰島素或促泌劑的病人應隨身攜帶快速吸收的葡萄糖與識別卡；家屬要會使用 glucagon。
+
+## 與課本差異
+- **β-blocker 中毒推注量**：課本寫 5–10 mg，2023 AHA 為 2–10 mg 再接輸注〔Katzung Ch58 p.1103〕。

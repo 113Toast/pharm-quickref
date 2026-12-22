@@ -7,6 +7,7 @@ routes: ["PO"]
 doses:
   - { id: epilepsy, label: "局部發作", route: "PO", start: "150 mg/day（或 50–75 mg/day 減少起始副作用）", dose: "150–600 mg/day 分 2–3 次", ref: "Katzung Ch24 p.439" }
   - { id: neuropathic, label: "神經病變痛", route: "PO", start: "25–75 mg BID", dose: "150–300 mg BID", note: "依 CrCl 減量", ref: "MSD Manual" }
+  - { id: anxiety, label: "廣泛性焦慮", route: "PO", start: "75 mg BID", dose: "150–600 mg/day 分次", ref: "焦慮症用藥綜論 PMC7786299", verify: "起始量依一般仿單，需查證" }
 source:
   chapter: 24
   chapterTitle: "Antiseizure Medications"

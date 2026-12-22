@@ -10,6 +10,7 @@ doses:
   - { id: peds, label: "兒童", route: "PO", dose: "15–25 mg/kg/day", ref: "Katzung Ch24 p.435" }
   - { id: oxcarbazepine, label: "Oxcarbazepine", route: "PO", start: "300–600 mg/day", dose: "900–2400 mg/day", ref: "Katzung Ch24 p.436" }
   - { id: eslicarbazepine, label: "Eslicarbazepine acetate", route: "PO", dose: "400–1600 mg/day（腎功能不全需調整）", ref: "Katzung Ch24 p.436" }
+  - { id: bipolar, label: "躁期（第二線）", route: "PO", start: "100–200 mg BID", dose: "200–1600 mg/day，依濃度調整", ref: "AAFP 雙極性綜論 2021" }
 source:
   chapter: 24
   chapterTitle: "Antiseizure Medications"

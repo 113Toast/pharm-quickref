@@ -4,12 +4,16 @@ aliases: ["DigiFab", "Digoxin antibody", "毛地黃抗體"]
 class: "Antidote (antibody fragment)"
 classZh: "解毒劑"
 routes: ["IV"]
+doses:
+  - { id: acute, label: "急性過量，知道吃多少", route: "IV", dose: "每吃下 0.5 mg digoxin 給 1 瓶（40 mg）", ref: "2023 AHA 中毒更新" }
+  - { id: chronic, label: "慢性中毒", route: "IV", dose: "瓶數＝血中濃度（ng/mL）× 體重（kg）÷ 100", ref: "2023 AHA 中毒更新" }
+  - { id: unknown, label: "危急且劑量不明", route: "IV", dose: "10–20 瓶", ref: "2023 AHA 中毒更新" }
 source:
   chapter: 13
   chapterTitle: "Drugs Used in Heart Failure"
   pages: "230"
 related: ["digoxin"]
-updated: "2026-12-21"
+updated: "2026-12-22"
 ---
 
 ## 機轉
@@ -20,7 +24,9 @@ updated: "2026-12-21"
 - 書中提到對子癲前症可能也有幫助（研究性）。
 
 ## 給藥途徑與劑量
-- IV。劑量計算方式：書中未載，需查仿單。
+{{doses}}
+
+- 每瓶約可結合 digoxin 0.5 mg〔Katzung Ch58 p.1103〕。
 
 ## 主要副作用
 - 書中未載，需查仿單。

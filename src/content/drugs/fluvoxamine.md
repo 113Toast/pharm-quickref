@@ -5,6 +5,7 @@ classZh: "抗憂鬱藥（SSRI）"
 routes: ["PO"]
 doses:
   - { id: mdd, label: "重鬱症", route: "PO", start: "50 mg HS", dose: "100–200 mg/day，最多 300 mg/day", note: "超過 150 mg/day 分 2 次", ref: "BC 憂鬱症指引 2026 草案" }
+  - { id: anxiety, label: "焦慮症", route: "PO", start: "25–50 mg HS", dose: "100–300 mg/day", ref: "焦慮症用藥綜論 PMC7786299", verify: "起始量依一般仿單，需查證" }
 source:
   chapter: 30
   chapterTitle: "Antidepressant Agents"

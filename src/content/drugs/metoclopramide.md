@@ -7,6 +7,7 @@ routes: ["PO", "IV", "IM"]
 doses:
   - { id: antiemetic, label: "噁心嘔吐（較高劑量）", route: "PO 或 IV", dose: "10–20 mg q6h", ref: "Katzung Ch62 p.1172" }
   - { id: trimethobenzamide, label: "Trimethobenzamide", route: "PO / IM", dose: "300 mg PO 或 200 mg IM", ref: "Katzung Ch62 p.1172" }
+  - { id: migraine, label: "偏頭痛合併噁心", route: "PO 或 IV", dose: "10 mg", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }
 source:
   chapter: 62
   chapterTitle: "Drugs Used in the Treatment of Gastrointestinal Diseases"
