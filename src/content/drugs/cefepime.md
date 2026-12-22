@@ -10,6 +10,7 @@ doses:
   - { id: book1, label: "標準", route: "IV", dose: "1–2 g q12h", ref: "Katzung Ch43 p.842, 844–845" }
   - { id: book2, label: "綠膿桿菌複雜感染、免疫低下", route: "IV", dose: "2 g q8h", ref: "Katzung Ch43 p.842, 844–845" }
   - { id: book3, label: "兒童", route: "IV", dose: "100–150 mg/kg/day 分 2–3 次", ref: "Katzung Ch43 p.842, 844–845" }
+  - { id: fn, label: "發燒性嗜中性球低下", route: "IV", dose: "2 g q8h", note: "CrCl 30–60 用 2 g q12h；注意神經毒性", ref: "Montefiore Einstein FN 流程" }
 source:
   chapter: 43
   chapterTitle: "Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"

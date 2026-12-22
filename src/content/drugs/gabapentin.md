@@ -7,6 +7,7 @@ routes: ["PO"]
 doses:
   - { id: epilepsy, label: "局部發作", route: "PO", start: "900 mg/day 分 3 次（急需時可到 3600）", dose: "依反應調整，部分需更高", ref: "Katzung Ch24 p.439" }
   - { id: neuropathic, label: "神經病變痛", route: "PO", start: "100–300 mg，每天 1–3 次", dose: "最多 3600 mg/day", note: "依 CrCl 減量", ref: "MD Anderson 癌痛流程" }
+  - { id: menopause, label: "熱潮紅", route: "PO", dose: "300 mg HS，可加到 900 mg/day", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }
 source:
   chapter: 24
   chapterTitle: "Antiseizure Medications"

@@ -15,6 +15,7 @@ doses:
   - { id: book5, label: "復發性 UTI 預防（女性）", route: "PO", dose: "SS 1 錠（80/400 mg）每週 3 次", note: "以 TMP 計", ref: "Katzung Ch46 p.877–880" }
   - { id: book6, label: "兒童", route: "PO", dose: "TMP 8 mg/kg/day + SMX 40 mg/kg/day，分 q12h", note: "以 TMP 計", ref: "Katzung Ch46 p.877–880" }
   - { id: book7, label: "嚴重 G(−) 菌血症等", route: "IV", dose: "10–20 mg/kg/day", note: "以 TMP 計", ref: "Katzung Ch46 p.877–880" }
+  - { id: transplant, label: "移植後肺囊蟲預防", route: "PO", dose: "80/400 mg 每週一、三、五，6 個月", ref: "UNC 移植流程 2017" }
 source:
   chapter: 46
   chapterTitle: "Sulfonamides, Trimethoprim, & Quinolones"

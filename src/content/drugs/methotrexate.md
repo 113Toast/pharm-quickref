@@ -9,6 +9,8 @@ highAlert: true
 doses:
   - { id: cd, label: "CD 維持", route: "SC／IM", dose: "25 mg/週", ref: "IBD 講義" }
   - { id: ra, label: "類風濕性關節炎", route: "PO", start: "能耐受就 15 mg 每週一次；否則 7.5 mg 起", dose: "6 週內加到至少 15 mg 每週一次，最多 25 mg 每週一次", note: "一定要併葉酸", ref: "2021 ACR、Katzung Ch36 p.688" }
+  - { id: sle, label: "紅斑性狼瘡", route: "PO 或 SC", dose: "20–25 mg 每週一次，最多 25 mg/週", ref: "2025 ACR SLE 表 5" }
+  - { id: psoriasis, label: "乾癬", route: "PO 或 SC", start: "7.5 mg 每週一次", dose: "15 mg 每週一次，最多 30 mg/週", note: "補 folic acid 1 mg/day，避開當天；腎功能差從 2.5–5 mg 起", ref: "AAFP 乾癬綜論 2023" }
 source:
   chapter: 36
   chapterTitle: "Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"

@@ -7,6 +7,7 @@ routes: ["PO"]
 doses:
   - { id: max, label: "劑量上限（視網膜病變風險）", route: "PO", dose: "≤ 6 mg/kg/day（chloroquine ≤ 2.5 mg/kg/day）", ref: "Katzung Ch36 p.684" }
   - { id: ra, label: "類風濕性關節炎", route: "PO", dose: "200–400 mg/day，且 ≤5 mg/kg/day（實際體重）", ref: "2021 ACR/AAO 聯合聲明", verify: "需對照原文；課本上限為 6 mg/kg/day" }
+  - { id: sle, label: "紅斑性狼瘡", route: "PO", dose: "200–400 mg/day，長期平均 ≤5 mg/kg/day", note: "最多 400 mg/day", ref: "2025 ACR SLE 表 5" }
 source:
   chapter: 36
   chapterTitle: "Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
