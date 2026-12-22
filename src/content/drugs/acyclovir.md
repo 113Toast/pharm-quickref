@@ -17,7 +17,7 @@ doses:
   - { id: neonatal, label: "新生兒 HSV", route: "IV", dose: "20 mg/kg q8h × 14–21 天", ref: "Katzung Ch49 p.912" }
   - { id: severe-vzv, label: "嚴重或免疫低下 VZV", route: "IV", dose: "10 mg/kg q8h × ≥ 7 天", ref: "Katzung Ch49 p.912" }
   - { id: pregnancy, label: "孕婦復發性生殖器皰疹（36 週起）", route: "PO", dose: "400 mg TID", ref: "Katzung Ch49 p.912" }
-  - { id: transplant, label: "移植後 HSV、VZV 預防", route: "PO", dose: "400 mg BID × 3 個月", ref: "UNC 移植流程 2017" }
+  - { id: transplant, label: "移植後 HSV、VZV 預防", route: "PO", dose: "400 mg BID × 1–3 個月", note: "已用 valganciclovir 者不需要", ref: "UHN 移植感染預防手冊；UNC 移植流程 2017" }
 source:
   chapter: 49
   chapterTitle: "Antiviral Agents"

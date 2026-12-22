@@ -5,7 +5,7 @@ class: "Antidote (glutathione precursor) / mucolytic"
 classZh: "解毒劑／化痰"
 routes: ["IV", "PO", "Inhalation"]
 doses:
-  - { id: iv, label: "Acetaminophen 中毒，21 小時方案", route: "IV", start: "150 mg/kg 輸注 60 分鐘", dose: "再 50 mg/kg 輸注 4 小時 → 100 mg/kg 輸注 16 小時", note: "體重以 100 kg 為上限計算", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }
+  - { id: iv, label: "Acetaminophen 中毒，21 小時方案", route: "IV", start: "150 mg/kg 輸注 60 分鐘", dose: "再 50 mg/kg 輸注 4 小時 → 100 mg/kg 輸注 16 小時", note: "體重以 100 kg 為上限計算（15 g → 5 g → 10 g）", ref: "FDA 仿單" }
   - { id: po, label: "Acetaminophen 中毒", route: "PO", start: "140 mg/kg", dose: "70 mg/kg q4h × 17 次", note: "1 小時內吐掉要重給", ref: "UCSF Hospital Handbook" }
 source:
   chapter: 58

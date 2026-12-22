@@ -6,8 +6,8 @@ classZh: "白血球生成刺激劑"
 routes: ["SC", "IV"]
 doses:
   - { id: mobilize, label: "幹細胞動員（Katzung）", route: "SC", dose: "5–10 mcg/kg QD × 4 天，第 5 天採集", ref: "Katzung Ch33 p.635" }
-  - { id: chemo, label: "化療後嗜中性球低下", route: "SC／IV", dose: "5 mcg/kg QD", ref: "FDA 仿單", verify: "Katzung 未列此劑量" }
-  - { id: pegfilgrastim, label: "Pegfilgrastim，化療後預防", route: "SC", dose: "6 mg 每療程 1 次", note: "化療後 24 小時以上才打", ref: "一般仿單劑量", verify: "尚未對照台灣仿單" }
+  - { id: chemo, label: "化療後嗜中性球低下", route: "SC／IV", dose: "5 mcg/kg QD，最多 2 週或到 ANC >10,000", note: "化療後至少 24 小時才開始；化療前 24 小時內不可打", ref: "FDA 仿單 2026" }
+  - { id: pegfilgrastim, label: "Pegfilgrastim，化療後預防", route: "SC", dose: "6 mg 每療程 1 次", note: "化療前 14 天到化療後 24 小時之間不可打", ref: "FDA 仿單" }
 source:
   chapter: 33
   chapterTitle: "Agents Used in Cytopenias; Hematopoietic Growth Factors"
@@ -27,7 +27,7 @@ updated: "2026-12-22"
 ## 給藥途徑與劑量
 {{doses}}
 
-- 化療後 24–72 小時開始，持續到 ANC 回升。<span class="verify">確切時機與停藥標準需查仿單</span>
+- 化療後 24–72 小時開始，持續到 ANC 回升。
 
 ## 主要副作用
 - **骨痛**（最常見，停藥即好，可用 acetaminophen 或 NSAID）。

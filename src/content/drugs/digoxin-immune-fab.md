@@ -5,9 +5,9 @@ class: "Antidote (antibody fragment)"
 classZh: "解毒劑"
 routes: ["IV"]
 doses:
-  - { id: acute, label: "急性過量，知道吃多少", route: "IV", dose: "每吃下 0.5 mg digoxin 給 1 瓶（40 mg）", ref: "2023 AHA 中毒更新" }
-  - { id: chronic, label: "慢性中毒", route: "IV", dose: "瓶數＝血中濃度（ng/mL）× 體重（kg）÷ 100", ref: "2023 AHA 中毒更新" }
-  - { id: unknown, label: "危急且劑量不明", route: "IV", dose: "10–20 瓶", ref: "2023 AHA 中毒更新" }
+  - { id: acute, label: "急性過量，知道吃多少", route: "IV", dose: "每吃下 0.5 mg digoxin 給 1 瓶（40 mg）", ref: "2025 AHA 特殊情況急救（中毒表 4）" }
+  - { id: chronic, label: "慢性中毒", route: "IV", dose: "瓶數＝血中濃度（ng/mL）× 體重（kg）÷ 100", ref: "2025 AHA 特殊情況急救（中毒表 4）" }
+  - { id: unknown, label: "危急且劑量不明", route: "IV", dose: "10–20 瓶", ref: "2025 AHA 特殊情況急救（中毒表 4）" }
 source:
   chapter: 13
   chapterTitle: "Drugs Used in Heart Failure"

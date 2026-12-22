@@ -4,7 +4,8 @@ class: "Iron chelator"
 classZh: "鐵螯合劑／解毒劑"
 routes: ["IV", "IM", "SC"]
 doses:
-  - { id: iron, label: "嚴重鐵中毒", route: "IV", dose: "15 mg/kg/h", note: "100 mg 約結合鐵 8.5 mg", ref: "Katzung Ch58 p.1103" }
+  - { id: iron, label: "嚴重鐵中毒（循環衰竭）", route: "IV", start: "1000 mg，速率最多 15 mg/kg/h", dose: "500 mg 輸注 4–12 小時，速率最多 125 mg/h", note: "24 小時最多 6000 mg；100 mg 約結合鐵 8.5 mg", ref: "FDA 仿單" }
+  - { id: iron-im, label: "急性鐵中毒，沒有休克", route: "IM", start: "1000 mg", dose: "500 mg q4–12h", note: "24 小時最多 6000 mg", ref: "FDA 仿單" }
 source:
   chapter: 57
   chapterTitle: "Heavy Metal Intoxication & Chelators"

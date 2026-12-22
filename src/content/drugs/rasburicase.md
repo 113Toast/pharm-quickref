@@ -5,7 +5,7 @@ classZh: "降尿酸（腫瘤溶解）"
 routes: ["IV"]
 doses:
   - { id: tls-prophylaxis, label: "腫瘤溶解症候群預防，高風險", route: "IV", dose: "3 mg 單次，必要時每日重複", note: "G6PD 缺乏禁用", ref: "NHS Scotland TLS 流程" }
-  - { id: tls-treatment, label: "腫瘤溶解症候群治療", route: "IV", dose: "0.2 mg/kg/day，最多 15 mg", note: "G6PD 缺乏禁用", ref: "NHS Scotland TLS 流程" }
+  - { id: tls-treatment, label: "腫瘤溶解症候群治療", route: "IV", dose: "0.2 mg/kg/day 輸注 30 分鐘，最多 5 天", note: "G6PD 缺乏禁用；NHS Scotland 每次上限 15 mg", ref: "美國仿單摘要（PDR）" }
 source:
   chapter: 54
   chapterTitle: "Cancer Chemotherapy"

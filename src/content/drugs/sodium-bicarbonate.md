@@ -5,7 +5,7 @@ class: "Alkalinizing agent / antidote"
 classZh: "鹼化劑／解毒劑"
 routes: ["IV", "PO"]
 doses:
-  - { id: tca, label: "TCA 等鈉通道阻斷劑中毒", route: "IV", dose: "50–150 mEq 推注，再以 150 mEq/L 溶液 1–3 mL/kg/h", note: "課本 1–2 mEq/kg；避免血鈉與 pH 過高", ref: "2023 AHA 中毒更新" }
+  - { id: tca, label: "TCA 等鈉通道阻斷劑中毒", route: "IV", dose: "50–150 mEq 推注，再以 150 mEq/L 溶液 1–3 mL/kg/h", note: "課本 1–2 mEq/kg；避免血鈉與 pH 過高", ref: "2025 AHA 特殊情況急救（中毒表 4）" }
 source:
   chapter: 58
   chapterTitle: "Management of the Poisoned Patient"

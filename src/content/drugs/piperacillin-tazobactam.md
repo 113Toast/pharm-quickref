@@ -7,6 +7,7 @@ classZh: "β-lactam：青黴素類"
 routes: ["IV"]
 doses:
   - { id: book1, label: "一般劑量", route: "IV", dose: "3.375–4.5 g q4–6h", note: "CrCl≈50 用 50–75%；CrCl≈10 用 25–33%", ref: "Katzung Ch43 p.839–840, 846" }
+  - { id: fn, label: "發燒性嗜中性球低下", route: "IV", dose: "4.5 g q8h，延長輸注", note: "腎功能差減量", ref: "Stony Brook FN 流程 2023" }
   - { id: book2, label: "兒童", route: "IV", dose: "240–300 mg/kg/day 分 3–4 次", ref: "Katzung Ch43 p.839–840, 846" }
 source:
   chapter: 43

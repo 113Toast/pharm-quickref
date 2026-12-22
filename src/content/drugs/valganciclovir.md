@@ -7,7 +7,7 @@ routes: ["PO"]
 highAlert: true
 doses:
   - { id: retinitis, label: "CMV 視網膜炎", route: "PO", start: "誘導 900 mg BID × 21 天", dose: "維持 900 mg QD", ref: "Katzung Ch49 p.915" }
-  - { id: prophylaxis, label: "移植病人 CMV 預防", route: "PO", dose: "900 mg QD", ref: "Katzung Ch49 p.915" }
+  - { id: prophylaxis, label: "移植病人 CMV 預防", route: "PO", dose: "900 mg QD", note: "CrCl 40–59 用 450 mg QD；25–39 用 450 mg 隔日；10–24 用 450 mg 每週 2 次。腎功能正常者不要用 450 mg QD", ref: "2025 移植 CMV 國際共識" }
 source:
   chapter: 49
   chapterTitle: "Antiviral Agents"

@@ -4,7 +4,7 @@ class: "Anti-IL-2 receptor (CD25) monoclonal antibody"
 classZh: "免疫抑制劑（抗 CD25）"
 routes: ["IV"]
 doses:
-  - { id: kidney, label: "腎移植誘導，低風險", route: "IV", dose: "20 mg，第 0、4 天", ref: "UNC 移植流程 2017" }
+  - { id: kidney, label: "腎移植誘導，低風險", route: "IV", dose: "20 mg × 2 次：手術前 2 小時內、術後第 4 天", note: "兒童 <35 kg 每次 10 mg", ref: "FDA 仿單" }
 source:
   chapter: 55
   chapterTitle: "Immunopharmacology"
@@ -28,4 +28,4 @@ updated: "2026-12-22"
 - 對本品過敏。
 
 ## 藥師重點
-- 通常移植前 2 小時與術後第 4 天各一劑。
+- 第一劑後若有嚴重過敏或移植腎已失去功能，不給第二劑。

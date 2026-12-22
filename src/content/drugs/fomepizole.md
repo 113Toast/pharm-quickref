@@ -4,7 +4,7 @@ class: "Alcohol dehydrogenase inhibitor"
 classZh: "解毒劑（甲醇、乙二醇）"
 routes: ["IV"]
 doses:
-  - { id: alcohol, label: "甲醇、乙二醇中毒", route: "IV", start: "15 mg/kg", dose: "10 mg/kg q12h × 4 次，再 15 mg/kg q12h", note: "透析時要加給", ref: "一般仿單劑量", verify: "維持劑量需對照仿單；課本寫 15 mg/kg q12h" }
+  - { id: alcohol, label: "甲醇、乙二醇中毒", route: "IV", start: "15 mg/kg", dose: "10 mg/kg q12h × 4 次，再 15 mg/kg q12h", note: "每次輸注 30 分鐘；透析時改 q4h", ref: "紐西蘭 Medsafe 仿單" }
 source:
   chapter: 58
   chapterTitle: "Management of the Poisoned Patient"

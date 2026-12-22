@@ -13,15 +13,22 @@ guidelines:
   - name: "ONS/ASCO 化療外滲處理流程"
     year: 2026
   - name: "ASCO 免疫檢查點抑制劑副作用指引"
-    year: 2018
-    note: "2021 有更新版，尚未讀到全文"
+    year: 2021
+    note: "讀自二手摘要；分級處理原則與 2018 版相同"
+  - name: "IDSA 癌症病人發燒性嗜中性球低下指引"
+    year: 2010
+  - name: "ECIL-10 發燒性嗜中性球低下建議（二手摘要）"
+    year: 2025
+  - name: "Stony Brook 發燒性嗜中性球低下流程"
+    year: 2023
+    note: "單一醫院流程，劑量來源"
   - name: "Montefiore Einstein 發燒性嗜中性球低下流程"
     year: 2024
     note: "單一醫院流程，年份需查證"
   - name: "NHS Scotland 腫瘤溶解症候群流程"
     year: 2025
     note: "年份需查證"
-drugs: ["filgrastim", "cefepime", "meropenem", "vancomycin", "allopurinol", "methylprednisolone", "prednisone", "infliximab", "ondansetron"]
+drugs: ["filgrastim", "cefepime", "meropenem", "piperacillin-tazobactam", "vancomycin", "allopurinol", "methylprednisolone", "prednisone", "infliximab", "ondansetron"]
 related: ["nausea-vomiting", "pain", "sepsis", "vte"]
 updated: "2026-12-22"
 ---
@@ -80,14 +87,15 @@ updated: "2026-12-22"
 | 情況 | 抗生素 | 劑量 |
 |---|---|---|
 | 首選 | Cefepime | {{cefepime.fn}} |
+| 首選，懷疑腹內或厭氧菌 | Piperacillin/tazobactam | {{piperacillin-tazobactam.fn}} |
 | ESBL 史、不穩定、近期用 cefepime 很久 | Meropenem | {{meropenem.fn}} |
 | 嚴重 β-lactam 過敏 | Aztreonam＋vancomycin | {{aztreonam.fn}} |
 
-〔Montefiore 流程〕
+〔2010 IDSA〕〔2025 ECIL-10〕；劑量〔Stony Brook、Montefiore 流程〕
 
-- **不必常規加 vancomycin**。要加的情況：肺炎、皮膚軟組織或導管感染、MRSA 史、革蘭氏陽性菌血症、敗血性休克〔Montefiore 流程〕。
-- 用廣效抗生素 4–7 天仍發燒：找黴菌，考慮經驗性抗黴菌藥。
-- 48–72 小時重新評估；退燒且 ANC >500 可停。
+- **不必常規加 vancomycin**。要加的情況：肺炎、皮膚軟組織或導管感染、MRSA 史、革蘭氏陽性菌血症、敗血性休克；2 天後沒有革蘭氏陽性菌就停〔2010 IDSA〕。
+- 用廣效抗生素 4–7 天仍發燒，且預計低下超過 7 天：找黴菌，考慮經驗性抗黴菌藥〔2010 IDSA〕。
+- 48–72 小時重新評估；原則上用到 ANC ≥500〔2010 IDSA〕。
 - 低風險（MASCC ≥21、狀況穩定）可口服 ciprofloxacin＋amoxicillin/clavulanate 門診治療。
 - **不要量肛溫、不要用塞劑**。
 
@@ -115,7 +123,7 @@ updated: "2026-12-22"
 〔NHS Scotland 流程〕
 
 - 充分輸液；高風險者最密每 6 小時驗電解質、尿酸、腎功能〔NHS Scotland 流程〕。
-- **Rasburicase 前先驗 G6PD**，缺乏者禁用；抽血檢體要**冰浴**。
+- **Rasburicase 前先驗 G6PD**，缺乏者禁用；尿酸檢體用預冷的 heparin 管、**冰浴**、4 小時內驗〔美國仿單摘要〕。
 - 不要常規補鈣，有症狀才補；不需常規鹼化尿液。
 
 ## 外滲
@@ -134,7 +142,7 @@ updated: "2026-12-22"
 
 〔2026 ONS/ASCO〕
 
-- 使用 dexrazoxane 前 15 分鐘移除冰敷。
+- 使用 dexrazoxane 前 15 分鐘移除冰敷；腎功能差（CrCl <40）劑量減半〔FDA 仿單〕。
 
 ## 免疫治療副作用
 - PD-1、PD-L1、CTLA-4 抑制劑可影響任何器官，**停藥後幾個月仍可能發生**。
@@ -146,10 +154,11 @@ updated: "2026-12-22"
 | 3 | 暫停 | {{prednisone.irae-3}} |
 | 4 | **永久停用**（可用荷爾蒙補充的內分泌問題除外） | 同第 3 級 |
 
-〔2018 ASCO〕
+〔2021 ASCO〕
 
-- 第 3 級以上改善後，類固醇至少花 **4–6 週**慢慢減〔2018 ASCO〕；同時預防肺囊蟲與保護胃與骨。
-- **48–72 小時沒改善** → 部分毒性可加 infliximab（{{infliximab.irae}}）〔2018 ASCO〕；**肝炎不要用 infliximab**，改 mycophenolate。
+- 第 3 級以上改善後，類固醇至少花 **4–6 週**慢慢減〔2021 ASCO〕；同時預防肺囊蟲與保護胃與骨。
+- **48–72 小時沒改善** → 部分毒性可加 infliximab（{{infliximab.irae}}）〔2021 ASCO〕；**肝炎不要用 infliximab**，改 mycophenolate。
+- 結腸炎用類固醇 3–5 天沒效就加；infliximab 仍無效改 vedolizumab〔SITC〕。用前先篩 TB、HBV、HIV。
 - **心肌炎、嚴重神經毒性、SJS/TEN**：不管等級都停藥並住院。
 - 內分泌：甲狀腺低下補 levothyroxine；懷疑腎上腺不足時**先補類固醇再補甲狀腺素**。
 - 腹瀉不要只給 loperamide，先想結腸炎。
@@ -167,4 +176,5 @@ updated: "2026-12-22"
 
 ## 出處說明
 - 沒有標出處的條目是一般藥學常識，<span class="verify">尚未逐條對照原文</span>。
-- Pegfilgrastim 劑量依一般仿單整理，<span class="verify">使用前請對照台灣仿單</span>。
+- 發燒性嗜中性球低下的劑量來自單一醫院流程，IDSA 指引沒有列劑量，<span class="verify">請以院內抗生素指引為準</span>。
+- Pegfilgrastim、dexrazoxane 已對照 FDA 仿單；台灣仿單<span class="verify">需查證</span>。

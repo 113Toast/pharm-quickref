@@ -7,7 +7,7 @@ routes: ["IM", "IV"]
 doses:
   - { id: b12, label: "B12 缺乏，無神經症狀", route: "IM", start: "1000 mcg 每週 3 次 × 2 週", dose: "1000 mcg 每 2–3 個月", ref: "GPnotebook" }
   - { id: b12-neuro, label: "B12 缺乏，有神經症狀", route: "IM", start: "1000 mcg 隔日 1 次到不再進步", dose: "1000 mcg 每 2 個月", ref: "GPnotebook" }
-  - { id: cyanide, label: "氰化物中毒", route: "IV", dose: "5 g，輸注 15 分鐘", ref: "2023 AHA 中毒更新" }
+  - { id: cyanide, label: "氰化物中毒", route: "IV", dose: "5 g，輸注 15 分鐘", ref: "2025 AHA 特殊情況急救（中毒表 4）" }
 source:
   chapter: 33
   chapterTitle: "Agents Used in Cytopenias; Hematopoietic Growth Factors"

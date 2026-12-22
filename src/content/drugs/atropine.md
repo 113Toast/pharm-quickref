@@ -9,7 +9,7 @@ doses:
   - { id: "d1", label: "有機磷中毒", route: "IV", dose: "1–2 mg 每 5–15 分鐘，直到口乾、瞳孔不再縮小；嚴重時可達 1 g/day、持續數週", ref: "Katzung Ch8 p.130–138" }
   - { id: "d2", label: "蘑菇中毒", route: "注射", dose: "1–2 mg", ref: "Katzung Ch8 p.130–138" }
   - { id: "d3", label: "腸胃或泌尿", route: "PO", dose: "0.4 mg TID–QID（表 8–3）", ref: "Katzung Ch8 p.130–138" }
-  - { id: op, label: "有機磷或 carbamate 中毒", route: "IV", dose: "1–2 mg，每 5 分鐘加倍，到分泌物與喘鳴消失", note: "之後每小時輸注有效總量的 10–20%，最多 2 mg/h", ref: "2023 AHA 中毒更新" }
+  - { id: op, label: "有機磷或 carbamate 中毒", route: "IV", dose: "1–2 mg，每 5 分鐘加倍，到分泌物與喘鳴消失", note: "之後每小時輸注有效總量的 10–20%，最多 2 mg/h", ref: "2025 AHA 特殊情況急救（中毒表 4）" }
 highAlert: false
 source:
   chapter: 8

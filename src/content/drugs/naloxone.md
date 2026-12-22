@@ -6,7 +6,7 @@ classZh: "解毒劑"
 routes: ["IV", "IM", "SC", "鼻噴"]
 doses:
   - { id: opioid, label: "鴉片類過量，呼吸 ≤8 次/分且叫不醒", route: "IV", dose: "0.02 mg 慢推，每 2 分鐘重複到呼吸改善", note: "0.4 mg 加 NS 稀釋成 10 mL（0.04 mg/mL），每次 0.5 mL", ref: "MD Anderson 癌痛流程" }
-  - { id: overdose, label: "鴉片類過量急救", route: "IV／IM，或鼻噴", dose: "0.2–2 mg IV／IM，或鼻噴 2–4 mg，每 2–3 分鐘可重複", note: "反覆抑制時輸注：有效量的 2/3 每小時", ref: "2023 AHA 中毒更新" }
+  - { id: overdose, label: "鴉片類過量急救", route: "IV／IM，或鼻噴", dose: "0.2–2 mg IV／IM，或鼻噴 2–4 mg，每 2–3 分鐘可重複", note: "反覆抑制時輸注：有效量的 2/3 每小時", ref: "2025 AHA 特殊情況急救（中毒表 4）" }
 source:
   chapter: 31
   chapterTitle: "Opioid Agonists & Antagonists"

@@ -6,7 +6,7 @@ classZh: "免疫抑制劑（抗代謝）"
 routes: ["PO", "IV"]
 doses:
   - { id: sle, label: "狼瘡與狼瘡腎炎", route: "PO", dose: "2–3 g/day 分次，最多 3 g/day", ref: "2025 ACR SLE 表 5" }
-  - { id: kidney, label: "腎移植維持", route: "PO", dose: "750–1000 mg BID", ref: "UNC 移植流程 2017" }
+  - { id: kidney, label: "腎移植維持", route: "PO／IV", dose: "1 g BID", note: "GFR <25 時不要超過 1 g BID；ANC <1300 時減量或暫停", ref: "FDA 仿單 2026" }
 source:
   chapter: 55
   chapterTitle: "Immunopharmacology"

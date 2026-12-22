@@ -4,7 +4,7 @@ class: "Reducing agent"
 classZh: "解毒劑（變性血紅素血症）"
 routes: ["IV"]
 doses:
-  - { id: methb, label: "變性血紅素血症", route: "IV", dose: "1–2 mg/kg，必要時每小時重複，總量最多 5–7 mg/kg", note: "G6PD 缺乏避免", ref: "2023 AHA 中毒更新" }
+  - { id: methb, label: "變性血紅素血症", route: "IV", dose: "1–2 mg/kg，必要時每小時重複，總量最多 5–7 mg/kg", note: "仿單較保守：1 mg/kg 輸注 5–30 分鐘，1 小時後最多再給 1 次；eGFR 15–59 只給 1 次", ref: "2025 AHA 特殊情況急救（中毒表 4）；FDA 仿單" }
 source:
   chapter: 58
   chapterTitle: "Management of the Poisoned Patient"

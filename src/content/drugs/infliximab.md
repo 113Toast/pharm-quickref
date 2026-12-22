@@ -9,7 +9,7 @@ doses:
   - { id: maint, label: "IBD 維持", route: "IV", dose: "5 mg/kg q8 週", ref: "Katzung Ch62 p.1176" }
   - { id: certolizumab, label: "Certolizumab（CD）", route: "SC", dose: "400 mg 第 0、2、4 週，之後 q4 週", ref: "Katzung Ch62 p.1176" }
   - { id: psoriasis, label: "乾癬", route: "IV", start: "5 mg/kg 第 0、2、6 週", dose: "5 mg/kg 每 8 週", ref: "AAFP 乾癬綜論 2023" }
-  - { id: irae, label: "免疫治療結腸炎，類固醇無效", route: "IV", dose: "5 mg/kg", ref: "一般仿單劑量", verify: "需對照 ASCO 指引" }
+  - { id: irae, label: "免疫治療結腸炎，類固醇無效", route: "IV", dose: "5 mg/kg 第 0、2、6 週", note: "先篩 TB、HBV、HIV", ref: "SITC irAE 指引" }
 source:
   chapter: 62
   chapterTitle: "Drugs Used in the Treatment of Gastrointestinal Diseases"
