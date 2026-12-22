@@ -89,7 +89,7 @@ let cache;
 export function loadSite() {
   if (cache) return cache;
   const drugs = readMd('drugs'), diseases = readMd('diseases');
-  const pending = Object.entries(parse(readFileSync(PENDING, 'utf8'))).map(([id, v]) => ({ id, data: { name: id, ...(v || {}) } }));
+  const pending = Object.entries(parse(readFileSync(PENDING, 'utf8')) || {}).map(([id, v]) => ({ id, data: { name: id, ...(v || {}) } }));
   // 等於任何一個藥的英文分類的別名（例如 Macrolide）也是分類，不是藥名
   const classes = new Set(drugs.map((d) => d.data.class.toLowerCase()));
   const drugEntries = drugs.flatMap((d) => drugTerms(d, classes).map((t) => [t, `/drugs/${d.id}.html`]));
