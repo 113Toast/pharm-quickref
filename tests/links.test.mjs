@@ -33,7 +33,7 @@ test('藥物頁：病名連到疾病頁或章節，不把肺高血壓當高血�
 });
 
 test('沒有藥物頁的藥不產生連結', () => {
-  assert.deepEqual(links(run('diseases/heart-failure', el('p', text('letrozole、anastrozole')))), []);
+  assert.deepEqual(links(run('diseases/heart-failure', el('p', text('goserelin、triptorelin')))), []);
 });
 
 test('劑量只從資料讀取；引用錯誤會讓建置失敗', () => {
