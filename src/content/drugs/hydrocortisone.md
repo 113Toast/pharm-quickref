@@ -5,6 +5,7 @@ class: "Short-acting glucocorticoid (with mineralocorticoid activity)"
 classZh: "類固醇"
 routes: ["PO", "IV", "IM", "外用", "灌腸"]
 doses:
+  - { id: ibd, label: "IBD 重度住院", route: "IV", dose: "100 mg q6–8h（約 300 mg/day）", ref: "IBD 講義" }
   - { id: cap, label: "重症社區型肺炎", route: "IV", dose: "200 mg/day，約 4–8 天後減量", ref: "CAPE COD 試驗", verify: "需查證指引原文" }
   - { id: shock, label: "敗血性休克", route: "IV", dose: "200 mg/day（50 mg q6h 或連續輸注）", ref: "2021 SSC", verify: "2026 版劑量需對照原文" }
   - { id: adrenal-crisis, label: "急性腎上腺功能不全", route: "IV", dose: "100 mg q8h 至穩定，5 天內逐步減到維持劑量", ref: "Katzung Ch39 p.747" }

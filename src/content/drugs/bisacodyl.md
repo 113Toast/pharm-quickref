@@ -4,6 +4,9 @@ aliases: ["Dulcolax", "Senna", "Sennoside", "Cascara", "Stimulant laxative", "�
 class: "Stimulant laxative"
 classZh: "瀉劑與止瀉藥"
 routes: ["PO", "肛門塞劑"]
+doses:
+  - { id: po, label: "便秘", route: "PO", dose: "5–15 mg", ref: "便秘腹瀉講義" }
+  - { id: pr, label: "便秘", route: "栓劑", dose: "10 mg", ref: "便秘腹瀉講義" }
 source:
   chapter: 62
   chapterTitle: "Drugs Used in the Treatment of Gastrointestinal Diseases"
@@ -21,6 +24,8 @@ updated: "2026-12-22"
 - 神經功能受損、長期臥床病人可能需要長期使用。
 
 ## 給藥途徑與劑量
+{{doses}}
+
 | 藥物 | 途徑 | 排便時間 |
 |---|---|---|
 | Bisacodyl | 口服 | 6–10 小時 |

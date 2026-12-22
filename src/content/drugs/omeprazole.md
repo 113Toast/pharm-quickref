@@ -5,7 +5,10 @@ class: "Proton pump inhibitor"
 classZh: "制酸劑與胃黏膜保護"
 routes: ["PO", "IV"]
 doses:
-  - { id: gerd, label: "消化性潰瘍或 GERD", route: "PO", dose: "20–40 mg QD，早餐前 30–60 分鐘", ref: "Katzung Ch62 p.1158" }
+  - { id: gerd, label: "GERD", route: "PO", dose: "20 mg QD", ref: "GERD 講義" }
+  - { id: pud, label: "消化性潰瘍", route: "PO", dose: "20–40 mg/day", ref: "消化性潰瘍講義" }
+  - { id: sup, label: "壓力性潰瘍預防", route: "IV／PO", dose: "20–40 mg PO/NG q12–24h", ref: "消化性潰瘍講義" }
+  - { id: katzung, label: "消化性潰瘍或 GERD（Katzung）", route: "PO", dose: "20–40 mg QD，早餐前 30–60 分鐘", ref: "Katzung Ch62 p.1158" }
   - { id: rebleed, label: "潰瘍出血後預防再出血（口服）", route: "PO", dose: "40 mg BID × 3–5 天", ref: "Katzung Ch62 p.1160" }
   - { id: gastrinoma, label: "胃泌素瘤", route: "PO", dose: "60–120 mg/day（調到基礎胃酸 < 5–10 mEq/h）", ref: "Katzung Ch62 p.1160" }
   - { id: esomeprazole, label: "Esomeprazole", route: "PO", dose: "20–40 mg QD", ref: "Katzung Ch62 p.1158" }

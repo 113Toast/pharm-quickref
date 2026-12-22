@@ -5,6 +5,8 @@ class: "Somatostatin analog"
 classZh: "瀉劑與止瀉藥"
 routes: ["IV", "SC", "IM（長效）"]
 doses:
+  - { id: varices, label: "靜脈曲張出血", route: "IV", start: "50 mcg 推注", dose: "50 mcg/h，2–5 天", ref: "肝硬化講義" }
+  - { id: hrs, label: "肝腎症候群，併 midodrine", route: "SC", dose: "100–200 mcg TID", ref: "肝硬化講義" }
   - { id: variceal, label: "食道靜脈曲張出血", route: "IV 連續輸注", dose: "50 mcg/h × 3–5 天（somatostatin 250 mcg/h）", ref: "Katzung Ch62 p.1180" }
   - { id: diarrhea, label: "分泌性腹瀉（傾倒症候群、短腸、AIDS 等）", route: "SC", dose: "100–250 mcg（高劑量抑制蠕動）", ref: "Katzung Ch62 p.1167" }
   - { id: motility, label: "刺激小腸蠕動（細菌過度生長、硬皮症假性阻塞）", route: "SC", dose: "50 mcg（低劑量）", ref: "Katzung Ch62 p.1167" }

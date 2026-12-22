@@ -5,6 +5,7 @@ class: "Peripheral opioid agonist (antidiarrheal)"
 classZh: "瀉劑與止瀉藥"
 routes: ["PO"]
 doses:
+  - { id: diarrhea, label: "腹瀉", route: "PO", start: "4 mg", dose: "每次稀便後 2 mg，最多 16 mg/day", ref: "便秘腹瀉講義" }
   - { id: std, label: "急性腹瀉", route: "PO", dose: "2 mg QD–QID", ref: "Katzung Ch62 p.1166" }
   - { id: diphenoxylate, label: "Diphenoxylate/atropine", route: "PO", dose: "每錠 2.5 mg/0.025 mg", ref: "Katzung Ch62 p.1166" }
   - { id: eluxadoline, label: "Eluxadoline（腸躁症腹瀉型）", route: "PO", dose: "100 mg BID；膽囊切除後、輕中度肝病或副作用時 75 mg BID", ref: "Katzung Ch62 p.1166–1167" }

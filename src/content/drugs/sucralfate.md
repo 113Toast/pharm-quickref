@@ -5,6 +5,7 @@ class: "Mucosal protective agent"
 classZh: "制酸劑與胃黏膜保護"
 routes: ["PO", "鼻胃管"]
 doses:
+  - { id: pud, label: "消化性潰瘍", route: "PO", dose: "1 g QID", ref: "消化性潰瘍講義" }
   - { id: std, label: "一般", route: "PO", dose: "1 g QID，空腹（飯前至少 1 小時）", ref: "Katzung Ch62 p.1161" }
 source:
   chapter: 62

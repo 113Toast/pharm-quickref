@@ -5,6 +5,8 @@ class: "Nitroimidazole (antibacterial and antiprotozoal)"
 classZh: "其他抗菌藥"
 routes: ["PO", "IV", "陰道"]
 doses:
+  - { id: hp-triple, label: "H. pylori 三合一，PCN 過敏", route: "PO", dose: "500 mg BID", ref: "消化性潰瘍講義" }
+  - { id: cd, label: "CD 會陰病灶", route: "PO", dose: "10–20 mg/kg/day", ref: "IBD 講義" }
   - { id: surgical, label: "手術預防（單次）", route: "IV", dose: "500 mg", ref: "2013 ASHP/IDSA" }
   - { id: pid, label: "PID", route: "PO／IV", dose: "500 mg q12h，共 14 天", ref: "2021 CDC" }
   - { id: bv, label: "細菌性陰道炎、女性滴蟲", route: "PO", dose: "500 mg BID × 7 天", ref: "2021 CDC" }

@@ -4,6 +4,8 @@ aliases: ["Phenothiazine antiemetic", "Promethazine", "Droperidol", "Dronabinol"
 class: "Dopamine antagonist (phenothiazine) antiemetic"
 classZh: "腸胃蠕動與止吐藥"
 routes: ["PO", "IM", "IV", "肛門塞劑"]
+doses:
+  - { id: nv, label: "噁心嘔吐", route: "PO", dose: "5–10 mg q6–8h", ref: "噁心嘔吐講義" }
 source:
   chapter: 62
   chapterTitle: "Drugs Used in the Treatment of Gastrointestinal Diseases"
@@ -23,7 +25,9 @@ updated: "2026-12-22"
 - Droperidol：只給對其他藥物反應不佳者。
 
 ## 給藥途徑與劑量
-- 書中未載，需查仿單。
+{{doses}}
+
+- Katzung 未載劑量，上表取自治療學講義。
 
 ## 主要副作用
 - 鎮靜、錐體外症狀、低血壓。

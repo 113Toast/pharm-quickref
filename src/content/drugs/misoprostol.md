@@ -4,6 +4,8 @@ aliases: ["Cytotec", "PGE1 analog", "Prostaglandin analog"]
 class: "Prostaglandin E1 analog"
 classZh: "制酸劑與胃黏膜保護"
 routes: ["PO"]
+doses:
+  - { id: pud, label: "NSAID 潰瘍預防", route: "PO", dose: "100–200 mcg QID", ref: "消化性潰瘍講義" }
 source:
   chapter: 62
   chapterTitle: "Drugs Used in the Treatment of Gastrointestinal Diseases"
@@ -20,7 +22,9 @@ updated: "2026-12-22"
 - 產科用途見 Ch18。<span class="verify">需查證</span>
 
 ## 給藥途徑與劑量
-- t½ < 30 分鐘 → 每天 3–4 次。劑量：書中未載，需查仿單。
+{{doses}}
+
+- t½ < 30 分鐘 → 每天 3–4 次。Katzung 未載劑量，上表取自治療學講義。
 - 經尿排除，但腎功能不全**不需減量**。
 
 ## 主要副作用

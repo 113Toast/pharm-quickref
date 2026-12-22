@@ -5,6 +5,8 @@ class: "Intermediate-acting glucocorticoid"
 classZh: "類固醇"
 routes: ["PO", "IV（prednisolone）"]
 doses:
+  - { id: asthma, label: "氣喘急性發作", route: "PO", dose: "30–60 mg/day，5–10 天", ref: "Katzung Ch20 p.378" }
+  - { id: ibd, label: "IBD 中重度誘導", route: "PO", dose: "40–60 mg/day", ref: "IBD 講義" }
   - { id: severe-autoimmune, label: "侵犯重要器官的嚴重自體免疫疾病（起始）", route: "PO", dose: "1 mg/kg/day 分次，症狀控制後逐步減量", ref: "Katzung Ch39 p.751" }
   - { id: asthma-burst, label: "氣喘或 COPD 急性發作", route: "PO", dose: "30–60 mg/day × 5–10 天", ref: "Katzung Ch20 p.373" }
 source:

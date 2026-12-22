@@ -5,7 +5,10 @@ class: "Proton pump inhibitor"
 classZh: "制酸劑與胃黏膜保護"
 routes: ["PO", "IV"]
 doses:
-  - { id: gerd, label: "消化性潰瘍或 GERD", route: "PO", dose: "40 mg QD，早餐前", ref: "Katzung Ch62 p.1158" }
+  - { id: gerd, label: "GERD", route: "PO", dose: "40 mg QD", ref: "GERD 講義" }
+  - { id: pud, label: "消化性潰瘍", route: "PO", dose: "40–80 mg/day", ref: "消化性潰瘍講義" }
+  - { id: sup, label: "壓力性潰瘍預防", route: "IV／PO", dose: "40 mg IV／PO q24h", ref: "消化性潰瘍講義" }
+  - { id: katzung, label: "消化性潰瘍或 GERD（Katzung）", route: "PO", dose: "40 mg QD，早餐前", ref: "Katzung Ch62 p.1158" }
   - { id: bleed, label: "潰瘍出血（高風險潰瘍）", route: "IV", start: "80 mg 推注", dose: "8 mg/h 連續輸注 × 3–5 天", ref: "Katzung Ch62 p.1160" }
 source:
   chapter: 62

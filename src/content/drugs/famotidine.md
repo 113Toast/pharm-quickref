@@ -5,6 +5,7 @@ class: "H2-receptor antagonist"
 classZh: "制酸劑與胃黏膜保護"
 routes: ["PO", "IV"]
 doses:
+  - { id: pud, label: "消化性潰瘍", route: "PO", dose: "20 mg BID 或 40 mg HS", ref: "消化性潰瘍講義" }
   - { id: ulcer, label: "急性十二指腸或胃潰瘍", route: "PO", dose: "40 mg HS 或 20 mg BID", ref: "Katzung Ch62 p.1156" }
   - { id: gerd, label: "GERD", route: "PO", dose: "20 mg BID", ref: "Katzung Ch62 p.1156" }
   - { id: sup, label: "壓力性出血預防", route: "IV", dose: "20 mg q12h（IV 輸注 30 分鐘以上）", ref: "Katzung Ch62 p.1156–1157" }

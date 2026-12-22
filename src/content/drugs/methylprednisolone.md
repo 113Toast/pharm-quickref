@@ -5,6 +5,8 @@ class: "Intermediate-acting glucocorticoid"
 classZh: "類固醇"
 routes: ["PO", "IV", "IM"]
 doses:
+  - { id: asthma, label: "氣喘急性發作", route: "IV", dose: "0.5–1 mg/kg q6–12h，5–10 天", ref: "Katzung Ch20 p.378" }
+  - { id: ibd, label: "UC 重度住院", route: "IV", dose: "60 mg/day", ref: "IBD 講義" }
   - { id: asthma-severe, label: "嚴重氣喘發作", route: "IV", dose: "0.5–1 mg/kg q6–12h，共 5–10 天", ref: "Katzung Ch20 p.373" }
 source:
   chapter: 39
