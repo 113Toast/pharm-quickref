@@ -66,7 +66,7 @@ updated: "2026-12-22"
 
 | 起效時間 | 類別與藥物 |
 |---|---|
-| 1–3 天（軟便） | 纖維（psyllium、methylcellulose、polycarbophil）、PEG 3350 {{peg-3350.constipation}}、docusate、lactulose、sorbitol |
+| 1–3 天（軟便） | 纖維（psyllium、methylcellulose、polycarbophil）、PEG 3350 {{polyethylene-glycol.constipation}}、docusate、lactulose、sorbitol |
 | 6–12 小時 | bisacodyl 口服 {{bisacodyl.po}}、senna、低劑量鎂鹽 |
 | 1–6 小時（水瀉） | 高劑量鎂鹽、磷酸鈉、bisacodyl 栓劑 {{bisacodyl.pr}}、PEG 清腸液 4 L |
 | <30 分鐘 | 甘油栓劑 |

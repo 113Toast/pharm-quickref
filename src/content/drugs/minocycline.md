@@ -1,6 +1,6 @@
 ---
 name: Minocycline
-aliases: ["Tetracycline"]
+aliases: []
 class: "Tetracycline"
 classZh: "四環黴素類"
 groups: ["四環黴素類"]

@@ -1,6 +1,6 @@
 ---
 name: Alogliptin
-aliases: ["DPP-4 inhibitor", "Nesina", "Saxagliptin", "Vildagliptin"]
+aliases: ["DPP-4 inhibitor", "Nesina", "Vildagliptin"]
 class: "DPP-4 inhibitor"
 classZh: "DPP-4 抑制劑"
 groups: ["口服降血糖藥"]

@@ -1,6 +1,6 @@
 ---
 name: Doxycycline
-aliases: ["Tetracycline", "四環黴素類"]
+aliases: ["四環黴素類"]
 class: "Tetracycline"
 classZh: "四環黴素類"
 groups: ["四環黴素類", "抗 MRSA 藥（vancomycin 等）", "抗寄生蟲與抗瘧藥"]

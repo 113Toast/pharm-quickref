@@ -1,6 +1,6 @@
 ---
 name: Canagliflozin
-aliases: ["SGLT2 inhibitor", "Gliflozin", "Invokana", "Ertugliflozin"]
+aliases: ["SGLT2 inhibitor", "Gliflozin", "Invokana"]
 class: "SGLT2 inhibitor"
 classZh: "SGLT2 抑制劑"
 groups: ["口服降血糖藥"]

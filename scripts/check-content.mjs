@@ -1,5 +1,5 @@
 // 內容檢查：npm run check（npm run build 也會先跑）。有「錯誤」時結束碼為 1，建置與部署會停止。
-// 錯誤：引用了不存在的劑量／頁面、〈頁名〉找不到、singleSource 頁面手寫劑量、藥物沒有導覽分類（groups）。
+// 錯誤：引用了不存在的劑量／頁面、〈頁名〉找不到、singleSource 頁面手寫劑量、藥物沒有導覽分類（groups）、藥名重複。
 // 警告：疾病頁提到但沒有藥物頁的藥、其他疾病頁尚未改成引用的手寫劑量。
 // 加 --verbose 會列出每一筆位置。
 import { taxonomyErrors } from '../src/data/taxonomy.mjs';
@@ -16,6 +16,18 @@ const DOSE = /\d[\d,.–-]*\s?(?:mg|mcg|µg|g|U|IU)(?![A-Za-z])(?!\/(?:d?L|\d*\s
 const LOOKS_LIKE_DRUG = /\b[a-z]{3,}(?:pril|sartan|olol|dipine|statin|azole|cillin|mycin|floxacin|cycline|penem|xaban|gatran|gliflozin|gliptin|glutide|parin|mab|tinib|vir|prazole|tidine|setron|thiazide|semide|lukast|terol)\b/gi;
 // 字尾相符但屬於類別名或化學名
 const CLASS_OK = new Set(['penicillin', 'aminopenicillin', 'carbapenem', 'tetracycline', 'glycylcycline', 'anthracycline', 'methylthiotetrazole']);
+
+// 同名的藥物頁，或別名等於另一個藥的名稱：內文會因為指向兩頁而不連結
+const nameOwner = new Map();
+for (const d of drugs) {
+  const k = d.data.name.toLowerCase();
+  if (nameOwner.has(k)) errors.push(`drugs/${d.id}.md 與 drugs/${nameOwner.get(k)}.md 同名`);
+  nameOwner.set(k, d.id);
+}
+for (const d of drugs) for (const a of [...(d.data.aliases || []), ...(d.data.terms || [])]) {
+  const owner = nameOwner.get(a.toLowerCase());
+  if (owner && owner !== d.id) errors.push(`drugs/${d.id}.md 的別名「${a}」已有自己的藥物頁（${owner}.md），請刪除`);
+}
 
 for (const [coll, list] of [['drugs', drugs], ['diseases', diseases]]) {
   for (const p of list) {

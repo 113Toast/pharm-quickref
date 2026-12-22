@@ -1,6 +1,6 @@
 ---
 name: Omeprazole
-aliases: ["PPI", "Proton pump inhibitor", "氫離子幫浦抑制劑", "Esomeprazole", "Lansoprazole", "Dexlansoprazole", "Rabeprazole", "Losec", "Nexium", "Takepron", "Pariet"]
+aliases: ["PPI", "Proton pump inhibitor", "氫離子幫浦抑制劑", "Losec", "Nexium", "Takepron", "Pariet"]
 class: "Proton pump inhibitor"
 classZh: "胃酸抑制劑（PPI）"
 groups: ["胃酸抑制劑（PPI、H2 阻斷劑）"]

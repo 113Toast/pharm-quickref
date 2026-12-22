@@ -1,6 +1,6 @@
 ---
 name: Docusate
-aliases: ["Stool softener", "軟便劑", "Glycerin suppository", "Mineral oil", "Psyllium", "Methylcellulose", "Bulk-forming laxative"]
+aliases: ["Stool softener", "軟便劑", "Glycerin suppository", "Mineral oil", "Methylcellulose", "Bulk-forming laxative"]
 class: "Stool surfactant (softener)"
 classZh: "瀉劑（軟便劑）"
 groups: ["便秘用藥"]

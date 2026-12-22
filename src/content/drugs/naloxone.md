@@ -1,6 +1,6 @@
 ---
 name: Naloxone
-aliases: ["Narcan", "Naltrexone", "Nalmefene"]
+aliases: ["Narcan", "Nalmefene"]
 class: "Pure opioid antagonist"
 classZh: "解毒劑"
 groups: ["解毒劑"]

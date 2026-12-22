@@ -1,6 +1,6 @@
 ---
 name: Varenicline
-aliases: ["Champix", "Chantix", "戒菸藥", "Nicotine replacement therapy"]
+aliases: ["Champix", "Chantix", "戒菸藥"]
 class: "α4β2 nicotinic receptor partial agonist"
 classZh: "戒菸用藥"
 groups: ["戒菸、戒酒與成癮治療"]

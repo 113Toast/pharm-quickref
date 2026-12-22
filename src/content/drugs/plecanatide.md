@@ -8,7 +8,7 @@ source:
   chapter: 62
   chapterTitle: "Drugs Used in the Treatment of Gastrointestinal Diseases"
   pages: "1165–1181"
-related: ["senna", "peg-3350", "linaclotide"]
+related: ["senna", "polyethylene-glycol", "linaclotide"]
 updated: "2026-12-22"
 ---
 ## 機轉

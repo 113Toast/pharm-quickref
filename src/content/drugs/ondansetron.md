@@ -1,6 +1,6 @@
 ---
 name: Ondansetron
-aliases: ["5-HT3 antagonist", "Setron", "Zofran", "Granisetron", "Palonosetron", "Dolasetron", "Kytril", "Aloxi"]
+aliases: ["5-HT3 antagonist", "Setron", "Zofran", "Dolasetron", "Kytril", "Aloxi"]
 class: "5-HT3 receptor antagonist"
 classZh: "止吐劑（5-HT3 拮抗劑）"
 groups: ["止吐與促蠕動藥"]

@@ -1,6 +1,6 @@
 ---
 name: Doxazosin
-aliases: ["Prazosin", "Terazosin", "α1 blocker"]
+aliases: ["α1 blocker"]
 class: "Selective α1 blocker"
 classZh: "α1 阻斷劑"
 groups: ["其他降血壓藥", "攝護腺肥大用藥"]

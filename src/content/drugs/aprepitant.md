@@ -1,6 +1,6 @@
 ---
 name: Aprepitant
-aliases: ["NK1 antagonist", "Emend", "Fosaprepitant", "Netupitant", "Rolapitant", "Akynzeo"]
+aliases: ["NK1 antagonist", "Emend", "Netupitant", "Akynzeo"]
 class: "Neurokinin-1 receptor antagonist"
 classZh: "止吐劑（NK1 拮抗劑）"
 groups: ["止吐與促蠕動藥"]

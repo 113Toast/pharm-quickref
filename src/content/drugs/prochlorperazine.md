@@ -1,6 +1,6 @@
 ---
 name: Prochlorperazine
-aliases: ["Phenothiazine antiemetic", "Promethazine", "Droperidol", "Dronabinol", "Meclizine", "Dimenhydrinate"]
+aliases: ["Phenothiazine antiemetic", "Dronabinol"]
 class: "Dopamine antagonist (phenothiazine) antiemetic"
 classZh: "止吐／促蠕動藥（多巴胺拮抗劑）"
 groups: ["止吐與促蠕動藥"]

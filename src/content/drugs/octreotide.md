@@ -1,6 +1,6 @@
 ---
 name: Octreotide
-aliases: ["Sandostatin", "Somatostatin", "Somatostatin analog", "體抑素"]
+aliases: ["Sandostatin", "Somatostatin analog", "體抑素"]
 class: "Somatostatin analog"
 classZh: "體抑素類似物"
 groups: ["垂體荷爾蒙與雄性素", "止瀉藥", "肝膽與胰臟用藥", "解毒劑"]
