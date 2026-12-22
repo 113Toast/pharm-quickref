@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import { siteVersion } from '../data/version.mjs';
 const drugs = await getCollection('drugs');
 const chapters = new Map<number, string>();
 for (const d of drugs) chapters.set(d.data.source.chapter, d.data.source.chapterTitle);
@@ -11,6 +12,16 @@ const chs = [...chapters.entries()].sort((a, b) => a[0] - b[0]);
   <div class="prose">
     <h2>這是什麼</h2>
     <p>藥學實習時快速查藥的筆記網站。每個藥物頁固定列出：機轉、適應症、給藥途徑與劑量、主要副作用、禁忌與注意、重要交互作用、監測、藥師重點。</p>
+    <h2 id="offline">安裝到手機與離線使用</h2>
+    <p><b>網站版本：{siteVersion}</b>（台灣時間）。<span data-offline-status></span></p>
+    <p><button id="install" class="btn" type="button" hidden>安裝「藥師速查」</button></p>
+    <ul>
+      <li><b>iPhone、iPad</b>：用 Safari 開啟本站，點「分享」，選「加入主畫面」（若有「以網頁 App 開啟」請保持開啟）。iOS 不會自動跳出安裝提示。</li>
+      <li><b>Android</b>：用 Chrome 開啟本站，點右上角選單，選「安裝應用程式」或「加到主畫面」。</li>
+      <li><b>電腦</b>：Chrome 或 Edge 網址列右側有安裝圖示。</li>
+      <li>安裝後請先在有網路時打開一次，等上面顯示「離線資料已下載」，之後沒有網路也能查全部頁面與搜尋。</li>
+      <li>有新內容時，畫面下方會出現「有新版本」，按「重新整理」就會更新。離線時頁面上方會顯示目前內容的版本日期；超過 7 天沒有連線檢查，也會提醒。</li>
+    </ul>
     <h2>標記說明</h2>
     <ul>
       <li><span class="verify">需查證</span>：教科書沒寫，或寫法可能與台灣仿單、院內規範不同，使用前必須查仿單或院內資料。</li>

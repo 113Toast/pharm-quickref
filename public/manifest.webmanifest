@@ -1,0 +1,20 @@
+{
+  "name": "藥師速查",
+  "short_name": "藥師速查",
+  "description": "藥學實習用的藥理學與治療學速查，可離線使用",
+  "lang": "zh-TW",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#0b3d66",
+  "background_color": "#0b3d66",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "藥物列表", "url": "drugs.html" },
+    { "name": "治療學列表", "url": "diseases.html" }
+  ]
+}

@@ -1,11 +1,12 @@
 ---
 import Sidebar from '../components/Sidebar.astro';
+import { siteVersion } from '../data/version.mjs';
 interface Props { title: string; description?: string; current?: string; section?: string; home?: boolean }
 const { title, description = '藥學實習用的藥理學與治療學速查', current, section, home = false } = Astro.props;
 const full = title === '藥師速查' ? title : `${title}｜藥師速查`;
 ---
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-TW" data-root="/" data-version={siteVersion}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -14,6 +15,9 @@ const full = title === '藥師速查' ? title : `${title}｜藥師速查`;
   <meta name="description" content={description} />
   <meta name="theme-color" content="#0b3d66" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="藥師速查" />
   <style is:global>
     :root{color-scheme:light dark;
       --bg:light-dark(#ffffff,#0e1620);--ink:light-dark(#14202b,#e8eef4);--mute:light-dark(#5a6b7b,#9fb0c0);
@@ -74,6 +78,12 @@ const full = title === '藥師速查' ? title : `${title}｜藥師速查`;
     .list li a span:last-child{color:var(--mute);font-size:14px;text-align:right}
     .list li a b{color:var(--link)}
     .list li a.fl{display:block}.list li a.fl span{text-align:left;color:inherit;font-size:inherit}.list li a.fl small{display:block;margin-top:2px}
+    #net-bar{background:var(--warn-bg);color:var(--ink);border-bottom:1px solid var(--line);padding:8px 16px;font-size:14px}
+    #update-bar{position:fixed;z-index:8;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:4px;width:max-content;max-width:calc(100vw - 24px);padding:6px 6px 6px 16px;border-radius:14px;background:#0b3d66;color:#fff;border:1px solid #ffffff40;box-shadow:0 4px 20px rgb(0 0 0 / .3);font-size:15px}
+    #update-bar[hidden]{display:none}
+    .btn{font:inherit;font-weight:600;min-height:44px;padding:8px 14px;border:0;border-radius:10px;background:var(--band);color:#fff;cursor:pointer}
+    #update-now{background:#fff;color:#0b3d66;flex:none}
+    #update-close{background:none;width:44px;flex:none;padding:0;font-size:20px}
     footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:14px;color:var(--mute)}
     .bar{display:flex;gap:12px;align-items:center;padding:10px 16px}
     .brand{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:18px;white-space:nowrap;display:flex;gap:8px;align-items:center}
@@ -133,17 +143,25 @@ const full = title === '藥師速查' ? title : `${title}｜藥師速查`;
       </form>
     </div>
   </header>
+  <div id="net-bar" role="status" data-pagefind-ignore hidden></div>
   <div class="shell">
     <aside id="side"><Sidebar current={current} section={section} /></aside>
     <div class="col">
       <main><slot /></main>
       <footer data-pagefind-ignore>
         本站為藥學實習自學筆記，內容以自己的話整理自教科書，並非仿單或院內規範。實際給藥請以仿單、院內處方集與最新指引為準。標示「需查證」者請務必查證。
+        <br />網站版本：{siteVersion}。<span data-offline-status></span>
       </footer>
     </div>
   </div>
   <div id="scrim" hidden></div>
+  <div id="update-bar" role="status" data-pagefind-ignore hidden>
+    <span>有新版本，內容可能已更新</span>
+    <button id="update-now" class="btn" type="button">重新整理</button>
+    <button id="update-close" class="btn" type="button" aria-label="稍後再說">×</button>
+  </div>
   <script>
+    import '../scripts/pwa.ts';
     // 手機：選單按鈕開關左側欄
     const menu = document.getElementById('menu'), scrim = document.getElementById('scrim');
     const setOpen = (o) => { document.body.classList.toggle('open', o); menu.setAttribute('aria-expanded', String(o)); scrim.hidden = !o; };
