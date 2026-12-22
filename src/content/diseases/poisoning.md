@@ -8,6 +8,8 @@ aliases: ["Poisoning", "中毒", "解毒劑", "Antidote", "Overdose", "過量", 
 terms: ["有機磷中毒", "普拿疼中毒#acetaminophen-中毒", "acetaminophen 中毒#acetaminophen-中毒"]
 singleSource: true
 guidelines:
+  - name: "AHA 急救指引第 10 部分：特殊情況（中毒解毒劑表）"
+    year: 2025
   - name: "AHA 中毒相關心搏停止與危及生命毒性更新"
     year: 2023
   - name: "美加 acetaminophen 中毒處置共識（二手摘要）"
@@ -54,7 +56,8 @@ updated: "2026-12-22"
 | 口服 | {{acetylcysteine.po}} |
 
 - 前 20–24 小時總量至少每公斤 300 毫克〔2023 美加共識〕。
-- **不是打完 21 小時就停**：濃度測不到、肝指數改善、INR <2、病人狀況好才停 <span class="verify">停藥條件需對照原文</span>。
+- **不是打完 21 小時就停**。以下全部符合才停：acetaminophen 濃度 <10 mcg/mL、INR <2、ALT/AST 正常或從最高點下降 25–50%、病人狀況好〔2023 美加共識，二手摘要〕。
+- 結束前先抽濃度、ALT/AST、INR；有一項不符就繼續給。
 - 高風險：吃 ≥30 公克或濃度很高 → 找毒物科，可能要加量〔2023 美加共識〕。
 - IV 常見類過敏反應（潮紅、癢、喘）：先暫停、給抗組織胺，緩解後慢慢重給。
 
@@ -79,7 +82,7 @@ updated: "2026-12-22"
 | 鐵 | Deferoxamine | {{deferoxamine.iron}} |
 | Dabigatran | Idarucizumab | {{idarucizumab.reversal}} |
 
-〔2023 AHA〕〔Katzung Ch58 p.1103〕
+〔2025 AHA〕〔Katzung Ch58 p.1103〕；fomepizole、deferoxamine 依仿單
 
 ### 各解毒劑注意
 - **Flumazenil**：長期吃 benzodiazepine、有癲癇、同時吃 TCA 者**禁用**，會誘發抽搐〔2023 AHA〕。先考慮有沒有鴉片類。
@@ -89,6 +92,9 @@ updated: "2026-12-22"
 - Glucagon 常引起嘔吐，先保護呼吸道〔2023 AHA〕。
 - Calcium chloride 要走中心靜脈或大靜脈，外滲會壞死。
 - **Methylene blue**：G6PD 缺乏避免；與血清素藥物併用會引起血清素症候群。
+- **Pralidoxime**：輸注給藥，不可推注〔2025 AHA〕。
+- **Fomepizole**：透析時改每 4 小時給一次；濃度 <20 mg/dL、沒有症狀、pH 正常才停〔仿單〕。
+- **Deferoxamine**：靜脈只用在循環衰竭；沒有休克時用肌肉注射，{{deferoxamine.iron-im}}〔FDA 仿單〕。
 - Hydroxocobalamin 使皮膚與尿液變紅，干擾檢驗。
 
 ## 慢性 digoxin 中毒
@@ -118,8 +124,10 @@ Lithium、salicylate、甲醇、乙二醇、metformin（嚴重乳酸中毒）、
 - 小孩一顆就可能致命：sulfonylurea、鈣離子阻斷劑、TCA、鴉片類、clonidine。
 
 ## 與課本差異
-- Naloxone、pralidoxime 輸注、glucagon 與鈣劑量採 2023 AHA；課本數字略有不同〔Katzung Ch58 p.1103〕。
+- Naloxone、pralidoxime、glucagon 與鈣劑量採 2025 AHA；課本數字略有不同〔Katzung Ch58 p.1103〕。
+- Deferoxamine：課本只寫嚴重中毒持續靜脈輸注，每小時每公斤 15 毫克；仿單把這個數字當速率上限，並限制每日總量〔Katzung Ch58 p.1103〕。
 
 ## 出處說明
 - 沒有標出處的條目是一般藥學常識，<span class="verify">尚未逐條對照原文</span>。
-- Acetylcysteine 靜脈方案與 fomepizole 維持劑量依一般仿單整理，<span class="verify">使用前請對照台灣仿單</span>。
+- 解毒劑劑量已對照 2025 AHA 表與國外仿單；台灣仿單與院內品項<span class="verify">需查證</span>。
+- Acetaminophen 停藥條件讀自共識的二手摘要。

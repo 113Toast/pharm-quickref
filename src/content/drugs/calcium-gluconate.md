@@ -4,7 +4,7 @@ class: "Calcium salt"
 classZh: "鈣劑"
 routes: ["IV", "PO"]
 doses:
-  - { id: ccb, label: "鈣離子阻斷劑中毒", route: "IV", dose: "6000 mg，之後 60–120 mg/kg/h", ref: "2023 AHA 中毒更新" }
+  - { id: ccb, label: "鈣離子阻斷劑中毒", route: "IV", dose: "6000 mg，之後 60–120 mg/kg/h", ref: "2025 AHA 特殊情況急救（中毒表 4）" }
 source:
   chapter: 58
   chapterTitle: "Management of the Poisoned Patient"

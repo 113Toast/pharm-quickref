@@ -7,7 +7,7 @@ routes: ["PO", "IV", "Topical"]
 highAlert: true
 doses:
   - { id: sle, label: "狼瘡與狼瘡腎炎", route: "PO", dose: "0.05–0.1 mg/kg/day 分 2 次", ref: "2025 ACR SLE 表 5" }
-  - { id: kidney, label: "腎移植維持（速放型）", route: "PO", dose: "0.05 mg/kg BID，依谷濃度調整", ref: "UNC 移植流程 2017" }
+  - { id: kidney, label: "腎移植維持（速放型）", route: "PO", dose: "0.1 mg/kg/day 分 2 次，依谷濃度調整", note: "併 mycophenolate 與 IL-2 受體抗體時；併 azathioprine 時 0.2 mg/kg/day", ref: "FDA 仿單 2023" }
 source:
   chapter: 55
   chapterTitle: "Immunopharmacology"

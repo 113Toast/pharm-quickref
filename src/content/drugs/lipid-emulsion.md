@@ -5,7 +5,7 @@ class: "Intravenous lipid emulsion"
 classZh: "脂肪乳劑（解毒）"
 routes: ["IV"]
 doses:
-  - { id: last, label: "局部麻醉劑全身毒性", route: "IV", dose: "20% 1.5 mL/kg（最多 100 mL）推注，再 0.25 mL/kg/min，最多 30 分鐘", ref: "2023 AHA 中毒更新" }
+  - { id: last, label: "局部麻醉劑全身毒性", route: "IV", dose: "20% 製劑。<70 kg：1.5 mL/kg 推注，再 0.25 mL/kg/min，最多 30 分鐘。>70 kg：100 mL 推注 2–3 分鐘，再 200–250 mL 輸注 15–20 分鐘", ref: "2025 AHA 特殊情況急救（中毒表 4）" }
 source:
   chapter: 58
   chapterTitle: "Management of the Poisoned Patient"

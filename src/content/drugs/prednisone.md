@@ -14,8 +14,8 @@ doses:
   - { id: sle, label: "紅斑性狼瘡維持", route: "PO", dose: "≤5 mg/day，最好停用", ref: "2025 ACR SLE" }
   - { id: ln, label: "狼瘡腎炎，脈衝後口服", route: "PO", start: "≤0.5 mg/kg/day，最多 40 mg/day", dose: "6 個月內減到 ≤5 mg/day", ref: "2024 ACR LN" }
   - { id: transplant, label: "腎移植維持", route: "PO", dose: "5 mg/day", ref: "2024 腎移植綜論" }
-  - { id: irae-2, label: "免疫治療副作用第 2 級", route: "PO", dose: "0.5–1 mg/kg/day", ref: "2018 ASCO irAE" }
-  - { id: irae-3, label: "免疫治療副作用第 3–4 級", route: "PO 或 IV", dose: "1–2 mg/kg/day（或同量 methylprednisolone IV），改善後 4–6 週以上漸減", ref: "2018 ASCO irAE" }
+  - { id: irae-2, label: "免疫治療副作用第 2 級", route: "PO", dose: "0.5–1 mg/kg/day", ref: "2021 ASCO irAE（二手摘要）" }
+  - { id: irae-3, label: "免疫治療副作用第 3–4 級", route: "PO 或 IV", dose: "1–2 mg/kg/day（或同量 methylprednisolone IV），改善後 4–6 週以上漸減", ref: "2021 ASCO irAE（二手摘要）" }
 source:
   chapter: 39
   chapterTitle: "Adrenocorticosteroids & Adrenocortical Antagonists"

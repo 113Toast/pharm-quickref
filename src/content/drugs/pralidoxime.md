@@ -6,7 +6,7 @@ classZh: "解毒劑"
 routes: ["IV"]
 doses:
   - { id: "std", label: "一般", route: "IV 輸注", dose: "1–2 g，15–30 分鐘輸注", ref: "Katzung Ch8 p.136–137" }
-  - { id: op, label: "有機磷中毒", route: "IV", start: "1–2 g", dose: "400–600 mg/h", ref: "2023 AHA 中毒更新" }
+  - { id: op, label: "有機磷中毒", route: "IV", start: "2 g 輸注 15–30 分鐘，不可推注", dose: "1 g/h", note: "沒有靜脈管路時 0.6 g IM，最多 3 次；兒童 20–50 mg/kg，再 10–20 mg/kg/h", ref: "2025 AHA 特殊情況急救（中毒表 4）" }
 source:
   chapter: 8
   chapterTitle: "Cholinoceptor-Blocking Drugs"

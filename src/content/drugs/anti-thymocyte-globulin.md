@@ -6,8 +6,8 @@ classZh: "免疫抑制劑（多株抗體）"
 routes: ["IV"]
 highAlert: true
 doses:
-  - { id: induction, label: "腎移植誘導，高風險（兔）", route: "IV", dose: "2 mg/kg/day，第 0、1、2 天", note: "各院總量不同", ref: "UNC 移植流程 2017" }
-  - { id: rejection, label: "嚴重或類固醇無效排斥（兔）", route: "IV", dose: "1.5 mg/kg/day × 7–14 天", note: "依白血球與血小板減量", ref: "UNC 移植流程 2017" }
+  - { id: induction, label: "腎移植誘導，高風險（兔）", route: "IV", dose: "1.5 mg/kg/day × 4–7 天", note: "第一次輸注至少 6 小時，之後至少 4 小時；各院總量不同", ref: "FDA 仿單" }
+  - { id: rejection, label: "嚴重或類固醇無效排斥（兔）", route: "IV", dose: "1.5 mg/kg/day × 7–14 天", note: "WBC 2000–3000 或血小板 50,000–75,000 減半；WBC <2000 或血小板 <50,000 考慮停藥", ref: "FDA 仿單" }
 source:
   chapter: 55
   chapterTitle: "Immunopharmacology"
