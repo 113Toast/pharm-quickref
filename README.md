@@ -21,6 +21,8 @@ src/
 scripts/check-content.mjs  內容檢查（npm run check，建置前自動執行）
 scripts/rehype-autolink.mjs  內文自動連結與劑量引用
 scripts/relativize.mjs  建置後把連結改成相對路徑（放在任何 repo 名稱下都能用）
+scripts/build-offline.mjs、sw-template.js  建置後打包離線資料、產生 sw.js
+src/scripts/pwa.ts  新版提示、離線狀態、安裝按鈕
 ```
 
 ## 新增一個藥
@@ -81,6 +83,13 @@ npm test         # 自動連結與劑量引用的測試
 npm run build    # 先做內容檢查，再 輸出到 dist/，含 Pagefind 索引
 npx serve dist   # 預覽建置結果
 ```
+
+## 離線與安裝（PWA）
+
+- `npm run build` 最後會把全站打包到 `dist/offline/` 並產生 `dist/sw.js`。清單與版本由檔案內容算出，新增頁面不用改任何設定。
+- 開過一次網站後，全部頁面與搜尋都從手機上的離線資料讀取；每次開啟會在背景檢查新版，下載完才提示「有新版本」。
+- 所有路徑相對於 `sw.js` 與 `manifest.webmanifest` 的位置，不需要設定 base。
+- `npm run dev` 不啟用離線功能。測試離線：建置後 `npm run test:offline`（需要 Playwright 與 Chromium）。
 
 ## 部署到 GitHub Pages
 
