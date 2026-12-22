@@ -33,7 +33,7 @@ const tree = buildTree(drugs, dis);
           {t.diseases.length > 0 && (
             <>
               <h3>治療學</h3>
-              <ul class="chips">{t.diseases.map((d) => <li><a class="chip" href={`/diseases/${d.id}.html`}>{d.data.title}</a></li>)}</ul>
+              <ul class="index">{t.diseases.map((d) => <li><a href={`/diseases/${d.id}.html`}>{d.data.title}</a></li>)}</ul>
             </>
           )}
           <h3>藥物</h3>
@@ -43,7 +43,7 @@ const tree = buildTree(drugs, dis);
               {g.parts.map((p) => (
                 <>
                   {p.label && <h4>{p.label}</h4>}
-                  <ul class="chips">{p.drugs.map((d) => <li><a class="chip" href={`/drugs/${d.id}.html`}>{d.data.name}</a></li>)}</ul>
+                  <ul class="index">{p.drugs.map((d) => <li><a href={`/drugs/${d.id}.html`}>{d.data.name}</a></li>)}</ul>
                 </>
               ))}
             </details>
@@ -59,7 +59,7 @@ const tree = buildTree(drugs, dis);
   {
     const idx = JSON.parse(document.getElementById('idx').textContent);
     document.getElementById('f').addEventListener('submit', (e) => e.preventDefault());
-    const q = document.getElementById('q'), res = document.getElementById('res'), full = document.getElementById('full'), browse = document.getElementById('browse');
+    const q = document.getElementById('q'), res = document.getElementById('res'), full = document.getElementById('full'), browse = document.getElementById('browse'), hint = document.getElementById('hint');
     const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     const norm = (s) => String(s).toLowerCase().replace(/[\s\-_,.()（）]/g, '');
     for (const e of idx) { e.n = norm(e.t); e.all = norm([e.t, e.z, e.a].join('|')); }
@@ -104,8 +104,8 @@ const tree = buildTree(drugs, dis);
     }
     function run() {
       const raw = q.value.trim(), s = norm(raw), my = ++seq;
-      if (!s) { res.innerHTML = ''; full.innerHTML = ''; browse.hidden = false; return; }
-      browse.hidden = true;
+      if (!s) { res.innerHTML = ''; full.innerHTML = ''; browse.hidden = hint.hidden = false; return; }
+      browse.hidden = hint.hidden = true;
       const hits = idx.map((e) => [score(e, s), e]).filter((x) => x[0] > 0).sort((a, b) => b[0] - a[0] || a[1].t.localeCompare(b[1].t)).slice(0, 30);
       res.innerHTML = hits.length
         ? '<ul class="list">' + hits.map(([, e]) => '<li><a href="' + esc(e.u) + '"><b>' + esc(e.t) + '</b><span>' + esc(e.z ? e.z + '・' : '') + esc(e.c) + '</span></a></li>').join('') + '</ul>'

@@ -1,67 +1,56 @@
-/* 設計 token：全站唯一可以寫色碼的地方。用途與規則見 docs/design-system.md。
-   light-dark(淺色, 深色) 跟著系統設定；<html data-theme="light|dark"> 可強制指定。 */
+/* 設計 token：全站唯一可以寫色碼的地方。用途與規則見根目錄 DESIGN.md。
+   light-dark(淺色, 深色) 跟著系統設定；<html data-theme="light|dark"> 可強制指定。
+   介面本身只用黑白灰。有顏色的地方一定有意思：藍＝劑量、紅＝用藥安全、琥珀＝需查證。 */
 :root {
   color-scheme: light dark;
 
-  /* 底色與文字 */
-  --c-bg: light-dark(#ffffff, #0e1620);
-  --c-surface: light-dark(#f2f6f9, #16212d);
-  --c-active: light-dark(#e1ecf7, #1c3550);
-  --c-ink: light-dark(#14202b, #e8eef4);
-  --c-mute: light-dark(#526373, #9fb0c0);
-  --c-line: light-dark(#dde4ea, #2a3847);
-  --c-control: light-dark(#738392, #7b8fa3);
-  --c-link: light-dark(#0b5aa0, #8cc4ff);
-  --c-focus: light-dark(#0b5aa0, #8cc4ff);
+  /* 介面：黑白灰 */
+  --c-bg: light-dark(#ffffff, #101214);
+  --c-surface: light-dark(#f2f4f5, #1b1e21);
+  --c-active: light-dark(#e3e7e9, #2c3135);
+  --c-ink: light-dark(#16191c, #eceff1);
+  --c-mute: light-dark(#545b62, #a8b0b7);
+  --c-line: light-dark(#d6dadd, #32383d);
+  --c-rule: light-dark(#16191c, #8b949c);
+  --c-control: light-dark(#747c84, #7f8890);
+  --c-focus: light-dark(#16191c, #ffffff);
 
-  /* 品牌色（頁首、主要按鈕），淺色與深色相同 */
-  --c-brand: #0b3d66;
-  --c-on-brand: #ffffff;
-  --c-focus-on-brand: #ffd08a;
-  --c-field: #ffffff;
-  --c-on-field: #14202b;
-  --c-field-hint: #526373;
+  /* 反白：主要按鈕、目前頁面、更新提示 */
+  --c-invert: light-dark(#16191c, #eceff1);
+  --c-on-invert: light-dark(#ffffff, #101214);
 
-  /* 劑量：全站只有劑量用這組藍底 */
-  --c-dose: light-dark(#0b3d66, #cfe6ff);
-  --c-dose-bg: light-dark(#eaf3fb, #13293f);
-  --c-dose-line: light-dark(#b5d1ea, #2d5377);
+  /* 藍：只給劑量 */
+  --c-dose: light-dark(#0a4595, #b9d7ff);
+  --c-dose-bg: light-dark(#e4effc, #11253d);
+  --c-dose-line: light-dark(#9fc3ec, #315a8a);
+  --c-dose-solid: light-dark(#0a4ea8, #1d5cad);
+  --c-on-dose: #ffffff;
 
-  /* 警示：會傷害病人的事（禁用、致命、高警訊） */
+  /* 紅：只給會傷害病人的事（禁用、致命、高警訊） */
   --c-danger: light-dark(#a3211a, #ffb4a8);
-  --c-danger-bg: light-dark(#fdecea, #3a1715);
-  --c-danger-line: light-dark(#f0b8b2, #7a332d);
+  --c-danger-bg: light-dark(#fdf0ee, #2f1513);
   --c-danger-solid: light-dark(#b3261e, #c5362c);
   --c-on-danger: #ffffff;
 
-  /* 需查證：資料還不確定，不等於危險 */
+  /* 琥珀：只給還不確定的資料，不等於危險 */
   --c-verify: light-dark(#7a4b00, #ffd08a);
-  --c-verify-bg: light-dark(#fff3d9, #33260c);
-
-  /* 出處標籤 */
-  --c-lecture: light-dark(#38536e, #a9c2dc);
-  --c-lecture-bg: light-dark(#e8eef6, #1c2a3a);
-  --c-guideline: light-dark(#1b6340, #8fd8b2);
-  --c-guideline-bg: light-dark(#e3f4ea, #15302a);
-  --c-textbook: light-dark(#5e4a72, #d3bfe6);
-  --c-textbook-bg: light-dark(#f1ebf6, #2b2238);
-
-  /* 搜尋結果的關鍵字 */
-  --c-mark: light-dark(#14202b, #fff3c4);
-  --c-mark-bg: light-dark(#ffe58a, #5c4a00);
+  --c-verify-bg: light-dark(#fff0cf, #33260c);
 
   /* 字型：系統字，離線也一致，不下載中文字型 */
   --font: system-ui, -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
-  --t-xs: .8125rem;  /* 13 出處標籤、數量 */
-  --t-sm: .875rem;   /* 14 次要說明 */
-  --t-md: 1rem;      /* 16 內文 */
-  --t-lg: 1.125rem;  /* 18 劑量數字、小標 */
-  --t-xl: 1.25rem;   /* 20 段落標題 */
-  --t-2xl: clamp(1.625rem, 1.3rem + 1.4vw, 2.25rem); /* 26–36 頁名 */
-  --lh-tight: 1.25;
+  --t-xs: .8125rem;   /* 13 出處、數量 */
+  --t-sm: .875rem;    /* 14 次要說明 */
+  --t-table: .9375rem; /* 15 表格、基本資料、頁內導覽 */
+  --t-md: 1rem;       /* 16 內文 */
+  --t-lg: 1.125rem;   /* 18 小標、科別 */
+  --t-xl: 1.25rem;    /* 20 段落標題 */
+  --t-dose: 1.3125rem; /* 21 劑量數字：比段落標題大 */
+  --t-name: clamp(2rem, 1.6rem + 1.8vw, 3rem); /* 32–48 藥名、病名 */
+  --lh-tight: 1.15;
+  --lh-snug: 1.4;
   --lh-body: 1.65;
 
-  /* 間距（4 的倍數）、圓角、陰影、尺寸 */
+  /* 間距（4 的倍數）、線、圓角、尺寸 */
   --s-1: 4px;
   --s-2: 8px;
   --s-3: 12px;
@@ -69,18 +58,21 @@
   --s-5: 24px;
   --s-6: 32px;
   --s-7: 48px;
-  --r-sm: 6px;
-  --r-md: 10px;
-  --r-lg: 14px;
-  --r-full: 99px;
+  --w-heavy: 3px;     /* 粗線：頁首下緣、清單開頭 */
+  --w-box: 2px;       /* 外框：搜尋框、警語框 */
+  --r: 3px;
   --shadow-overlay: 0 4px 24px rgb(0 0 0 / .28);
   --tap: 44px;
-  --header-h: 64px;
+  --header-h: 60px;
+  --toc-h: 0px;       /* 頁內導覽的實際高度，由 Toc.astro 量出來 */
+  --gutter: clamp(16px, 3vw, 40px);
+  --label-col: 11rem; /* 大螢幕的段落標題欄 */
   --measure: 46em;
-  --motion: .18s ease-out;
+  --motion: .18s cubic-bezier(.2, .8, .2, 1);
 
   /* 圖示（當 mask 用，顏色跟著文字） */
   --i-alert: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3.5 22 20.5H2zM12 10v4.5M12 17.6v.1'/%3E%3C/svg%3E");
+  --i-clear: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M5 5l14 14M19 5 5 19'/%3E%3C/svg%3E");
   --i-verify: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9.5'/%3E%3Cpath d='M9.3 9.4a2.8 2.8 0 1 1 4 2.5c-.9.5-1.3 1-1.3 2M12 17v.1'/%3E%3C/svg%3E");
 }
 :root[data-theme=light] { color-scheme: light; }

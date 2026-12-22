@@ -23,39 +23,36 @@ const inDis = dis.filter((x) => x.data.drugs.includes(d.id));
     <nav class="crumbs" aria-label="所在分類"><ol><li><a href="/drugs.html">藥物</a></li><li><a href={`/drugs.html#${systemAnchor(system)}`}>{system}</a></li><li><a href={`/drugs.html#${groupAnchor(f.groups[0])}`}>{f.groups[0]}</a></li></ol></nav>
     <h1 data-pagefind-meta="title">{f.name}</h1>
     {f.zh && <p class="subtitle">{f.zh}</p>}
-    <ul class="chips">
+    <ul class="badges">
       {f.highAlert && <li class="badge danger">高警訊藥品（依院內清單確認）</li>}
       {f.routes.map((r) => <li class="badge">{r}</li>)}
     </ul>
+    <dl class="facts">
+      <dt>機轉分類</dt><dd>{f.classZh}（{f.class}）</dd>
+      {f.groups.length > 1 && <><dt>也列在</dt><dd>{f.groups.slice(1).map((g, i) => <>{i > 0 && '、'}<a href={`/drugs.html#${groupAnchor(g)}`}>{g}</a></>)}</dd></>}
+      {f.aliases.length > 0 && <><dt>別名</dt><dd>{f.aliases.join('、')}</dd></>}
+      <dt>商品名</dt><dd>
+        {f.brands.length ? f.brands.slice(0, 3).join('、') : '書中未載'}{f.brands.length <= 3 && <>；<span class="verify">台灣商品名需查證</span></>}
+        {f.brands.length > 3 && (
+          <details class="more"><summary>另外 {f.brands.length - 3} 個商品名</summary><p>{f.brands.slice(3).join('、')}</p></details>
+        )}
+        {f.brands.length > 3 && <span class="verify">台灣商品名需查證</span>}
+      </dd>
+    </dl>
     <Toc headings={headings} />
-    <div class="card">
-      <dl class="facts">
-        <dt>機轉分類</dt><dd>{f.classZh}（{f.class}）</dd>
-        {f.groups.length > 1 && <><dt>也列在</dt><dd>{f.groups.slice(1).map((g, i) => <>{i > 0 && '、'}<a href={`/drugs.html#${groupAnchor(g)}`}>{g}</a></>)}</dd></>}
-        {f.aliases.length > 0 && <><dt>別名</dt><dd>{f.aliases.join('、')}</dd></>}
-        <dt>商品名</dt><dd>
-          {f.brands.length ? f.brands.slice(0, 3).join('、') : '書中未載'}{f.brands.length <= 3 && <>；<span class="verify">台灣商品名需查證</span></>}
-          {f.brands.length > 3 && (
-            <details class="more"><summary>另外 {f.brands.length - 3} 個商品名</summary><p>{f.brands.slice(3).join('、')}</p></details>
-          )}
-          {f.brands.length > 3 && <span class="verify">台灣商品名需查證</span>}
-        </dd>
-        <dt>出處</dt><dd><SourceLine s={f.source} /></dd>
-      </dl>
-    </div>
     <div class="prose"><Content /></div>
     {rel.length > 0 && (
       <>
         <h2>相關藥物</h2>
-        <ul class="chips">{rel.map((r) => <li><a class="chip" href={`/drugs/${r!.id}.html`}>{r!.data.name}</a></li>)}</ul>
+        <ul class="index">{rel.map((r) => <li><a href={`/drugs/${r!.id}.html`}>{r!.data.name}</a></li>)}</ul>
       </>
     )}
     {inDis.length > 0 && (
       <>
         <h2>用於這些治療學頁面</h2>
-        <ul class="chips">{inDis.map((t) => <li><a class="chip" href={`/diseases/${t.id}.html`}>{t.data.title}</a></li>)}</ul>
+        <ul class="index">{inDis.map((t) => <li><a href={`/diseases/${t.id}.html`}>{t.data.title}</a></li>)}</ul>
       </>
     )}
-    <p class="mute small">最後整理：{f.updated}</p>
+    <p class="mute small">出處：<SourceLine s={f.source} /><br />最後整理：{f.updated}</p>
   </article>
 </Base>

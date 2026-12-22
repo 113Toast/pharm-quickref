@@ -15,7 +15,7 @@ src/
     diseases/   治療學，一個疾病或用藥比較一個 .md
   content.config.ts   frontmatter 欄位定義（寫錯欄位建置時會報錯）
   layouts/Base.astro  共用版面
-  styles/             設計 token 與全站樣式（規則見 docs/design-system.md）
+  styles/             設計 token 與全站樣式（規則見 DESIGN.md）
   data/taxonomy.mjs   導覽的兩層分類（科別 → 藥類）
   data/pending-drugs.yaml  還沒有藥物頁的藥（名稱與暫存劑量）
   pages/              首頁、藥物頁、治療學頁、列表頁、舊主題網址導向
