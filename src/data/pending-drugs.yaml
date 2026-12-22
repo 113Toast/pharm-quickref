@@ -51,9 +51,6 @@ finerenone:
 aliskiren:
 indapamide:
 ethacrynic acid:
-acetaminophen:
-  doses:
-    - { id: cirrhosis, label: "肝硬化止痛", route: "PO", dose: "≤2 g/day", ref: "需查證", verify: "需查證" }
 abacavir:
 acyclovir:
   doses:
@@ -61,9 +58,6 @@ acyclovir:
     - { id: hsv-supp, label: "生殖器皰疹抑制", route: "PO", dose: "400 mg BID", ref: "2021 CDC" }
 adalimumab:
 alirocumab:
-allopurinol:
-  doses:
-    - { id: ckd, label: "CKD 合併痛風", route: "PO", start: "50–100 mg/day", dose: "慢慢加量", ref: "CKD 講義" }
 alteplase:
   terms: ["rt-PA"]
   doses:
@@ -74,7 +68,6 @@ atazanavir:
 atovaquone:
 bictegravir:
 cabotegravir:
-carbamazepine:
 carboplatin:
 cefadroxil:
   doses:
@@ -103,7 +96,6 @@ cisplatin:
 clofazimine:
 cobicistat:
 codeine:
-colchicine:
 colistin:
 conivaptan:
 cycloserine:
@@ -152,9 +144,6 @@ evocalcet:
 famciclovir:
   doses:
     - { id: hsv-first, label: "生殖器皰疹初次", route: "PO", dose: "250 mg TID", ref: "2021 CDC" }
-febuxostat:
-  doses:
-    - { id: ckd, label: "CrCl <30", route: "PO", dose: "最多 40 mg/day", ref: "CKD 講義" }
 fluoxetine:
 fluvastatin:
   doses:
@@ -163,7 +152,6 @@ fluvastatin:
 fosaprepitant:
   doses:
     - { id: cinv, label: "CINV", route: "IV", dose: "150 mg，D1 單次", ref: "噁心嘔吐講義" }
-gabapentin:
 ganciclovir:
 gepotidacin:
 glecaprevir:
@@ -175,7 +163,6 @@ grazoprevir:
 guselkumab:
 haloperidol:
 hydroxychloroquine:
-ibuprofen:
 icosapent ethyl: { terms: ["icosapent"] }
 infliximab:
 insulin:
@@ -190,7 +177,6 @@ lanthanum:
 ledipasvir:
 lenacapavir:
 lenalidomide:
-levetiracetam:
 levothyroxine:
 linaclotide:
   doses:
@@ -251,12 +237,9 @@ paroxetine:
 patiromer:
 pentamidine:
 peramivir:
-phenytoin:
 pibrentasvir:
 plecanatide:
 polymyxin B: { terms: ["polymyxin"] }
-pregabalin:
-probenecid:
 promethazine:
 psyllium:
 quinidine:
@@ -306,7 +289,6 @@ tinidazole:
     - { id: trich, label: "滴蟲（替代）", route: "PO", dose: "2 g 單次", ref: "2021 CDC" }
 tofacitinib:
 tolvaptan:
-topiramate:
 tramadol:
 trastuzumab:
 upadacitinib:
@@ -317,7 +299,6 @@ valacyclovir:
     - { id: hsv-rec, label: "生殖器皰疹復發", route: "PO", dose: "500 mg BID × 3 天或 1 g QD × 5 天", ref: "2021 CDC" }
     - { id: hsv-supp, label: "生殖器皰疹抑制", route: "PO", dose: "500 mg QD", note: "或 1 g QD", ref: "2021 CDC" }
 valganciclovir:
-valproic acid:
 vasopressin:
   doses:
     - { id: shock, label: "敗血性休克", route: "IV", dose: "0.03 U/min 固定劑量", note: "休克講義為 0.03–0.04", ref: "敗血症講義" }
