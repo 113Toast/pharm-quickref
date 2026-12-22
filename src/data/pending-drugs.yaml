@@ -34,6 +34,7 @@ argatroban:
 bivalirudin:
   doses:
     - { id: hit, label: HIT, route: IV, dose: "0.15 mg/kg/h", ref: "陳佳玲老師 VTE 講義" }
+    - { id: pci, label: "PCI", route: IV, start: "0.75 mg/kg 推注", dose: "1.75 mg/kg/h；STEMI 做完 PCI 後續用 2–4 小時（CrCl <30 用 1 mg/kg/h）", ref: "2025 ACC/AHA ACS" }
 protamine:
   terms: ["protamine sulfate"]
   doses:
@@ -48,6 +49,7 @@ vitamin K1: { terms: ["phytonadione"] }
 finerenone:
   doses:
     - { id: restart, label: "高血鉀停藥後重新開始", route: "PO", dose: "10 mg QD", ref: "CKD 講義" }
+    - { id: ckd, label: "糖尿病合併 CKD", route: "PO", start: "eGFR ≥60 用 20 mg QD；25–59 用 10 mg QD", dose: "目標 20 mg QD（K ≤4.8 才加量）", note: "K >5.0 或 eGFR <25 不要開始", ref: "FDA 仿單 2026" }
 aliskiren:
 indapamide:
 ethacrynic acid:
@@ -57,6 +59,7 @@ alteplase:
   terms: ["rt-PA"]
   doses:
     - { id: stroke, label: "急性缺血性中風", route: "IV", dose: "0.9 mg/kg（最多 90 mg）：10% 推注 1 分鐘，其餘輸注 60 分鐘", ref: "2026 AHA/ASA、腦中風講義" }
+    - { id: stemi, label: "STEMI（90 分鐘方案）", route: "IV", start: "15 mg 推注", dose: "0.75 mg/kg 輸注 30 分鐘（最多 50 mg），再 0.5 mg/kg 輸注 60 分鐘（最多 35 mg）", ref: "2025 ACC/AHA ACS", verify: "取自指引摘要，需對照原表" }
 alvimopan:
 amitriptyline:
 atazanavir:
@@ -137,6 +140,9 @@ guselkumab:
 haloperidol:
 icosapent ethyl: { terms: ["icosapent"] }
 insulin:
+  doses:
+    - { id: t1-total, label: "第一型糖尿病每日總量", route: SC, dose: "0.4–1 U/kg/day，其中 30–50% 為基礎胰島素", ref: "ADA 2026" }
+    - { id: dka-sc, label: "DKA 緩解後轉皮下，每日總量", route: SC, dose: "0.5–0.6 U/kg/day；腎衰竭、衰弱等低血糖風險高者約 0.3 U/kg/day", ref: "2024 ADA/EASD 高血糖急症共識" }
 lansoprazole:
   doses:
     - { id: gerd, label: "GERD", route: "PO", dose: "15–30 mg QD", ref: "GERD 講義" }
@@ -163,6 +169,8 @@ meperidine:
 midazolam:
 mirikizumab:
 morphine:
+  doses:
+    - { id: acs, label: "急性冠心症持續胸痛", route: IV, dose: "2–4 mg，必要時每 5–15 分鐘重複", ref: "2025 ACC/AHA ACS" }
 mupirocin:
 naloxone:
 neomycin:
@@ -224,9 +232,12 @@ tamoxifen:
 tenecteplase:
   doses:
     - { id: stroke, label: "急性缺血性中風", route: "IV", dose: "0.25 mg/kg（最多 25 mg）單次推注", ref: "2026 AHA/ASA" }
+    - { id: stemi, label: "STEMI", route: "IV", dose: "單次推注：<60 kg 30 mg；60–69 kg 35 mg；70–79 kg 40 mg；80–89 kg 45 mg；≥90 kg 50 mg", ref: "2025 ACC/AHA ACS", verify: "取自指引摘要；≥75 歲是否減半需查證" }
 terlipressin:
 thalidomide:
 ticagrelor:
+  doses:
+    - { id: acs, label: "急性冠心症", route: "PO", start: "負荷 180 mg", dose: "90 mg BID", note: "併用的 aspirin 每日不超過 100 mg", ref: "2025 ACC/AHA ACS" }
 tinidazole:
   doses:
     - { id: trich, label: "滴蟲（替代）", route: "PO", dose: "2 g 單次", ref: "2021 CDC" }
@@ -258,3 +269,13 @@ zoledronic-acid:
   terms: ["zoledronic acid"]
   doses:
     - { id: hyperca, label: "惡性高血鈣", route: "IV", dose: "4 mg 單次", ref: "水分電解質講義" }
+prasugrel:
+  terms: ["Efient"]
+  doses:
+    - { id: acs, label: "急性冠心症做 PCI", route: "PO", start: "負荷 60 mg", dose: "10 mg QD；<60 kg 或 ≥75 歲 5 mg QD", note: "曾中風或 TIA 禁用", ref: "2025 ACC/AHA ACS", verify: "台灣品項的劑量較低，需查仿單" }
+fentanyl:
+  doses:
+    - { id: acs, label: "急性冠心症持續胸痛", route: IV, dose: "25–50 mcg，必要時重複，最多 100 mcg", ref: "2025 ACC/AHA ACS" }
+depemokimab:
+  doses:
+    - { id: asthma, label: "嚴重嗜酸性球氣喘（≥12 歲）", route: SC, dose: "100 mg 每 26 週", ref: "GINA 2026" }

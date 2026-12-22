@@ -4,15 +4,15 @@ titleEn: "Drugs used in asthma & COPD"
 system: "呼吸"
 singleSource: true
 order: 10
-summary: "氣喘的核心是抗發炎（ICS），緩解藥傾向低劑量 ICS-formoterol；LABA 絕不單用於氣喘。COPD 以長效支氣管擴張劑（LAMA、LABA）為主，ICS 只給有急性惡化史或合併氣喘者。嚴重第 2 型氣喘可加生物製劑。"
+summary: "氣喘的核心是抗發炎（ICS），緩解藥傾向低劑量 ICS-formoterol；LABA 絕不單用於氣喘。COPD 以長效支氣管擴張劑（LAMA、LABA）為主，ICS 只給有急性惡化史或合併氣喘者。本頁比較各類藥，治療流程見〈氣喘〉與〈慢性阻塞性肺病〉。嚴重第 2 型氣喘可加生物製劑。"
 aliases: ["Asthma", "氣喘", "COPD", "慢性阻塞性肺病", "Inhaler", "吸入劑", "Bronchodilator", "支氣管擴張劑", "SMART", "Biologics"]
-terms: ["氣喘", "COPD", "慢性阻塞性肺病"]
+terms: []
 textbook:
   - chapter: 20
     chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
     pages: "363–383"
 drugs: ["albuterol", "terbutaline", "salmeterol", "formoterol", "budesonide-formoterol", "ipratropium", "tiotropium", "budesonide", "fluticasone", "montelukast", "theophylline", "roflumilast", "omalizumab", "mepolizumab", "benralizumab", "dupilumab", "tezepelumab"]
-related: []
+related: ["asthma", "copd"]
 updated: "2026-12-22"
 ---
 
@@ -33,9 +33,10 @@ updated: "2026-12-22"
 〔Ch20 p.367–374〕
 
 ## 氣喘處置重點
+完整階梯治療、急性發作與健保條件見〈氣喘〉。
 - 依嚴重度逐步加藥：ICS → ICS-LABA → 加 LAMA 或生物製劑。ICS 控制不佳時，**加 LABA 比加倍 ICS 好**〔Ch20 p.376–377〕。
-- **SMART**：{{budesonide-formoterol.smart}}〔Ch20 p.377〕。
-- 急性發作：albuterol **{{albuterol.acute}}**；嚴重時給氧、連續霧化 albuterol、全身性類固醇（prednisone {{prednisone.asthma}} 或 methylprednisolone {{methylprednisolone.asthma}}）〔Ch20 p.373, 376, 378〕。
+- **SMART**：{{budesonide-formoterol.smart}}〔2026 GINA〕。
+- 急性發作：albuterol **{{albuterol.acute}}**；嚴重時給氧、連續霧化 albuterol、全身性類固醇（prednisone {{prednisone.asthma}} 或 methylprednisolone {{methylprednisolone.asthma}}）〔2026 GINA〕〔Ch20 p.378〕。
 
 ## 生物製劑
 | 藥物 | 目標 | 途徑與頻次 | 重點 |
@@ -50,8 +51,9 @@ updated: "2026-12-22"
 〔Ch20 p.374–375, 378〕
 
 ## COPD 處置重點
+分組、起始與追蹤治療、急性惡化見〈慢性阻塞性肺病〉。
 - 急性症狀：SABA、SAMA 或兩者合用。
-- 持續症狀：規則使用 **LABA 或 LAMA，或兩者併用**。
+- 持續症狀：規則使用長效支氣管擴張劑；GOLD 2027 症狀少者首選 LAMA，其他人 LABA＋LAMA。
 - **ICS 只用於**嚴重阻塞、有急性惡化史或合併氣喘者；可用血中嗜酸性球判斷，且 ICS 會增加肺炎風險。
 - Roflumilast 可減少急性惡化；低劑量 theophylline 試驗無效。
 〔Ch20 p.378–379〕

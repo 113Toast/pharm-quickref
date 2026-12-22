@@ -4,6 +4,9 @@ aliases: ["SAMA", "Atrovent", "Combivent", "Berodual"]
 class: "Short-acting muscarinic antagonist (SAMA)"
 classZh: "氣喘／COPD 用藥"
 routes: ["吸入"]
+doses:
+  - { id: asthma, label: "氣喘中重度發作，與 SABA 併用", route: "MDI", dose: "4 噴，每次與 SABA 一起給，最多 3 次", note: "只在前 1–2 小時有益", ref: "GINA 2026" }
+  - { id: copd, label: "COPD 急性惡化", route: "霧化", dose: "0.25–0.5 mg q4–6h", ref: "MSD Manual（2026 線上版）" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
@@ -21,7 +24,9 @@ updated: "2026-12-22"
 - 無法耐受 β 致效劑的氣喘病人。
 
 ## 給藥途徑與劑量
-- 吸入（MDI 或霧化）。劑量：書中未載，需查仿單。
+{{doses}}
+
+- 穩定期 COPD 的常規劑量：書中未載，需查仿單。
 
 ## 主要副作用
 - 口乾、罕見尿滯留、青光眼加重。<span class="verify">青光眼為一般知識，需查仿單</span>

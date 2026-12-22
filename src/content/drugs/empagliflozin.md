@@ -7,6 +7,7 @@ routes: ["PO"]
 doses:
   - { id: hf, label: "心衰竭", route: "PO", dose: "10 mg QD", note: "不需調升；eGFR ≥20 才開始", ref: "2022 AHA/ACC/HFSA" }
   - { id: t2dm, label: "第二型糖尿病", route: "PO", start: "10 mg QD", dose: "可加到 25 mg QD", ref: "Katzung Ch41 p.802" }
+  - { id: ckd, label: "慢性腎臟病", route: "PO", dose: "10 mg QD", note: "eGFR ≥20 可開始", ref: "ADA 2027、KDIGO 2024" }
 source:
   chapter: 13
   chapterTitle: "Drugs Used in Heart Failure"

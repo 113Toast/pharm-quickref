@@ -5,7 +5,7 @@ class: "DPP-4 inhibitor"
 classZh: "DPP-4 抑制劑"
 routes: ["PO"]
 doses:
-  - { id: book1, label: "一般劑量", route: "PO", dose: "5 mg QD", ref: "Katzung Ch41 p.801" }
+  - { id: t2dm, label: "第二型糖尿病", route: "PO", dose: "5 mg QD", note: "腎衰竭不需調整", ref: "Katzung Ch41 p.801" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"

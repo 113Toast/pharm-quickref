@@ -4,6 +4,8 @@ aliases: ["ICS", "Inhaled corticosteroid", "Flixotide", "Fluticasone propionate"
 class: "Inhaled corticosteroid (ICS)"
 classZh: "氣喘／COPD 用藥"
 routes: ["吸入"]
+doses:
+  - { id: asthma-low, label: "氣喘，成人低劑量（propionate）", route: "吸入", dose: "100–250 mcg/day", ref: "GINA 2026" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
@@ -20,7 +22,9 @@ updated: "2026-12-22"
 - 複方：fluticasone propionate/salmeterol（BID）、fluticasone furoate/vilanterol（QD）。
 
 ## 給藥途徑與劑量
-- 吸入。劑量：書中未載，需查仿單。
+{{doses}}
+
+- 中、高劑量需查 GINA 劑量表或仿單。<span class="verify">需查證</span>
 
 ## 主要副作用
 - **口咽念珠菌感染、聲音沙啞**（用後漱口、使用吸藥輔助器可減少）。

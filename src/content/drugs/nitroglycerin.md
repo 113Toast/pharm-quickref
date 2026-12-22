@@ -11,6 +11,8 @@ doses:
   - { id: book3, label: "2% 軟膏", route: "外用", dose: "1–1.5 吋，每 4 小時", note: "作用時間 3–6 小時", ref: "Katzung Ch12 p.203–208, 216" }
   - { id: book4, label: "頰黏膜緩釋", route: "頰黏膜", dose: "1–2 mg，每 4 小時", note: "作用時間 3–6 小時", ref: "Katzung Ch12 p.203–208, 216" }
   - { id: book5, label: "經皮貼片", route: "經皮", dose: "10–25 mg／24 小時（每天一片）", note: "作用時間 8–10 小時", ref: "Katzung Ch12 p.203–208, 216" }
+  - { id: acs-sl, label: "急性冠心症胸痛", route: "SL", dose: "0.3 或 0.4 mg，每 5 分鐘 1 次，最多 3 次", note: "SBP ≥90 才給", ref: "2025 ACC/AHA ACS" }
+  - { id: acs-iv, label: "急性冠心症持續胸痛、高血壓或肺水腫", route: "IV", start: "10 mcg/min", dose: "依疼痛與血壓調整", ref: "2025 ACC/AHA ACS" }
 source:
   chapter: 12
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"

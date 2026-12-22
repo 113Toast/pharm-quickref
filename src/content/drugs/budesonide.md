@@ -7,6 +7,7 @@ routes: ["吸入"]
 doses:
   - { id: uc, label: "UC 輕中度（MMX 劑型）", route: "PO", dose: "9 mg/day，≤8 週", ref: "IBD 講義" }
   - { id: cd, label: "CD 輕中度迴盲部誘導", route: "PO", dose: "9 mg/day", note: "不用於維持", ref: "2025 ACG" }
+  - { id: asthma-low, label: "氣喘，成人低劑量（乾粉）", route: "吸入", dose: "200–400 mcg/day", ref: "GINA 2026" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"

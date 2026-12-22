@@ -6,6 +6,8 @@ class: "Long-acting insulin analog"
 classZh: "胰島素"
 routes: ["SC"]
 highAlert: true
+doses:
+  - { id: t2dm, label: "第二型糖尿病，開始基礎胰島素", route: "SC", start: "10 U/day 或 0.1–0.2 U/kg/day", dose: "每 3 天加 2 U，調到空腹血糖達標", note: "其他基礎胰島素同此原則；低血糖時先找原因再減量", ref: "ADA 2026" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
@@ -21,6 +23,8 @@ updated: "2026-12-22"
 - 基礎胰島素（第 1、2 型糖尿病）。第 2 型可在口服藥之外加睡前基礎胰島素。
 
 ## 給藥途徑與劑量
+{{doses}}
+
 | 項目 | 數值 |
 |---|---|
 | 起效 | 0.5–1 小時 |

@@ -4,6 +4,8 @@ aliases: ["Anti-IgE", "Xolair", "Biologic"]
 class: "Anti-IgE monoclonal antibody"
 classZh: "氣喘生物製劑"
 routes: ["SC"]
+doses:
+  - { id: asthma, label: "嚴重過敏性氣喘", route: "SC", dose: "75–375 mg 每 2 或 4 週", note: "依 IgE 與體重查表", ref: "FDA 仿單" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
@@ -19,7 +21,8 @@ updated: "2026-12-22"
 - 中重度**過敏性**氣喘，ICS 控制不佳者；也用於慢性蕁麻疹、鼻息肉。<span class="verify">其他適應症需查仿單</span>
 
 ## 給藥途徑與劑量
-- **SC 每 2–4 週**；劑量依**血清 IgE 與體重**計算（查劑量表）。
+{{doses}}
+
 
 ## 主要副作用
 - 注射部位反應；罕見過敏性休克。<span class="verify">發生率需查仿單</span>

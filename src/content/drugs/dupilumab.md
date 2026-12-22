@@ -4,6 +4,10 @@ aliases: ["Anti-IL-4Rα", "Dupixent", "Biologic"]
 class: "Anti-IL-4 receptor α monoclonal antibody"
 classZh: "氣喘生物製劑"
 routes: ["SC"]
+doses:
+  - { id: asthma, label: "嚴重第 2 型氣喘（≥12 歲）", route: "SC", start: "400 mg 1 次", dose: "200 mg 每 2 週", ref: "FDA 仿單 2026" }
+  - { id: asthma-ocs, label: "口服類固醇依賴型氣喘", route: "SC", start: "600 mg 1 次", dose: "300 mg 每 2 週", ref: "FDA 仿單 2026" }
+  - { id: copd, label: "COPD，嗜酸性球型", route: "SC", dose: "300 mg 每 2 週", note: "不需負荷劑量", ref: "FDA 仿單 2026" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
@@ -19,7 +23,8 @@ updated: "2026-12-22"
 - 中重度氣喘（嗜酸性球型或需口服類固醇者）；也用於異位性皮膚炎、鼻息肉。<span class="verify">COPD 等其他適應症需查仿單</span>
 
 ## 給藥途徑與劑量
-- **SC 每 2 週**。<span class="verify">起始與維持劑量需查仿單</span>
+{{doses}}
+
 
 ## 主要副作用
 - 注射部位反應。

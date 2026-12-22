@@ -5,7 +5,7 @@ class: "Second-generation sulfonylurea"
 classZh: "口服降血糖藥"
 routes: ["PO"]
 doses:
-  - { id: book1, label: "一般劑量", route: "PO", dose: "起始 1 mg，最多 8 mg/day，QD", ref: "Katzung Ch41 p.796–797" }
+  - { id: t2dm, label: "第二型糖尿病", route: "PO", start: "1 mg QD", dose: "最多 8 mg/day", ref: "Katzung Ch41 p.796–797" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"

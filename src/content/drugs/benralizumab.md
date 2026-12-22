@@ -4,6 +4,8 @@ aliases: ["Anti-IL-5Rα", "Fasenra", "Biologic"]
 class: "Anti-IL-5 receptor monoclonal antibody"
 classZh: "氣喘生物製劑"
 routes: ["SC"]
+doses:
+  - { id: asthma, label: "嚴重嗜酸性球氣喘", route: "SC", start: "30 mg 每 4 週 × 3 劑", dose: "30 mg 每 8 週", ref: "GINA 2026" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
@@ -19,7 +21,8 @@ updated: "2026-12-22"
 - 嗜酸性球型嚴重氣喘。
 
 ## 給藥途徑與劑量
-- SC；前三劑每 4 週，之後每 8 週。<span class="verify">劑量與間隔書中未詳，需查仿單</span>
+{{doses}}
+
 
 ## 主要副作用
 - 頭痛、咽炎、注射部位反應。<span class="verify">需查仿單</span>

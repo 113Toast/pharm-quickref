@@ -6,6 +6,7 @@ routes: ["SC"]
 doses:
   - { id: vte, label: "VTE 治療", route: "SC", dose: "<50 kg 5 mg；50–100 kg 7.5 mg；>100 kg 10 mg，皆 QD", ref: "FDA 仿單" }
   - { id: prophylaxis, label: "VTE 預防（骨科或腹部手術）", route: "SC", dose: "2.5 mg QD", note: "術後 6–8 小時、止血後開始；體重 <50 kg 禁用於預防", ref: "FDA 仿單" }
+  - { id: acs, label: "急性冠心症（保守治療）", route: "SC", dose: "2.5 mg QD", note: "CrCl <30 禁用；PCI 時不可單獨使用（導管血栓）", ref: "2025 ACC/AHA ACS" }
 source:
   chapter: 34
   chapterTitle: "Drugs Used in Disorders of Coagulation"

@@ -7,8 +7,10 @@ classZh: "胰島素"
 routes: ["SC", "IV"]
 highAlert: true
 doses:
-  - { id: dka, label: "DKA", route: "IV", dose: "約 0.1 U/kg/h", ref: "Katzung Ch41 p.806" }
   - { id: hyperk, label: "高血鉀", route: "IV", dose: "10 U，併 glucose 25 g", note: "注意低血糖", ref: "水分電解質講義", verify: "需查證劑量" }
+  - { id: dka, label: "DKA", route: "IV", dose: "0.1 U/kg/h 固定速率", note: "血糖 <250 mg/dL 時減到 0.05 U/kg/h 並加葡萄糖；K <3.5 先補鉀、暫緩給", ref: "2024 ADA/EASD 高血糖急症共識" }
+  - { id: dka-low, label: "DKA，血糖降到 <250 mg/dL 後", route: "IV", dose: "0.05 U/kg/h", note: "同時加 5–10% 葡萄糖，血糖維持約 200 mg/dL", ref: "2024 ADA/EASD 高血糖急症共識" }
+  - { id: hhs, label: "HHS（無明顯酮體與酸中毒）", route: "IV", dose: "0.05 U/kg/h", note: "合併 DKA 特徵時用 0.1 U/kg/h", ref: "2024 ADA/EASD 高血糖急症共識" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"

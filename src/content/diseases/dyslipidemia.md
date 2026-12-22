@@ -98,7 +98,18 @@ updated: "2026-12-22"
 - 機轉〔講義〕。
 - 降幅與給藥頻次 <span class="verify">需查證仿單</span>。
 - **未達標時加 ezetimibe 或 PCSK9 抑制劑都可以，2026 版不再要求先試 ezetimibe**，依需要降幅、耐受性、費用選〔2026 ACC/AHA〕。
-- 台灣 PCSK9 抑制劑健保給付有條件限制 <span class="verify">需查證</span>。
+
+### 台灣健保給付（115.11.23 版）
+| 風險 | LDL-C 起始用藥 | 目標 |
+|---|---|---|
+| 極高（一年內心肌梗塞、多次心肌梗塞、多支冠狀動脈阻塞、急性冠心症合併糖尿病等） | ≥55 | <55 |
+| 非常高 | ≥70 | <70 |
+| 高 | ≥100 | <100 |
+
+〔健保第 2 節 115.9.1 起〕 中、低風險的門檻與各級完整定義 <span class="verify">需對照原表</span>
+- 開始後 6–8 週驗血脂，未達標再調整〔健保第 2 節〕。
+- **Ezetimibe**：statin 不耐受，或 statin 單用 6–8 週（部分品項 3 個月）未達標〔健保第 2 節〕。
+- **PCSK9 抑制劑**（evolocumab、alirocumab；inclisiran 自 115.12.1）：事前審查；一年內重大心血管事件，且高強度 statin＋ezetimibe 後 LDL-C 仍 >100，或 statin 不能用而 ezetimibe 3 個月後仍 >100。續用時 LDL-C 要下降 ≥30%〔健保第 2 節〕。
 
 ## 降 TG 藥
 - **Fibrate**（fenofibrate、gemfibrozil）：PPARα 致效劑〔講義〕。
