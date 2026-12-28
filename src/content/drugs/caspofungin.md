@@ -1,23 +1,22 @@
 ---
 name: Caspofungin
-aliases: ["Echinocandin", "Cancidas", "Mycamine", "Eraxis"]
+aliases: ["Echinocandin", "Cancidas"]
 class: "Echinocandin"
 classZh: "抗黴菌藥（echinocandin）"
 groups: ["抗黴菌藥"]
 routes: ["IV"]
 doses:
-  - { id: caspofungin, label: "Caspofungin", route: "IV", start: "負荷 70 mg", dose: "50 mg QD", ref: "Katzung Ch48 p.905" }
-  - { id: micafungin-ec, label: "Micafungin 食道念珠菌", route: "IV", dose: "150 mg QD", ref: "Katzung Ch48 p.905" }
-  - { id: micafungin-candidemia, label: "Micafungin 念珠菌血症", route: "IV", dose: "100 mg QD", ref: "Katzung Ch48 p.905" }
-  - { id: micafungin-prophylaxis, label: "Micafungin 預防", route: "IV", dose: "50 mg QD", ref: "Katzung Ch48 p.905" }
-  - { id: anidulafungin-ec, label: "Anidulafungin 食道念珠菌", route: "IV", start: "第 1 天 100 mg", dose: "50 mg QD × 14 天", ref: "Katzung Ch48 p.905" }
-  - { id: anidulafungin-candidemia, label: "Anidulafungin 念珠菌血症", route: "IV", start: "負荷 200 mg", dose: "100 mg QD，至最後一次血液培養陽性後至少 14 天", ref: "Katzung Ch48 p.905" }
+  - { id: candidemia, label: "念珠菌血症、侵襲性念珠菌症", route: "IV", start: "負荷 70 mg", dose: "50 mg QD", ref: "2025 ECMM/ISHAM/ASM、Katzung Ch48 p.905" }
+  - { id: epc, label: "食道念珠菌", route: "IV", dose: "50 mg QD", note: "2016 IDSA 先給負荷 70 mg", ref: "FDA 仿單（黴菌講義）" }
+  - { id: fn, label: "嗜中性球低下發燒的經驗治療、麴菌救援", route: "IV", start: "負荷 70 mg", dose: "50 mg QD", ref: "FDA 仿單（黴菌講義）" }
+  - { id: hepatic, label: "Child-Pugh B", route: "IV", dose: "維持劑量 35 mg QD", note: "C 級沒有建議劑量", ref: "FDA 仿單（黴菌講義）" }
+  - { id: inducer, label: "併用 rifampin 等強效誘導劑", route: "IV", dose: "70 mg QD", ref: "FDA 仿單（黴菌講義）" }
 source:
   chapter: 48
   chapterTitle: "Antifungal Agents"
   pages: "904–906"
 related: ["fluconazole", "amphotericin-b", "voriconazole"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
@@ -32,7 +31,7 @@ updated: "2026-12-22"
 ## 給藥途徑與劑量
 {{doses}}
 
-- **只有 IV**。Caspofungin t½ 9–11 小時，只有**嚴重肝功能不全**需調整；micafungin t½ 11–15 小時；anidulafungin t½ 24–48 小時。
+- **只有 IV**。Caspofungin t½ 9–11 小時，**中度肝功能不全就要減量**；micafungin t½ 11–15 小時；anidulafungin t½ 24–48 小時。
 
 ## 主要副作用
 - **耐受性非常好**：偶有腸胃不適、潮紅。
@@ -50,4 +49,5 @@ updated: "2026-12-22"
 - 肝功能、療效（血液培養）。
 
 ## 藥師重點
+- 尿液、腦脊髓液、眼睛濃度低，不適合這些部位的感染〔講義〕。
 - 腎功能不全不用調整，是腎功能差病人治念珠菌血症的好選擇。

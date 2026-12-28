@@ -9,12 +9,13 @@ terms: ["metoprolol succinate", "metoprolol tartrate"]
 doses:
   - { id: "hf", label: "HFrEF（succinate）", route: "PO", start: "12.5–25 mg QD", dose: "200 mg QD", ref: "2022 AHA/ACC/HFSA" }
   - { id: migraine, label: "偏頭痛預防", route: "PO", dose: "50–200 mg/day", ref: "J Headache Pain 2021 綜論" }
+  - { id: svt, label: "PSVT、AF 急性控制（沒有 esmolol、landiolol 時）", route: "IV", dose: "每次 2.5 mg，總量 2.5–15 mg", ref: "ERC 2025（ALS 講義）" }
 source:
   chapter: 10
   chapterTitle: "Adrenoceptor Antagonist Drugs"
   pages: "166–168, 170–173"
 related: ["bisoprolol", "carvedilol", "atenolol"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉

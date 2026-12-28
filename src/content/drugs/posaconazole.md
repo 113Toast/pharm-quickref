@@ -1,19 +1,20 @@
 ---
 name: Posaconazole
-aliases: ["Azole", "Triazole", "Noxafil", "Isavuconazole", "Isavuconazonium", "Cresemba"]
+aliases: ["Azole", "Triazole", "Noxafil"]
 class: "Triazole antifungal (broad spectrum)"
 classZh: "抗黴菌藥（azole）"
 groups: ["抗黴菌藥"]
 routes: ["PO", "IV"]
 doses:
   - { id: suspension, label: "Posaconazole 口服液", route: "PO", dose: "800 mg/day，分 2 或 4 次，隨高脂餐", ref: "Katzung Ch48 p.904" }
-  - { id: isavuconazonium, label: "Isavuconazonium sulfate", route: "PO 或 IV", start: "372 mg q8h × 2 天（負荷）", dose: "372 mg QD（= isavuconazole 200 mg）", ref: "Katzung Ch48 p.905" }
+  - { id: dr, label: "緩釋錠或注射：侵襲性麴菌症治療、預防", route: "PO 或 IV", start: "第 1 天 300 mg BID", dose: "300 mg QD", note: "治療 6–12 週；注射走中央靜脈，輸注約 90 分鐘", ref: "FDA 仿單" }
+  - { id: susp-ppx, label: "口服液：預防", route: "PO", dose: "200 mg TID，隨餐", ref: "FDA 仿單" }
 source:
   chapter: 48
   chapterTitle: "Antifungal Agents"
   pages: "904–905"
 related: ["voriconazole", "amphotericin-b"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
@@ -28,7 +29,6 @@ updated: "2026-12-22"
 {{doses}}
 
 - Posaconazole 另有 IV 與緩釋錠（生體可用率較高）。組織濃度高、血中濃度低。
-- Isavuconazonium 186 mg = isavuconazole 100 mg；吸收不受食物影響。
 
 ## 主要副作用
 - Azole 類共通：腸胃不適、肝指數異常。
@@ -38,12 +38,14 @@ updated: "2026-12-22"
 - Isavuconazole：不建議併用強效 CYP3A4 抑制劑（ritonavir）或誘導劑（rifampin）。
 
 ## 重要交互作用
-- Posaconazole 提高 **tacrolimus、cyclosporine** 等 CYP3A4 受質濃度。
+- 提高 **tacrolimus、cyclosporine** 等 CYP3A4 受質濃度。
+- 仿單禁止併用：sirolimus、**simvastatin、lovastatin、atorvastatin**、pimozide、quinidine、ergot 類。
 
 ## 監測
-- **Posaconazole 濃度**（嚴重侵襲性感染，特別是黴菌）：穩定濃度 0.5–1.5 mcg/mL。
+- **谷底濃度**：預防 ≥0.7、治療 ≥1 mcg/mL；約第 6 天達穩定〔講義〕。課本為 0.5–1.5。
 - Isavuconazole 濃度監測未證實有益。
 - 血壓、血鉀（posaconazole）、肝功能。
 
 ## 藥師重點
-- 口服液要隨高脂餐，緩釋錠與口服液劑量不同，不能互換。<span class="verify">緩釋錠劑量需查仿單</span>
+- **口服液要隨餐**（濃度約 4 倍），緩釋錠不用；兩者劑量不同，不能互換。
+- 健保限感染科會診：侵襲性麴菌症第二線、AML／高風險 MDS 誘導化療與嚴重 GVHD 的預防〔健保 10.6.10〕。

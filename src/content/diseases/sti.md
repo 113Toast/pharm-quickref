@@ -17,7 +17,7 @@ guidelines:
     year: 2024
 drugs: []
 related: ["hiv"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 以症候群思考
@@ -112,7 +112,12 @@ updated: "2026-12-22"
   - 女性 metronidazole {{metronidazole.bv}}；男性 metronidazole {{metronidazole.trich-m}}。
   - 替代：tinidazole {{tinidazole.trich}}。講義寫男女都可單次治療〔講義〕，現依 CDC。
   - 女性治療後 3 個月複檢〔講義〕。
-- **複雜型念珠菌**（每年 >4 次、糖尿病控制差、懷孕）：局部 7 天；反覆者 fluconazole 維持 6 個月〔講義〕。
+- **複雜型念珠菌**（一年 ≥3 次、症狀嚴重、非白色念珠菌、糖尿病控制差、免疫低下、懷孕）〔2021 CDC〕：
+  - 嚴重：局部 azole 7–14 天，或 fluconazole {{fluconazole.vvc-severe}}。
+  - 反覆：fluconazole {{fluconazole.rvvc-ind}}，再 {{fluconazole.rvvc-main}}。
+  - 孕婦只用局部 azole 7 天。
+  - 講義的反覆定義為每年 >4 次〔講義〕，現依 CDC。
+  - 藥品與療程比較見〈表淺黴菌與黏膜念珠菌感染〉頁。
 - **孕婦禁用高劑量口服 fluconazole**，只用局部〔講義〕。
 
 ## 孕婦用藥禁忌

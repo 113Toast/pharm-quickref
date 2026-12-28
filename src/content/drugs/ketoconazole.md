@@ -1,16 +1,20 @@
 ---
 name: Ketoconazole
-aliases: ["Imidazole", "Nizoral", "Miconazole", "Topical azole"]
+aliases: ["Imidazole", "Nizoral", "Topical azole"]
 class: "Imidazole antifungal"
 classZh: "抗黴菌藥（azole）"
 groups: ["抗黴菌藥", "外用抗感染藥"]
 routes: ["局部", "PO"]
+doses:
+  - { id: seb, label: "頭皮屑、脂漏性皮膚炎（2% 洗髮精）", route: "外用", dose: "每週 2 次 × 2–4 週，之後每 1–2 週 1 次預防", ref: "黴菌講義" }
+  - { id: versicolor, label: "汗斑（2% 洗髮精）", route: "外用", dose: "每天 1 次 × 1–5 天", ref: "黴菌講義" }
+  - { id: capitis, label: "頭癬輔助（2% 洗髮精）", route: "外用", dose: "每週 2–4 次 × 2–4 週", note: "不能取代口服治療", ref: "黴菌講義" }
 source:
   chapter: 48
   chapterTitle: "Antifungal Agents"
   pages: "901, 903, 907–908"
 related: ["fluconazole", "terbinafine", "nystatin"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
@@ -22,7 +26,9 @@ updated: "2026-12-22"
 - 外用 azole：**clotrimazole、miconazole**（成藥）用於陰道念珠菌、皮癬（體癬、足癬、股癬）；clotrimazole 口含錠治口腔念珠菌。
 
 ## 給藥途徑與劑量
-- 外用依劑型。口服：書中不建議使用。
+{{doses}}
+
+- 口服不建議使用（FDA 2013 因肝毒性限制）。
 
 ## 主要副作用
 - 外用吸收極少，副作用罕見。

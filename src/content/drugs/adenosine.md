@@ -7,12 +7,13 @@ groups: ["抗心律不整藥"]
 routes: ["IV"]
 doses:
   - { id: psvt, label: "PSVT 轉律", route: "IV", start: "6 mg 快速推注", dose: "無效再給 12 mg", note: "推完立刻沖生理食鹽水", ref: "2025 AHA ACLS" }
+  - { id: svt-erc, label: "PSVT 轉律（ERC）", route: "IV", start: "6 mg 快速推注", dose: "無效給 12 mg，再無效可考慮 18 mg", ref: "ERC 2025（ALS 講義）" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "253–254"
 related: ["verapamil", "diltiazem"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
@@ -32,6 +33,7 @@ updated: "2026-12-22"
 - 較少：頭痛、低血壓、噁心、感覺異常。
 
 ## 禁忌與注意
+- **休息心電圖有預激（WPW）時不要用**〔ERC 2025，講義〕。
 - 氣喘病人：書中僅提到可能有支氣管痙攣，禁忌細節需查仿單。
 
 ## 重要交互作用

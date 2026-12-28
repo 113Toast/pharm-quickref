@@ -10,12 +10,13 @@ doses:
   - { id: angina, label: "心絞痛", route: "PO", dose: "30–80 mg q6h", ref: "Katzung Ch12 p.209" }
   - { id: iv, label: "AF 急性速率控制", route: "IV", start: "0.25 mg/kg 推 2 分鐘，可再給 0.35 mg/kg", dose: "5–15 mg/h 輸注", note: "HFrEF 避免", ref: "2023 ACC/AHA AF" }
   - { id: af, label: "AF 長期速率控制（ER）", route: "PO", dose: "120–360 mg QD", ref: "2023 ACC/AHA AF" }
+  - { id: svt, label: "PSVT", route: "IV", dose: "0.25 mg/kg（約 20 mg）推 2 分鐘", note: "血行不穩或 LVEF <40% 避免", ref: "ERC 2025（ALS 講義）" }
 source:
   chapter: 12
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
   pages: "209–212"
 related: ["verapamil", "amlodipine", "eplerenone"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉

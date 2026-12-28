@@ -11,7 +11,7 @@ source:
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "249"
 related: ["lidocaine"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
@@ -42,4 +42,5 @@ updated: "2026-12-22"
 - 建議隨餐以減少噁心：書中未載，需查證。
 
 ## 與課本差異
-- 課本為 600–1200 mg/day，分 2–3 次〔Katzung Ch14 p.249〕；講義上限為 900 mg/day。
+- 課本為 600–1200 mg/day，分 2–3 次〔Katzung Ch14 p.249〕；心律不整講義上限為 900 mg/day。
+- ESC 2022 列 600–1200 mg/day（負荷 400 mg，首日共 600 mg）〔ALS 講義〕，與課本上限相同；長 QT 第 3 型（LQT3）是主要適應症之一。

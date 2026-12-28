@@ -7,12 +7,13 @@ groups: ["抗黴菌藥"]
 routes: ["PO"]
 doses:
   - { id: std, label: "腎功能正常", route: "PO", dose: "100 mg/kg/day 分次", ref: "Katzung Ch48 p.901" }
+  - { id: crypto, label: "隱球菌腦膜炎（併 amphotericin B）", route: "PO", dose: "25 mg/kg q6h，至少 2 週", note: "腎功能：eGFR 10–50 改 q12h；<10 改 q24h；透析後給藥", ref: "2024 ECMM/ISHAM/ASM（黴菌講義）", verify: "腎功能調整取自 2026 南非 HIV 學會指引，需對照仿單" }
 source:
   chapter: 48
   chapterTitle: "Antifungal Agents"
   pages: "901"
 related: ["amphotericin-b"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
@@ -39,7 +40,12 @@ updated: "2026-12-22"
 - Amphotericin B 等腎毒性藥物使其濃度上升。
 
 ## 監測
-- 腎功能不全時定期測**血中濃度，維持 50–100 mcg/mL**；CBC、肝功能。
+- 腎功能不全時定期測**血中濃度，目標峰濃度 30–80 mcg/mL**〔講義，BSMM〕，>100 易骨髓抑制；CBC、肝功能。
 
 ## 藥師重點
-- 腎功能變化時重新計算劑量。<span class="verify">腎功能調整表需查仿單</span>
+- 腎功能變化時重新計算劑量。
+- **不可單獨用於隱球菌**（很快抗藥）；對球黴菌無效〔講義〕。
+- 孕婦避免。
+
+## 與課本差異
+- 血中濃度：課本維持 50–100 mcg/mL〔Katzung Ch48 p.901〕；講義引 BSMM 指引，峰濃度 30–80 mcg/mL。

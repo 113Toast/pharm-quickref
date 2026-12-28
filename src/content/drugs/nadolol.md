@@ -7,12 +7,13 @@ groups: ["β 阻斷劑", "硝酸鹽與抗心絞痛藥", "肝膽與胰臟用藥",
 routes: ["PO"]
 doses:
   - { id: varices, label: "食道靜脈曲張預防", route: "PO", dose: "20–160 mg QD；有腹水最多 80 mg QD", note: "調到心跳 55–60、收縮壓 ≥90", ref: "2020 門脈高壓綜論" }
+  - { id: va, label: "長 QT 症候群、CPVT", route: "PO", dose: "40–120 mg/day", ref: "ESC 2022（ALS 講義）" }
 source:
   chapter: 10
   chapterTitle: "Adrenoceptor Antagonist Drugs"
   pages: "168, 171, 173"
 related: ["propranolol", "isosorbide-mononitrate"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
@@ -20,6 +21,7 @@ updated: "2026-12-22"
 
 ## 適應症
 - **肝硬化食道靜脈曲張**：預防第一次出血；併 isosorbide mononitrate 預防再出血。
+- **長 QT 症候群、CPVT**：與 propranolol 同為首選〔ESC 2022，講義〕。
 - 偏頭痛預防、心絞痛、高血壓。
 
 ## 給藥途徑與劑量

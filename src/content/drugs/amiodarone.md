@@ -13,13 +13,15 @@ doses:
   - { id: af-cv, label: "AF 藥物轉律", route: "IV", start: "5–7 mg/kg 或 300 mg", dose: "24 小時輸注 1200–3000 mg", ref: "2023 ACC/AHA AF" }
   - { id: vt, label: "危及生命的心室性心律不整", route: "PO", start: "800–1600 mg/day × 1–3 週", dose: "600–800 mg/day × 1 個月，之後約 400 mg/day", ref: "FDA 仿單" }
   - { id: vt-iv, label: "反覆 VF／不穩定 VT", route: "IV", start: "150 mg 輸注 10 分鐘", dose: "1 mg/min × 6 小時，再 0.5 mg/min", ref: "FDA 仿單" }
-  - { id: arrest, label: "VF／無脈 VT，電擊無效", route: "IV", start: "300 mg 推注", dose: "第二劑 150 mg", ref: "2025 AHA ACLS" }
+  - { id: arrest, label: "VF／無脈 VT，電擊無效", route: "IV", start: "300 mg 推注", dose: "第二劑 150 mg", note: "ERC：第 3 次電擊後給第一劑，第 5 次後給第二劑", ref: "2025 AHA ACLS、ERC 2025" }
+  - { id: vt-erc, label: "有脈搏的 VT（穩定，或電擊 3 次無效）", route: "IV", start: "300 mg 輸注 10–60 分鐘；不穩定時 10–20 分鐘", dose: "之後 900 mg/24 h", ref: "ERC 2025（ALS 講義）" }
+  - { id: va-esc, label: "心室性心律不整長期輔助", route: "PO", start: "600–1200 mg/day × 8–10 天", dose: "200–400 mg/day", ref: "ESC 2022（ALS 講義）" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "250–251"
 related: ["dronedarone", "sotalol", "digoxin", "warfarin", "lidocaine"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
@@ -52,6 +54,7 @@ updated: "2026-12-22"
 ## 禁忌與注意
 - 原有竇房結或房室結疾病者需注意心搏過緩與阻斷。
 - 出現任何新症狀（包括心律不整惡化）都要重新評估是否與 amiodarone 有關。
+- **預激性 AF（AF 合併 WPW）不要用**〔ERC 2025，講義〕。
 
 ## 重要交互作用
 - 本身是 CYP3A4 受質：cimetidine 等抑制劑使濃度上升；rifampin 等誘導劑使濃度下降。
@@ -71,3 +74,4 @@ updated: "2026-12-22"
 ## 與課本差異
 - 口服負荷：課本為 0.8–1.2 g/day、累積約 10 g，維持 200–400 mg/day〔Katzung Ch14 p.250–251〕；AF 依指引用較低的維持量。
 - AF 急性速率控制：心律不整講義為 150 mg 推 10 分鐘（或 300 mg 推 30 分鐘），再 900–1200 mg/24 h〔講義〕；現依指引。
+- 有脈搏 VT 的靜脈負荷：FDA 仿單為 150 mg 輸注 10 分鐘，ERC 2025 為 300 mg；兩者都列在劑量表，依院內流程選一種〔ALS 講義〕。

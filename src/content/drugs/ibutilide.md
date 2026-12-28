@@ -12,7 +12,7 @@ source:
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "252"
 related: ["dofetilide", "amiodarone"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
@@ -40,3 +40,6 @@ updated: "2026-12-22"
 
 ## 藥師重點
 - 書中 AF 原則：急診或血行動力不穩時首選直流電整流；藥物轉律可選 ibutilide IV 或單次大劑量 propafenone／flecainide。
+
+## 與課本差異
+- ALS 講義 p.16 寫 <60 kg 用 0.6 mg/kg〔講義〕，應是筆誤：指引為 0.01 mg/kg，60 kg 約 0.6 mg。**以 0.01 mg/kg 為準**。

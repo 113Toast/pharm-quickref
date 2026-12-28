@@ -15,7 +15,7 @@ guidelines:
     note: "2026 年 9 月更新，依摘要整理"
 drugs: []
 related: ["sti", "tuberculosis"]
-updated: "2026-12-21"
+updated: "2026-12-28"
 ---
 
 ## 治療目標
@@ -83,6 +83,7 @@ updated: "2026-12-21"
 
 〔講義〕
 - PCP 預防替代：dapsone、atovaquone、pentamidine〔講義〕。
+- **CD4 <100：開始 ART 前驗血清隱球菌抗原**；陽性且排除腦膜炎，先給 fluconazole 預防性治療〔2022 WHO〕。
 
 ## 用藥毒性
 | 藥物 | 重點毒性 |
@@ -101,7 +102,8 @@ updated: "2026-12-21"
 ## 免疫重建發炎症候群（IRIS）
 - ART 開始後免疫恢復，對潛伏病原產生強烈發炎：數字變好、症狀反而惡化〔講義〕。
 - 通常自限，**不要輕易停 ART**；嚴重時短期類固醇〔講義〕。
-- 合併結核或隱球菌時，開始 ART 的時機要依指引調整 <span class="verify">需查證</span>。
+- **隱球菌腦膜炎：抗黴菌治療 4–6 週後才開始 ART**〔2022 WHO〕，見〈侵襲性黴菌感染〉頁。
+- 合併結核時，開始 ART 的時機要依指引調整 <span class="verify">需查證</span>。
 
 ## 藥師交互作用重點
 - **Ritonavir、cobicistat 是強效 CYP3A4 抑制劑**，會升高許多藥的濃度〔講義〕：

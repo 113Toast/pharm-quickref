@@ -10,12 +10,13 @@ doses:
   - { id: hypo-nasal, label: "嚴重低血糖", route: "鼻噴", dose: "3 mg", ref: "Katzung Ch41 p.806" }
   - { id: bb, label: "β-blocker 或鈣離子阻斷劑中毒", route: "IV", start: "2–10 mg 推注", dose: "1–15 mg/h", note: "常嘔吐，先保護呼吸道", ref: "2025 AHA 特殊情況急救（中毒表 4）" }
   - { id: bb-anaphylaxis, label: "過敏性休克，正在吃 β-blocker", route: "IV", start: "1–5 mg，5 分鐘以上慢推", dose: "5–15 mcg/min", note: "兒童每公斤 20–30 mcg，最多 1 mg", ref: "一般仿單劑量", verify: "成人劑量需對照原文" }
+  - { id: bb-brady, label: "β-blocker 或鈣離子阻斷劑引起的心搏過緩", route: "IV", start: "3–10 mg 推 1–2 分鐘", dose: "有效再 2–5 mg/h 輸注", ref: "ERC 2025（ALS 講義）" }
 source:
   chapter: 41
   chapterTitle: "Pancreatic Hormones & Glucose-Lowering Drugs"
   pages: "788–789, 806"
 related: ["insulin-regular", "glimepiride"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉

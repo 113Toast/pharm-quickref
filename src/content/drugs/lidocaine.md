@@ -9,12 +9,14 @@ highAlert: true
 doses:
   - { id: arrest, label: "VF／無脈 VT，電擊無效", route: "IV", start: "1–1.5 mg/kg", dose: "第二劑 0.5–0.75 mg/kg", ref: "2025 AHA ACLS" }
   - { id: vt, label: "心室性心律不整", route: "IV", start: "負荷 150–200 mg，約 15 分鐘內給完", dose: "維持 2–4 mg/min", ref: "Katzung Ch14 p.248–249" }
+  - { id: arrest-erc, label: "VF／無脈 VT，amiodarone 的替代", route: "IV", start: "第 3 次電擊後 100 mg", dose: "第 5 次電擊後再給 50 mg", ref: "ERC 2025（ALS 講義）" }
+  - { id: vt-esc, label: "穩定的 VT、ACS 反覆 VT／VF", route: "IV", start: "50–200 mg 推注", dose: "2–4 mg/min 輸注", note: "休克、肝血流下降時減量", ref: "ESC 2022（ALS 講義）" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "248–249"
 related: ["mexiletine", "amiodarone", "procainamide"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
@@ -39,6 +41,7 @@ updated: "2026-12-22"
 
 ## 禁忌與注意
 - 濃度 > 9 mcg/mL 時毒性明顯。
+- 高血鉀時抗心律不整效果較強〔ALS 講義〕。
 
 ## 重要交互作用
 - 降低肝血流的藥（**propranolol、cimetidine**）會減少 lidocaine 清除。

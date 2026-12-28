@@ -10,12 +10,13 @@ doses:
   - { id: angina, label: "心絞痛", route: "PO", dose: "80–160 mg q8h", ref: "Katzung Ch12 p.209" }
   - { id: iv, label: "AF 急性速率控制", route: "IV", start: "5–10 mg 推 ≥2 分鐘，可再重複兩次", dose: "5 mg/h 輸注，最高 20 mg/h", note: "HFrEF 避免", ref: "2023 ACC/AHA AF" }
   - { id: af, label: "AF 長期速率控制（ER）", route: "PO", dose: "180–480 mg QD", ref: "2023 ACC/AHA AF" }
+  - { id: svt, label: "PSVT、束支型 VT", route: "IV", dose: "0.075–0.15 mg/kg（約 5–10 mg）推 2 分鐘", note: "血行不穩或 LVEF <40% 避免；機轉不明的寬 QRS 禁用", ref: "ERC 2025（ALS 講義）" }
 source:
   chapter: 12
   chapterTitle: "Vasodilators & the Treatment of Angina Pectoris & Coronary Syndromes"
   pages: "209–212"
 related: ["diltiazem", "nifedipine"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
