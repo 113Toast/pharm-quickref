@@ -12,7 +12,7 @@ source:
   chapterTitle: "Management of the Poisoned Patient"
   pages: "1103"
 related: ["amitriptyline", "nortriptyline", "aspirin"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 ## 機轉
 - 增加血中鈉與 pH：
@@ -32,6 +32,7 @@ updated: "2026-12-22"
 - 漏針造成組織壞死。
 
 ## 禁忌與注意
+- **心跳停止不常規給碳酸氫鈉**：研究沒有存活好處；有高血鉀、藥物中毒等特定原因才考慮〔2025 AHA、ERC 2025，講義〕。
 - 心衰竭或體液過多小心；動脈 pH 避免超過約 7.55。<span class="verify">目標值需查證</span>
 
 ## 監測

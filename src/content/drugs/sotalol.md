@@ -13,7 +13,7 @@ source:
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "251–252"
 related: ["dofetilide", "amiodarone"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
@@ -50,3 +50,4 @@ updated: "2026-12-22"
 
 ## 與課本差異
 - 課本未載劑量〔Katzung Ch14 p.251〕；依仿單補上。
+- 心室性心律不整：ESC 2022 列 160–640 mg/day〔ALS 講義〕；現依仿單 160–320 mg/day，更高劑量只用於難治且評估過風險的病人。

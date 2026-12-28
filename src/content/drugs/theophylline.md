@@ -5,12 +5,14 @@ class: "Methylxanthine"
 classZh: "氣喘／COPD 用藥"
 groups: ["支氣管擴張劑"]
 routes: ["PO", "IV"]
+doses:
+  - { id: aminophylline-brady, label: "Aminophylline：心臟移植或脊髓損傷的心搏過緩", route: "IV", dose: "100–200 mg 緩慢注射", ref: "ERC 2025（ALS 講義）" }
 source:
   chapter: 20
   chapterTitle: "Drugs Used in Asthma & Chronic Obstructive Pulmonary Disease"
   pages: "369–370, 377–378"
 related: ["roflumilast"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
@@ -22,7 +24,9 @@ updated: "2026-12-22"
 - Aminophylline = theophylline-ethylenediamine，IV 劑型。
 
 ## 給藥途徑與劑量
-- 需依血中濃度調整。治療濃度範圍與劑量：書中未載，需查仿單。<span class="verify">需查證</span>
+{{doses}}
+
+- 呼吸道用途需依血中濃度調整。治療濃度範圍與劑量：書中未載，需查仿單。<span class="verify">需查證</span>
 
 ## 主要副作用
 - 噁心、嘔吐、顫抖、失眠、**心律不整**、抽搐（高濃度）。

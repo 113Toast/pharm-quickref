@@ -12,7 +12,7 @@ source:
   chapterTitle: "Management of the Poisoned Patient"
   pages: "1101"
 related: ["calcium-gluconate", "verapamil", "diltiazem"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 ## 機轉
 - 提高細胞外鈣濃度，部分克服 **L 型鈣通道阻斷**；穩定心肌細胞膜（高血鉀時）。
@@ -31,6 +31,7 @@ updated: "2026-12-22"
 - 高血鈣。
 
 ## 禁忌與注意
+- **心跳停止不常規給鈣劑**：研究沒有存活好處，且 90 天與 1 年神經預後較差；有高血鉀、藥物中毒等特定原因才考慮〔2025 AHA、ERC 2025，講義〕。
 - 毛地黃中毒時傳統上避免（現有爭議）；高血鈣。
 
 ## 監測

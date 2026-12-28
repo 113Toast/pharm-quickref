@@ -11,13 +11,14 @@ doses:
   - { id: "d2", label: "蘑菇中毒", route: "注射", dose: "1–2 mg", ref: "Katzung Ch8 p.130–138" }
   - { id: "d3", label: "腸胃或泌尿", route: "PO", dose: "0.4 mg TID–QID（表 8–3）", ref: "Katzung Ch8 p.130–138" }
   - { id: op, label: "有機磷或 carbamate 中毒", route: "IV", dose: "1–2 mg，每 5 分鐘加倍，到分泌物與喘鳴消失", note: "之後每小時輸注有效總量的 10–20%，最多 2 mg/h", ref: "2025 AHA 特殊情況急救（中毒表 4）" }
+  - { id: brady-erc, label: "有症狀心搏過緩（ERC）", route: "IV", dose: "500 mcg q3–5 min，最多 3 mg", ref: "ERC 2025（ALS 講義）" }
 highAlert: false
 source:
   chapter: 8
   chapterTitle: "Cholinoceptor-Blocking Drugs"
   pages: "130–138"
 related: ["pralidoxime", "glycopyrrolate", "scopolamine", "physostigmine"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
@@ -40,6 +41,7 @@ updated: "2026-12-22"
 - **青光眼**（特別是隅角閉鎖型）。
 - 老年男性、攝護腺肥大病史。
 - 胃潰瘍（延緩胃排空）。
+- **心臟移植病人不要用**：可能引起高度房室阻斷或竇性停止；**高度房室阻斷合併寬 QRS**：無效且可能惡化，直接準備節律器〔ERC 2025，講義〕。
 - 禁忌屬相對：膽鹼過量時永遠可以用 atropine。
 
 ## 重要交互作用
@@ -53,3 +55,4 @@ updated: "2026-12-22"
 
 ## 與課本差異
 - **有機磷中毒**：課本 Ch8 寫每 5–15 分鐘重複、看口乾與瞳孔；2023 AHA 為每 5 分鐘加倍，以分泌物與喘鳴為終點〔Katzung Ch8 p.130–138〕。
+- **心搏過緩每次劑量兩份指引不同**：2025 AHA 為 1 mg，ERC 2025 為 0.5 mg；總量上限都是 3 mg。依院內流程。

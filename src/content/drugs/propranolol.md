@@ -11,12 +11,13 @@ doses:
   - { id: storm, label: "甲狀腺風暴", route: "PO", dose: "60–80 mg q4–6h", note: "依心跳與血壓調整", ref: "MSD Manual" }
   - { id: akathisia, label: "靜坐不能", route: "PO", dose: "10–30 mg，每天 2–3 次", ref: "2025 INTEGRATE" }
   - { id: migraine, label: "偏頭痛預防", route: "PO", dose: "40–240 mg/day 分次", ref: "J Headache Pain 2021 綜論" }
+  - { id: va, label: "電風暴、長 QT 症候群、CPVT", route: "PO", dose: "80–320 mg/day", note: "電風暴時非選擇性優先於 metoprolol", ref: "ESC 2022（ALS 講義）" }
 source:
   chapter: 10
   chapterTitle: "Adrenoceptor Antagonist Drugs"
   pages: "166–168, 170, 172–174"
 related: ["nadolol", "metoprolol", "timolol"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉

@@ -20,8 +20,8 @@ guidelines:
     year: 2025
     note: "急救劑量一節"
 drugs: ["warfarin", "rivaroxaban", "apixaban", "dabigatran", "diltiazem", "verapamil", "esmolol", "carvedilol", "ivabradine", "heparin", "enoxaparin"]
-related: ["heart-failure", "stroke", "vte"]
-updated: "2026-12-22"
+related: ["cardiac-arrest", "heart-failure", "stroke", "vte"]
+updated: "2026-12-28"
 ---
 
 ## 先看藥物的定位與分類
@@ -188,7 +188,8 @@ updated: "2026-12-22"
 
 〔講義〕
 - 轉律前確認已抗凝或排除左心房血栓；血行不穩直接電擊〔講義〕。
-- vernakalant 台灣是否上市 <span class="verify">需查證</span>。
+- vernakalant 劑量：{{vernakalant.af}}；台灣是否上市 <span class="verify">需查證</span>。
+- ibutilide 劑量：{{ibutilide.af}}〔2023 ACC/AHA AF〕。
 
 ## Pill-in-the-pocket
 - 條件〔講義〕：
@@ -225,7 +226,7 @@ updated: "2026-12-22"
   - **預激症候群避免房室結阻斷藥與 digoxin**。
 - **Adenosine**：{{adenosine.psvt}}；推完立刻沖生理食鹽水〔2025 AHA ACLS〕。
 - **穩定的單形性 VT**〔講義〕：
-  - 有結構性心臟病或不明：**procainamide 優先**。
+  - 有結構性心臟病或不明：**procainamide 優先**；結構性心臟病且鎮靜風險低時可直接同步電擊〔ESC 2022，ALS 講義〕。
   - amiodarone 用於嚴重 HF、急性 MI、電風暴；lidocaine 為後備。
   - 特發性 RVOT VT 用 adenosine；fascicular VT 用 IV verapamil。
 - **TdP**：停所有延長 QT 的藥，IV magnesium sulfate {{magnesium-sulfate.tdp}}，補鉀與鎂；isoprenaline 或臨時節律器避免停頓〔講義〕。
@@ -237,7 +238,8 @@ updated: "2026-12-22"
 | 無脈電氣活動、心搏停止 | 儘早 epinephrine {{epinephrine.arrest}} |
 | 有症狀心搏過緩 | atropine {{atropine.brady}}；無效改 dopamine {{dopamine.brady}} 或 epinephrine {{epinephrine.brady}} 滴注、經皮節律 |
 
-〔2025 AHA ACLS〕 <span class="verify">講義未涵蓋，需查證院內流程</span>
+〔2025 AHA ACLS〕
+- 給藥時機、ERC 2025 的不同劑量、不穩定心律的電擊能量與電風暴，見〈心跳停止與心室性心律不整〉頁。
 
 ## 起始地點與 ECG 停藥門檻
 - **住院起始**〔講義〕：

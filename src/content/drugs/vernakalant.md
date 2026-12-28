@@ -4,12 +4,14 @@ class: "Atrial-selective antiarrhythmic (multichannel blocker)"
 classZh: "抗心律不整藥"
 groups: ["抗心律不整藥"]
 routes: ["IV"]
+doses:
+  - { id: af, label: "近期發作 AF 轉律", route: "IV", start: "3 mg/kg 輸注 10 分鐘", dose: "15 分鐘後仍未轉律再給 2 mg/kg", ref: "ERC 2025（ALS 講義）" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "246–247, 254"
 related: ["amiodarone", "flecainide"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 ## 機轉
 - 阻斷心房較多的 **K 通道**（IKur、IK,ACh）與頻率依賴性鈉通道 → 延長心房不反應期，對心室影響小。
@@ -18,7 +20,7 @@ updated: "2026-12-22"
 - **近期發作心房顫動的藥物整流**（歐洲等地核准，美國未核准）。
 
 ## 給藥途徑與劑量
-- 書中未列標準劑量，依仿單。<span class="verify">需查仿單</span>
+{{doses}}
 
 ## 主要副作用
 - 味覺改變、打噴嚏、感覺異常；低血壓、心搏過緩。

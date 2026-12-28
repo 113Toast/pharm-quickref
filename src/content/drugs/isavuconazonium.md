@@ -1,15 +1,18 @@
 ---
 name: Isavuconazonium sulfate
+aliases: ["Isavuconazole", "Isavuconazonium", "Cresemba"]
 class: "Triazole antifungal (prodrug)"
 classZh: "抗黴菌藥（azole）"
 groups: ["抗黴菌藥"]
 routes: ["IV", "PO"]
+doses:
+  - { id: ia, label: "侵襲性麴菌症、毛黴菌症", route: "IV 或 PO", start: "372 mg q8h × 6 劑（48 小時）", dose: "372 mg QD（= isavuconazole 200 mg）", ref: "Katzung Ch48 p.905、黴菌講義" }
 source:
   chapter: 48
   chapterTitle: "Antifungal Agents"
   pages: "901–903"
 related: ["voriconazole", "posaconazole", "amphotericin-b"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 ## 機轉
 - 前驅藥，轉成 **isavuconazole**；抑制 **lanosterol 14α-demethylase**（CYP51）→ 麥角固醇合成受阻。
@@ -19,7 +22,9 @@ updated: "2026-12-22"
 - **侵襲性麴菌症**、**毛黴菌症**。
 
 ## 給藥途徑與劑量
-- 書中未列標準劑量，依仿單。<span class="verify">需查仿單</span>
+{{doses}}
+
+- **處方單位要看清楚**：isavuconazonium 186 mg = isavuconazole 100 mg。吸收不受食物與胃酸影響。
 
 ## 主要副作用
 - 噁心、嘔吐、肝指數上升、輸注反應；**縮短 QT**（與其他 azole 相反）。
@@ -32,3 +37,5 @@ updated: "2026-12-22"
 
 ## 藥師重點
 - 口服與 IV 可 1:1 轉換；前 48 小時負荷劑量。
+- 濃度監測未證實有益〔Katzung Ch48 p.905〕。
+- 健保：侵襲性麴菌症，或不能用 amphotericin B 的毛黴菌症；需感染科會診〔健保 10.6.11〕。

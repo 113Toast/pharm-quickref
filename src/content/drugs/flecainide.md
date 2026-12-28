@@ -14,7 +14,7 @@ source:
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "249, 256"
 related: ["propafenone"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
@@ -48,3 +48,4 @@ updated: "2026-12-22"
 
 ## 與課本差異
 - 課本只寫 100–200 mg BID〔Katzung Ch14 p.249〕；仿單 AF 從 50 mg q12h 起、上限 300 mg/day。
+- ESC 2022 另列靜脈 1–2 mg/kg 輸注 10 分鐘〔ALS 講義〕；台灣是否有注射劑型 <span class="verify">需查證</span>。

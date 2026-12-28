@@ -12,12 +12,13 @@ doses:
   - { id: tdp, label: "Torsades de pointes", route: "IV", dose: "1–2 g", note: "以硫酸鎂計", ref: "心律不整講義" }
   - { id: asthma, label: "嚴重氣喘發作，初步治療反應不佳", route: "IV", dose: "2 g 輸注 20 分鐘", note: "兒童 40–50 mg/kg，最多 2 g", ref: "GINA 2026" }
   - { id: eclampsia, label: "子癇", route: "IV", start: "4–6 g 輸注 15–20 分鐘", dose: "1–2 g/h", ref: "AES 2016、ESETT（2025 急診綜論）" }
+  - { id: tdp-erc, label: "Torsades de pointes（ERC）", route: "IV", dose: "8 mmol（約 2 g）輸注 10 分鐘，必要時重複一次", ref: "ERC 2025（ALS 講義）" }
 source:
   chapter: 14
   chapterTitle: "Agents Used in Cardiac Arrhythmias"
   pages: "254–255"
 related: ["digoxin", "sotalol", "dofetilide"]
-updated: "2026-12-22"
+updated: "2026-12-28"
 ---
 
 ## 機轉
