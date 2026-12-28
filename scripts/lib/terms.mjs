@@ -116,6 +116,9 @@ export function loadSite() {
 
 export const TOKEN = /\{\{([a-z0-9-]+)\.([a-z0-9-]+)(?:\.(start|dose))?\}\}/g;
 
+/** 完整劑量：有起始劑量時寫成「起始 → 後續」 */
+export const fullDose = (x) => (x.start ? `${x.start} → ${x.dose}` : x.dose);
+
 /** {{carvedilol.hf}} → 完整劑量；{{carvedilol.hf.start}}、{{carvedilol.hf.dose}} → 單一欄位 */
 export function doseText(drug, id, part) {
   const x = loadSite().doses.get(`${drug}.${id}`);
@@ -124,7 +127,7 @@ export function doseText(drug, id, part) {
     if (!x[part]) throw new Error(`劑量 ${drug}.${id} 沒有 ${part} 欄位`);
     return x[part];
   }
-  return x.start ? `${x.start} → ${x.dose}` : x.dose;
+  return fullDose(x);
 }
 export const expandDoses = (text) => text.replace(TOKEN, (_, d, i, p) => doseText(d, i, p));
 

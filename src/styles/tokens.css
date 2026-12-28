@@ -1,6 +1,6 @@
 /* 設計 token：全站唯一可以寫色碼的地方。用途與規則見根目錄 DESIGN.md。
    light-dark(淺色, 深色) 跟著系統設定；<html data-theme="light|dark"> 可強制指定。
-   介面本身只用黑白灰。有顏色的地方一定有意思：藍＝劑量、紅＝用藥安全、琥珀＝需查證。 */
+   介面本身只用黑白灰。劑量是最大最粗的黑字。有顏色的地方一定有意思：紅＝用藥安全、琥珀＝需查證。 */
 :root {
   color-scheme: light dark;
 
@@ -18,13 +18,6 @@
   /* 反白：主要按鈕、目前頁面、更新提示 */
   --c-invert: light-dark(#16191c, #eceff1);
   --c-on-invert: light-dark(#ffffff, #101214);
-
-  /* 藍：只給劑量 */
-  --c-dose: light-dark(#0a4595, #b9d7ff);
-  --c-dose-bg: light-dark(#e4effc, #11253d);
-  --c-dose-line: light-dark(#9fc3ec, #315a8a);
-  --c-dose-solid: light-dark(#0a4ea8, #1d5cad);
-  --c-on-dose: #ffffff;
 
   /* 紅：只給會傷害病人的事（禁用、致命、高警訊） */
   --c-danger: light-dark(#a3211a, #ffb4a8);
@@ -44,7 +37,7 @@
   --t-md: 1rem;       /* 16 內文 */
   --t-lg: 1.125rem;   /* 18 小標、科別 */
   --t-xl: 1.25rem;    /* 20 段落標題 */
-  --t-dose: 1.3125rem; /* 21 劑量數字：比段落標題大 */
+  --t-dose: 1.3125rem; /* 21 劑量數字：比段落標題大，全頁內文最重 */
   --t-name: clamp(2rem, 1.6rem + 1.8vw, 3rem); /* 32–48 藥名、病名 */
   --lh-tight: 1.15;
   --lh-snug: 1.4;
