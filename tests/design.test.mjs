@@ -15,17 +15,15 @@ const ratio = (a, b) => { const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x
 
 // [前景, 可能出現的底色, 最低對比]：文字 4.5，焦點框與控制項邊框 3
 const PAIRS = [
-  ['c-ink', ['c-bg', 'c-surface', 'c-active', 'c-dose-bg', 'c-danger-bg'], 4.5],
-  ['c-mute', ['c-bg', 'c-surface', 'c-active', 'c-dose-bg'], 4.5],
+  ['c-ink', ['c-bg', 'c-surface', 'c-active', 'c-danger-bg'], 4.5],
+  ['c-mute', ['c-bg', 'c-surface', 'c-active'], 4.5],
   ['c-on-invert', ['c-invert'], 4.5],
-  ['c-dose', ['c-bg', 'c-surface', 'c-dose-bg', 'c-danger-bg'], 4.5],
-  ['c-on-dose', ['c-dose-solid'], 4.5],
   ['c-danger', ['c-danger-bg'], 4.5],
   ['c-on-danger', ['c-danger-solid'], 4.5],
   ['c-verify', ['c-verify-bg'], 4.5],
-  ['c-focus', ['c-bg', 'c-surface', 'c-active', 'c-dose-bg'], 3],
+  ['c-focus', ['c-bg', 'c-surface', 'c-active'], 3],
   ['c-rule', ['c-bg'], 3],
-  ['c-control', ['c-bg', 'c-surface', 'c-dose-bg'], 3],
+  ['c-control', ['c-bg', 'c-surface'], 3],
 ];
 
 test('淺色與深色的對比都達 WCAG AA', () => {
@@ -49,20 +47,30 @@ test('色碼只寫在 tokens.css，用到的變數都有定義', () => {
   assert.deepEqual(bad, []);
 });
 
-test('介面只用黑白灰；藍、紅、琥珀只用在各自的意思上', () => {
+test('介面與劑量只用黑白灰；紅、琥珀只用在各自的意思上', () => {
   const bad = [];
   for (const [name, pair] of Object.entries(tokens)) {
-    if (/^c-(dose|danger|verify)/.test(name)) continue;
+    if (/^c-(danger|verify)/.test(name)) continue;
     for (const hex of pair) {
       const rgb = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
       if (Math.max(...rgb) - Math.min(...rgb) > 20) bad.push(`${name} ${hex} 不是灰階`);
     }
   }
-  const ALLOWED = { dose: /dose/, danger: /danger|blockquote/, verify: /verify|net-bar/ };
+  const ALLOWED = { danger: /danger|blockquote/, verify: /verify|net-bar/ };
   for (const f of globSync('src/styles/*.css').filter((x) => !x.endsWith('tokens.css'))) {
     for (const [, selector, body] of readFileSync(f, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
-      for (const [, kind] of body.matchAll(/var\(--c-(?:on-)?(dose|danger|verify)/g)) if (!ALLOWED[kind].test(selector)) bad.push(`${f}：${selector.trim()} 不能用 ${kind} 的顏色`);
+      for (const [, kind] of body.matchAll(/var\(--c-(?:on-)?(danger|verify)/g)) if (!ALLOWED[kind].test(selector)) bad.push(`${f}：${selector.trim()} 不能用 ${kind} 的顏色`);
     }
   }
   assert.deepEqual(bad, []);
+});
+
+test('劑量是黑色粗體，而且是劑量表裡最大的字', () => {
+  const css = readFileSync('src/styles/components.css', 'utf8');
+  const rule = (sel) => css.match(new RegExp(`^${sel.replace(/\./g, '\\.')} \\{([^}]*)\\}`, 'm'))?.[1] ?? '';
+  for (const sel of ['.prose .dose', '.doses .d-dose']) {
+    assert.ok(Number(rule(sel).match(/font-weight: (\d+)/)?.[1]) >= 700, `${sel} 要粗體`);
+    assert.doesNotMatch(rule(sel), /(^|[\s;])(color|background)/, `${sel} 不另外上色，沿用內文黑字`);
+  }
+  assert.match(rule('.doses .d-dose'), /var\(--t-dose\)/);
 });

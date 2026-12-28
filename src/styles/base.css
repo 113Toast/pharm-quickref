@@ -4,7 +4,7 @@ html { scroll-padding-top: calc(var(--header-h) + var(--toc-h) + var(--s-2)); -w
 body { margin: 0; background: var(--c-bg); color: var(--c-ink); font: var(--t-md)/var(--lh-body) var(--font); overflow-x: clip; }
 [hidden] { display: none !important; }
 
-/* 連結是黑字加底線；藍色留給劑量 */
+/* 連結是黑字加底線，不用顏色 */
 a { color: inherit; text-decoration-thickness: 1px; text-decoration-color: var(--c-control); text-underline-offset: 4px; }
 a:hover { text-decoration-thickness: 2px; text-decoration-color: currentColor; }
 code { overflow-wrap: anywhere; }

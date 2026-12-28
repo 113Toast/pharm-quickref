@@ -1,5 +1,5 @@
 ---
-// 頁內導覽：依內文的 h2 產生，劑量段落用劑量色標出。少於 3 段就不顯示。
+// 頁內導覽：依內文的 h2 產生，劑量段落用灰底標出。少於 3 段就不顯示。
 interface Props { headings: { depth: number; slug: string; text: string }[] }
 const items = Astro.props.headings.filter((h) => h.depth === 2);
 ---

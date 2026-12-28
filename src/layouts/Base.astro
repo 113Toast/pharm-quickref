@@ -78,13 +78,31 @@ const full = title === '藥師速查' ? title : `${title}｜藥師速查`;
     // 把側欄捲到目前這一頁（只捲側欄，不動頁面）
     const on = [...side.querySelectorAll('a.on')].pop();
     if (on) side.scrollTop += on.getBoundingClientRect().top - side.getBoundingClientRect().top - side.clientHeight / 2;
-    // 手機版表格：4 欄以上的表格（劑量表另有樣式）替儲存格加上欄名，窄螢幕時直排顯示
-    for (const t of document.querySelectorAll('.prose table:not(.doses)')) {
-      if (t.querySelectorAll('thead th').length < 4) continue;
+    // 手機版表格（劑量表另有樣式）：4 欄以上、3 欄但劑量很長，或實際放不下的，窄螢幕時直排顯示
+    const tables = [...document.querySelectorAll<HTMLTableElement>('.prose table:not(.doses)')];
+    const stack = (t: HTMLTableElement) => {
       t.classList.add('stack');
-      const heads = [...t.querySelectorAll('thead th')].map(th => th.textContent || '');
-      for (const tr of t.querySelectorAll('tbody tr')) [...tr.children].forEach((td, i) => td.setAttribute('data-l', heads[i] || ''));
+      // 範圍中間加不斷行字元，欄名才不會變成「120–」「129」兩行
+      const heads = [...t.querySelectorAll('thead th')].map(th => (th.textContent || '').replace(/(\d)–(\d)/g, '$1\u2060–\u2060$2'));
+      for (const tr of t.querySelectorAll('tbody tr')) [...tr.children].forEach((td, i) => {
+        td.setAttribute('data-l', heads[i] || '');
+        // 第一欄當這一筆的標題；只有數字時（例如血壓值）保留欄名才看得懂
+        if (i === 0 && /[A-Za-z\u4e00-\u9fff]/.test(td.textContent || '')) td.classList.add('row-h');
+      });
+    };
+    for (const t of tables) {
+      const n = t.querySelectorAll('thead th').length;
+      const longDose = [...t.querySelectorAll('.dose')].some(d => (d.textContent || '').length > 24);
+      if (n > 3 || (n === 3 && longDose)) stack(t);
     }
+    const phone = matchMedia('(max-width: 600px)');
+    const fit = () => {
+      if (!phone.matches) return;
+      const wide = tables.filter(t => !t.classList.contains('stack') && t.offsetWidth > t.parentElement!.clientWidth);
+      wide.forEach(stack);
+    };
+    fit();
+    addEventListener('resize', fit);
   </script>
 </body>
 </html>
